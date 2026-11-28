@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sat, 28 Nov 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Нумерация зубов: система FDI и Universal, шпаргалка со схемой</title>
+<link>https://khairovmultiverse.com/blog/numeraciya-zubov-fdi-i-universal.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/numeraciya-zubov-fdi-i-universal.html</guid>
+<pubDate>Sat, 28 Nov 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Нумерация зубов по FDI: первая цифра квадрант, вторая место зуба от середины, 36 = нижний левый первый моляр. Схема зубов с номерами, перевод в Universal (ADA, 1-32), молочные зубы и частые ошибки.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/numeraciya-zubov-fdi-i-universal.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросети в медицине: 10 примеров, которые уже работают</title>
 <link>https://khairovmultiverse.com/blog/neyroseti-v-medicine-primery.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroseti-v-medicine-primery.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Флюс это гнойное воспаление надкостницы челюсти от больного зуба, и лечит его только стоматолог-хирург, в тот же день. Разбираем, почему флюс нельзя греть, полоскать горячим, лечить антибиотиками самому и вскрывать, и при каких признаках вызывать скорую.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/flyus-chto-delat.png" type="image/png"/>
-</item>
-<item>
-<title>Можно ли спрашивать ChatGPT о здоровье: что можно, что нельзя</title>
-<link>https://khairovmultiverse.com/blog/chatgpt-o-zdorove-mozhno-li.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/chatgpt-o-zdorove-mozhno-li.html</guid>
-<pubDate>Mon, 23 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети и здоровье</category>
-<description>Спрашивать можно, если нейросеть помогает понять и подготовиться, а решает врач. Разобрано, что ей поручать, где граница (диагноз, лекарства, отмена лечения, срочные симптомы), какие данные не отправлять и почему она уверенно ошибается.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/chatgpt-o-zdorove-mozhno-li.png" type="image/png"/>
 </item>
 </channel>
 </rss>
