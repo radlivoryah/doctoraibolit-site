@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/vkladka-ili-plomba.png" type="image/png"/>
 </item>
 <item>
+<title>Мертвый зуб: сколько прослужит и как его сохранить</title>
+<link>https://khairovmultiverse.com/blog/mertvyy-zub-skolko-prosluzhit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/mertvyy-zub-skolko-prosluzhit.html</guid>
+<pubDate>Sun, 29 Nov 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Зуб после лечения каналов по обзорам служит годами: через 8-10 лет на месте около 87% таких зубов. Разбираем, правда ли он хрупкий, когда нужна коронка, чем опасна временная пломба и как продлить ему жизнь.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/mertvyy-zub-skolko-prosluzhit.png" type="image/png"/>
+</item>
+<item>
 <title>Цифровая гигиена: как мошенники используют нейросети и как защитить свои данные</title>
 <link>https://khairovmultiverse.com/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html</guid>
@@ -295,16 +305,6 @@
 <category>Врачу</category>
 <description>Начинать стоит с текстов, где ошибку легко заметить: письма, объяснения для пациентов, пересказ статей, план выступления. Разобрано, что нейросети не поручать, как обезличивать данные по 152-ФЗ и 323-ФЗ, формула запроса и проверка ответа.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-vracha-s-chego-nachat.png" type="image/png"/>
-</item>
-<item>
-<title>Как проверить медицинский совет нейросети</title>
-<link>https://khairovmultiverse.com/blog/kak-proverit-medicinskiy-sovet-neyroseti.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-proverit-medicinskiy-sovet-neyroseti.html</guid>
-<pubDate>Mon, 23 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети и здоровье</category>
-<description>Попросите источники и откройте каждый, сверьте ответ с клиническими рекомендациями Минздрава, задайте вопрос заново и покажите ответ врачу. Разобрано, как распознать выдуманные ссылки и галлюцинации и какие ответы нейросети должны насторожить сразу.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-proverit-medicinskiy-sovet-neyroseti.png" type="image/png"/>
 </item>
 </channel>
 </rss>
