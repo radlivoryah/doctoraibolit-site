@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/vkladka-ili-plomba.png" type="image/png"/>
 </item>
 <item>
+<title>Цифровая гигиена: как мошенники используют нейросети и как защитить свои данные</title>
+<link>https://khairovmultiverse.com/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html</guid>
+<pubDate>Sun, 29 Nov 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Мошенники уже подделывают голос родственника, видео начальника и пишут письма без ошибок. Разбираем реальные схемы с нейросетями, что нельзя загружать в чат-боты, как проверить звонок, какие настройки включить и что делать, если вы уже попались.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/cifrovaya-gigiena-moshenniki-i-neyroseti.png" type="image/png"/>
+</item>
+<item>
 <title>Нумерация зубов: система FDI и Universal, шпаргалка со схемой</title>
 <link>https://khairovmultiverse.com/blog/numeraciya-zubov-fdi-i-universal.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/numeraciya-zubov-fdi-i-universal.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети и здоровье</category>
 <description>Попросите источники и откройте каждый, сверьте ответ с клиническими рекомендациями Минздрава, задайте вопрос заново и покажите ответ врачу. Разобрано, как распознать выдуманные ссылки и галлюцинации и какие ответы нейросети должны насторожить сразу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-proverit-medicinskiy-sovet-neyroseti.png" type="image/png"/>
-</item>
-<item>
-<title>Имплант или мост: что выбрать</title>
-<link>https://khairovmultiverse.com/blog/implant-ili-most.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/implant-ili-most.html</guid>
-<pubDate>Mon, 23 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Имплант заменяет один зуб и не трогает соседей, мост опирается на соседние зубы, и их обтачивают под коронки. Стоматолог разбирает, чем они отличаются: кость, гигиена, противопоказания, сроки лечения, что говорят обзоры о сроке службы и как врач выбирает по снимку и КТ.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/implant-ili-most.png" type="image/png"/>
 </item>
 </channel>
 </rss>
