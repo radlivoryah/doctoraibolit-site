@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/mertvyy-zub-skolko-prosluzhit.png" type="image/png"/>
 </item>
 <item>
+<title>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</title>
+<link>https://khairovmultiverse.com/blog/mcp-prostymi-slovami.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/mcp-prostymi-slovami.html</guid>
+<pubDate>Sun, 29 Nov 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>MCP (Model Context Protocol) это открытый стандарт, через который нейросеть подключается к почте, календарю, файлам и другим сервисам. Разбираем, как он устроен, как добавить коннектор в Claude и какие правила безопасности соблюдать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/mcp-prostymi-slovami.png" type="image/png"/>
+</item>
+<item>
 <title>Цифровая гигиена: как мошенники используют нейросети и как защитить свои данные</title>
 <link>https://khairovmultiverse.com/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Отбеливать здоровые зубы взрослым можно: частые побочные эффекты, чувствительность и раздражение десны, обычно временные. Стоматолог разбирает, кому нельзя, почему пломбы и коронки не светлеют, работают ли сода, лимон и уголь и сколько перекиси разрешено в средствах для дома в ЕС и ЕАЭС.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/otbelivanie-zubov-vredno-li.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для врача: с чего начать</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-vracha-s-chego-nachat.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-vracha-s-chego-nachat.html</guid>
-<pubDate>Mon, 23 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Врачу</category>
-<description>Начинать стоит с текстов, где ошибку легко заметить: письма, объяснения для пациентов, пересказ статей, план выступления. Разобрано, что нейросети не поручать, как обезличивать данные по 152-ФЗ и 323-ФЗ, формула запроса и проверка ответа.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-vracha-s-chego-nachat.png" type="image/png"/>
 </item>
 </channel>
 </rss>
