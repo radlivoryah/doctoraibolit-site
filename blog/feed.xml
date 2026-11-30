@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>ИИ-агент разбирает почту и напоминает о подписках: как это устроено</title>
+<link>https://khairovmultiverse.com/blog/ii-agent-razbiraet-pochtu-i-podpiski.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-razbiraet-pochtu-i-podpiski.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Агент раз в день читает почту через коннектор, раскладывает письма и за три дня предупреждает о списании за подписку. Разбираем, как это устроено, что ему можно доверить, чем опасен доступ к почте и есть ли способ проще.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-razbiraet-pochtu-i-podpiski.png" type="image/png"/>
+</item>
 <item>
 <title>Молочные зубы: нужно ли лечить, 7 мифов</title>
 <link>https://khairovmultiverse.com/blog/molochnye-zuby-lechit-ili-zhdat.html</link>
@@ -295,16 +305,6 @@
 <category>Нейросети и здоровье</category>
 <description>Нейросеть может объяснить термины и перевести бланк анализов на понятный язык, но диагноз по нему не ставит и путается в нормах разных лабораторий. Где она ошибается, как обезличить бланк перед отправкой и готовый шаблон запроса.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/rasshifrovka-analizov-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>После удаления зуба: что можно и нельзя по дням</title>
-<link>https://khairovmultiverse.com/blog/posle-udaleniya-zuba-pamyatka.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/posle-udaleniya-zuba-pamyatka.html</guid>
-<pubDate>Wed, 25 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>После удаления зуба главное сохранить сгусток в лунке: сутки не полоскать, не курить, не греть и не нагружаться. Разбираем по дням, от первых двух часов до двух недель, что нормально, как узнать сухую лунку и когда звонить врачу.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/posle-udaleniya-zuba-pamyatka.png" type="image/png"/>
 </item>
 </channel>
 </rss>
