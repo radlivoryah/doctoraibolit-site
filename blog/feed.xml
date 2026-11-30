@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/medicinskaya-dokumentaciya-i-neyroset.png" type="image/png"/>
 </item>
 <item>
+<title>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</title>
+<link>https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Лимит кончается не от числа вопросов, а от их веса в токенах: длинный чат заново тянет всю переписку. Разбираем, что такое токен и контекстное окно, какие лимиты у ChatGPT, Claude, Gemini и DeepSeek и 7 способов их беречь.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/limity-i-tokeny-neyroseti.png" type="image/png"/>
+</item>
+<item>
 <title>Фантомная вибрация телефона: что это и стоит ли волноваться</title>
 <link>https://khairovmultiverse.com/blog/fantomnaya-vibraciya-telefona.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/fantomnaya-vibraciya-telefona.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети и здоровье</category>
 <description>Нейросеть помогает за 10 минут собрать жалобы в короткую хронологию, составить 5-7 вопросов врачу и список того, что взять с собой. Готовые запросы, чего не делать и какие данные не отправлять в чат.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/podgotovka-k-priemu-vracha-s-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Почему кровоточат десны, даже если чистите мягкой щеткой</title>
-<link>https://khairovmultiverse.com/blog/pochemu-krovotochat-desny.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/pochemu-krovotochat-desny.html</guid>
-<pubDate>Wed, 25 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Чаще всего десны кровоточат из-за налета у края десны и между зубами, куда щетка не достает: это гингивит. Стоматолог разбирает, когда это уже пародонтит, какие болезни и лекарства дают кровь, почему курение ее прячет и что делать дома.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/pochemu-krovotochat-desny.png" type="image/png"/>
 </item>
 </channel>
 </rss>

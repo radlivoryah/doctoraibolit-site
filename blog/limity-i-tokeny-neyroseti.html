@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</title>
+<meta name="description" content="Лимит кончается не от числа вопросов, а от их веса в токенах: длинный чат заново тянет всю переписку. Разбираем, что такое токен и контекстное окно, какие лимиты у ChatGPT, Claude, Gemini и DeepSeek и 7 способов их беречь." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-11-30" />
+<meta name="updated" content="2026-11-30" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html" />
+<meta property="og:title" content="Почему нейросеть «закончилась» на самом интересном месте" />
+<meta property="og:description" content="Токены, контекстное окно и лимиты подписок простыми словами. Плюс 7 приемов, чтобы лимита хватало до вечера." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/limity-i-tokeny-neyroseti.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-11-30" />
+<meta property="article:modified_time" content="2026-11-30" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/limity-i-tokeny-neyroseti.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html#article",
+   "headline": "Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»",
+   "description": "Лимит кончается не от числа вопросов, а от их веса в токенах: длинный чат заново тянет всю переписку. Разбираем, что такое токен и контекстное окно, какие лимиты у ChatGPT, Claude, Gemini и DeepSeek и 7 способов их беречь.",
+   "image": "https://khairovmultiverse.com/blog/img/limity-i-tokeny-neyroseti.png",
+   "datePublished": "2026-11-30",
+   "dateModified": "2026-11-30",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»",
+     "item": "https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Сколько символов в одном токене на русском языке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официальные справки дают цифру только для английского: около 4 символов на токен. Для русского наш замер на открытом токенизаторе новых моделей OpenAI дал 3,5-4 символа на токен и около 1,8 токена на слово, у токенизатора предыдущего поколения 2-2,5 символа. У Claude и Gemini токенизаторы свои, точное число дает только их подсчет токенов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему Claude пишет, что лимит закончился, хотя я задал всего несколько вопросов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Лимит считает не вопросы, а объем работы. В длинном чате каждый новый вопрос идет вместе со всей предыдущей историей, файлами и результатами поиска. Несколько вопросов в чате с большим документом могут весить больше, чем десятки коротких в новом. Справка Claude советует в такой ситуации начать новый чат."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Когда снова можно пользоваться Claude после лимита?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пятичасовая сессия начинается с первого сообщения и полностью обновляется через пять часов. Сверху действует недельный лимит, он сбрасывается в фиксированное время, назначенное аккаунту. Когда именно, видно в Settings, раздел Usage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли лимиты у бесплатного ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По справке OpenAI на дату статьи обычные текстовые сообщения на бесплатном тарифе не ограничены, но действует защита от злоупотреблений. Отдельные лимиты есть у загрузки файлов и картинок, анализа данных и создания изображений. Когда лимит достигнут, ChatGPT показывает, когда можно попробовать снова."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что выгоднее: подписка или оплата API по токенам?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для обычной работы в чате подписка проще и предсказуемее: фиксированная цена и понятный потолок. API выгоден, когда нейросеть встроена в бота или автоматизацию, и там вы платите за каждый токен входа и выхода. Чем короче история в запросах, тем дешевле обходится API."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Помогает ли новый чат сэкономить лимит?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, это самый простой способ. Новый чат не тащит за собой старую историю, поэтому каждый вопрос в нем легче. Чтобы не потерять договоренности, попросите модель перед переходом сжать разговор в короткое резюме и вставьте его в начало нового чата."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>24</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>7</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>4</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>3</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>1</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 30 ноября 2026</p>
+<!-- seo:info:end -->
+        <h1>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</h1>
+        <p class="lede">Лимит кончается не от числа вопросов, а от их веса в токенах. Объясняю, что такое токен и контекстное окно, какие лимиты у ChatGPT, Claude, Gemini и DeepSeek на дату статьи и как растянуть подписку до вечера.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/limity-i-tokeny-neyroseti.png" alt="Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились», обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe-token">Что такое токен</a></li>
+  <li><a href="#kontekstnoe-okno">Контекстное окно</a></li>
+  <li><a href="#dlinnyy-chat">Почему длинный чат дорогой</a></li>
+  <li><a href="#limity-servisov">Лимиты ChatGPT, Claude, Gemini, DeepSeek</a></li>
+  <li><a href="#podpiska-ili-api">Подписка или API</a></li>
+  <li><a href="#kak-ekonomit">7 приемов экономии</a></li>
+  <li><a href="#nash-opyt">Наш опыт</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нейросеть читает и пишет не словами, а токенами, кусочками слов. Лимит подписки считает, сколько работы вы ей дали за окно времени (у Claude и Gemini это пять часов плюс недельный потолок), а у каждого чата есть еще и предельная длина, контекстное окно. Длинный чат съедает лимит быстрее, потому что к каждому новому вопросу модель получает всю предыдущую переписку целиком. Поэтому «закончилось» обычно не из-за количества сообщений, а из-за их веса. Помогают новый чат на каждую задачу, короткое резюме вместо старой истории и файлы в проекте вместо вставки в каждое сообщение.</p></div>
+
+        <p>Знакомая картина: сидите вечером, разбираете с нейросетью большой документ, все идет, и на самом интересном месте появляется плашка «лимит исчерпан, возвращайтесь через пару часов». Вопросов вроде задали немного. Обидно, но логика тут простая, и как только ее видишь, лимит перестает быть лотереей. Ниже по порядку: что такое токен, сколько это в русском тексте, почему длинный чат прожорлив, какие лимиты официально заявлены у четырех популярных сервисов и чем подписка отличается от оплаты по токенам. Все цифры взяты из официальных справок на 30 ноября 2026 года, ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Токен это кусочек текста. В английском он в среднем около 4 символов, в русском обычно короче.</li>
+          <li>Контекстное окно это рабочая память одного чата: все, что модель видит, включая ее собственный ответ.</li>
+          <li>Каждый новый вопрос в длинном чате несет с собой всю историю, поэтому стоит дороже предыдущего.</li>
+          <li>У Claude и Gemini лимит считается окнами по пять часов и недельным потолком, точного числа сообщений никто не обещает.</li>
+          <li>Подписка дает фиксированную цену и потолок, API берет деньги за каждый токен входа и выхода.</li>
+          <li>Лимиты меняются без предупреждения, свежую картину показывает только справка сервиса.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Токен</dt><dd>Единица, на которые модель режет текст: целое короткое слово, часть длинного слова, знак препинания или пробел с буквой.</dd>
+          <dt>Контекстное окно</dt><dd>Сколько токенов модель может держать в голове за один запрос: инструкции, всю переписку, файлы и свой ответ.</dd>
+          <dt>Лимит использования</dt><dd>Сколько работы подписка разрешает за период, например за пять часов или за неделю.</dd>
+          <dt>Входные и выходные токены</dt><dd>Входные вы отправляете модели (вопрос плюс история), выходные она пишет в ответ. В API они стоят по-разному.</dd>
+          <dt>Кэширование</dt><dd>Повторно использованный кусок контекста, который сервис считает дешевле, чем новый.</dd>
+        </dl>
+
+        <h2 id="chto-takoe-token" data-short="Что такое токен">Что такое токен и сколько это в русском тексте?</h2>
+        <p>Токен это кусочек текста, с которым работает модель, и в нем же считаются и лимиты, и деньги. Справка OpenAI дает правило на глаз для английского: один токен примерно 4 символа или три четверти слова, 100 токенов около 75 слов. У Google для моделей Gemini то же самое: около 4 символов на токен, 100 токенов это 60-80 английских слов. DeepSeek пишет в других единицах: английский символ примерно 0,3 токена, китайский иероглиф около 0,6.</p>
+        <p>Для русского языка ни одна из этих справок цифры не дает, OpenAI прямо оговаривает, что в других языках соотношение символов, слов и токенов другое. Поэтому мы посчитали сами: прогнали текст двух статей этого блога через открытую библиотеку токенизации OpenAI (tiktoken). Вышло вот что.</p>
+        <table>
+          <thead><tr><th>Токенизатор</th><th>Символов на токен</th><th>Токенов на слово</th></tr></thead>
+          <tbody>
+            <tr><td>o200k_base (новые модели OpenAI)</td><td>3,5-4</td><td>около 1,8</td></tr>
+            <tr><td>cl100k_base (предыдущее поколение)</td><td>2,1-2,5</td><td>2,8-3</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Наш замер 30.11.2026 на двух статьях блога (около 1 100 и 1 700 слов). Токенизатор у каждого сервиса свой, у Claude и Gemini числа будут другими.</p>
+        <p>Отсюда практичная прикидка: тысяча слов русского текста это примерно две-три тысячи токенов, в зависимости от модели. Точно посчитать заранее можно только инструментами самого сервиса: у Anthropic и Google для этого есть отдельный подсчет токенов в API, у OpenAI страница Tokenizer.</p>
+
+        <h2 id="kontekstnoe-okno" data-short="Контекстное окно">Что такое контекстное окно и почему нейросеть «забывает» начало чата?</h2>
+        <p>Контекстное окно это рабочая память модели в одном чате, и в нее помещается все сразу: системные инструкции, вся переписка, загруженные файлы, результаты поиска и ответ, который модель сейчас пишет. Anthropic в документации так и называет его working memory и отделяет от огромного массива текстов, на которых модель обучали.</p>
+        <p>Размеры на дату статьи: у новых моделей Claude окно до 1 миллиона токенов, у остальных 200 тысяч; в приложении Gemini без подписки 32 тысячи, с Google AI Pro и Ultra 1 миллион; у моделей DeepSeek в API тоже 1 миллион. Звучит как бездонная бочка, но тут есть подвох. Anthropic пишет, что с ростом числа токенов точность и способность вспомнить нужное падают, и называет это context rot, гниением контекста. Больше не значит лучше: чат на сто сообщений модель держит хуже, чем свежий на десять.</p>
+        <p>Когда окно подходит к краю, сервисы ведут себя по-разному. Справка Claude говорит, что при включенном выполнении кода модель сама сжимает ранние сообщения в резюме, а полная история при этом сохраняется. Отсюда и ощущение, что нейросеть «забыла», о чем договорились в начале: она видит уже пересказ, а не оригинал.</p>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=limity-i-tokeny-neyroseti" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="dlinnyy-chat" data-short="Почему длинный чат дорогой">Почему длинный чат быстрее съедает лимит?</h2>
+        <p>Потому что модель не помнит разговор между сообщениями, она перечитывает его заново каждый раз. В документации Anthropic это описано прямо: каждый ход состоит из всей предыдущей истории плюс вашего нового сообщения, а ответ модели становится частью входа для следующего хода. Справка Claude перечисляет, что влияет на расход лимита: длина сообщения, размер вложений, длина текущего чата, инструменты вроде поиска, выбранная модель и уровень усилия. И отдельно предупреждает, что длинные чаты, где включается автоматическое управление контекстом, тратят лимит сильнее.</p>
+        <p>Простая арифметика для наглядности (это иллюстрация, а не данные сервиса): если каждый обмен вопросом и ответом добавляет в чат тысячу токенов, то первый вопрос стоит тысячу, а двадцатый тащит за собой уже около двадцати тысяч. Кэширование эту гору частично сглаживает, Claude прямо пишет, что запоминает контекст ранних сообщений, но совсем не обнуляет. У ChatGPT в справке для бесплатного тарифа логика та же: фиксированного числа сообщений на чат нет, потому что длинные сообщения занимают больше контекстного окна.</p>
+        <div class="hl-frame"><p><b>Лимит тратится не на вопросы, а на все, что модель перечитывает, чтобы на них ответить.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=limity-i-tokeny-neyroseti" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="limity-servisov" data-short="Лимиты ChatGPT, Claude, Gemini, DeepSeek">Какие лимиты у ChatGPT, Claude, Gemini и DeepSeek?</h2>
+        <p>Точного числа сообщений сейчас не обещает ни один из четырех сервисов: все считают в объеме работы, а не в штуках. Вот что написано в официальных справках на 30 ноября 2026 года.</p>
+        <table>
+          <thead><tr><th>Сервис</th><th>Бесплатно</th><th>Платно</th></tr></thead>
+          <tbody>
+            <tr><td>ChatGPT</td><td>Обычные текстовые сообщения без ограничения, с защитой от злоупотреблений. Отдельные лимиты на файлы и картинки, анализ данных и создание изображений. На лимите сервис показывает, когда можно продолжить.</td><td>Plus дает более высокие лимиты. Переход на Plus, Pro или Business сбрасывает лимиты бесплатного тарифа.</td></tr>
+            <tr><td>Claude</td><td>Есть лимит, число сообщений зависит от длины и вложений.</td><td>Pro дает больше работы за сессию, чем бесплатный. Сессия длится пять часов с первого сообщения, сверху недельный лимит на все модели. Прогресс виден в Settings, раздел Usage.</td></tr>
+            <tr><td>Gemini (приложение)</td><td>Стандартные лимиты, окно 32 тысячи токенов.</td><td>Google AI Pro в 4 раза выше стандарта, Ultra в 5 или 20 раз выше Pro, окно 1 миллион. Лимит обновляется каждые пять часов, пока не исчерпан недельный.</td></tr>
+            <tr><td>DeepSeek</td><td colspan="2">Лимитов чат-приложения в официальной документации мы не нашли. В API оплата по токенам с баланса, ограничено число одновременных запросов на аккаунт, при превышении сервис отвечает ошибкой 429.</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: справки OpenAI, Anthropic и Google, документация DeepSeek API (ссылки в конце). Google прямо пишет, что лимиты могут меняться без предупреждения, в том числе из-за нагрузки.</p>
+        <div class="callout callout-note"><p>Если цифра из чужой статьи или ролика расходится с таблицей, верьте справке сервиса. Лимиты подписок правят часто и без анонсов, а пересказы живут годами.</p></div>
+
+        <h2 id="podpiska-ili-api" data-short="Подписка или API">Чем лимит подписки отличается от оплаты API по токенам?</h2>
+        <p>Подписка это фиксированная сумма в месяц и потолок использования, API это счетчик, который берет деньги за каждый токен. В подписке вы не думаете о токенах, пока не упретесь в лимит, и тогда просто ждете окна. В API лимита по подписке нет, зато каждый запрос списывается с баланса.</p>
+        <p>Как считают в API, по документации самих сервисов:</p>
+        <ul>
+          <li>Входные токены (ваш вопрос плюс вся история) и выходные (ответ) стоят по-разному, цены всегда указаны за миллион токенов.</li>
+          <li>Токены «размышления» у моделей с рассуждением OpenAI и Anthropic считают как выходные, то есть по более дорогому тарифу.</li>
+          <li>Повторно использованный вход из кэша стоит иначе, чем новый: у DeepSeek это отдельные строки прайса cache hit и cache miss.</li>
+          <li>У DeepSeek в непиковые часы тариф вдвое ниже пикового.</li>
+          <li>Лимиты в API тоже есть, только другие: на число запросов или одновременных подключений.</li>
+        </ul>
+        <p>Кому что: для переписки, текстов и разбора документов руками подписка проще и предсказуемее. API нужен, когда нейросеть встроена в программу, бота или автоматизацию и работает без вас, как <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент</a>. Тогда каждый лишний абзац истории в запросе это уже не потерянные полчаса, а деньги.</p>
+
+        <h2 id="kak-ekonomit" data-short="7 приемов экономии">Как экономить лимиты нейросети: 7 приемов</h2>
+        <p>Главный принцип один: отправлять модели меньше лишнего. Часть приемов прямо рекомендует справка Claude, остальные следуют из того, как устроено контекстное окно.</p>
+        <ol class="steps">
+          <li><b>Новый чат на новую задачу.</b> Закончили с письмом, перешли к таблице: откройте новый чат. Справка Claude советует это прямо, когда вы близки к лимиту.</li>
+          <li><b>Сжатое резюме вместо длинной истории.</b> Перед переходом попросите: «Сожми наш разговор в 10 строк: что решили, какие данные, что осталось». Вставьте это резюме в новый чат.</li>
+          <li><b>Файлы в проект, а не в каждое сообщение.</b> Документы, к которым возвращаетесь, загрузите в проект. По справке Claude содержимое проекта кэшируется и при повторном использовании тратит меньше лимита.</li>
+          <li><b>Один подробный запрос вместо пяти уточнений.</b> Соберите связанные вопросы в одно сообщение и сразу дайте контекст, чтобы модели не пришлось переспрашивать. Как это делать, разобрано в статье <a href="/blog/kak-pisat-prompty.html">о промптах</a>.</li>
+          <li><b>Модель по задаче.</b> Выбор модели и уровень усилия влияют на расход. Переписать абзац можно и легкой моделью, тяжелую берегите для сложного.</li>
+          <li><b>Инструменты только по делу.</b> Веб-поиск, глубокое исследование, запуск кода и создание файлов съедают заметно больше обычного ответа. Не нужен поиск, не включайте.</li>
+          <li><b>Следите за счетчиком.</b> В Claude прогресс по пятичасовой сессии и неделе виден в Settings, раздел Usage. Тяжелую работу удобнее начинать в начале окна, а не за десять минут до его конца.</li>
+        </ol>
+        <p>И еще один выход для тех, кому лимиты мешают постоянно: часть задач можно отдать <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">нейросети на своем компьютере</a>, у нее лимитов нет, есть только мощность железа.</p>
+
+        <h2 id="nash-opyt" data-short="Наш опыт">Наш опыт: штаб агентов на Claude и лимиты</h2>
+        <p>У нас несколько агентов работают на подписке Claude каждый день: пишут черновики, собирают отчеты, ведут задачи. В лимиты мы упирались, и не от количества задач, а ровно по механике выше: агент часами вел одну сессию, история росла, и каждое следующее действие тащило за собой весь хвост.</p>
+        <p>Что помогло, без магии:</p>
+        <ul>
+          <li>У каждого агента короткая память в файлах с жестким пределом по размеру. Он читает ее на старте вместо того, чтобы держать в контексте всю вчерашнюю переписку.</li>
+          <li>После большой задачи агент записывает итог в несколько строк, и следующая работа начинается с чистой сессии и этого итога. Порог мы задали в токенах: когда контекст разрастается примерно до 200 тысяч, пора подводить черту.</li>
+          <li>Тяжелый поиск по многим файлам и сайтам уходит отдельному помощнику, который возвращает только вывод, а не весь сырой материал.</li>
+          <li>Плановые задачи разнесены по времени суток, чтобы не сжигать одно пятичасовое окно целиком.</li>
+        </ul>
+        <p>Это те же приемы из списка, только поставленные на поток. Работают одинаково и для одного человека с чатом, и для команды агентов.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: чтобы нейросеть не «закончилась» в разгар работы</h2>
+        <ul class="checklist">
+          <li>Одна задача, один чат.</li>
+          <li>Чат разросся: попросите резюме и перенесите его в новый.</li>
+          <li>Постоянные документы лежат в проекте, а не вставляются заново.</li>
+          <li>Вопросы собраны в одно сообщение с контекстом.</li>
+          <li>Поиск и исследование включены только там, где нужны.</li>
+          <li>Счетчик использования проверен перед большой работой.</li>
+          <li>Цифры лимитов сверены с официальной справкой, а не с пересказом.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья объясняет общий принцип работы токенов и лимитов и основана на официальной документации OpenAI, Anthropic, Google и DeepSeek на 30 ноября 2026 года. Тарифы, лимиты и размеры контекстного окна сервисы меняют без предупреждения, перед покупкой подписки или оплатой API сверяйтесь с их актуальной справкой. Нейросеть может ошибаться, а вопросы здоровья решает только врач на очном приеме.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Сколько символов в одном токене на русском языке?</summary><p>Официальные справки дают цифру только для английского: около 4 символов на токен. Для русского наш замер на открытом токенизаторе новых моделей OpenAI дал 3,5-4 символа на токен и около 1,8 токена на слово, у токенизатора предыдущего поколения 2-2,5 символа. У Claude и Gemini токенизаторы свои, точное число дает только их подсчет токенов.</p></details>
+        <details class="faq"><summary>Почему Claude пишет, что лимит закончился, хотя я задал всего несколько вопросов?</summary><p>Лимит считает не вопросы, а объем работы. В длинном чате каждый новый вопрос идет вместе со всей предыдущей историей, файлами и результатами поиска. Несколько вопросов в чате с большим документом могут весить больше, чем десятки коротких в новом. Справка Claude советует в такой ситуации начать новый чат.</p></details>
+        <details class="faq"><summary>Когда снова можно пользоваться Claude после лимита?</summary><p>Пятичасовая сессия начинается с первого сообщения и полностью обновляется через пять часов. Сверху действует недельный лимит, он сбрасывается в фиксированное время, назначенное аккаунту. Когда именно, видно в Settings, раздел Usage.</p></details>
+        <details class="faq"><summary>Есть ли лимиты у бесплатного ChatGPT?</summary><p>По справке OpenAI на дату статьи обычные текстовые сообщения на бесплатном тарифе не ограничены, но действует защита от злоупотреблений. Отдельные лимиты есть у загрузки файлов и картинок, анализа данных и создания изображений. Когда лимит достигнут, ChatGPT показывает, когда можно попробовать снова.</p></details>
+        <details class="faq"><summary>Что выгоднее: подписка или оплата API по токенам?</summary><p>Для обычной работы в чате подписка проще и предсказуемее: фиксированная цена и понятный потолок. API выгоден, когда нейросеть встроена в бота или автоматизацию, и там вы платите за каждый токен входа и выхода. Чем короче история в запросах, тем дешевле обходится API.</p></details>
+        <details class="faq"><summary>Помогает ли новый чат сэкономить лимит?</summary><p>Да, это самый простой способ. Новый чат не тащит за собой старую историю, поэтому каждый вопрос в нем легче. Чтобы не потерять договоренности, попросите модель перед переходом сжать разговор в короткое резюме и вставьте его в начало нового чата.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="nofollow noopener" target="_blank">OpenAI Help Center. Understanding and counting tokens</a></li>
+          <li><a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq" rel="nofollow noopener" target="_blank">OpenAI Help Center. ChatGPT Free Tier FAQ</a></li>
+          <li><a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow noopener" target="_blank">Claude Help Center. How do usage and length limits work?</a>; <a href="https://support.claude.com/en/articles/9797557-usage-limit-best-practices" rel="nofollow noopener" target="_blank">Usage limit best practices</a>; <a href="https://support.claude.com/en/articles/8325606-what-is-the-pro-plan" rel="nofollow noopener" target="_blank">What is the Pro plan?</a></li>
+          <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/context-windows" rel="nofollow noopener" target="_blank">Anthropic. Claude API Docs: Context windows</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/tokens" rel="nofollow noopener" target="_blank">Google AI for Developers. Understand and count tokens</a>; <a href="https://support.google.com/gemini/answer/16275805" rel="nofollow noopener" target="_blank">Справка Gemini Apps: лимиты и доступность функций</a></li>
+          <li><a href="https://api-docs.deepseek.com/quick_start/token_usage" rel="nofollow noopener" target="_blank">DeepSeek API Docs. Token &amp; Token Usage</a>; <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow noopener" target="_blank">Models &amp; Pricing</a>; <a href="https://api-docs.deepseek.com/quick_start/rate_limit" rel="nofollow noopener" target="_blank">Rate Limit</a></li>
+          <li><a href="https://github.com/openai/tiktoken" rel="nofollow noopener" target="_blank">OpenAI. tiktoken: открытый токенизатор, на котором сделан наш замер</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="limity-i-tokeny-neyroseti" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+    <a class="rel" href="/blog/ii-agent-chto-eto-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>ИИ-агент простыми словами: чем отличается от чат-бота</b></a>
+    <a class="rel" href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Своя нейросеть на компьютере без облака: Ollama и LM Studio простыми словами</b></a>
+    <a class="rel" href="/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Цифровая гигиена: как мошенники используют нейросети и как защитить свои данные</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=limity-i-tokeny-neyroseti" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд, скоро">
+  <div><span class="when">4 999 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=limity-i-tokeny-neyroseti" data-goal="lead_block">Узнать о выходе в канале</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=limity-i-tokeny-neyroseti" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe-token" data-toc="chto-takoe-token">2. Что такое токен</a></li>
+    <li><a href="#kontekstnoe-okno" data-toc="kontekstnoe-okno">3. Контекстное окно</a></li>
+    <li><a href="#dlinnyy-chat" data-toc="dlinnyy-chat">4. Почему длинный чат дорогой</a></li>
+    <li><a href="#limity-servisov" data-toc="limity-servisov">5. Лимиты ChatGPT, Claude, Gemini, DeepSeek</a></li>
+    <li><a href="#podpiska-ili-api" data-toc="podpiska-ili-api">6. Подписка или API</a></li>
+    <li><a href="#kak-ekonomit" data-toc="kak-ekonomit">7. 7 приемов экономии</a></li>
+    <li><a href="#nash-opyt" data-toc="nash-opyt">8. Наш опыт</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
