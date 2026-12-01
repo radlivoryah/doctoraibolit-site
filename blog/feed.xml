@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/poterya-zubov-i-demenciya.png" type="image/png"/>
 </item>
 <item>
+<title>Пациент пришел с диагнозом от ChatGPT: как разговаривать врачу</title>
+<link>https://khairovmultiverse.com/blog/pacient-s-diagnozom-ot-chatgpt.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/pacient-s-diagnozom-ot-chatgpt.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Не спорить и не высмеивать: поблагодарить, узнать, что именно спросили у бота, отделить жалобы от выводов и показать, что добавят осмотр и снимок. Разбираем, сколько пациентов уже спрашивают нейросеть, почему она ошибается, сценарий разговора и примеры из стоматологии.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/pacient-s-diagnozom-ot-chatgpt.png" type="image/png"/>
+</item>
+<item>
 <title>Коронка или имплант: что лучше и когда выбирать</title>
 <link>https://khairovmultiverse.com/blog/koronka-ili-implant.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/koronka-ili-implant.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Скрип зубами во сне (бруксизм) чаще всего связан со стрессом, храпом и апноэ, курением, алкоголем и кофеином. Опасен он стертыми и сколотыми зубами, трещинами и болью в челюсти. Разбираем признаки, что делать дома, зачем ночная капа и когда к врачу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/skrip-zubami-vo-sne.png" type="image/png"/>
-</item>
-<item>
-<title>Как писать промпты для нейросети: 7 правил и шаблоны</title>
-<link>https://khairovmultiverse.com/blog/kak-pisat-prompty.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-pisat-prompty.html</guid>
-<pubDate>Thu, 26 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Хороший промпт называет ситуацию, задачу, формат ответа и ограничения, а первый ответ правят как черновик. Разбираем 7 правил из руководств OpenAI, Anthropic и Google, 5 готовых шаблонов для жизни и частые ошибки.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-pisat-prompty.png" type="image/png"/>
 </item>
 </channel>
 </rss>
