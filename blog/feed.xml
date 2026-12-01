@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/poterya-zubov-i-demenciya.png" type="image/png"/>
 </item>
 <item>
+<title>Коронка или имплант: что лучше и когда выбирать</title>
+<link>https://khairovmultiverse.com/blog/koronka-ili-implant.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/koronka-ili-implant.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Если корень крепкий, а над десной осталось достаточно своих тканей, зуб чаще выгоднее сохранить под коронкой. Имплант нужен, когда зуб спасти нельзя: трещина корня, разрушение под десну. Разбираем признаки, сроки службы по обзорам и логику цены.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/koronka-ili-implant.png" type="image/png"/>
+</item>
+<item>
 <title>ИИ-агент разбирает почту и напоминает о подписках: как это устроено</title>
 <link>https://khairovmultiverse.com/blog/ii-agent-razbiraet-pochtu-i-podpiski.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-razbiraet-pochtu-i-podpiski.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Хороший промпт называет ситуацию, задачу, формат ответа и ограничения, а первый ответ правят как черновик. Разбираем 7 правил из руководств OpenAI, Anthropic и Google, 5 готовых шаблонов для жизни и частые ошибки.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-pisat-prompty.png" type="image/png"/>
-</item>
-<item>
-<title>ИИ-агент простыми словами: чем отличается от чат-бота</title>
-<link>https://khairovmultiverse.com/blog/ii-agent-chto-eto-prostymi-slovami.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-chto-eto-prostymi-slovami.html</guid>
-<pubDate>Thu, 26 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Чат-бот отвечает на сообщение и ждет следующего, а ИИ-агент получает цель и сам делает шаги: планирует, работает с почтой, календарем и файлами, проверяет результат и помнит контекст. Разбираем, из чего он состоит, где ошибается, какие доступы ему давать и с чего начать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-chto-eto-prostymi-slovami.png" type="image/png"/>
 </item>
 </channel>
 </rss>
