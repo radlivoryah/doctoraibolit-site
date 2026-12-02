@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Нейросети на телефоне: какие приложения поставить и зачем</title>
+<link>https://khairovmultiverse.com/blog/neyroseti-na-telefone-kakie-postavit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroseti-na-telefone-kakie-postavit.html</guid>
+<pubDate>Thu, 03 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Для начала хватит двух бесплатных приложений, которые работают в России: Алиса AI и ГигаЧат. Разбираем 8 нейросетей по задачам: чат, голос, фото, перевод, учеба, что с ChatGPT, Claude и Gemini, какие разрешения давать и как не скачать клон.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroseti-na-telefone-kakie-postavit.png" type="image/png"/>
+</item>
 <item>
 <title>Зуб шатается у взрослого: причины и что делать</title>
 <link>https://khairovmultiverse.com/blog/zub-shataetsya-u-vzroslogo.html</link>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Мошенники уже подделывают голос родственника, видео начальника и пишут письма без ошибок. Разбираем реальные схемы с нейросетями, что нельзя загружать в чат-боты, как проверить звонок, какие настройки включить и что делать, если вы уже попались.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/cifrovaya-gigiena-moshenniki-i-neyroseti.png" type="image/png"/>
-</item>
-<item>
-<title>Нумерация зубов: система FDI и Universal, шпаргалка со схемой</title>
-<link>https://khairovmultiverse.com/blog/numeraciya-zubov-fdi-i-universal.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/numeraciya-zubov-fdi-i-universal.html</guid>
-<pubDate>Sat, 28 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Врачу</category>
-<description>Нумерация зубов по FDI: первая цифра квадрант, вторая место зуба от середины, 36 = нижний левый первый моляр. Схема зубов с номерами, перевод в Universal (ADA, 1-32), молочные зубы и частые ошибки.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/numeraciya-zubov-fdi-i-universal.png" type="image/png"/>
 </item>
 </channel>
 </rss>
