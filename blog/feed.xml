@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Виниры: что это, кому подходят и чем отличаются от коронок</title>
+<link>https://khairovmultiverse.com/blog/viniry-chto-eto-i-otlichie-ot-koronok.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/viniry-chto-eto-i-otlichie-ot-koronok.html</guid>
+<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Винир это тонкая накладка на переднюю поверхность зуба: меняет цвет и форму, но зуб чаще всего немного обтачивают, и это навсегда. Разбираем виды виниров, отличие от коронки, кому они не подходят, можно ли без обточки и сколько служат.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/viniry-chto-eto-i-otlichie-ot-koronok.png" type="image/png"/>
+</item>
+<item>
 <title>Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка</title>
 <link>https://khairovmultiverse.com/blog/svoy-ii-server-doma.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/svoy-ii-server-doma.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Нейросеть помогает учиться, если она спрашивает и проверяет, а не решает за вас. 10 сценариев с готовыми запросами: объяснение темы, разбор ошибок, план к экзамену, карточки, язык, конспект, доклад, источники, устный ответ, расписание. Плюс честно о выдуманных ссылках, правилах школы и возрасте.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-ucheby.png" type="image/png"/>
-</item>
-<item>
-<title>КТ или панорамный снимок зубов: что показывает и когда нужен</title>
-<link>https://khairovmultiverse.com/blog/kt-ili-panoramnyy-snimok-zubov.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kt-ili-panoramnyy-snimok-zubov.html</guid>
-<pubDate>Sat, 28 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Панорамный снимок (ОПТГ) показывает обе челюсти одной плоской картинкой, КТ зубов (КЛКТ) дает объем и срезы в любой плоскости. Разбираем, чем они отличаются от прицельного снимка, когда нужен каждый, сколько облучения и зачем забирать файл DICOM.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kt-ili-panoramnyy-snimok-zubov.png" type="image/png"/>
 </item>
 </channel>
 </rss>
