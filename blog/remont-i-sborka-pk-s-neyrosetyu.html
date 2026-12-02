@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить</title>
+<meta name="description" content="Нейросеть помогает собрать ПК: подсказывает, что проверить в совместимости, объясняет руководство платы, расшифровывает индикаторы и код синего экрана. Финальное слово за сайтом производителя. Разбираем подбор, сборку, диагностику, ошибки нейросети и безопасность." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="v-zhizni" />
+<meta name="published" content="2026-12-02" />
+<meta name="updated" content="2026-12-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html" />
+<meta property="og:title" content="Собрать компьютер с нейросетью и ничего не спалить" />
+<meta property="og:description" content="Где нейросеть реально помогает при сборке и ремонте ПК, где она выдумывает разъемы и что всегда сверять с производителем." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/remont-i-sborka-pk-s-neyrosetyu.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-02" />
+<meta property="article:modified_time" content="2026-12-02" />
+<meta property="article:section" content="Нейросети в жизни" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/remont-i-sborka-pk-s-neyrosetyu.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html#article",
+   "headline": "Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить",
+   "description": "Нейросеть помогает собрать ПК: подсказывает, что проверить в совместимости, объясняет руководство платы, расшифровывает индикаторы и код синего экрана. Финальное слово за сайтом производителя. Разбираем подбор, сборку, диагностику, ошибки нейросети и безопасность.",
+   "image": "https://khairovmultiverse.com/blog/img/remont-i-sborka-pk-s-neyrosetyu.png",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html",
+   "articleSection": "Нейросети в жизни",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети в жизни",
+     "item": "https://khairovmultiverse.com/blog/v-zhizni/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить",
+     "item": "https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Можно ли доверить нейросети подбор комплектующих для ПК?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как черновик да: она хорошо объясняет, что с чем должно совпасть, и составляет список проверок. Но списки совместимости и версии BIOS меняются, а модель о свежих данных может не знать. Процессор и память окончательно проверяют по спискам QVL на странице платы на сайте производителя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое QVL и где его найти?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это список процессоров и модулей памяти, которые производитель платы проверил с конкретной моделью. Он лежит на странице поддержки этой модели, в разделе поддержки процессоров и памяти. Даже детали из списка не дают полной гарантии стабильной работы, поэтому производитель советует еще и обновить BIOS."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нейросеть по фото показала, куда подключать кабель. Можно верить?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как подсказке да, как окончательному ответу нет. Разработчики нейросетей сами пишут, что модели ошибаются на мелких, нечетких и повернутых снимках, а расположение объектов определяют приблизительно. Каждый разъем сверяйте со схемой в руководстве платы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как нейросеть поможет с синим экраном Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пришлите ей код остановки с экрана, она объяснит, что он обычно означает и с чего начать. Описание кода проверьте в справочнике Microsoft Bug Check Code Reference, а действия берите со страницы поддержки Microsoft: снять новое железо, безопасный режим, драйверы, место на диске, обновления, восстановление."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Компьютер не включается после сборки. Что спросить у нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Опишите симптомы: крутятся ли вентиляторы, какой индикатор или код горит на плате, есть ли писк, и назовите точную модель платы. Нейросеть предложит проверять по узлам: процессор, память, видеокарта, диск, лишние устройства. Значение индикатора сверяйте с руководством вашей платы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли самому починить блок питания компьютера?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Производители пишут, что внутри блока питания опасные напряжения и нет деталей для обслуживания пользователем, а конденсаторы могут держать заряд и после отключения. Неисправный блок меняют целиком или отдают специалисту."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>28</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>8</b></a>
+    <a class="nav-item on" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>2</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/v-zhizni/">Нейросети в жизни</a></p>
+<p class="meta"><a href="/blog/v-zhizni/">Нейросети в жизни</a> · 14 мин · обновлено 2 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить</h1>
+        <p class="lede">Нейросеть хорошо объясняет, что с чем должно совпасть, как читать руководство платы и что значит код на синем экране. Но разъемы она иногда выдумывает, поэтому последнее слово всегда за документацией производителя.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/remont-i-sborka-pk-s-neyrosetyu.png" alt="Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#podbor">Подбор и совместимость</a></li>
+  <li><a href="#foto">Фото платы в нейросеть</a></li>
+  <li><a href="#rukovodstvo">Сборка по руководству</a></li>
+  <li><a href="#diagnostika">Не стартует, нет изображения</a></li>
+  <li><a href="#siniy-ekran">Синий экран</a></li>
+  <li><a href="#oshibki">Где нейросеть ошибается</a></li>
+  <li><a href="#bezopasnost">Безопасность</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нейросеть при сборке и ремонте компьютера работает как терпеливый консультант: объясняет, что такое сокет и чипсет, составляет список проверок совместимости, отвечает на вопросы по PDF руководства платы, подсказывает, что означает горящий индикатор или код остановки Windows. Чего она не делает надежно: не знает свежих списков совместимости, может перепутать ревизию платы и уверенно назвать разъем, которого нет. Поэтому схема простая: нейросеть подсказывает, где искать, а проверяете вы по сайту и руководству производителя. Блок питания не вскрывают, с сетью 220 В не работают.</p></div>
+
+        <p>Собрать компьютер самому сегодня проще, чем кажется, пока не открыл коробку с платой и не увидел три десятка разъемов, половина из которых подписана мелким шрифтом где-то под радиатором. Раньше в этот момент шли на форумы и ждали ответа сутки, сейчас можно спросить нейросеть, и она ответит за секунды, спокойно и по шагам (иногда, правда, так же спокойно и неправильно). Ниже по порядку: подбор деталей, сборка по руководству, диагностика, синий экран, типичные ошибки нейросети и то, чего нельзя делать ни при каком ответе.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Нейросеть хорошо объясняет термины и составляет список проверок совместимости.</li>
+          <li>Финальная сверка процессора и памяти только по спискам поддержки на сайте производителя платы.</li>
+          <li>Руководство платы в PDF можно дать нейросети и спрашивать по нему, но просите номер страницы.</li>
+          <li>Фото платы помогает сориентироваться, но по фото нейросеть может ошибиться: сверяйте со схемой в руководстве.</li>
+          <li>Код синего экрана нейросеть расшифрует, а проверяется он в документации Microsoft.</li>
+          <li>Блок питания не вскрывать, работы под напряжением не делать.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Сокет</dt><dd>Гнездо процессора на материнской плате. Процессор и плата должны иметь один и тот же сокет, иначе процессор просто не встанет.</dd>
+          <dt>Чипсет</dt><dd>Набор микросхем платы, от которого зависит, какие поколения процессоров и какие функции она поддерживает.</dd>
+          <dt>QVL</dt><dd>Список проверенных производителем платы процессоров и модулей памяти (Qualified Vendor List). Лежит на странице поддержки конкретной модели.</dd>
+          <dt>Код остановки</dt><dd>Название ошибки на синем экране Windows, например MEMORY_MANAGEMENT. У каждого такого кода есть номер и описание в документации Microsoft.</dd>
+        </dl>
+
+        <h2 id="podbor" data-short="Подбор и совместимость">Как нейросеть помогает подобрать комплектующие и проверить совместимость?</h2>
+        <p>Она составляет список того, что должно совпасть, и объясняет, почему. Напишите, для чего нужен компьютер (монтаж видео, игры, работа с документами, локальная нейросеть), какие детали уже есть, и попросите таблицу проверок: сокет процессора и платы, чипсет, тип памяти, форм-фактор платы и корпуса, длина видеокарты и высота кулера, мощность и разъемы блока питания. С таким списком уже не забудешь, что видеокарта может не влезть в компактный корпус.</p>
+        <p>А дальше начинается то, что нейросеть сделать за вас не может. Списки поддержки меняются: производитель платы выпускает новую версию BIOS и добавляет процессоры, о которых модель, обученная год назад, не слышала. AMD прямо пишет, что обновление BIOS может понадобиться, когда плата еще не поддерживает более новый процессор Ryzen, и что без такой поддержки компьютер может не загрузиться. Узнавать нужную версию BIOS AMD советует на сайте производителя платы.</p>
+        <table>
+          <thead><tr><th>Что проверить</th><th>Чем поможет нейросеть</th><th>Где финальная сверка</th></tr></thead>
+          <tbody>
+            <tr><td>Процессор и плата</td><td>Объяснит связку сокета, чипсета и BIOS</td><td>Список поддержки процессоров (CPU QVL) на странице платы, там же нужная версия BIOS</td></tr>
+            <tr><td>Оперативная память</td><td>Подскажет тип памяти и сколько планок ставить</td><td>Список памяти (Memory QVL) и схема слотов в руководстве платы</td></tr>
+            <tr><td>Корпус, кулер, видеокарта</td><td>Напомнит сравнить размеры</td><td>Характеристики на сайтах производителей корпуса, кулера и видеокарты</td></tr>
+            <tr><td>Блок питания</td><td>Сложит потребление и перечислит нужные кабели</td><td>Требования к питанию на сайте производителя видеокарты и характеристики самого блока</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: страницы поддержки ASUS о списках QVL и статья AMD об обновлении BIOS (ссылки в конце).</p>
+        <p>Списки QVL ищут на странице поддержки конкретной модели платы, в разделе поддержки процессоров и памяти. У ASUS есть отдельная инструкция, как это сделать, и в ней же честная оговорка: даже с процессором и памятью из списка проблемы со стабильностью и совместимостью все равно возможны, и первым делом производитель советует обновить BIOS. То есть QVL снижает риск, но не обнуляет его.</p>
+
+        <h2 id="foto" data-short="Фото платы в нейросеть">Можно ли сфотографировать плату и спросить, куда что подключать?</h2>
+        <p>Можно, и для первой ориентации это удобно: нейросеть покажет, где примерно колодка передней панели, где разъемы питания процессора, какой слот для видеокарты основной. Но разработчики сами пишут, где их модели ошибаются по картинкам. В документации Anthropic к Claude сказано, что модель может галлюцинировать или ошибаться на снимках низкого качества, повернутых и очень маленьких (меньше 200 пикселей), а ее указания на расположение объектов приблизительны и их нужно проверять. А мелкие подписи на плате как раз и есть такой случай.</p>
+        <p>Как снизить ошибки:</p>
+        <ol class="steps">
+          <li>Снимайте при хорошем свете, сверху, без наклона, чтобы надписи на плате читались.</li>
+          <li>Отдельно снимайте крупно нужный угол платы, а не всю плату целиком.</li>
+          <li>В запросе называйте точную модель платы и ревизию с коробки или самой платы.</li>
+          <li>Просите не «куда воткнуть», а «как подписан этот разъем на фото и как он называется в руководстве».</li>
+          <li>Каждый ответ сверяйте со схемой платы в руководстве, прежде чем что-то подключать.</li>
+        </ol>
+        <div class="hl-frame"><p><b>Нейросеть подсказывает, где искать. Решают руководство платы и сайт производителя.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=remont-i-sborka-pk-s-neyrosetyu" data-goal="cta_inline">Узнать о выходе в канале</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=remont-i-sborka-pk-s-neyrosetyu" data-goal="article_third">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="rukovodstvo" data-short="Сборка по руководству">Как собрать ПК по руководству платы с помощью нейросети?</h2>
+        <p>Лучший способ: скачать PDF руководства с сайта производителя платы и дать его нейросети целиком. Тогда она отвечает не по памяти, а по документу, который у вас на руках, и это совсем другой уровень точности. Просите в каждом ответе указывать раздел или страницу, чтобы проверить за секунду.</p>
+        <p>Удобный порядок работы:</p>
+        <ol class="steps">
+          <li>Попросите составить по руководству план сборки: процессор, кулер, память, накопитель M.2, плата в корпус, питание, передняя панель, видеокарта.</li>
+          <li>Спросите, в какие слоты ставить память при вашем количестве планок. Эта схема есть в руководстве каждой платы.</li>
+          <li>Уточните, какие кабели питания нужны плате и видеокарте и как они подписаны.</li>
+          <li>Попросите расписать колодку передней панели: какой контакт кнопка питания, какой индикатор.</li>
+          <li>Перед первым включением попросите чек-лист: все ли разъемы питания на месте, сидит ли видеокарта до щелчка, закручен ли винт M.2.</li>
+        </ol>
+        <p>Как формулировать такие запросы, чтобы нейросеть не фантазировала, разобрано в статье <a href="/blog/kak-pisat-prompty.html">о том, как писать промпты</a>: роль, контекст, документ, формат ответа.</p>
+
+        <h2 id="diagnostika" data-short="Не стартует, нет изображения">Компьютер не включается или нет изображения: как нейросеть помогает с диагностикой?</h2>
+        <p>Она помогает идти по порядку, а не дергать все сразу. Опишите симптом как можно точнее: вентиляторы крутятся или нет, есть ли писк, какой индикатор горит на плате, что меняли перед поломкой. Многие платы показывают, на каком этапе остановился запуск: у ASUS это индикаторы Q-LED и экран кодов Q-Code, у MSI индикаторы EZ Debug LED, у других производителей свои названия. Писк тоже код, но его значение зависит от платы, поэтому расшифровку ищут в ее руководстве.</p>
+        <p>Логика проверки в инструкции ASUS по кодам Q-Code устроена так же, как ее предложит толковая нейросеть: по узлам. Процессор: совместимость и версия BIOS, переустановить, проверить ножки. Память: переустановить планки, проверять по одной, ставить в слоты по схеме из руководства. Видео: переустановить карту и проверить ее кабель питания. Загрузочный диск: переподключить, проверить винт M.2. Плюс снять все лишние устройства и возвращать по одному. Отдельно там сказано, что код A9 значит, что система дошла до BIOS (если экран при этом черный, проверяют монитор и кабель), а код AA значит, что загрузка прошла. Если ничего не помогло, ASUS советует сбросить CMOS по инструкции и обращаться в поддержку.</p>
+        <div class="callout callout-note"><p>Дайте нейросети фото экрана кодов или индикаторов и точную модель платы, но сам код сверяйте с таблицей в руководстве именно вашей платы: у разных производителей одинаковые цифры могут значить разное.</p></div>
+
+        <h2 id="siniy-ekran" data-short="Синий экран">Синий экран Windows: как расшифровать код остановки?</h2>
+        <p>Перепишите или сфотографируйте код внизу экрана, например MEMORY_MANAGEMENT или PAGE_FAULT_IN_NONPAGED_AREA, и спросите нейросеть, что он обычно означает и с чего начать. Это быстро дает направление. Но описание кода проверяйте в справочнике Microsoft Bug Check Code Reference: там у каждого кода есть номер и отдельная страница (MEMORY_MANAGEMENT, например, это 0x0000001A). Сам справочник написан для программистов, а обычным пользователям Microsoft направляет на страницу поддержки об ошибках синего экрана.</p>
+        <p>На этой странице Microsoft советует такой порядок:</p>
+        <ol class="steps">
+          <li>Если перед ошибкой ставили новое железо, выключить компьютер, снять его и попробовать запустить снова.</li>
+          <li>Если перезагрузки мешают работать, загрузиться в безопасном режиме.</li>
+          <li>Проверить диспетчер устройств: устройства с восклицательным знаком, обновить или отключить их драйверы.</li>
+          <li>Освободить место на диске: Microsoft пишет, что стоит держать свободными примерно 10-15%.</li>
+          <li>Установить обновления Windows.</li>
+          <li>Если не помогло, использовать точку восстановления или другие варианты восстановления.</li>
+        </ol>
+        <p>Нейросеть здесь полезна как переводчик: объяснит, что такое драйвер и как открыть безопасный режим. А решение, что менять и что откатывать, принимаете вы, глядя на свою систему.</p>
+
+        <h2 id="oshibki" data-short="Где нейросеть ошибается">Где нейросеть ошибается чаще всего?</h2>
+        <p>В конкретике, которую нельзя вывести логикой, а можно только посмотреть в документе. Объяснение, что такое чипсет, она даст отличное. А вот «на вашей плате два разъема M.2 и второй работает от процессора» может оказаться выдумкой.</p>
+        <ul>
+          <li><b>Выдуманные разъемы и характеристики.</b> Модель уверенно описывает плату по похожим моделям той же серии.</li>
+          <li><b>Старые данные.</b> Новые процессоры, версии BIOS и списки памяти появились после обучения модели.</li>
+          <li><b>Ревизии плат.</b> У одной модели бывают ревизии с разной разводкой, и нейросеть их легко путает.</li>
+          <li><b>Ошибки по фото.</b> Мелкий, повернутый или нечеткий снимок, о чем пишут сами разработчики.</li>
+        </ul>
+        <p>Лечится это одинаково: точная модель и ревизия в запросе, PDF руководства в чате, ссылка на страницу производителя и вопрос «откуда ты это взял?». Похожий принцип проверки ответов нейросети мы разбирали в статье <a href="/blog/kak-proverit-medicinskiy-sovet-neyroseti.html">о том, как проверить медицинский совет нейросети</a>: тема другая, логика та же.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность">Что нельзя делать самому, даже если нейросеть говорит, что можно?</h2>
+        <p>Вскрывать блок питания. Lenovo в своем предупреждении пишет прямо: никогда не снимать крышку с блока питания и любой детали с предупреждающей наклейкой, внутри опасные уровни напряжения, тока и энергии, обслуживаемых деталей там нет, а при подозрении на неисправность нужно обращаться к специалисту. Конденсаторы внутри могут держать заряд и после отключения от сети: служба охраны труда Калифорнийского университета в Беркли описывает случай, когда сотрудник мастерской получил удар током от конденсатора, просто сунув руку в открытый блок питания проверить вентилятор. Так что «выключил из розетки, значит, безопасно» здесь не работает.</p>
+        <div class="callout callout-warn"><p>Блок питания не вскрывать и не ремонтировать, неисправный менять целиком или отдавать в сервис. Розетки, удлинители, проводку и все, что работает от 220 В напрямую, не трогать: это работа электрика. Запахло гарью, пошел дым или искры: сразу обесточить компьютер выключателем на блоке питания или вилкой из розетки, если до нее можно безопасно дотянуться, и больше не включать до проверки специалистом.</p></div>
+        <p>Все остальное внутри корпуса делают только на выключенном и отключенном от сети компьютере. Перед тем как брать в руки плату, память или процессор, снимите статический заряд: антистатический браслет или хотя бы касание неокрашенной металлической части корпуса. Платы держат за края, контакты и ножки пальцами не трогают. Отдельно о гарантии: вскрытие пломб и самостоятельный ремонт могут ее лишить, условия смотрите в документах производителя.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: сборка и ремонт ПК с нейросетью</h2>
+        <ul class="checklist">
+          <li>Записал точные модели и ревизии платы, процессора, памяти и блока питания.</li>
+          <li>Попросил у нейросети таблицу проверок совместимости.</li>
+          <li>Сверил процессор и память по спискам QVL на странице платы, проверил нужную версию BIOS.</li>
+          <li>Скачал PDF руководства платы и задаю вопросы по нему, со ссылкой на страницу.</li>
+          <li>Ответы по фото проверяю по схеме в руководстве.</li>
+          <li>Код индикатора или синего экрана сверил с руководством платы и документацией Microsoft.</li>
+          <li>Работаю только на обесточенном компьютере, снял статику.</li>
+          <li>Блок питания не вскрываю, с 220 В не работаю.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья носит справочный характер и не заменяет сервисный центр, документацию и поддержку производителя. Информация актуальна на дату публикации: списки совместимости, версии BIOS и инструкции меняются, сверяйтесь с сайтом производителя. Работы под напряжением, вскрытие блока питания и электромонтаж не делайте сами. Самостоятельная сборка и ремонт могут повлиять на гарантию, условия смотрите у продавца и производителя. Решения по своей технике вы принимаете сами и под свою ответственность.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Можно ли доверить нейросети подбор комплектующих для ПК?</summary><p>Как черновик да: она хорошо объясняет, что с чем должно совпасть, и составляет список проверок. Но списки совместимости и версии BIOS меняются, а модель о свежих данных может не знать. Процессор и память окончательно проверяют по спискам QVL на странице платы на сайте производителя.</p></details>
+        <details class="faq"><summary>Что такое QVL и где его найти?</summary><p>Это список процессоров и модулей памяти, которые производитель платы проверил с конкретной моделью. Он лежит на странице поддержки этой модели, в разделе поддержки процессоров и памяти. Даже детали из списка не дают полной гарантии стабильной работы, поэтому производитель советует еще и обновить BIOS.</p></details>
+        <details class="faq"><summary>Нейросеть по фото показала, куда подключать кабель. Можно верить?</summary><p>Как подсказке да, как окончательному ответу нет. Разработчики нейросетей сами пишут, что модели ошибаются на мелких, нечетких и повернутых снимках, а расположение объектов определяют приблизительно. Каждый разъем сверяйте со схемой в руководстве платы.</p></details>
+        <details class="faq"><summary>Как нейросеть поможет с синим экраном Windows?</summary><p>Пришлите ей код остановки с экрана, она объяснит, что он обычно означает и с чего начать. Описание кода проверьте в справочнике Microsoft Bug Check Code Reference, а действия берите со страницы поддержки Microsoft: снять новое железо, безопасный режим, драйверы, место на диске, обновления, восстановление.</p></details>
+        <details class="faq"><summary>Компьютер не включается после сборки. Что спросить у нейросети?</summary><p>Опишите симптомы: крутятся ли вентиляторы, какой индикатор или код горит на плате, есть ли писк, и назовите точную модель платы. Нейросеть предложит проверять по узлам: процессор, память, видеокарта, диск, лишние устройства. Значение индикатора сверяйте с руководством вашей платы.</p></details>
+        <details class="faq"><summary>Можно ли самому починить блок питания компьютера?</summary><p>Нет. Производители пишут, что внутри блока питания опасные напряжения и нет деталей для обслуживания пользователем, а конденсаторы могут держать заряд и после отключения. Неисправный блок меняют целиком или отдают специалисту.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://support.microsoft.com/ru-ru/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6" rel="nofollow noopener" target="_blank">Microsoft. Устранение неполадок с неожиданными перезапусками Windows и ошибками стоп-кода. Поддержка Microsoft</a></li>
+          <li><a href="https://learn.microsoft.com/ru-ru/windows-hardware/drivers/debugger/bug-check-code-reference2" rel="nofollow noopener" target="_blank">Microsoft Learn. Bug Check Code Reference: справочник кодов остановки Windows</a></li>
+          <li><a href="https://platform.claude.com/docs/en/build-with-claude/vision" rel="nofollow noopener" target="_blank">Anthropic. Vision: работа Claude с изображениями, раздел Limitations</a></li>
+          <li><a href="https://www.asus.com/ru/support/faq/1043883/" rel="nofollow noopener" target="_blank">ASUS. [Материнская плата] Как получить список протестированных процессоров и планок памяти (CPU/Memory QVL)</a></li>
+          <li><a href="https://www.asus.com/ru/support/faq/1043948/" rel="nofollow noopener" target="_blank">ASUS. [Материнская плата] Возможные Q-CODE (коды ошибок) и их устранение</a></li>
+          <li><a href="https://www.amd.com/en/resources/support-articles/faqs/CPU-99.html" rel="nofollow noopener" target="_blank">AMD. BIOS Updates for AMD Ryzen Desktop Systems, Article CPU-99</a></li>
+          <li><a href="https://download.lenovo.com/pccbbs/pubs/t490/html_en/en/Power_supply_statement.html" rel="nofollow noopener" target="_blank">Lenovo. Power supply statement: предупреждение о блоках питания</a></li>
+          <li><a href="https://ehs.berkeley.edu/node/580" rel="nofollow noopener" target="_blank">UC Berkeley, Office of Environment, Health &amp; Safety. Injury Caused by High Voltage Capacitor Discharge</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="remont-i-sborka-pk-s-neyrosetyu" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-ucheby.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Нейросеть для учебы: 10 сценариев для школьника и студента</b></a>
+    <a class="rel" href="/blog/kak-pisat-prompty.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Как писать промпты для нейросети: 7 правил и шаблоны</b></a>
+    <a class="rel" href="/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Цифровая гигиена: как мошенники используют нейросети и как защитить свои данные</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-prezentaciy.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Презентация нейросетью из текста за 10 минут: Gamma и аналоги</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=remont-i-sborka-pk-s-neyrosetyu" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд, скоро">
+  <div><span class="when">4 999 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=remont-i-sborka-pk-s-neyrosetyu" data-goal="lead_block">Узнать о выходе в канале</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=remont-i-sborka-pk-s-neyrosetyu" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#podbor" data-toc="podbor">2. Подбор и совместимость</a></li>
+    <li><a href="#foto" data-toc="foto">3. Фото платы в нейросеть</a></li>
+    <li><a href="#rukovodstvo" data-toc="rukovodstvo">4. Сборка по руководству</a></li>
+    <li><a href="#diagnostika" data-toc="diagnostika">5. Не стартует, нет изображения</a></li>
+    <li><a href="#siniy-ekran" data-toc="siniy-ekran">6. Синий экран</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">7. Где нейросеть ошибается</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">8. Безопасность</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

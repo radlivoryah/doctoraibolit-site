@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Claude Code для не-программистов: с чего начать</title>
+<meta name="description" content="Claude Code это нейросеть-агент, который сам читает и меняет файлы и выполняет команды на вашем компьютере. Разбираем, где он запускается, какая подписка нужна, какие задачи дать первыми, как работают разрешения и режим планирования, что такое CLAUDE.md и как не испортить файлы." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-02" />
+<meta name="updated" content="2026-12-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html" />
+<meta property="og:title" content="Claude Code без программирования: первый вечер" />
+<meta property="og:description" content="Нейросеть, которая сама разбирает папки, собирает таблицы и пишет маленькие скрипты. Где запустить, что включить и чего не трогать." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/claude-code-dlya-neprogrammistov.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-02" />
+<meta property="article:modified_time" content="2026-12-02" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/claude-code-dlya-neprogrammistov.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html#article",
+   "headline": "Claude Code для не-программистов: с чего начать",
+   "description": "Claude Code это нейросеть-агент, который сам читает и меняет файлы и выполняет команды на вашем компьютере. Разбираем, где он запускается, какая подписка нужна, какие задачи дать первыми, как работают разрешения и режим планирования, что такое CLAUDE.md и как не испортить файлы.",
+   "image": "https://khairovmultiverse.com/blog/img/claude-code-dlya-neprogrammistov.png",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Claude Code для не-программистов: с чего начать",
+     "item": "https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Нужно ли уметь программировать, чтобы пользоваться Claude Code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Задачи пишутся обычным языком, а код, если он нужен, Claude пишет сам. Уметь нужно другое: внятно сформулировать, что вы хотите, понимать, к каким папкам открываете доступ, и проверять результат."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться Claude Code бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По документации для входа нужна подписка Claude Pro, Max, Ultra, Team или Enterprise, аккаунт Claude Console с оплатой за использование или доступ через облачного провайдера. Бесплатного плана в этом списке нет. Для вкладки Code в десктоп-приложении нужна платная подписка."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем Claude Code отличается от обычного чата Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чат отвечает текстом, а Claude Code сам действует: читает и меняет файлы в папке, которую вы открыли, и выполняет команды на компьютере. Поэтому у него есть режимы разрешений, а у чата их нет. Подписка при этом одна, и лимиты у чата и Claude Code общие."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли обойтись без терминала?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Claude Code есть во вкладке Code десктоп-приложения Claude для macOS и Windows, в браузере на claude.ai/code и в расширениях для VS Code и JetBrains. Для работы с файлами на своем компьютере новичку проще всего десктоп-приложение."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Удалит ли Claude Code мои файлы без спроса?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В ручном режиме он спрашивает перед изменением файлов и командами. Но в других режимах, например Accept edits или Auto, часть действий выполняется без вашего подтверждения, и в свежих версиях терминал по умолчанию стартует в Auto. Поэтому работайте в папке с копиями и проверяйте, какой режим включен."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли давать Claude Code медицинские документы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Только обезличенные: без ФИО, дат рождения, контактов и других данных, по которым можно узнать человека. Папки с картами пациентов агенту не открывайте. Решение о том, что можно передавать, зависит и от правил вашей клиники."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>28</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>6</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>2</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 14 мин · обновлено 2 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Claude Code для не-программистов: с чего начать</h1>
+        <p class="lede">Нейросеть, которая не советует в чате, а сама открывает файлы, переименовывает, собирает таблицы и пишет маленькие программы. Где ее запустить, что для этого нужно и как не дать ей испортить ваши документы.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/claude-code-dlya-neprogrammistov.png" alt="Claude Code для не-программистов: с чего начать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это такое</a></li>
+  <li><a href="#gde-zapustit">Где запускается</a></li>
+  <li><a href="#chto-nuzhno">Что нужно для старта</a></li>
+  <li><a href="#pervye-zadachi">Первые задачи</a></li>
+  <li><a href="#razresheniya">Разрешения и режимы</a></li>
+  <li><a href="#claude-md">CLAUDE.md</a></li>
+  <li><a href="#bezopasnost">Безопасность</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Claude Code это агент от Anthropic: он сам читает и меняет файлы в папке, которую вы ему открыли, и выполняет команды на компьютере. Запускается в терминале, в десктоп-приложении Claude (вкладка Code), в браузере на claude.ai/code и как расширение для VS Code и JetBrains. Для входа нужна подписка Claude (Pro, Max, Ultra, Team или Enterprise) или аккаунт Claude Console. Начинать стоит с отдельной папки с копиями файлов, в ручном режиме разрешений, где Claude спрашивает вас перед каждым изменением.</p></div>
+
+        <p>Обычный чат с нейросетью устроен так: вы спрашиваете, она отвечает текстом, а дальше копируете, вставляете, сохраняете и переименовываете вы сами, руками. Claude Code делает эту вторую половину работы за вас. Вы пишете обычными словами «разложи эти сканы по папкам по годам и переименуй по дате», и он идет в папку, смотрит, что там лежит, предлагает план и делает. Программировать для этого не нужно, нужно понимать, что именно вы просите и куда пускаете агента. Ниже по порядку: что это, где запускать, что нужно для входа, с каких задач начать, как устроены разрешения, зачем файл CLAUDE.md и как работать безопасно. Факты взяты из документации и справки Anthropic, ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Claude Code работает с файлами и командами на вашем компьютере, а не только отвечает текстом.</li>
+          <li>Терминал не обязателен: есть десктоп-приложение, веб-версия и расширения для редакторов кода.</li>
+          <li>Вход по подписке Claude Pro, Max, Ultra, Team, Enterprise или по аккаунту Claude Console.</li>
+          <li>Режим разрешений решает, что агент делает без вашего «да». Для старта нужен ручной режим.</li>
+          <li>Режим планирования: Claude сначала изучает и пишет план, а файлы меняет только после вашего одобрения.</li>
+          <li>CLAUDE.md это память проекта: правила, которые Claude читает в начале каждой сессии.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Агент</dt><dd>Нейросеть, которая не только пишет ответ, но и сама выполняет действия: открывает файлы, меняет их, запускает команды.</dd>
+          <dt>Терминал</dt><dd>Окно, где компьютеру дают команды текстом. Claude Code в терминале запускается командой <code>claude</code>.</dd>
+          <dt>Режим разрешений</dt><dd>Настройка сессии, которая определяет, какие действия Claude выполняет без вашего подтверждения.</dd>
+          <dt>CLAUDE.md</dt><dd>Обычный текстовый файл в папке проекта с инструкциями для Claude, который подгружается в каждую новую сессию.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это такое">Что такое Claude Code и чем он отличается от чата?</h2>
+        <p>Claude Code это агент, который сам действует в вашей папке: Anthropic описывает его как инструмент, который читает файлы проекта, редактирует их, выполняет команды и подключается к другим программам. Чат дает совет, агент делает работу. Разница примерно как между врачом, который по телефону объяснил, какой бланк заполнить, и ассистентом, который этот бланк заполнил и положил вам на стол на подпись.</p>
+        <p>Изначально это инструмент для программистов: исправить ошибку, написать тесты, сделать коммит. Но под капотом у него просто умение работать с файлами и командами, а файлы бывают любые: таблицы, тексты, сканы, фотографии. Поэтому он отлично подходит для бытовой и офисной рутины, которую раньше никто не автоматизировал, потому что ради нее не хотелось учить программирование. Подробнее о том, чем агент отличается от чат-бота вообще, есть отдельная статья: <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>.</p>
+        <div class="hl-frame"><p><b>Чат отвечает. Агент делает. Поэтому агенту нужны границы, а чату нет.</b></p></div>
+
+        <h2 id="gde-zapustit" data-short="Где запускается">Где запускается Claude Code?</h2>
+        <p>В пяти местах, и везде под капотом один и тот же движок: файлы CLAUDE.md и настройки проекта работают во всех. Если терминал пугает, его можно вообще не открывать, документация прямо предлагает новичкам десктоп-приложение.</p>
+        <table>
+          <thead><tr><th>Где</th><th>Что нужно знать</th></tr></thead>
+          <tbody>
+            <tr><td>Терминал (командная строка)</td><td>Самая полная версия. Ставится одной командой с сайта, работает на macOS, Linux и Windows. У Anthropic есть отдельное пошаговое руководство для тех, кто ни разу не открывал терминал.</td></tr>
+            <tr><td>Десктоп-приложение Claude</td><td>Вкладка Code внутри обычного приложения Claude для macOS и Windows, на Ubuntu и Debian в бета-версии. Отдельно ставить ничего не нужно. Требуется платная подписка.</td></tr>
+            <tr><td>Веб: claude.ai/code</td><td>Работает в браузере без установки, задачи выполняются в облаке. Есть и в мобильном приложении Claude для iOS и Android.</td></tr>
+            <tr><td>VS Code и Cursor</td><td>Расширение для редактора кода: изменения видно прямо в файлах, есть просмотр плана.</td></tr>
+            <tr><td>JetBrains (IntelliJ, PyCharm и другие)</td><td>Плагин, который требует отдельно установленный Claude Code для терминала.</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Claude Code, раздел Overview, 2026.</p>
+        <p>Для не-программиста разумный выбор такой: десктоп-приложение, если не хочется видеть командную строку, или терминал, если готовы потратить десять минут на руководство. Веб-версия удобна, но она работает в облаке, а не с папками на вашем диске, и для первых задач с личными файлами это не то, что нужно.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=claude-code-dlya-neprogrammistov" data-goal="cta_inline">Узнать о выходе в канале</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=claude-code-dlya-neprogrammistov" data-goal="article_third">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="chto-nuzhno" data-short="Что нужно для старта">Что нужно, чтобы начать пользоваться Claude Code?</h2>
+        <p>Нужны компьютер, интернет и аккаунт, через который Claude Code будет работать. Документация называет такие варианты входа: подписка Claude (Pro, Max, Ultra, Team или Enterprise), аккаунт Claude Console с оплатой за использование, либо доступ через сторонних облачных провайдеров. Бесплатного плана в этом списке нет. Подписка при этом одна на все: справка Anthropic пишет, что Pro, Max и Ultra дают доступ и к обычному Claude в браузере, приложениях и телефоне, и к Claude Code.</p>
+        <ol class="steps">
+          <li>Оформите подписку или проверьте, что она у вас уже есть.</li>
+          <li>Установите Claude Code: в терминале одной командой с официального сайта или скачайте десктоп-приложение Claude.</li>
+          <li>Создайте пустую рабочую папку и положите туда копии файлов, с которыми хотите поработать.</li>
+          <li>Запустите Claude Code в этой папке (в терминале: перейти в папку и набрать <code>claude</code>, в приложении: вкладка Code и выбор папки).</li>
+          <li>При первом запуске войдите тем же логином, что и в обычный Claude. Так подписка подключается к Claude Code.</li>
+        </ol>
+        <div class="callout callout-note"><p>Справка Anthropic предупреждает: если на компьютере задана переменная ANTHROPIC_API_KEY, Claude Code возьмет этот ключ вместо подписки, и вы будете платить по тарифам API. А лимиты подписки общие для Claude и Claude Code: что потратили в одном, того меньше в другом.</p></div>
+
+        <h2 id="pervye-zadachi" data-short="Первые задачи">Какие задачи дать Claude Code первыми, если вы не программист?</h2>
+        <p>Начинайте с задач, где результат легко проверить глазами и где ошибка ничего не стоит, потому что вы работаете с копиями. Пять вариантов для первого вечера, формулировки можно брать как есть:</p>
+        <ul>
+          <li><b>Разобрать папку.</b> «Посмотри, что лежит в этой папке, и предложи, как разложить файлы по подпапкам. Ничего не перемещай, пока я не скажу».</li>
+          <li><b>Переименовать пачку файлов.</b> «Переименуй все фото в формат год-месяц-день по дате съемки, покажи список старых и новых имен до того, как менять».</li>
+          <li><b>Собрать таблицу из документов.</b> «Пройди по всем счетам в папке и собери таблицу: дата, поставщик, сумма. Сохрани в отдельный файл».</li>
+          <li><b>Написать маленький скрипт.</b> «Напиши скрипт, который каждый раз делает копию этой папки с датой в названии, и объясни, как его запускать».</li>
+          <li><b>Сделать сайт-визитку.</b> «Сделай одностраничный сайт-визитку: имя, чем занимаюсь, контакты. Один файл, который откроется в браузере».</li>
+        </ul>
+        <p>Секрет хорошего результата тот же, что и в обычном чате: чем конкретнее просьба, тем меньше сюрпризов. Как формулировать задачи нейросети, подробно разобрано в статье <a href="/blog/kak-pisat-prompty.html">о том, как писать промпты</a>. А когда освоитесь, повторяющиеся инструкции можно упаковать в навыки (skills), чтобы не объяснять одно и то же каждый раз.</p>
+
+        <h2 id="razresheniya" data-short="Разрешения и режимы">Как Claude Code спрашивает разрешение и что такое режим планирования?</h2>
+        <p>Что агент делает без вашего «да», решает режим разрешений. В ручном режиме (в интерфейсе Manual, в настройках <code>default</code>) Claude Code останавливается и спрашивает перед большинством действий, которые меняют файлы, запускают команды или ходят в сеть. Читать файлы в рабочей папке он может без вопросов.</p>
+        <table>
+          <thead><tr><th>Режим</th><th>Что Claude делает без вопроса</th><th>Кому подходит</th></tr></thead>
+          <tbody>
+            <tr><td>Manual (ручной)</td><td>Только читает файлы в рабочей папке</td><td>Новичкам, важным данным</td></tr>
+            <tr><td>Accept edits</td><td>Читает, правит файлы и выполняет простые файловые команды (создать, скопировать, переместить, удалить) в рабочей папке</td><td>Когда вы проверяете изменения потом</td></tr>
+            <tr><td>Plan (планирование)</td><td>Изучает файлы и пишет план, но не правит их до вашего одобрения</td><td>Перед любой большой задачей</td></tr>
+            <tr><td>Auto</td><td>Все, а действия вместо вас проверяет отдельная модель-классификатор</td><td>Длинным задачам, когда вы понимаете, что происходит</td></tr>
+            <tr><td>Bypass permissions</td><td>Все, без проверок</td><td>По документации: только изолированные контейнеры и виртуальные машины</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Claude Code, раздел Choose a permission mode, 2026.</p>
+        <p>Режим планирования стоит полюбить с первого дня. Вы включаете его, описываете задачу, Claude читает файлы и приносит план, а дальше предлагает выбор: одобрить и выполнить, одобрить и подтверждать каждую правку вручную, или продолжить планирование и сказать, что поменять. Пока план не одобрен, правки заблокированы. В терминале режимы переключаются клавишами Shift+Tab, текущий режим виден в строке состояния, а в десктоп-приложении есть переключатель под полем ввода.</p>
+        <div class="callout callout-warn"><p>В свежих версиях Claude Code сессия в терминале и в VS Code по умолчанию стартует в режиме Auto, где действия проверяет не вы, а отдельная модель. Документация прямо пишет, что этот режим уменьшает число вопросов, но не гарантирует безопасность. Пока учитесь, переключитесь в Manual. А режим Bypass permissions, который отключает все проверки, не включайте вовсе, если не понимаете, что именно он делает.</p></div>
+
+        <h2 id="claude-md" data-short="CLAUDE.md">Что такое CLAUDE.md и зачем он нужен?</h2>
+        <p>CLAUDE.md это память проекта: текстовый файл в рабочей папке, который Claude читает в начале каждой сессии. Каждая новая сессия начинается с чистого листа, и все, что вы объясняли вчера, сегодня придется объяснять заново. Если только это не записано в CLAUDE.md.</p>
+        <p>Документация советует писать туда то, что иначе пришлось бы повторять: правила именования файлов, где что лежит, «всегда делай так». Например, для папки с документами это может быть «даты пиши в формате год-месяц-день», «оригиналы в папке Входящие никогда не меняй», «итог всегда сохраняй в отдельный файл». Команда <code>/init</code> создает черновик такого файла сама, остается дописать. Держите его коротким: документация рекомендует до 200 строк, иначе правила хуже соблюдаются.</p>
+        <p>Есть два уточнения. Первое: CLAUDE.md это контекст, а не замок. Claude старается следовать правилам, но это не жесткий запрет, поэтому важные вещи защищайте режимом разрешений и копиями. Второе: кроме ваших правил есть автопамять, куда Claude сам записывает заметки из ваших поправок, ее тоже можно включить или выключить.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность">Как работать с Claude Code безопасно?</h2>
+        <p>Главное правило: агент должен видеть только то, что вы готовы потерять или показать. Все остальное из этого правила вытекает.</p>
+        <ul>
+          <li><b>Отдельная папка.</b> Запускайте Claude Code в рабочей папке с копиями файлов, а не в корне диска и не в «Документах» целиком.</li>
+          <li><b>Копия перед изменениями.</b> У Claude Code есть точки отката: команда <code>/rewind</code> возвращает файлы, которые он правил своими инструментами. Но документация прямо пишет, что это не замена системе контроля версий, а изменения, сделанные командами терминала, так не отслеживаются. Поэтому перед серьезной задачей делайте копию папки или попросите Claude настроить Git.</li>
+          <li><b>Никаких личных и медицинских папок.</b> Не открывайте агенту папки с паспортами, банковскими документами, паролями и тем более с данными пациентов. Если без медицинских документов не обойтись, только обезличенные: без ФИО, дат рождения, телефонов, адресов.</li>
+          <li><b>Проверка результата.</b> Таблицу сверьте выборочно с исходниками, переименованные файлы откройте, сайт посмотрите в браузере. Агент ошибается уверенно, как и любая нейросеть.</li>
+          <li><b>Внимание к подключениям.</b> К Claude Code можно подключить Google Drive, Jira, Slack и другие сервисы через MCP (что это, разобрано в статье <a href="/blog/mcp-prostymi-slovami.html">MCP простыми словами</a>). Каждое подключение расширяет, куда агент может дотянуться, поэтому подключайте их по одному и только те, что нужны.</li>
+        </ul>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первый запуск Claude Code</h2>
+        <ul class="checklist">
+          <li>Есть подписка Claude (Pro, Max, Ultra, Team, Enterprise) или аккаунт Claude Console.</li>
+          <li>Claude Code установлен, или открыта вкладка Code в десктоп-приложении.</li>
+          <li>Создана отдельная папка, в ней только копии файлов.</li>
+          <li>Режим разрешений переключен в Manual, Bypass permissions выключен.</li>
+          <li>Большие задачи начинаются с режима планирования.</li>
+          <li>В CLAUDE.md записаны правила: что не трогать и куда сохранять результат.</li>
+          <li>Личные и медицинские данные в папку не попали, пациенты только обезличенно.</li>
+          <li>Результат проверен глазами до того, как им пользоваться.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает Claude Code по документации и справке Anthropic на дату публикации. Тарифы, режимы и названия пунктов меню меняются, перед настройкой сверяйтесь с актуальной документацией. Агент может ошибиться: удалить, перезаписать или испортить файлы, поэтому работайте с копиями и проверяйте каждый результат. Данные пациентов передавайте нейросети только обезличенными, а решение, какие данные и права доверить агенту, остается за вами и за правилами вашей организации.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Нужно ли уметь программировать, чтобы пользоваться Claude Code?</summary><p>Нет. Задачи пишутся обычным языком, а код, если он нужен, Claude пишет сам. Уметь нужно другое: внятно сформулировать, что вы хотите, понимать, к каким папкам открываете доступ, и проверять результат.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться Claude Code бесплатно?</summary><p>По документации для входа нужна подписка Claude Pro, Max, Ultra, Team или Enterprise, аккаунт Claude Console с оплатой за использование или доступ через облачного провайдера. Бесплатного плана в этом списке нет. Для вкладки Code в десктоп-приложении нужна платная подписка.</p></details>
+        <details class="faq"><summary>Чем Claude Code отличается от обычного чата Claude?</summary><p>Чат отвечает текстом, а Claude Code сам действует: читает и меняет файлы в папке, которую вы открыли, и выполняет команды на компьютере. Поэтому у него есть режимы разрешений, а у чата их нет. Подписка при этом одна, и лимиты у чата и Claude Code общие.</p></details>
+        <details class="faq"><summary>Можно ли обойтись без терминала?</summary><p>Да. Claude Code есть во вкладке Code десктоп-приложения Claude для macOS и Windows, в браузере на claude.ai/code и в расширениях для VS Code и JetBrains. Для работы с файлами на своем компьютере новичку проще всего десктоп-приложение.</p></details>
+        <details class="faq"><summary>Удалит ли Claude Code мои файлы без спроса?</summary><p>В ручном режиме он спрашивает перед изменением файлов и командами. Но в других режимах, например Accept edits или Auto, часть действий выполняется без вашего подтверждения, и в свежих версиях терминал по умолчанию стартует в Auto. Поэтому работайте в папке с копиями и проверяйте, какой режим включен.</p></details>
+        <details class="faq"><summary>Можно ли давать Claude Code медицинские документы?</summary><p>Только обезличенные: без ФИО, дат рождения, контактов и других данных, по которым можно узнать человека. Папки с картами пациентов агенту не открывайте. Решение о том, что можно передавать, зависит и от правил вашей клиники.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://code.claude.com/docs/en/overview" rel="nofollow noopener" target="_blank">Claude Code overview. Документация Claude Code, Anthropic, 2026</a></li>
+          <li><a href="https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan" rel="nofollow noopener" target="_blank">Use Claude Code with your Pro, Max, or Ultra plan. Справка Claude, Anthropic, 30.10.2026</a></li>
+          <li><a href="https://code.claude.com/docs/en/permission-modes" rel="nofollow noopener" target="_blank">Choose a permission mode. Документация Claude Code, Anthropic, 2026</a></li>
+          <li><a href="https://code.claude.com/docs/en/memory" rel="nofollow noopener" target="_blank">How Claude remembers your project (CLAUDE.md и автопамять). Документация Claude Code, Anthropic, 2026</a></li>
+          <li><a href="https://code.claude.com/docs/en/checkpointing" rel="nofollow noopener" target="_blank">Checkpointing (точки отката и /rewind). Документация Claude Code, Anthropic, 2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="claude-code-dlya-neprogrammistov" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ii-agent-chto-eto-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>ИИ-агент простыми словами: чем отличается от чат-бота</b></a>
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+    <a class="rel" href="/blog/navyki-skills-claude-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Навыки (skills) в Claude: что это и как ими пользоваться</b></a>
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=claude-code-dlya-neprogrammistov" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">от 50 000 ₽</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=claude-code-dlya-neprogrammistov" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=claude-code-dlya-neprogrammistov" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи <span class="price">от 50 000 ₽</span></b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это такое</a></li>
+    <li><a href="#gde-zapustit" data-toc="gde-zapustit">3. Где запускается</a></li>
+    <li><a href="#chto-nuzhno" data-toc="chto-nuzhno">4. Что нужно для старта</a></li>
+    <li><a href="#pervye-zadachi" data-toc="pervye-zadachi">5. Первые задачи</a></li>
+    <li><a href="#razresheniya" data-toc="razresheniya">6. Разрешения и режимы</a></li>
+    <li><a href="#claude-md" data-toc="claude-md">7. CLAUDE.md</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">8. Безопасность</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

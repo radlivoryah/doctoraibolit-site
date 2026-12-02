@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка</title>
+<meta name="description" content="Для домашнего ИИ-сервера решает память, в которую влезет модель. Mac mini дает до 64 ГБ общей памяти и тишину, DGX Spark 128 ГБ под модели до 200 млрд параметров, Jetson подходит для небольших проектов, своя сборка гибче. Сравниваем по официальным данным: память, цены, шум и потребление." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-02" />
+<meta name="updated" content="2026-12-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/svoy-ii-server-doma.html" />
+<meta property="og:title" content="ИИ-сервер дома: что поставить в угол" />
+<meta property="og:description" content="Mac mini, DGX Spark, Jetson или своя сборка: память, официальные цены, шум, потребление и кому что подходит." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/svoy-ii-server-doma.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/svoy-ii-server-doma.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-02" />
+<meta property="article:modified_time" content="2026-12-02" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/svoy-ii-server-doma.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/svoy-ii-server-doma.html#article",
+   "headline": "Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка",
+   "description": "Для домашнего ИИ-сервера решает память, в которую влезет модель. Mac mini дает до 64 ГБ общей памяти и тишину, DGX Spark 128 ГБ под модели до 200 млрд параметров, Jetson подходит для небольших проектов, своя сборка гибче. Сравниваем по официальным данным: память, цены, шум и потребление.",
+   "image": "https://khairovmultiverse.com/blog/img/svoy-ii-server-doma.png",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/svoy-ii-server-doma.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT11M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка",
+     "item": "https://khairovmultiverse.com/blog/svoy-ii-server-doma.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какой компьютер выбрать для локальной нейросети дома?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Тот, в память которого помещается нужная модель с запасом. Для моделей на 8-14 млрд параметров хватит Mac mini с 24-32 ГБ или видеокарты с 12-16 ГБ. Для моделей на сотню миллиардов параметров и больше нужен уровень DGX Spark со 128 ГБ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли использовать Mac mini как сервер для нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Можно: Ollama на Mac считает на видеокарте через Metal и работает как локальный сервер для других устройств. Плюсы Mac mini в тишине и малом потреблении, минус в том, что память распаяна и не расширяется. Максимум сейчас 64 ГБ в версии M5 Pro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое NVIDIA DGX Spark?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Компактный компьютер NVIDIA на чипе GB10 со 128 ГБ общей памяти и системой DGX OS на базе Ubuntu. По данным NVIDIA, он запускает модели до 200 млрд параметров, а два соединенных устройства до 400 млрд. Это машина для разработчиков и энтузиастов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько стоит DGX Spark?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На странице продукта NVIDIA цену не пишет. На старте в октябре 2025 года он стоил $3 999, в феврале 2026 NVIDIA подняла цену до $4 699 из-за дефицита памяти, а осенью 2026 года, по данным прессы, цены выросли еще. Актуальную цену смотрите в день покупки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Подойдет ли Jetson Orin Nano для чат-бота дома?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для небольших моделей на 3-4 млрд параметров подойдет: у платы 8 ГБ общей памяти и потребление 7-25 Вт. Для моделей покрупнее памяти не хватит. NVIDIA позиционирует его для разработчиков, студентов и любительских проектов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько электричества потребляет домашний ИИ-сервер?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от железа. Mac mini по данным Apple берет 4-6 Вт в простое и до 70-145 Вт под нагрузкой. У DGX Spark блок питания на 240 Вт. Сборка с видеокартой RTX 5070 Ti требует блок питания на 750 Вт, и в простое тоже берет больше Mac."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>28</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>6</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>2</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 11 мин · обновлено 2 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка</h1>
+        <p class="lede">Хотите, чтобы нейросеть жила дома и работала круглые сутки? Сравниваем Mac mini, NVIDIA DGX Spark, Jetson и свою сборку с видеокартой по официальным характеристикам: память, цена, шум, потребление и кому что подходит.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/svoy-ii-server-doma.png" alt="Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-glavnoe">Что главное в ИИ-сервере</a></li>
+  <li><a href="#sravnenie">Сравнение в одной таблице</a></li>
+  <li><a href="#mac-mini">Кому подойдет Mac mini</a></li>
+  <li><a href="#dgx-spark">Кому нужен DGX Spark</a></li>
+  <li><a href="#jetson">Что такое Jetson и кому он</a></li>
+  <li><a href="#sborka">Когда лучше своя сборка</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Домашний ИИ-сервер выбирают по одному главному параметру: сколько памяти доступно модели. Mac mini дает до 64 ГБ общей памяти, почти не шумит и потребляет от 4 Вт в простое. NVIDIA DGX Spark несет 128 ГБ и, по данным NVIDIA, запускает модели до 200 млрд параметров, но стоит в несколько раз дороже. Jetson Orin Nano с 8 ГБ подходит для небольших моделей и самодельных проектов. Своя сборка с видеокартой гибче всех, но громче и прожорливее, а видеопамяти в домашних картах обычно до 16 ГБ.</p></div>
+
+        <p>Сервер в этой истории звучит громче, чем есть на деле. Речь о маленьком компьютере, который стоит где-нибудь на полке, включен круглые сутки и держит в памяти открытую нейросеть: к ней ходят ваш ноутбук, телефон, домашний помощник или агент, который разбирает почту. Облако такой задаче не нужно, и данные никуда не уходят. Как устроены сами программы для локальных моделей, мы разбирали в статье <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">про Ollama и LM Studio</a>, здесь только про железо, на котором им жить. Все характеристики ниже взяты с официальных страниц Apple и NVIDIA, ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Главный параметр: объем памяти, в которую помещается модель. Процессор и ядра вторичны.</li>
+          <li>Mac mini: до 64 ГБ общей памяти на M5 Pro, тихий, 4-6 Вт в простое по данным Apple.</li>
+          <li>DGX Spark: 128 ГБ, модели до 200 млрд параметров по данным NVIDIA, Linux, цена с 2025 года заметно выросла.</li>
+          <li>Jetson Orin Nano Super: 8 ГБ и 7-25 Вт, это плата для самодельных проектов, а не замена большому серверу.</li>
+          <li>Своя сборка: видеокарта с 12-16 ГБ, можно менять детали, но шум и потребление выше.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Общая (унифицированная) память</dt><dd>Одна память на процессор и видеокарту. Модель может занять большую ее часть, отдельной видеопамяти нет.</dd>
+          <dt>Пропускная способность памяти</dt><dd>Сколько данных память отдает за секунду. Производители указывают ее в ГБ/с.</dd>
+          <dt>Параметры модели</dt><dd>Внутренние числа нейросети, считаются миллиардами. Чем их больше, тем больше памяти нужно.</dd>
+          <dt>Сервер для нейросети</dt><dd>Компьютер, который держит модель запущенной и отвечает другим устройствам по домашней сети.</dd>
+        </dl>
+
+        <h2 id="chto-glavnoe" data-short="Что главное в ИИ-сервере">Что главное при выборе домашнего ИИ-сервера?</h2>
+        <p>Память, в которую целиком помещается нужная вам модель. Если модель не влезает, она либо не запускается, либо часть ее уезжает в более медленную память, и ответы начинают ползти: Ollama прямо показывает такую ситуацию как разделение между процессором и видеокартой. Поэтому сначала отвечаете на вопрос, какую модель хотите держать дома, и уже под нее выбираете коробку.</p>
+        <p>Ориентир по весу моделей дает библиотека Ollama: модель на 8 млрд параметров в сжатом виде весит около 5 ГБ, на 14 млрд около 9 ГБ, на 27-32 млрд около 17-20 ГБ. Плюс запас под контекст, то есть под документ и разговор, и под саму операционную систему. Про контекст подробнее в статье <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>.</p>
+        <div class="hl-frame"><p><b>Сначала модель, потом коробка. Память не докупить, если она распаяна на плате.</b></p></div>
+
+        <h2 id="sravnenie" data-short="Сравнение в одной таблице">Как сравнить Mac mini, DGX Spark, Jetson и свою сборку?</h2>
+        <p>По четырем строкам: память, цена, шум и потребление. Вот что указывают сами производители.</p>
+        <table>
+          <thead><tr><th></th><th>Mac mini (M6 / M5 Pro)</th><th>DGX Spark</th><th>Jetson Orin Nano Super</th></tr></thead>
+          <tbody>
+            <tr><td>Память</td><td>16-32 ГБ (M6), 24-64 ГБ (M5 Pro), общая</td><td>128 ГБ общая (64 ГБ у партнеров)</td><td>8 ГБ общая</td></tr>
+            <tr><td>Пропускная способность</td><td>153-170 ГБ/с (M6), 307 ГБ/с (M5 Pro)</td><td>273 ГБ/с</td><td>102 ГБ/с</td></tr>
+            <tr><td>Модели по данным производителя</td><td>не указано</td><td>до 200 млрд параметров (128 ГБ)</td><td>не указано</td></tr>
+            <tr><td>Потребление</td><td>4-6 Вт в простое, до 70 Вт (M6) и 145 Вт (M5 Pro) под нагрузкой</td><td>блок питания 240 Вт, чип 140 Вт</td><td>режимы 7-25 Вт</td></tr>
+            <tr><td>Шум</td><td>5 дБА в простое</td><td>13 дБ в простое, 29 дБ в работе (звуковое давление)</td><td>не указано</td></tr>
+            <tr><td>Система</td><td>macOS</td><td>DGX OS (Linux на базе Ubuntu)</td><td>Linux (JetPack)</td></tr>
+            <tr><td>Цена производителя, США</td><td>от $899 (M6), от $1 699 (M5 Pro)</td><td>$3 999 на старте, $4 699 с февраля 2026</td><td>$249 (декабрь 2024)</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: технические характеристики и магазин Mac mini на apple.com, справка Apple о потреблении Mac mini, страница DGX Spark на nvidia.com, объявление NVIDIA о смене цены (форум разработчиков, 25.02.2026), страница и блог NVIDIA о Jetson Orin Nano Super. Цены долларовые, без налогов, на дату источника; в других странах цены свои.</p>
+        <p>Отдельно о цене DGX Spark. На старте в октябре 2025 года версия на 128 ГБ стоила $3 999, в феврале 2026 NVIDIA подняла цену до $4 699 и прямо назвала причину: мировой дефицит памяти. Осенью 2026 года, по данным ServeTheHome от 3 октября, партнеры выпустили версию на 64 ГБ от $4 999, а 128 ГБ подорожала примерно до $6 950. Цена здесь меняется быстрее, чем выходят статьи, так что сверяйте ее в день покупки.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=svoy-ii-server-doma" data-goal="cta_inline">Узнать о выходе в канале</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=svoy-ii-server-doma" data-goal="article_third">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="mac-mini" data-short="Кому подойдет Mac mini">Кому подойдет Mac mini как ИИ-сервер?</h2>
+        <p>Тем, кому нужна тишина, маленькое потребление и модели среднего размера. У Mac mini нет отдельной видеопамяти: видеокарта работает с общей памятью, и Ollama считает на ней через Metal. В версии M6 это до 32 ГБ, в версии M5 Pro до 64 ГБ, а значит, дома спокойно живут модели на 8-14 млрд параметров, а на 64 ГБ и модели на 27-32 млрд с запасом под контекст.</p>
+        <p>Два аргумента в пользу Mac как сервера, который включен круглые сутки. Первый: потребление, по справке Apple 4 Вт в простое у M6 и 6 Вт у M5 Pro, замер с розетки. Второй: шум, Apple указывает 5 дБА в простое на месте пользователя. Минус тоже один и серьезный: память распаяна на плате, докупить ее потом нельзя. Ошиблись с объемом при покупке, значит, живете с этим.</p>
+
+        <h2 id="dgx-spark" data-short="Кому нужен DGX Spark">Кому нужен NVIDIA DGX Spark?</h2>
+        <p>Тем, кто хочет запускать дома большие модели или учиться работать с ними так же, как в дата-центре. У DGX Spark 128 ГБ общей памяти, и NVIDIA пишет, что одна коробка тянет модели до 200 млрд параметров, а две, соединенные вместе, до 400 млрд. Внутри чип GB10 и система DGX OS на базе Ubuntu, то есть это Linux-машина, и под нее у NVIDIA есть готовые инструкции, в том числе как поставить Ollama.</p>
+        <p>Это компьютер для разработчика и энтузиаста, а не для того, чтобы просто болтать с моделью. Если вам хватает моделей на 8-14 млрд параметров, платить за 128 ГБ нет смысла. Размер у него небольшой, 15 на 15 сантиметров, и по паспорту он тихий: 13 дБ звукового давления в простое и 29 дБ в работе.</p>
+
+        <h2 id="jetson" data-short="Что такое Jetson и кому он">Подойдет ли Jetson Orin Nano как домашний ИИ-сервер?</h2>
+        <p>Для маленьких моделей и самодельных проектов да, как замена большому серверу нет. У Jetson Orin Nano Super 8 ГБ общей памяти на все сразу: систему, программы и модель. Это уровень моделей на 3-4 млрд параметров, которые в сжатом виде весят 2,5-3,5 ГБ. NVIDIA позиционирует плату для разработчиков, студентов и любителей: роботы, камеры с распознаванием, умный дом. Цену NVIDIA снизила в декабре 2024 года с $499 до $249, потребление 7-25 Вт в зависимости от режима.</p>
+
+        <h2 id="sborka" data-short="Когда лучше своя сборка">Когда лучше своя сборка с видеокартой?</h2>
+        <p>Когда вы хотите менять детали по ходу, уже есть корпус и блок питания, или нужна еще и генерация картинок и видео, где программы чаще всего написаны под видеокарты NVIDIA. Плата за гибкость: в домашних видеокартах памяти обычно до 16 ГБ, например у RTX 5060 Ti и 5070 Ti, по данным NVIDIA. Модели больше этого будут делиться с обычной памятью и работать медленнее.</p>
+        <p>И потребление другое. Только видеокарта RTX 5070 Ti, по данным NVIDIA, потребляет до 300 Вт, а под всю систему производитель рекомендует блок питания на 750 Вт. Шум у сборки зависит от кулеров и корпуса, официальной цифры тут нет, но системник с такой видеокартой под нагрузкой обычно слышно. Для сервера, который стоит в спальне или кабинете, это аргумент.</p>
+        <div class="callout callout-note"><p>Если сервер будет работать круглые сутки, считайте не только цену покупки, но и электричество: разница между 5 и 50 Вт в простое за год заметна. Тариф у каждого свой, поэтому посчитайте по своему счетчику.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: выбрать домашний ИИ-сервер</h2>
+        <ul class="checklist">
+          <li>Решите, какие модели будете держать, и посмотрите вес их файлов.</li>
+          <li>Возьмите память с запасом на контекст и систему: на Mac ее потом не добавить.</li>
+          <li>Нужна тишина и малое потребление: Mac mini.</li>
+          <li>Нужны модели на 70-200 млрд параметров и Linux: DGX Spark, цену сверяйте в день покупки.</li>
+          <li>Маленький проект, робот или камера: Jetson.</li>
+          <li>Нужны картинки, видео и апгрейды: своя сборка с видеокартой NVIDIA и честным блоком питания.</li>
+          <li>Посчитайте электричество за год работы.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья не реклама и не рекомендация купить конкретное устройство. Характеристики и цены приведены по официальным страницам Apple и NVIDIA на дату источника, они меняются: перед покупкой сверяйтесь с сайтом производителя. Нейросеть на домашнем сервере ошибается так же, как облачная. Данные пациентов остаются персональными данными и на своем сервере: работать с ними можно только обезличенными.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какой компьютер выбрать для локальной нейросети дома?</summary><p>Тот, в память которого помещается нужная модель с запасом. Для моделей на 8-14 млрд параметров хватит Mac mini с 24-32 ГБ или видеокарты с 12-16 ГБ. Для моделей на сотню миллиардов параметров и больше нужен уровень DGX Spark со 128 ГБ.</p></details>
+        <details class="faq"><summary>Можно ли использовать Mac mini как сервер для нейросети?</summary><p>Можно: Ollama на Mac считает на видеокарте через Metal и работает как локальный сервер для других устройств. Плюсы Mac mini в тишине и малом потреблении, минус в том, что память распаяна и не расширяется. Максимум сейчас 64 ГБ в версии M5 Pro.</p></details>
+        <details class="faq"><summary>Что такое NVIDIA DGX Spark?</summary><p>Компактный компьютер NVIDIA на чипе GB10 со 128 ГБ общей памяти и системой DGX OS на базе Ubuntu. По данным NVIDIA, он запускает модели до 200 млрд параметров, а два соединенных устройства до 400 млрд. Это машина для разработчиков и энтузиастов.</p></details>
+        <details class="faq"><summary>Сколько стоит DGX Spark?</summary><p>На странице продукта NVIDIA цену не пишет. На старте в октябре 2025 года он стоил $3 999, в феврале 2026 NVIDIA подняла цену до $4 699 из-за дефицита памяти, а осенью 2026 года, по данным прессы, цены выросли еще. Актуальную цену смотрите в день покупки.</p></details>
+        <details class="faq"><summary>Подойдет ли Jetson Orin Nano для чат-бота дома?</summary><p>Для небольших моделей на 3-4 млрд параметров подойдет: у платы 8 ГБ общей памяти и потребление 7-25 Вт. Для моделей покрупнее памяти не хватит. NVIDIA позиционирует его для разработчиков, студентов и любительских проектов.</p></details>
+        <details class="faq"><summary>Сколько электричества потребляет домашний ИИ-сервер?</summary><p>Зависит от железа. Mac mini по данным Apple берет 4-6 Вт в простое и до 70-145 Вт под нагрузкой. У DGX Spark блок питания на 240 Вт. Сборка с видеокартой RTX 5070 Ti требует блок питания на 750 Вт, и в простое тоже берет больше Mac.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.apple.com/mac-mini/specs/" rel="nofollow noopener" target="_blank">Apple: технические характеристики Mac mini</a>; <a href="https://www.apple.com/shop/buy-mac/mac-mini" rel="nofollow noopener" target="_blank">цены в магазине Apple США</a>; <a href="https://support.apple.com/en-us/103253" rel="nofollow noopener" target="_blank">справка Apple: потребление и тепловыделение Mac mini</a></li>
+          <li><a href="https://www.nvidia.com/en-us/products/workstations/dgx-spark/" rel="nofollow noopener" target="_blank">NVIDIA: DGX Spark, характеристики</a>; <a href="https://build.nvidia.com/spark/ollama" rel="nofollow noopener" target="_blank">инструкция NVIDIA по Ollama на DGX Spark</a></li>
+          <li><a href="https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713" rel="nofollow noopener" target="_blank">NVIDIA Developer Forums: объявление об изменении цены DGX Spark, 25.02.2026</a>; <a href="https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/" rel="nofollow noopener" target="_blank">ServeTheHome: DGX Spark 64 ГБ и рост цены 128 ГБ, 03.10.2026</a></li>
+          <li><a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/" rel="nofollow noopener" target="_blank">NVIDIA: Jetson Orin Nano Super Developer Kit</a>; <a href="https://blogs.nvidia.com/blog/jetson-generative-ai-supercomputer/" rel="nofollow noopener" target="_blank">блог NVIDIA о снижении цены, 17.12.2024</a></li>
+          <li><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/" rel="nofollow noopener" target="_blank">NVIDIA: характеристики RTX 5070 и 5070 Ti</a>; <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">документация Ollama</a>; <a href="https://ollama.com/library/qwen3" rel="nofollow noopener" target="_blank">размеры моделей в библиотеке Ollama</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="svoy-ii-server-doma" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Своя нейросеть на компьютере без облака: Ollama и LM Studio простыми словами</b></a>
+    <a class="rel" href="/blog/navyki-skills-claude-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Навыки (skills) в Claude: что это и как ими пользоваться</b></a>
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+    <a class="rel" href="/blog/claude-code-dlya-neprogrammistov.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Claude Code для не-программистов: с чего начать</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=svoy-ii-server-doma" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">от 50 000 ₽</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=svoy-ii-server-doma" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=svoy-ii-server-doma" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи <span class="price">от 50 000 ₽</span></b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-glavnoe" data-toc="chto-glavnoe">2. Что главное в ИИ-сервере</a></li>
+    <li><a href="#sravnenie" data-toc="sravnenie">3. Сравнение в одной таблице</a></li>
+    <li><a href="#mac-mini" data-toc="mac-mini">4. Кому подойдет Mac mini</a></li>
+    <li><a href="#dgx-spark" data-toc="dgx-spark">5. Кому нужен DGX Spark</a></li>
+    <li><a href="#jetson" data-toc="jetson">6. Что такое Jetson и кому он</a></li>
+    <li><a href="#sborka" data-toc="sborka">7. Когда лучше своя сборка</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

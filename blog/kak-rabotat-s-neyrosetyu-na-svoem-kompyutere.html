@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</title>
+<meta name="description" content="Локальная модель не отправляет ваши тексты в интернет, а облачный агент на вашем компьютере отправляет все, что прочитал. Разбираем, какие папки и права давать нейросети, зачем отдельный пользователь, бэкап перед работой агента и шифрование диска BitLocker или FileVault." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-02" />
+<meta name="updated" content="2026-12-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html" />
+<meta property="og:title" content="Нейросеть на своем компьютере: что ей можно трогать" />
+<meta property="og:description" content="Локально или облако, какие папки и права давать агенту, бэкапы, отдельный пользователь и шифрование диска." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-02" />
+<meta property="article:modified_time" content="2026-12-02" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html#article",
+   "headline": "Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы",
+   "description": "Локальная модель не отправляет ваши тексты в интернет, а облачный агент на вашем компьютере отправляет все, что прочитал. Разбираем, какие папки и права давать нейросети, зачем отдельный пользователь, бэкап перед работой агента и шифрование диска BitLocker или FileVault.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT11M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы",
+     "item": "https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Уходят ли мои данные в интернет, если нейросеть локальная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По документации LM Studio и Ollama, при локальном запуске ваши запросы и документы остаются на компьютере. Интернет нужен для загрузки моделей и обновлений. Исключение: облачные модели Ollama, с ними запросы обрабатываются на ее серверах, облако можно отключить в настройках."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Безопасно ли давать агенту доступ ко всему диску?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Агенту дают отдельную рабочую папку с копиями нужных файлов. Даже если программа спрашивает разрешения за пределами папки, команда, которую вы одобрили, может действовать везде, куда может ваш пользователь."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли включать BitLocker на домашнем компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если на компьютере личные или рабочие документы, да: шифрование защищает их, если ноутбук украдут. В Windows Домашняя есть «Шифрование устройства» на основе BitLocker. Ключ восстановления храните отдельно от компьютера, иначе при сбое можно потерять доступ к своим же данным."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Зачем заводить отдельного пользователя для нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чтобы ошибка агента не дотянулась до ваших документов и системы. Microsoft советует для повседневной работы стандартные учетные записи без прав администратора. Отдельный стандартный пользователь для экспериментов не видит ваши файлы и не может менять систему без пароля."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли открыть Ollama для телефона в домашней сети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Можно, адрес меняют переменной OLLAMA_HOST, по умолчанию Ollama доступна только с этого компьютера. Открывать ее в интернет без защиты нельзя, а в домашней сети стоит открывать только при реальной необходимости."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли работать с данными пациентов в локальной нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Персональные данные остаются персональными данными и на своем компьютере. Безопаснее работать только с обезличенными текстами, без ФИО, дат рождения, адресов и других признаков, по которым узнают человека."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>28</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>6</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>2</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 11 мин · обновлено 2 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</h1>
+        <p class="lede">Нейросеть на своем компьютере кажется безопасной по умолчанию, но это зависит от того, где считает модель и что ей разрешили. Разбираем по документации Ollama, LM Studio, Claude Code, Microsoft и Apple: приватность, файлы, доступы, бэкапы и шифрование.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" alt="Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#lokalno-ili-oblako">Локально или облако</a></li>
+  <li><a href="#papki">Какие файлы давать</a></li>
+  <li><a href="#prava">Какие доступы давать агенту</a></li>
+  <li><a href="#otdelnyy-polzovatel">Отдельный пользователь и диск</a></li>
+  <li><a href="#set">Не открыть всей сети</a></li>
+  <li><a href="#shifrovanie">Шифрование диска</a></li>
+  <li><a href="#bekap">Бэкап перед работой агента</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Сначала определите, где считает модель. Локальная нейросеть в Ollama или LM Studio обрабатывает ваши тексты и файлы на компьютере, и, по документации обеих программ, они никуда не уходят. Облачный агент, даже установленный на ваш компьютер, отправляет прочитанное в модель на серверах разработчика. Дальше четыре правила: выделите нейросети отдельную рабочую папку, а не весь диск, минимум прав и подтверждение перед опасными действиями, бэкап до начала работы и шифрование диска на случай кражи ноутбука.</p></div>
+
+        <p>Нейросеть на своем компьютере звучит как синоним приватности. Отчасти так и есть, но между «модель считает у меня» и «агент имеет доступ ко всему моему диску» огромная разница, и вторая ситуация встречается все чаще: программы-агенты читают файлы, переименовывают их, запускают команды. Ниже правила, которые закрывают большую часть рисков, без паранойи и без отказа от удобства. Каждое опирается на официальную документацию, ссылки в конце. Если вы еще не ставили локальную модель, начните со статьи <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">про Ollama и LM Studio</a>.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Локальная модель держит данные на компьютере. Облачный агент отправляет прочитанное на серверы.</li>
+          <li>Агенту отдельная рабочая папка, а не домашний каталог и не весь диск.</li>
+          <li>Минимум прав и подтверждение человеком перед удалением, отправкой и оплатой.</li>
+          <li>Перед работой агента с файлами бэкап этой папки.</li>
+          <li>Для экспериментов отдельный пользователь без прав администратора.</li>
+          <li>Шифрование диска: BitLocker на Windows, FileVault на Mac, ключ восстановления хранить отдельно.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Локальная модель</dt><dd>Нейросеть, файл которой лежит и считает на вашем компьютере.</dd>
+          <dt>Агент</dt><dd>Нейросеть, которая не только отвечает, но и действует: читает и меняет файлы, запускает команды. Подробнее в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">про агентов простыми словами</a>.</dd>
+          <dt>Минимальные права</dt><dd>Правило безопасности: давать программе ровно те доступы, без которых задача не решится.</dd>
+          <dt>localhost (127.0.0.1)</dt><dd>Адрес «этот же компьютер». Программа на нем недоступна для других устройств в сети.</dd>
+          <dt>Шифрование диска</dt><dd>Данные на диске хранятся зашифрованными, и без пароля или ключа их не прочитать, даже вынув диск.</dd>
+        </dl>
+
+        <h2 id="lokalno-ili-oblako" data-short="Локально или облако">Чем локальная нейросеть отличается от облачной по приватности?</h2>
+        <p>Тем, куда физически уходит ваш текст. В документации LM Studio написано прямо: ничего, что вы вводите в чат с моделью, не покидает устройство, а документы обрабатываются локально и не выходят за пределы программы. Интернет ей нужен только для поиска и загрузки моделей и обновлений. Ollama в своей справке пишет то же: при локальном запуске компания не видит ни запросов, ни данных.</p>
+        <p>Две оговорки. Первая: у Ollama есть и облачные модели, с ними запросы обрабатываются на серверах Ollama (по ее словам, без хранения и без обучения на них). Если нужна только локальная работа, облако отключают переменной <code>OLLAMA_NO_CLOUD=1</code> или параметром <code>disable_ollama_cloud</code> в файле настроек. Вторая: агенты вроде Claude Code ставятся на ваш компьютер и работают с вашими файлами, но сама модель у них облачная. Все, что агент прочитал, чтобы ответить, отправляется в модель разработчика. Это нормально для рабочих черновиков и плохо для паспорта, выписок и медицинских документов.</p>
+        <div class="hl-frame"><p><b>Установлено на компьютере не значит, что данные остаются на компьютере. Смотрите, где считает модель.</b></p></div>
+
+        <h2 id="papki" data-short="Какие файлы давать">Какие файлы и папки можно давать нейросети?</h2>
+        <p>Только те, что нужны для задачи, и лучше в отдельной рабочей папке. Заведите, например, папку «Нейросеть, работа», копируйте туда документы под конкретную задачу и запускайте агента именно в ней, а не в домашнем каталоге.</p>
+        <p>Документация Claude Code объясняет, почему это работает. В ручном режиме агент спрашивает разрешения, прежде чем его инструменты прочитают или изменят файлы за пределами папки, где его запустили. Но там же честно сказано: это граница-запрос, а команда в терминале, которую вы одобрили, может писать куда угодно, куда может ваш пользователь. И отдельно: если запустить Claude Code прямо в домашней папке, доверие к ней не сохраняется и запрос появляется при каждом запуске, разработчик советует запускать агента из папки проекта.</p>
+        <ul>
+          <li>Нельзя: папки с паспортами, сканами, выписками, паролями, файлами ключей.</li>
+          <li>Можно: копии рабочих документов без лишних персональных данных.</li>
+          <li>Данные пациентов только обезличенные, даже если модель локальная.</li>
+        </ul>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=kak-rabotat-s-neyrosetyu-na-svoem-kompyutere" data-goal="cta_inline">Узнать о выходе в канале</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=kak-rabotat-s-neyrosetyu-na-svoem-kompyutere" data-goal="article_third">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="prava" data-short="Какие доступы давать агенту">Какие доступы давать агенту?</h2>
+        <p>Минимальные. OWASP, международное сообщество по безопасности приложений, в списке главных рисков систем на больших языковых моделях называет «избыточную самостоятельность» и выводит ее из трех причин: лишние функции, лишние права и лишняя автономность. Рецепт от них такой же короткий: давать агенту только нужные расширения, только нужные права и требовать подтверждения человеком перед действиями с серьезными последствиями.</p>
+        <p>На практике это значит три вещи. Не подключайте агенту почту, банк и облачный диск «на всякий случай», если задача про переименование файлов. Не давайте ему права администратора. И не включайте режимы, где он делает все сам, пока не понимаете, что именно он будет делать. В Claude Code, например, есть режим автоматического принятия правок, и в нем без вопросов выполняются не только правки, но и команды удаления и перемещения файлов внутри рабочей папки. Удобно, когда есть бэкап, и опасно, когда его нет.</p>
+        <div class="callout callout-warn"><p>Если агент работает с содержимым из интернета (письма, страницы, чужие документы), в нем может оказаться спрятанная команда для нейросети. Разработчики Claude Code для таких задач советуют виртуальную машину и проверку каждой команды перед одобрением.</p></div>
+
+        <h2 id="otdelnyy-polzovatel" data-short="Отдельный пользователь и диск">Зачем нейросети отдельный пользователь или диск?</h2>
+        <p>Чтобы ошибка агента или вредная команда упирались в стену. Microsoft в справке по учетным записям советует держать администраторов поменьше и в повседневной работе пользоваться стандартными учетными записями: администратор может менять настройки, ставить программы и открывать все файлы. Для экспериментов с агентами логично завести отдельного стандартного пользователя: его файлы отдельно, ваши документы ему не видны, а установить что-то в систему без пароля администратора он не сможет.</p>
+        <p>Отдельный диск или раздел решает вторую задачу: порядок. Модели Ollama весят гигабайты, и папку под них можно вынести на другой диск переменной <code>OLLAMA_MODELS</code>. Туда же удобно положить рабочую папку агента, чтобы она физически не пересекалась с личным архивом. Для максимальной изоляции Claude Code можно запускать целиком в контейнере для разработки или в песочнице, это описано в его документации по безопасности.</p>
+
+        <h2 id="set" data-short="Не открыть всей сети">Как не открыть свою нейросеть всей сети?</h2>
+        <p>Оставить настройки по умолчанию, пока нет причины их менять. Ollama, по документации, слушает адрес 127.0.0.1 и порт 11434, то есть доступна только с этого же компьютера. Сделать ее доступной другим устройствам можно переменной <code>OLLAMA_HOST</code>, и этим пользуются, когда хотят ходить к модели с телефона или ноутбука. Важная деталь: отдельного предупреждения о безопасности в справке Ollama на этот счет нет, поэтому думать о нем придется самому. Открывать такой порт в интернет без защиты нельзя, а в домашней сети лучше открывать только на тех устройствах, где это действительно нужно.</p>
+
+        <h2 id="shifrovanie" data-short="Шифрование диска">Зачем шифровать диск, если нейросеть локальная?</h2>
+        <p>Потому что локальная нейросеть защищает данные от интернета, но не от того, кто унес ноутбук. На Windows для этого есть BitLocker. Полная версия доступна в выпусках Pro, Корпоративная и для образовательных учреждений, а в Windows Домашняя есть «Шифрование устройства», которое включает тот же BitLocker на системном и встроенных дисках. По справке Microsoft, при входе с учетной записью Майкрософт ключ восстановления прикрепляется к ней, а с локальной учетной записью шифрование устройства автоматически не включается. Проверить состояние можно в «Параметрах»: раздел «Конфиденциальность», пункт «Шифрование устройства» (в справке есть и короткий путь <code>ms-settings:deviceencryption</code>). Если пункта нет, функция на устройстве недоступна или вы вошли не администратором.</p>
+        <p>На Mac это FileVault. Apple пишет, что маки на чипах Apple и с чипом T2 шифруют данные и так, но FileVault добавляет обязательный пароль входа для доступа к ним. При включении выбирают, как разблокировать диск, если пароль забыт: через iCloud или отдельным ключом восстановления, который нужно хранить не на этом же диске.</p>
+        <div class="callout callout-warn"><p>Apple предупреждает прямо: если потерять и пароль, и ключ восстановления, файлы и настройки пропадут навсегда. Ключ запишите и храните отдельно от компьютера, в той же логике, что и бэкапы.</p></div>
+
+        <h2 id="bekap" data-short="Бэкап перед работой агента">Нужен ли бэкап перед тем, как дать агенту файлы?</h2>
+        <p>Да, и это самое дешевое из всех правил. Агент может ошибиться в маске имен, перезаписать файл не тем содержимым или удалить лишнее, а корзина при удалении через команды не всегда спасает. Копия рабочей папки перед задачей занимает минуту. Для постоянной защиты на Windows есть «Архивация Windows», на Mac Time Machine, обе описаны в справке производителей. Если вы работаете с агентом над текстами или кодом регулярно, удобна система контроля версий: каждое изменение можно откатить.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: нейросеть на своем компьютере</h2>
+        <ul class="checklist">
+          <li>Понимаю, где считает модель: у меня или на серверах разработчика.</li>
+          <li>Облачные функции локальной программы выключены, если нужна только локальная работа.</li>
+          <li>У агента отдельная рабочая папка, не домашний каталог.</li>
+          <li>Паспорта, выписки, ключи и данные пациентов в эту папку не попадают.</li>
+          <li>Агенту только нужные подключения, без прав администратора.</li>
+          <li>Удаление, отправка писем и оплата только после моего подтверждения.</li>
+          <li>Перед задачей сделан бэкап рабочей папки.</li>
+          <li>Ollama слушает только localhost, если нет причины открывать.</li>
+          <li>Диск зашифрован, ключ восстановления хранится отдельно.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья не заменяет консультацию специалиста по информационной безопасности или юриста. Настройки и поведение программ описаны по официальной документации на дату публикации и могут измениться. Агент может ошибиться, удалить или испортить файлы: держите бэкапы. Данные пациентов остаются персональными данными и на своем компьютере, работать с ними можно только обезличенными.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Уходят ли мои данные в интернет, если нейросеть локальная?</summary><p>По документации LM Studio и Ollama, при локальном запуске ваши запросы и документы остаются на компьютере. Интернет нужен для загрузки моделей и обновлений. Исключение: облачные модели Ollama, с ними запросы обрабатываются на ее серверах, облако можно отключить в настройках.</p></details>
+        <details class="faq"><summary>Безопасно ли давать агенту доступ ко всему диску?</summary><p>Нет. Агенту дают отдельную рабочую папку с копиями нужных файлов. Даже если программа спрашивает разрешения за пределами папки, команда, которую вы одобрили, может действовать везде, куда может ваш пользователь.</p></details>
+        <details class="faq"><summary>Нужно ли включать BitLocker на домашнем компьютере?</summary><p>Если на компьютере личные или рабочие документы, да: шифрование защищает их, если ноутбук украдут. В Windows Домашняя есть «Шифрование устройства» на основе BitLocker. Ключ восстановления храните отдельно от компьютера, иначе при сбое можно потерять доступ к своим же данным.</p></details>
+        <details class="faq"><summary>Зачем заводить отдельного пользователя для нейросети?</summary><p>Чтобы ошибка агента не дотянулась до ваших документов и системы. Microsoft советует для повседневной работы стандартные учетные записи без прав администратора. Отдельный стандартный пользователь для экспериментов не видит ваши файлы и не может менять систему без пароля.</p></details>
+        <details class="faq"><summary>Можно ли открыть Ollama для телефона в домашней сети?</summary><p>Можно, адрес меняют переменной OLLAMA_HOST, по умолчанию Ollama доступна только с этого компьютера. Открывать ее в интернет без защиты нельзя, а в домашней сети стоит открывать только при реальной необходимости.</p></details>
+        <details class="faq"><summary>Можно ли работать с данными пациентов в локальной нейросети?</summary><p>Персональные данные остаются персональными данными и на своем компьютере. Безопаснее работать только с обезличенными текстами, без ФИО, дат рождения, адресов и других признаков, по которым узнают человека.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://lmstudio.ai/docs/app/offline" rel="nofollow noopener" target="_blank">LM Studio: работа без интернета и что покидает устройство</a>; <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama: частые вопросы (приватность, облако, адрес сервера, папка моделей)</a></li>
+          <li><a href="https://code.claude.com/docs/en/security" rel="nofollow noopener" target="_blank">Документация Claude Code: безопасность, разрешения и защита от внедрения команд</a></li>
+          <li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" rel="nofollow noopener" target="_blank">OWASP Top 10 for LLM Applications 2025: LLM06 Excessive Agency</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/windows/security/encryption/device-encryption-in-windows" rel="nofollow noopener" target="_blank">Microsoft: шифрование устройства в Windows</a>; <a href="https://support.microsoft.com/en-us/windows/security/identity-signin/manage-user-accounts-in-windows" rel="nofollow noopener" target="_blank">управление учетными записями</a>; <a href="https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup" rel="nofollow noopener" target="_blank">Архивация Windows</a></li>
+          <li><a href="https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac" rel="nofollow noopener" target="_blank">Apple: защита данных с FileVault</a>; <a href="https://support.apple.com/en-us/104984" rel="nofollow noopener" target="_blank">резервное копирование с Time Machine</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-rabotat-s-neyrosetyu-na-svoem-kompyutere" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/claude-code-dlya-neprogrammistov.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Claude Code для не-программистов: с чего начать</b></a>
+    <a class="rel" href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Своя нейросеть на компьютере без облака: Ollama и LM Studio простыми словами</b></a>
+    <a class="rel" href="/blog/ii-agent-chto-eto-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>ИИ-агент простыми словами: чем отличается от чат-бота</b></a>
+    <a class="rel" href="/blog/navyki-skills-claude-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Навыки (skills) в Claude: что это и как ими пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-rabotat-s-neyrosetyu-na-svoem-kompyutere" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">от 50 000 ₽</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=kak-rabotat-s-neyrosetyu-na-svoem-kompyutere" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=kak-rabotat-s-neyrosetyu-na-svoem-kompyutere" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи <span class="price">от 50 000 ₽</span></b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#lokalno-ili-oblako" data-toc="lokalno-ili-oblako">2. Локально или облако</a></li>
+    <li><a href="#papki" data-toc="papki">3. Какие файлы давать</a></li>
+    <li><a href="#prava" data-toc="prava">4. Какие доступы давать агенту</a></li>
+    <li><a href="#otdelnyy-polzovatel" data-toc="otdelnyy-polzovatel">5. Отдельный пользователь и диск</a></li>
+    <li><a href="#set" data-toc="set">6. Не открыть всей сети</a></li>
+    <li><a href="#shifrovanie" data-toc="shifrovanie">7. Шифрование диска</a></li>
+    <li><a href="#bekap" data-toc="bekap">8. Бэкап перед работой агента</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

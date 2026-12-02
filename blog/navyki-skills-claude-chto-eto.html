@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Навыки (skills) в Claude: что это и как ими пользоваться</title>
+<meta name="description" content="Навык в Claude это папка с файлом SKILL.md, инструкциями и скриптами, которую нейросеть подгружает только под подходящую задачу. Разбираем, где навыки работают, что включить в настройках, как сделать свой навык и почему чужие навыки ставят только из доверенных источников." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-02" />
+<meta name="updated" content="2026-12-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html" />
+<meta property="og:title" content="Навыки Claude: инструкция, которую не надо повторять" />
+<meta property="og:description" content="Что такое skills, как Claude сам решает, какой навык открыть, где их включить и как написать свой за вечер." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/navyki-skills-claude-chto-eto.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-02" />
+<meta property="article:modified_time" content="2026-12-02" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/navyki-skills-claude-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html#article",
+   "headline": "Навыки (skills) в Claude: что это и как ими пользоваться",
+   "description": "Навык в Claude это папка с файлом SKILL.md, инструкциями и скриптами, которую нейросеть подгружает только под подходящую задачу. Разбираем, где навыки работают, что включить в настройках, как сделать свой навык и почему чужие навыки ставят только из доверенных источников.",
+   "image": "https://khairovmultiverse.com/blog/img/navyki-skills-claude-chto-eto.png",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Навыки (skills) в Claude: что это и как ими пользоваться",
+     "item": "https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое skills в Claude простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это сохраненные инструкции для конкретных задач, оформленные папкой с файлом SKILL.md. Claude видит их имена и описания и сам открывает нужный навык, когда ваша просьба под него подходит. В папке могут лежать еще скрипты, шаблоны и справочники."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как включить навыки в Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В приложении откройте Settings, раздел Capabilities, и включите Code execution and file creation (в новом виде настроек Create and edit files). Список навыков в разделе Customize, Skills: там их включают, выключают и загружают свои. На Team и Enterprise это настраивает владелец организации."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Навыки доступны на бесплатном тарифе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Справка Claude перечисляет тарифы Free, Pro, Max, Ultra, Team и Enterprise при включенном выполнении кода. Документация для разработчиков называет загрузку своих навыков в claude.ai на Pro, Max, Ultra, Team и Enterprise. Проверьте в своих настройках, есть ли кнопка загрузки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем навык отличается от проекта в Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Проект держит фоновые знания и загружен всегда, во всех чатах внутри проекта. Навык подгружается только тогда, когда задача подходит под его описание, и работает в любом чате. Поэтому навыков можно держать много: пока навык не нужен, он занимает около 100 токенов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли уметь программировать, чтобы сделать свой навык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для простого навыка нет: достаточно файла SKILL.md с именем, описанием и инструкцией обычным текстом. Скрипты добавляют позже, если задача требует точных повторяемых операций. Собрать навык через диалог помогает skill-creator из репозитория Anthropic."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли скачивать навыки из интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Anthropic советует ставить навыки только из доверенных источников: свои или от Anthropic. Навык может содержать код, и вредоносный навык способен привести к утечке данных. Если чужой навык нужен, проверьте все его файлы и обращения к внешним адресам до установки."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>28</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>6</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>2</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 13 мин · обновлено 2 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Навыки (skills) в Claude: что это и как ими пользоваться</h1>
+        <p class="lede">Навык в Claude это папка с файлом SKILL.md, инструкциями и скриптами, которую нейросеть подгружает только под подходящую задачу. Где навыки работают, что включить, как сделать свой и почему чужие ставят только из доверенных источников.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/navyki-skills-claude-chto-eto.png" alt="Навыки (skills) в Claude: что это и как ими пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что такое навык</a></li>
+  <li><a href="#kak-rabotaet">Как Claude выбирает навык</a></li>
+  <li><a href="#gde-rabotayut">Где работают и что включить</a></li>
+  <li><a href="#svoy-navyk">Как сделать свой навык</a></li>
+  <li><a href="#otlichie">Навык, проект, инструкции, MCP</a></li>
+  <li><a href="#bezopasnost">Безопасность чужих навыков</a></li>
+  <li><a href="#novichku">Что поставить новичку</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Навык (skill) в Claude это папка с инструкциями, скриптами и справочными файлами, главный из которых называется SKILL.md. Claude держит в памяти только имя и короткое описание каждого навыка, а полный текст открывает, когда ваша просьба подходит под описание. Так один раз написанная инструкция работает во всех следующих чатах, и ее не нужно вставлять заново. В приложении Claude навыкам нужно включенное выполнение кода, а ставить их стоит только из доверенных источников: ваши собственные или от Anthropic.</p></div>
+
+        <p>Знакомая ситуация: каждый раз, когда просите нейросеть оформить отчет, вы заново объясняете одно и то же (шапку, порядок разделов, какие слова нельзя, в каком виде нужен файл), и каждый раз она что-то забывает. Навык решает именно это. Вы один раз описываете, как делать задачу, кладете это в папку, и Claude сам достает инструкцию, когда задача снова пришла. Anthropic представила навыки (в документации Agent Skills) 16 октября 2025 года, и сейчас они работают в приложении Claude, в Claude Code и через API. Ниже по порядку: как это устроено, где включить, как написать свой навык и где здесь подвох с безопасностью. Все факты взяты из документации и справки Anthropic, ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Навык это папка: обязательный файл SKILL.md плюс, по желанию, скрипты, шаблоны и справочники.</li>
+          <li>Пока навык не нужен, Claude видит только его имя и описание, это около 100 токенов на навык.</li>
+          <li>У Anthropic есть готовые навыки для Word, Excel, PowerPoint и PDF, в приложении они работают сами.</li>
+          <li>В приложении Claude для навыков нужно включить выполнение кода в настройках.</li>
+          <li>Свой навык можно написать обычным текстом: имя, описание и инструкция.</li>
+          <li>Чужой навык может содержать код, поэтому его проверяют как программу перед установкой.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Навык (skill, Agent Skill)</dt><dd>Папка с инструкцией и файлами, которая учит Claude делать конкретную задачу одинаково каждый раз.</dd>
+          <dt>SKILL.md</dt><dd>Главный файл навыка. В шапке имя и описание, ниже сама инструкция.</dd>
+          <dt>Постепенная подгрузка (progressive disclosure)</dt><dd>Принцип, по которому Claude читает навык частями: сначала описание, потом инструкцию, потом дополнительные файлы, и только если они нужны.</dd>
+          <dt>Выполнение кода (code execution)</dt><dd>Возможность Claude запускать программы в изолированной среде. Навыки работают внутри нее.</dd>
+          <dt>MCP</dt><dd>Открытый стандарт, через который нейросеть подключается к внешним сервисам: почте, календарю, базам данных.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое навык">Что такое навык (skill) в Claude?</h2>
+        <p>Это папка с файлом SKILL.md, в котором записано, что умеет навык и как именно выполнять задачу. Справка Anthropic описывает навыки как папки с инструкциями, скриптами и ресурсами, которые Claude подгружает, когда они нужны, чтобы выполнять специальные задачи повторяемо. В документации для разработчиков сравнение еще проще: навык устроен как памятка для нового сотрудника, где лежат и порядок работы, и образцы, и нужные инструменты.</p>
+        <p>Внутри папки может быть три вида содержимого:</p>
+        <ul>
+          <li>инструкции: сам SKILL.md и дополнительные файлы с подробностями, например отдельное руководство по заполнению форм;</li>
+          <li>код: скрипты, которые Claude запускает, а не пишет заново каждый раз;</li>
+          <li>ресурсы: шаблоны, примеры, справочные таблицы.</li>
+        </ul>
+        <p>Скрипты здесь важная деталь. Когда Claude запускает скрипт из навыка, в его контекст попадает только результат работы, а не сам код. По документации, это надежнее, чем каждый раз генерировать тот же код с нуля.</p>
+
+        <h2 id="kak-rabotaet" data-short="Как Claude выбирает навык">Как Claude понимает, когда открыть навык?</h2>
+        <p>По описанию. Claude при старте читает имя и описание каждого включенного навыка и сверяет с ними вашу просьбу. Подошло, и он открывает SKILL.md целиком, а если в нем есть ссылки на другие файлы, читает и их, но только те, что нужны для этой задачи. В документации это называется progressive disclosure, постепенная подгрузка, и описано в три уровня.</p>
+        <table>
+          <thead><tr><th>Уровень</th><th>Когда загружается</th><th>Сколько места занимает</th></tr></thead>
+          <tbody>
+            <tr><td>Имя и описание</td><td>Всегда, при старте</td><td>Около 100 токенов на навык</td></tr>
+            <tr><td>Инструкция из SKILL.md</td><td>Когда просьба подошла под описание</td><td>До 5 тысяч токенов</td></tr>
+            <tr><td>Дополнительные файлы и скрипты</td><td>По мере надобности</td><td>Ничего, пока их не открыли; от скрипта в контекст попадает только результат</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Anthropic Agent Skills, раздел «How Skills work».</p>
+        <p>Практический вывод отсюда один, и он про описание. Если описание размытое, Claude просто не догадается, что навык пора открыть. Справка Anthropic в разделе про неполадки советует ровно это: проверить, что навык включен, что в описании сказано, когда его использовать, и при необходимости назвать навык прямо в просьбе. Как формулировать такие тексты, подробно разобрано в статье <a href="/blog/kak-pisat-prompty.html">о том, как писать промпты</a>: принципы те же.</p>
+        <div class="hl-frame"><p><b>Описание навыка должно отвечать на два вопроса: что он делает и когда его брать.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=navyki-skills-claude-chto-eto" data-goal="cta_inline">Узнать о выходе в канале</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=navyki-skills-claude-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Гайд, скоро</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Узнать о выходе в канале</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="gde-rabotayut" data-short="Где работают и что включить">Где работают навыки и что нужно включить?</h2>
+        <p>В трех местах: в приложении и на сайте Claude, в Claude Code и через API. Работают они везде по одному принципу, но включаются по-разному.</p>
+        <table>
+          <thead><tr><th>Где</th><th>Что нужно</th><th>Где лежат свои навыки</th></tr></thead>
+          <tbody>
+            <tr><td>Claude (сайт и приложение)</td><td>Включенное выполнение кода в настройках</td><td>Загружаются zip-архивом в разделе навыков</td></tr>
+            <tr><td>Claude Code</td><td>Ничего дополнительно</td><td>Папки ~/.claude/skills/ (личные) или .claude/skills/ (в проекте), также через плагины</td></tr>
+            <tr><td>API</td><td>Инструмент выполнения кода (code execution tool)</td><td>Загружаются через Skills API, доступны всему рабочему пространству</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Anthropic Agent Skills, раздел «Where Skills work».</p>
+        <p>С тарифами в официальных текстах есть расхождение, поэтому привожу оба. Справка Claude перечисляет навыки на тарифах Free, Pro, Max, Ultra, Team и Enterprise, с условием, что включено выполнение кода. Документация для разработчиков пишет, что загрузка своих навыков в claude.ai доступна на Pro, Max, Ultra, Team и Enterprise. Если у вас бесплатный тариф и кнопки загрузки нет, причина, скорее всего, здесь.</p>
+        <p>Как включить в приложении Claude, по справке:</p>
+        <ol class="steps">
+          <li>Откройте Settings, раздел Capabilities, и включите Code execution and file creation (в новом виде настроек пункт называется Create and edit files).</li>
+          <li>Откройте Customize, раздел Skills: здесь список навыков, каждый включается и выключается отдельно.</li>
+          <li>Чтобы добавить свой навык, нажмите «+», затем Create skill и Upload a skill, и загрузите zip-архив с папкой навыка.</li>
+        </ol>
+        <p>На тарифах Team и Enterprise навыки и выполнение кода включает владелец организации в Organization settings, раздел Plugins &amp; skills. На Team это включено по умолчанию, на Enterprise владелец включает оба пункта сам.</p>
+
+        <h2 id="svoy-navyk" data-short="Как сделать свой навык">Как сделать свой навык?</h2>
+        <p>Создать папку, положить в нее файл SKILL.md с двумя обязательными полями в шапке, name и description, и ниже написать инструкцию обычным текстом. Программировать для простого навыка не нужно. Пример для врача, который хочет, чтобы памятки пациентам всегда выходили в одном виде:</p>
+        <ol class="steps">
+          <li>Папка называется <code>posle-priema</code>, и это же имя стоит в поле <code>name</code>. По документации, имя до 64 знаков, только строчные латинские буквы, цифры и дефисы, без слов anthropic и claude.</li>
+          <li>Поле <code>description</code>: «Пишет памятку пациенту после приема простым языком на одну страницу. Использовать, когда просят памятку, рекомендации после лечения или текст для пациента».</li>
+          <li>Ниже шапки сама инструкция: структура памятки, тон, что нельзя писать (дозы, обещания результата), образец удачной памятки.</li>
+          <li>Если образцов много, вынесите их в отдельный файл рядом и упомяните его в SKILL.md, чтобы Claude знал, когда его открыть.</li>
+          <li>Для приложения Claude упакуйте папку в zip так, чтобы папка навыка была в корне архива, и загрузите. В Claude Code достаточно положить папку в ~/.claude/skills/.</li>
+        </ol>
+        <p>Шапка файла выглядит как две строки между тройными дефисами: <code>name: posle-priema</code> и <code>description: ...</code>. Готовый шаблон папки лежит в официальном репозитории anthropics/skills на GitHub, там же есть навык skill-creator. В анонсе Anthropic он описан как навык, который сам расспрашивает о вашей задаче, собирает структуру папки и оформляет SKILL.md, без ручной правки файлов.</p>
+        <p>Справка дает к этому три совета, и они дельные: один навык на одну задачу, конкретное описание и проверка навыка несколькими разными просьбами до того, как на него полагаться.</p>
+
+        <h2 id="otlichie" data-short="Навык, проект, инструкции, MCP">Чем навык отличается от проекта, инструкций и MCP?</h2>
+        <p>Главное отличие в том, когда информация попадает в работу. Проект и пользовательские инструкции загружены всегда, навык только тогда, когда задача под него подошла. MCP вообще про другое: он дает доступ к внешним сервисам, а навык объясняет, как делать работу.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Для чего</th><th>Когда работает</th></tr></thead>
+          <tbody>
+            <tr><td>Проект</td><td>Фоновые знания: файлы, контекст задачи</td><td>Всегда, во всех чатах внутри проекта</td></tr>
+            <tr><td>Пользовательские инструкции</td><td>Общие пожелания к ответам</td><td>Во всех разговорах</td></tr>
+            <tr><td>Навык</td><td>Порядок выполнения конкретной задачи</td><td>Только когда задача подходит под описание, в любом чате</td></tr>
+            <tr><td>MCP</td><td>Подключение к внешним сервисам и данным</td><td>Когда нейросети нужен доступ к сервису</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: справка Claude, статья «What are skills?».</p>
+        <p>Навык и MCP не соперники. Справка прямо описывает их связку: MCP дает доступ к инструментам, навык учит Claude этими инструментами пользоваться. Если вы еще не разбирались с MCP, начните со статьи <a href="/blog/mcp-prostymi-slovami.html">MCP простыми словами</a>. А когда навыков, подключений и самостоятельных действий становится много, получается то, что называют агентом: про это отдельный текст <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность чужих навыков">Безопасно ли ставить чужие навыки?</h2>
+        <p>Только из доверенных источников, и Anthropic пишет это прямым текстом: используйте навыки, которые создали сами или получили от Anthropic. Причина простая. Навык дает Claude не только инструкцию, но и код, а значит, вредоносный навык может заставить нейросеть запускать программы и вызывать инструменты совсем не для той цели, что написана в описании.</p>
+        <div class="callout callout-warn"><p>По документации Anthropic, в зависимости от того, к чему у Claude есть доступ, вредоносный навык может привести к утечке данных и несанкционированному доступу к системе. Если навык из неизвестного источника все-таки нужен, его проверяют целиком до установки.</p></div>
+        <p>Что проверять, по документации и справке:</p>
+        <ul>
+          <li>все файлы навыка, не только SKILL.md: скрипты, картинки, приложенные документы;</li>
+          <li>обращения к внешним адресам в интернете: содержимое, загруженное извне, может нести вредные инструкции, и даже надежный навык испортится, если поменяется то, на что он ссылается;</li>
+          <li>операции, которые не совпадают с заявленной целью навыка;</li>
+          <li>ключи и пароли: в свой навык их не вписывают.</li>
+        </ul>
+        <p>Документация советует относиться к навыку как к установке программы. На тарифе Enterprise организация может включить автоматическую проверку загружаемых навыков, но на личных тарифах эта проверка ложится на вас.</p>
+
+        <h2 id="novichku" data-short="Что поставить новичку">Какие навыки поставить новичку?</h2>
+        <p>Начать с готовых навыков Anthropic, справка советует именно так. Это навыки для документов: Word (docx), Excel (xlsx), PowerPoint (pptx) и PDF. В приложении Claude их не нужно искать и устанавливать: при включенном выполнении кода Claude сам берет их, когда вы просите сделать таблицу, презентацию или документ.</p>
+        <ul>
+          <li><b>Документы.</b> Попросите собрать таблицу расходов в Excel или презентацию из заметок: это и есть проверка, что навыки у вас работают.</li>
+          <li><b>skill-creator.</b> Когда захочется свой навык, он поможет собрать его через диалог, без ручной работы с файлами.</li>
+          <li><b>Один свой навык.</b> Возьмите задачу, которую вы объясняете нейросети чаще всего, и оформите ее навыком. Одна папка, одна задача.</li>
+        </ul>
+        <p>В Claude Code встроенных навыков для документов нет, но их открытые версии ставятся из репозитория anthropics/skills как плагин: команды <code>/plugin marketplace add anthropics/skills</code> и затем <code>/plugin install document-skills@anthropic-agent-skills</code>. В самом репозитории честно предупреждают: навыки там выложены для демонстрации и обучения, и поведение Claude может отличаться от показанного, так что перед важной работой их стоит проверить у себя.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: навыки в Claude</h2>
+        <ul class="checklist">
+          <li>Включите выполнение кода: Settings, Capabilities, Code execution and file creation.</li>
+          <li>Проверьте готовые навыки: попросите таблицу Excel или презентацию.</li>
+          <li>Найдите задачу, которую объясняете нейросети чаще всего.</li>
+          <li>Оформите ее навыком: имя, описание «что делает и когда брать», инструкция.</li>
+          <li>Проверьте навык несколькими разными просьбами.</li>
+          <li>Чужие навыки только из доверенных источников и после проверки всех файлов.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает навыки Claude по документации и справке Anthropic на дату публикации. Тарифы, названия пунктов меню и возможности меняются, перед настройкой сверяйтесь с актуальной справкой. Чужой навык проверяйте до установки, как программу. Данные пациентов в навыки и чаты с нейросетью передавайте только обезличенными, а решение, какие данные и права доверить нейросети, остается за вами и за правилами вашей организации.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое skills в Claude простыми словами?</summary><p>Это сохраненные инструкции для конкретных задач, оформленные папкой с файлом SKILL.md. Claude видит их имена и описания и сам открывает нужный навык, когда ваша просьба под него подходит. В папке могут лежать еще скрипты, шаблоны и справочники.</p></details>
+        <details class="faq"><summary>Как включить навыки в Claude?</summary><p>В приложении откройте Settings, раздел Capabilities, и включите Code execution and file creation (в новом виде настроек Create and edit files). Список навыков в разделе Customize, Skills: там их включают, выключают и загружают свои. На Team и Enterprise это настраивает владелец организации.</p></details>
+        <details class="faq"><summary>Навыки доступны на бесплатном тарифе?</summary><p>Справка Claude перечисляет тарифы Free, Pro, Max, Ultra, Team и Enterprise при включенном выполнении кода. Документация для разработчиков называет загрузку своих навыков в claude.ai на Pro, Max, Ultra, Team и Enterprise. Проверьте в своих настройках, есть ли кнопка загрузки.</p></details>
+        <details class="faq"><summary>Чем навык отличается от проекта в Claude?</summary><p>Проект держит фоновые знания и загружен всегда, во всех чатах внутри проекта. Навык подгружается только тогда, когда задача подходит под его описание, и работает в любом чате. Поэтому навыков можно держать много: пока навык не нужен, он занимает около 100 токенов.</p></details>
+        <details class="faq"><summary>Нужно ли уметь программировать, чтобы сделать свой навык?</summary><p>Для простого навыка нет: достаточно файла SKILL.md с именем, описанием и инструкцией обычным текстом. Скрипты добавляют позже, если задача требует точных повторяемых операций. Собрать навык через диалог помогает skill-creator из репозитория Anthropic.</p></details>
+        <details class="faq"><summary>Можно ли скачивать навыки из интернета?</summary><p>Anthropic советует ставить навыки только из доверенных источников: свои или от Anthropic. Навык может содержать код, и вредоносный навык способен привести к утечке данных. Если чужой навык нужен, проверьте все его файлы и обращения к внешним адресам до установки.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="nofollow noopener" target="_blank">Anthropic. Agent Skills: обзор (документация Claude Platform): устройство, уровни подгрузки, где работают, структура SKILL.md, безопасность</a></li>
+          <li><a href="https://support.claude.com/en/articles/12512176-what-are-skills" rel="nofollow noopener" target="_blank">Справка Claude. What are skills? Отличия навыков от проектов, инструкций и MCP</a></li>
+          <li><a href="https://support.claude.com/en/articles/12512180-using-skills-in-claude" rel="nofollow noopener" target="_blank">Справка Claude. Using skills in Claude: тарифы, включение, загрузка, безопасность, неполадки</a></li>
+          <li><a href="https://www.anthropic.com/news/skills" rel="nofollow noopener" target="_blank">Anthropic. Introducing Agent Skills, анонс 16 октября 2025 года</a></li>
+          <li><a href="https://github.com/anthropics/skills" rel="nofollow noopener" target="_blank">Репозиторий anthropics/skills на GitHub: примеры навыков, шаблон, skill-creator, установка в Claude Code</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="navyki-skills-claude-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/claude-code-dlya-neprogrammistov.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Claude Code для не-программистов: с чего начать</b></a>
+    <a class="rel" href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Своя нейросеть на компьютере без облака: Ollama и LM Studio простыми словами</b></a>
+    <a class="rel" href="/blog/svoy-ii-server-doma.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка</b></a>
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=navyki-skills-claude-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">от 50 000 ₽</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=navyki-skills-claude-chto-eto" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=navyki-skills-claude-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи <span class="price">от 50 000 ₽</span></b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое навык</a></li>
+    <li><a href="#kak-rabotaet" data-toc="kak-rabotaet">3. Как Claude выбирает навык</a></li>
+    <li><a href="#gde-rabotayut" data-toc="gde-rabotayut">4. Где работают и что включить</a></li>
+    <li><a href="#svoy-navyk" data-toc="svoy-navyk">5. Как сделать свой навык</a></li>
+    <li><a href="#otlichie" data-toc="otlichie">6. Навык, проект, инструкции, MCP</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">7. Безопасность чужих навыков</a></li>
+    <li><a href="#novichku" data-toc="novichku">8. Что поставить новичку</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
