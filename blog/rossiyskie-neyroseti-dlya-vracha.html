@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Российские нейросети для врача: YandexGPT, GigaChat и где хранятся данные</title>
+<meta name="description" content="Алиса AI и ГигаЧат бесплатны, но данные пациентов в них загружать нельзя. Разбираем по официальным условиям Яндекса и Сбера, где хранятся запросы, учатся ли на них модели, что меняет договор YandexGPT API и GigaChat API и что поручать нейросети врачу." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="vrachu" />
+<meta name="published" content="2026-12-03" />
+<meta name="updated" content="2026-12-03" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html" />
+<meta property="og:title" content="Алиса или ГигаЧат: куда врачу можно писать, а куда нет" />
+<meta property="og:description" content="Где хранятся запросы, учатся ли на них модели и почему серверы в России не снимают с врача врачебную тайну." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/rossiyskie-neyroseti-dlya-vracha.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-03" />
+<meta property="article:modified_time" content="2026-12-03" />
+<meta property="article:section" content="Врачу" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/rossiyskie-neyroseti-dlya-vracha.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html#article",
+   "headline": "Российские нейросети для врача: YandexGPT, GigaChat и где хранятся данные",
+   "description": "Алиса AI и ГигаЧат бесплатны, но данные пациентов в них загружать нельзя. Разбираем по официальным условиям Яндекса и Сбера, где хранятся запросы, учатся ли на них модели, что меняет договор YandexGPT API и GigaChat API и что поручать нейросети врачу.",
+   "image": "https://khairovmultiverse.com/blog/img/rossiyskie-neyroseti-dlya-vracha.png",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html",
+   "articleSection": "Врачу",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Врачу",
+     "item": "https://khairovmultiverse.com/blog/vrachu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Российские нейросети для врача: YandexGPT, GigaChat и где хранятся данные",
+     "item": "https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Можно ли загружать данные пациента в ГигаЧат?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Пользовательское соглашение ГигаЧата в пункте 4.5.6 прямо запрещает загружать персональные данные и сведения, составляющие врачебную тайну, а в пункте 7.1 сказано, что сервис не предназначен для таких запросов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Хранит ли Алиса AI данные в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По политике конфиденциальности Яндекса (пункт 7.3) персональные данные граждан России записываются и хранятся в базах на территории России. Но это не разрешение загружать туда данные пациентов: врачебная тайна по статье 13 закона 323-ФЗ от места хранения не зависит."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как запретить Яндексу использовать мои запросы к Алисе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пункт 6.6 условий Алисы AI разрешает отказаться от участия в улучшении сервисов в настройках Яндекс ID, в разделе доступа к данным. При этом в пункте 4.3 остается лицензия на запросы для совершенствования алгоритмов в анонимном виде, поэтому чувствительное лучше не отправлять вовсе."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли использовать GigaChat API для данных пациентов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По публичным соглашениям нет. Корпоративное соглашение GigaChat API пишет, что передача персональных данных физических лиц им не предполагается, а соглашение для физических лиц запрещает загружать персональные данные третьих лиц и специальную категорию данных. Отдельные условия для клиники обсуждают со Сбером и юристом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли нейросеть для врачей онлайн бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Алиса AI в чате бесплатна, это прямо написано в справке Яндекса, ГигаЧат доступен в вебе и приложении, условия доступа смотрите в самом сервисе. Обе годятся на письма, памятки, перевод и черновики, но без данных пациентов и без диагноза."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>33</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>7</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item on" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>3</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/vrachu/">Врачу</a></p>
+<p class="meta"><a href="/blog/vrachu/">Врачу</a> · 14 мин · обновлено 3 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Российские нейросети для врача: YandexGPT, GigaChat и где хранятся данные</h1>
+        <p class="lede">Алиса AI и ГигаЧат бесплатны, но данные пациентов в них загружать нельзя. По официальным условиям Яндекса и Сбера: где хранятся запросы, учатся ли на них модели, что меняет договор YandexGPT API и GigaChat API и что поручать нейросети врачу.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/rossiyskie-neyroseti-dlya-vracha.png" alt="Российские нейросети для врача: YandexGPT, GigaChat и где хранятся данные, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#kakie">Какие сервисы есть</a></li>
+  <li><a href="#gde-dannye">Где хранятся данные</a></li>
+  <li><a href="#obuchenie">Учатся ли на запросах</a></li>
+  <li><a href="#chat-ili-api">Чат или API с договором</a></li>
+  <li><a href="#nelzya">Что нельзя загружать</a></li>
+  <li><a href="#gigachat-ili-alisa">Что поручать</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Врачу в России доступны два бесплатных чата, Алиса AI на моделях YandexGPT и ГигаЧат от Сбера, а клинике еще и облачные версии тех же моделей по договору: YandexGPT в Yandex AI Studio и GigaChat API. Яндекс в политике конфиденциальности пишет, что хранит данные граждан России в базах на территории РФ, но запросы в Алисе AI вправе использовать для улучшения своих сервисов (отказаться можно в настройках Яндекс ID). Пользовательское соглашение ГигаЧата прямо запрещает загружать персональные данные и сведения, составляющие врачебную тайну. Поэтому в бесплатный чат уходят только тексты без пациента, а данные пациентов возможны только в облачном сервисе с договором и поручением обработки, и решает это клиника, а не врач с телефона.</p></div>
+
+        <p>Логика у многих коллег сейчас простая: зарубежные сервисы под вопросом, значит, берем отечественный, серверы же в России, и можно спокойно вставлять туда карту. Первая половина рассуждения верная, вторая нет: где стоят серверы, написано в одном пункте условий, а что компания делает с вашим запросом и можно ли туда вообще нести пациента, совсем в других. Ниже эти пункты собраны по каждому сервису, со ссылками на сами документы.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Бесплатные чаты: Алиса AI (Яндекс) и ГигаЧат (Сбер). Для клиник есть платные облачные версии: YandexGPT в Yandex AI Studio и GigaChat API.</li>
+          <li>Запросы в Алисе AI Яндекс вправе использовать для улучшения сервисов. Отказаться можно в настройках Яндекс ID.</li>
+          <li>Соглашение ГигаЧата запрещает загружать персональные данные и врачебную тайну. Это прямой пункт, а не наше толкование.</li>
+          <li>В Yandex AI Studio логирование запросов можно отключить, а соглашение об обработке данных оформляет поручение по 152-ФЗ.</li>
+          <li>Серверы в России не снимают с врача обязанность хранить врачебную тайну.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>API</dt><dd>Способ подключить нейросеть к своей программе, например к медицинской информационной системе, без окна чата. Работает по договору и оплачивается по объему текста.</dd>
+          <dt>Логирование запросов</dt><dd>Сохранение текста ваших запросов и ответов на стороне сервиса. В Yandex AI Studio его можно выключить.</dd>
+          <dt>Поручение обработки</dt><dd>Договор, по которому оператор персональных данных (клиника) поручает обработку другой компании. Основание: часть 3 статьи 6 закона 152-ФЗ.</dd>
+          <dt>Локализация данных</dt><dd>Требование части 5 статьи 18 закона 152-ФЗ: данные граждан России при сборе записывают и хранят в базах на территории России.</dd>
+        </dl>
+
+        <h2 id="kakie" data-short="Какие сервисы есть">Какие российские нейросети врач может использовать в 2026 году?</h2>
+        <p>По сути два семейства моделей, и у каждого два входа. Яндекс: чат Алиса AI в приложении и браузере (справка Яндекса прямо пишет, что общаться с Алисой AI в чате можно бесплатно) и YandexGPT в облачной платформе Yandex AI Studio для компаний и разработчиков. Сбер: ГигаЧат в вебе и приложении и GigaChat API, у которого есть отдельные соглашения для физических лиц и для организаций.</p>
+        <p>Есть и медицинские продукты: на официальном сайте СберМедИИ описаны цифровые помощники врача и анализ медицинских изображений, но их внедряют медицинские организации и регионы, это не чат, который врач ставит себе сам. Программа, которая помогает ставить диагноз, по закону медицинское изделие, и регистрацию проверяют до покупки (подробнее в статье <a href="/blog/medicinskaya-dokumentaciya-i-neyroset.html">«Медицинская документация и нейросеть»</a>). Отдельного медицинского продукта Яндекса для врачей на официальных страницах мы не нашли.</p>
+
+        <h2 id="gde-dannye" data-short="Где хранятся данные">Где хранятся данные в Алисе AI и ГигаЧате?</h2>
+        <p>У Яндекса ответ записан прямо: в политике конфиденциальности, пункт 7.3, сказано, что для российских пользователей запись, хранение и другие действия с персональными данными граждан России идут в базах данных на территории России. Эта политика входит в условия Алисы AI. Для облака Яндекса то же закреплено в соглашении об обработке данных: базы на территории России, если клиент сам не выбрал инфраструктуру за ее пределами.</p>
+        <p>У ГигаЧата отдельной официальной страницы о том, где физически стоят серверы, мы не нашли. Есть общее правило: часть 5 статьи 18 152-ФЗ требует хранить собранные данные граждан России в базах на территории России. Но для врача важнее другое. Соглашение ГигаЧата в пункте 7.1 говорит, что сервис не предназначен для запросов с персональными данными, а пункт 4.5.6 запрещает загружать туда данные, составляющие врачебную и иную охраняемую законом тайну. Владелец сервиса сам просит пациентов туда не приносить.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Методичка «ИИ в практике врача».</strong> 1 799 ₽. 24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p>
+  <a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=metodichka&amp;utm_content=rossiyskie-neyroseti-dlya-vracha" data-goal="cta_inline">Подробнее о методичке</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=metodichka&amp;utm_content=rossiyskie-neyroseti-dlya-vracha" data-goal="article_third">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="obuchenie" data-short="Учатся ли на запросах">Учатся ли нейросети на ваших запросах и можно ли это отключить?</h2>
+        <p>В Алисе AI да, Яндекс оставляет за собой такое право, и отказ есть. Пункт 6.6 условий: Яндекс вправе использовать запросы, их части и загруженные материалы для улучшения сервисов Яндекса и аффилированных лиц, а отказаться от участия в улучшении можно в настройках Яндекс ID, раздел доступа к данным. Рядом стоит пункт 4.3: размещая запрос, вы даете Яндексу безотзывную лицензию на запрос и загруженные файлы, в том числе для совершенствования алгоритмов (анонимно). Как именно отказ в настройках соотносится с этой лицензией, в условиях не расписано, поэтому мы бы не считали его гарантией.</p>
+        <p>В Yandex AI Studio по умолчанию сервис может сохранять данные запросов и ответов для улучшения работы. Это отключается: в каждый запрос добавляют заголовок <code>x-data-logging-enabled: false</code>, и тогда, по документации, содержимое запросов не используется для улучшения сервиса. Сама документация советует выключать логирование, если в запросах есть персональные или конфиденциальные данные.</p>
+        <p>У Сбера иначе. В соглашении ГигаЧата пользователь дает банку лицензию на свой контент «любыми способами», а отдельного пункта про обучение моделей и кнопки отказа мы не нашли. В соглашениях GigaChat API лицензия на контент описана для обработки в сервисе и создания ответа, а для обучения у Сбера отдельное соглашение: контент загружают через специальную форму с гарантией, что персональных данных в нем нет. Отсюда наш вывод, что обычные запросы к API для обучения не предназначены, но прямой фразы «не обучаем» в документах нет.</p>
+        <div class="callout callout-note"><p>Условия меняются: у Алисы AI текущая редакция от 10 сентября 2026 года, у соглашений GigaChat API от 24 ноября 2026 года. Перед внедрением перечитайте актуальную версию.</p></div>
+
+        <h2 id="chat-ili-api" data-short="Чат или API с договором">Чем бесплатный чат отличается от YandexGPT API и GigaChat API?</h2>
+        <p>Договором и ответственностью. Бесплатный чат вы используете как частное лицо, и поручения обработки данных пациентов там нет. Облачный API подключает организация, и только тогда появляется конструкция, в которой данные пациентов вообще могут законно уйти в чужую систему.</p>
+        <p>Конструкция такая. Оператор персональных данных здесь клиника, а не врач. По части 3 статьи 6 152-ФЗ оператор вправе поручить обработку другому лицу по договору и с согласия пациента, если иное не предусмотрено законом, при этом ответственность перед пациентом за действия этого лица несет сам оператор (часть 5 той же статьи). У Yandex Cloud это оформлено соглашением об обработке данных: клиент поручает Яндексу обработку по части 3 статьи 6, а пункт 4.1 прямо говорит, что клиент как оператор несет полную ответственность перед субъектом данных. С GigaChat API картина другая: стандартное соглашение для корпоративных клиентов в пункте 9.6 пишет, что передача персональных данных физических лиц им не предполагается, а соглашение для физических лиц запрещает загружать персональные данные третьих лиц и данные специальной категории. Значит, по публичной оферте Сбера данные пациентов в API не идут.</p>
+        <table>
+          <thead><tr><th>Сервис</th><th>Где данные</th><th>Обучение на запросах</th><th>Договор для организации</th><th>Для каких задач врачу</th></tr></thead>
+          <tbody>
+            <tr><td>Алиса AI (чат)</td><td>Базы в России для граждан РФ (политика Яндекса, п. 7.3)</td><td>Яндекс вправе использовать для улучшения сервисов, отказ в Яндекс ID (п. 6.6)</td><td>Нет, личный сервис</td><td>Письма, памятки, перевод, черновики без данных пациента</td></tr>
+            <tr><td>YandexGPT в Yandex AI Studio (API)</td><td>Базы в России, если клиент не выбрал зарубежную инфраструктуру (соглашение об обработке данных, п. 2.2.5)</td><td>По умолчанию может сохранять для улучшения сервиса, отключается заголовком</td><td>Да: договор Yandex Cloud и поручение обработки по ч. 3 ст. 6 152-ФЗ</td><td>Процессы клиники, если их одобрил юрист и закрыты требования к ПДн</td></tr>
+            <tr><td>ГигаЧат (чат)</td><td>Официальной страницы не нашли</td><td>Лицензия на контент «любыми способами», отдельной кнопки отказа не нашли</td><td>Нет, и соглашение запрещает загружать ПДн и врачебную тайну</td><td>Письма, памятки, перевод, черновики без данных пациента</td></tr>
+            <tr><td>GigaChat API</td><td>Официальной страницы не нашли</td><td>Для обучения отдельное соглашение и отдельная форма загрузки</td><td>Корпоративное соглашение есть, но передачу ПДн не предполагает (п. 9.6)</td><td>Обезличенные тексты в своих инструментах</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: условия Алисы AI (10.09.2026), политика конфиденциальности Яндекса, документация Yandex AI Studio, соглашение об обработке данных Yandex Cloud, пользовательское соглашение ГигаЧата (22.06.2026), соглашения GigaChat API (24.11.2026). Последний столбец наш вывод.</p>
+        <p>Даже договор с Yandex Cloud не делает все законным автоматически: он отвечает на вопрос «кто обрабатывает и где», но не заменяет основания для передачи врачебной тайны и порядок работы, который утверждает клиника. Если хочется, чтобы данные вообще никуда не уходили, вариант с моделью на компьютере клиники разобран в статье <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">«Своя нейросеть на компьютере без облака»</a>.</p>
+
+        <h2 id="nelzya" data-short="Что нельзя загружать">Что нельзя загружать даже в российскую нейросеть?</h2>
+        <p>Все, по чему можно узнать пациента: ФИО, дату рождения, полис, СНИЛС, телефон, адрес, номер карты, снимки с шапкой, редкий случай с датами и местом работы. Российская прописка сервиса этого не меняет, причина в законе, а не в географии.</p>
+        <p>Статья 13 закона 323-ФЗ относит к врачебной тайне сам факт обращения, состояние здоровья, диагноз и все, что стало известно при обследовании и лечении, и запрещает разглашать это тем, кто узнал сведения по работе. Передать их другим можно с письменного согласия пациента или в случаях, прямо перечисленных в законе. «Сервис отечественный» в этом списке нет. Компания, которая держит чат, для пациента такое же постороннее лицо, как зарубежная.</p>
+        <div class="hl-frame"><p><b>Серверы в России решают вопрос локализации данных. Врачебную тайну они не решают.</b></p></div>
+        <p>Сами компании пишут о том же. Яндекс в условиях генеративных технологий пишет, что сервис не предназначен для профессиональных консультаций и для сфер, где ответ без контроля человека может угрожать жизни и здоровью, Сбер запрещает медицинские консультации без контроля квалифицированного специалиста. Проверяющий здесь вы.</p>
+
+        <h2 id="gigachat-ili-alisa" data-short="Что поручать">ГигаЧат или Алиса: что выбрать врачу и что им поручать?</h2>
+        <p>По правилам обращения с данными они для врача почти равны: оба годятся для текстов без пациента и не годятся для карты. Выбирайте по качеству ответа, дав обоим один и тот же запрос.</p>
+        <p>Что можно поручать:</p>
+        <ul>
+          <li>письма коллегам, в администрацию, ответы на типовые вопросы без деталей конкретного человека;</li>
+          <li>памятки пациентам по вашему собственному списку рекомендаций, как это сделать за пару минут, описано в статье <a href="/blog/pamyatka-pacientu-neyrosetyu.html">«Памятка пациенту из записи приема»</a>;</li>
+          <li>перевод и пересказ зарубежных статей и рекомендаций, с проверкой цифр по оригиналу;</li>
+          <li>черновики: план доклада, структура протокола, шаблон раздела без данных пациента.</li>
+        </ul>
+        <p>Чего не поручать: диагноз, выбор лечения, препараты и дозы. Готовые сценарии с приема и формула запроса без данных пациента собраны в методичке «ИИ в практике врача» (<a href="/metodichka.html">подробнее</a>), а бесплатные «30 запросов для врача» лежат в боте <a href="https://t.me/doctorAImetod_bot?start=free">@doctorAImetod_bot</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: российская нейросеть в работе врача</h2>
+        <ul class="checklist">
+          <li>В бесплатном чате (Алиса AI, ГигаЧат) только тексты без пациента.</li>
+          <li>В запросе нет ФИО, даты рождения, полиса, СНИЛС, телефона, номера карты и узнаваемых деталей.</li>
+          <li>В Яндекс ID выключено участие запросов в улучшении сервисов, если вы не хотите им делиться.</li>
+          <li>Данные пациентов уходят только в облачный сервис по договору клиники с поручением обработки, и это решение клиники с юристом.</li>
+          <li>Если клиника работает с Yandex AI Studio, логирование запросов выключено.</li>
+          <li>Диагноз, лечение и дозы решаете вы, а не модель.</li>
+          <li>Перед внедрением в клинике перечитана актуальная редакция условий.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает публичные условия Яндекса и Сбера и нормы законов простым языком, это не юридическая консультация. Условия сервисов и законы меняются, сверяйтесь с актуальной редакцией по ссылкам в источниках. Порядок работы с персональными данными и нейросетями в клинике определяет медицинская организация вместе с юристом. Диагноз и лечение назначает только врач.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Можно ли загружать данные пациента в ГигаЧат?</summary><p>Нет. Пользовательское соглашение ГигаЧата в пункте 4.5.6 прямо запрещает загружать персональные данные и сведения, составляющие врачебную тайну, а в пункте 7.1 сказано, что сервис не предназначен для таких запросов.</p></details>
+        <details class="faq"><summary>Хранит ли Алиса AI данные в России?</summary><p>По политике конфиденциальности Яндекса (пункт 7.3) персональные данные граждан России записываются и хранятся в базах на территории России. Но это не разрешение загружать туда данные пациентов: врачебная тайна по статье 13 закона 323-ФЗ от места хранения не зависит.</p></details>
+        <details class="faq"><summary>Как запретить Яндексу использовать мои запросы к Алисе?</summary><p>Пункт 6.6 условий Алисы AI разрешает отказаться от участия в улучшении сервисов в настройках Яндекс ID, в разделе доступа к данным. При этом в пункте 4.3 остается лицензия на запросы для совершенствования алгоритмов в анонимном виде, поэтому чувствительное лучше не отправлять вовсе.</p></details>
+        <details class="faq"><summary>Можно ли использовать GigaChat API для данных пациентов?</summary><p>По публичным соглашениям нет. Корпоративное соглашение GigaChat API пишет, что передача персональных данных физических лиц им не предполагается, а соглашение для физических лиц запрещает загружать персональные данные третьих лиц и специальную категорию данных. Отдельные условия для клиники обсуждают со Сбером и юристом.</p></details>
+        <details class="faq"><summary>Есть ли нейросеть для врачей онлайн бесплатно?</summary><p>Алиса AI в чате бесплатна, это прямо написано в справке Яндекса, ГигаЧат доступен в вебе и приложении, условия доступа смотрите в самом сервисе. Обе годятся на письма, памятки, перевод и черновики, но без данных пациентов и без диагноза.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Яндекс: <a href="https://yandex.ru/legal/alice_chat/" rel="nofollow noopener" target="_blank">Условия использования сервиса «Алиса AI», редакция от 10.09.2026</a>; <a href="https://yandex.ru/legal/confidential/" rel="nofollow noopener" target="_blank">Политика конфиденциальности Яндекса</a>; <a href="https://yandex.ru/legal/yagpt_termsofuse/" rel="nofollow noopener" target="_blank">Условия использования технологий генеративного искусственного интеллекта Яндекса</a>; <a href="https://alice.yandex.ru/support/ru/assistant/alice-app" rel="nofollow noopener" target="_blank">Справка «Алиса AI в приложении»</a></li>
+          <li>Yandex Cloud: <a href="https://aistudio.yandex.ru/docs/ru/ai-studio/operations/disable-logging" rel="nofollow noopener" target="_blank">Отключить логирование запросов, документация Yandex AI Studio</a>; <a href="https://aistudio.yandex.ru/docs/ru/ai-studio/concepts/security/data-storage" rel="nofollow noopener" target="_blank">Политика хранения данных Yandex AI Studio</a>; <a href="https://yandex.ru/legal/cloud_dpa/" rel="nofollow noopener" target="_blank">Соглашение об обработке данных Yandex Cloud, в силе с 05.12.2025</a></li>
+          <li>Сбер: <a href="https://developers.sber.ru/docs/ru/policies/gigachat/agreement" rel="nofollow noopener" target="_blank">Пользовательское соглашение об использовании сервиса GigaChat, 22.06.2026</a>; <a href="https://developers.sber.ru/docs/ru/policies/gigachat-agreement/individuals" rel="nofollow noopener" target="_blank">Соглашение GigaChat API для физических лиц</a> и <a href="https://developers.sber.ru/docs/ru/policies/gigachat-agreement/corporate-clients-prepaid" rel="nofollow noopener" target="_blank">для корпоративных клиентов</a>, 24.11.2026; <a href="https://developers.sber.ru/docs/ru/policies/agreement-content-for-ai-development" rel="nofollow noopener" target="_blank">Соглашение об использовании контента для обучения ИИ-сервисов</a>; <a href="https://developers.sber.ru/docs/ru/policies/gigachat-agreement/permissible-use-ai" rel="nofollow noopener" target="_blank">Политика допустимого использования ИИ-сервисов ПАО Сбербанк</a>; <a href="https://sbermed.ai/" rel="nofollow noopener" target="_blank">сайт СберМедИИ</a></li>
+          <li>Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»: <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/315f051396c88f1e4f827ba3f2ae313d999a1873/" rel="nofollow noopener" target="_blank">статья 6 «Условия обработки персональных данных»</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/" rel="nofollow noopener" target="_blank">статья 18 «Обязанности оператора при сборе персональных данных»</a>. КонсультантПлюс</li>
+          <li>Федеральный закон от 21.11.2011 № 323-ФЗ «Об основах охраны здоровья граждан в Российской Федерации»: <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">статья 13 «Соблюдение врачебной тайны»</a>. КонсультантПлюс</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="rossiyskie-neyroseti-dlya-vracha" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-vracha-s-chego-nachat.html"><span class="rel-meta">Врачу · 10 мин</span><b>Нейросеть для врача: с чего начать</b></a>
+    <a class="rel" href="/blog/medicinskaya-dokumentaciya-i-neyroset.html"><span class="rel-meta">Врачу · 13 мин</span><b>Медицинская документация и нейросеть: что можно врачу, а что запрещает 152-ФЗ</b></a>
+    <a class="rel" href="/blog/pacient-s-diagnozom-ot-chatgpt.html"><span class="rel-meta">Врачу · 13 мин</span><b>Пациент пришел с диагнозом от ChatGPT: как разговаривать врачу</b></a>
+    <a class="rel" href="/blog/pamyatka-pacientu-neyrosetyu.html"><span class="rel-meta">Врачу · 15 мин</span><b>Памятка пациенту из записи приема: как сделать нейросетью за 2 минуты без данных пациента</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=rossiyskie-neyroseti-dlya-vracha" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when">1 799 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=rossiyskie-neyroseti-dlya-vracha" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=rossiyskie-neyroseti-dlya-vracha" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#kakie" data-toc="kakie">2. Какие сервисы есть</a></li>
+    <li><a href="#gde-dannye" data-toc="gde-dannye">3. Где хранятся данные</a></li>
+    <li><a href="#obuchenie" data-toc="obuchenie">4. Учатся ли на запросах</a></li>
+    <li><a href="#chat-ili-api" data-toc="chat-ili-api">5. Чат или API с договором</a></li>
+    <li><a href="#nelzya" data-toc="nelzya">6. Что нельзя загружать</a></li>
+    <li><a href="#gigachat-ili-alisa" data-toc="gigachat-ili-alisa">7. Что поручать</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

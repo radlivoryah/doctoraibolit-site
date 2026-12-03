@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/semnyy-protez-vidy-i-privykanie.png" type="image/png"/>
 </item>
 <item>
+<title>Российские нейросети для врача: YandexGPT, GigaChat и где хранятся данные</title>
+<link>https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/rossiyskie-neyroseti-dlya-vracha.html</guid>
+<pubDate>Thu, 03 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Алиса AI и ГигаЧат бесплатны, но данные пациентов в них загружать нельзя. Разбираем по официальным условиям Яндекса и Сбера, где хранятся запросы, учатся ли на них модели, что меняет договор YandexGPT API и GigaChat API и что поручать нейросети врачу.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/rossiyskie-neyroseti-dlya-vracha.png" type="image/png"/>
+</item>
+<item>
 <title>Пародонтоз и пародонтит: в чем разница и что лечится</title>
 <link>https://khairovmultiverse.com/blog/parodontoz-i-parodontit-raznica.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/parodontoz-i-parodontit-raznica.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Когда полость занимает треть жевательной поверхности, хватает пломбы, когда около половины, врач чаще предлагает вкладку. Разбираем разницу, как делают вкладку, сколько она служит по обзорам, из чего складывается цена и что спросить у врача.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/vkladka-ili-plomba.png" type="image/png"/>
-</item>
-<item>
-<title>Мертвый зуб: сколько прослужит и как его сохранить</title>
-<link>https://khairovmultiverse.com/blog/mertvyy-zub-skolko-prosluzhit.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/mertvyy-zub-skolko-prosluzhit.html</guid>
-<pubDate>Sun, 29 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Зуб после лечения каналов по обзорам служит годами: через 8-10 лет на месте около 87% таких зубов. Разбираем, правда ли он хрупкий, когда нужна коронка, чем опасна временная пломба и как продлить ему жизнь.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/mertvyy-zub-skolko-prosluzhit.png" type="image/png"/>
 </item>
 </channel>
 </rss>
