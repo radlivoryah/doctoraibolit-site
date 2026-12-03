@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Съемный протез: виды, бюгель, бабочка и как привыкнуть</title>
+<link>https://khairovmultiverse.com/blog/semnyy-protez-vidy-i-privykanie.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/semnyy-protez-vidy-i-privykanie.html</guid>
+<pubDate>Thu, 03 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Съемный протез бывает полным и частичным: акриловый, нейлоновый, бюгельный, «бабочка», временный иммедиат и на имплантах. Чем они отличаются, сколько визитов занимает изготовление, что нормально в первые недели и когда идти к врачу.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/semnyy-protez-vidy-i-privykanie.png" type="image/png"/>
+</item>
+<item>
 <title>Пародонтоз и пародонтит: в чем разница и что лечится</title>
 <link>https://khairovmultiverse.com/blog/parodontoz-i-parodontit-raznica.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/parodontoz-i-parodontit-raznica.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Зуб после лечения каналов по обзорам служит годами: через 8-10 лет на месте около 87% таких зубов. Разбираем, правда ли он хрупкий, когда нужна коронка, чем опасна временная пломба и как продлить ему жизнь.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/mertvyy-zub-skolko-prosluzhit.png" type="image/png"/>
-</item>
-<item>
-<title>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</title>
-<link>https://khairovmultiverse.com/blog/mcp-prostymi-slovami.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/mcp-prostymi-slovami.html</guid>
-<pubDate>Sun, 29 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>MCP (Model Context Protocol) это открытый стандарт, через который нейросеть подключается к почте, календарю, файлам и другим сервисам. Разбираем, как он устроен, как добавить коннектор в Claude и какие правила безопасности соблюдать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/mcp-prostymi-slovami.png" type="image/png"/>
 </item>
 </channel>
 </rss>
