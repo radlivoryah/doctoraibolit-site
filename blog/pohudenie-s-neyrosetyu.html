@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Похудение с нейросетью: как составить меню и план без вреда</title>
+<meta name="description" content="Нейросеть хорошо составляет меню на неделю под ваши продукты и бюджет, список покупок и замены, но калории считает приблизительно и не знает ваших болезней. Разобрано: готовый промпт, безопасный темп по рекомендациям Минздрава и NHS, как проверить меню и когда идти к врачу." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="zdorovie" />
+<meta name="published" content="2026-12-04" />
+<meta name="updated" content="2026-12-04" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html" />
+<meta property="og:title" content="Худеть с нейросетью можно. Слушаться ее во всем нет" />
+<meta property="og:description" content="Меню на неделю, список покупок и готовый промпт, плюс где чат-бот ошибается с калориями и какой темп похудения безопасен." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/pohudenie-s-neyrosetyu.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-04" />
+<meta property="article:modified_time" content="2026-12-04" />
+<meta property="article:section" content="Нейросети и здоровье" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/pohudenie-s-neyrosetyu.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html#article",
+   "headline": "Похудение с нейросетью: как составить меню и план без вреда",
+   "description": "Нейросеть хорошо составляет меню на неделю под ваши продукты и бюджет, список покупок и замены, но калории считает приблизительно и не знает ваших болезней. Разобрано: готовый промпт, безопасный темп по рекомендациям Минздрава и NHS, как проверить меню и когда идти к врачу.",
+   "image": "https://khairovmultiverse.com/blog/img/pohudenie-s-neyrosetyu.png",
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html",
+   "articleSection": "Нейросети и здоровье",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети и здоровье",
+     "item": "https://khairovmultiverse.com/blog/zdorovie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Похудение с нейросетью: как составить меню и план без вреда",
+     "item": "https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть составить меню для похудения?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, меню на неделю под ваши продукты, бюджет и время она составит быстро, вместе со списком покупок. Но ваших болезней и анализов она не знает, поэтому меню сверяют с правилом тарелки и темпом 0,5-1 кг в неделю, а при хронических болезнях и беременности обсуждают с врачом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой промпт написать ChatGPT для похудения?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Укажите пол, возраст, рост, вес, активность, что не едите, бюджет и время на готовку. Добавьте границы: темп до 0,5-1 кг в неделю, без голодания, детоксов и лекарств, при болезнях отправить к врачу. Готовый шаблон есть выше."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Точно ли нейросеть считает калории по фото?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, только приблизительно. В исследовании 2025 года ChatGPT верно узнавал продукты на фото, но средние и большие порции заметно занижал по весу, а по 13 из 16 пищевых веществ ошибался больше чем на 10%. Для точного учета нужны весы и этикетка."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько килограммов в неделю можно сбрасывать безопасно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По российским клиническим рекомендациям по ожирению и по NHS около 0,5-1 кг в неделю, а цель на первые 3-6 месяцев минус 5-10% от исходного веса. Обещает больше, значит план надо пересмотреть."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли худеть на голодании, если нейросеть его советует?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Клинические рекомендации «Ожирение» голодание не рекомендуют: нет данных, что в долгой перспективе оно помогает и безопасно. NHS советует не пропускать приемы пищи. Предложил чат голодание или «детокс», просите переделать меню."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли с диабетом составлять меню через нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Самостоятельно лучше не надо. Диетологи, проверившие ChatGPT на питании при диабете 2 типа, нашли пробелы в советах по снижению веса и расхождения с рекомендациями в меню. План питания при диабете подбирает врач, а нейросеть может помочь со списком покупок по его схеме."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>34</b></a>
+    <a class="nav-item on" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>10</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>7</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>3</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/zdorovie/">Нейросети и здоровье</a></p>
+<p class="meta"><a href="/blog/zdorovie/">Нейросети и здоровье</a> · 14 мин · обновлено 4 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Похудение с нейросетью: как составить меню и план без вреда</h1>
+        <p class="lede">Нейросеть хорошо составляет меню на неделю под ваши продукты и бюджет, но калории считает приблизительно и не знает ваших болезней. Разбираем готовый промпт, безопасный темп и проверку меню.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/pohudenie-s-neyrosetyu.png" alt="Похудение с нейросетью: как составить меню и план без вреда, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и три термина</a></li>
+  <li><a href="#chto-umeet">Что умеет нейросеть</a></li>
+  <li><a href="#kalorii-po-foto">Калории по фото</a></li>
+  <li><a href="#temp">Безопасный темп</a></li>
+  <li><a href="#prompt">Промпт для меню</a></li>
+  <li><a href="#gde-opasno">Где нейросеть опасна</a></li>
+  <li><a href="#proverit">Как проверить меню</a></li>
+  <li><a href="#k-vrachu">Когда к врачу</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нейросеть годится как помощник по питанию: за минуту соберет меню на неделю под ваши продукты и бюджет, список покупок, замены и рецепты. Считать калории она умеет только приблизительно, особенно по фото больших порций. Безопасный темп похудения, по российским рекомендациям по ожирению и по NHS, около 0,5-1 кг в неделю, а голодание и жесткие «детоксы» рекомендации не поддерживают. При диабете, болезнях почек, беременности, у подростков и при расстройствах пищевого поведения план питания составляет врач, а не чат.</p></div>
+
+        <p>Сценарий знакомый: понедельник, решение «все, с этой недели нормально питаюсь», и вы пишете в чат «составь мне диету для похудения». Через десять секунд на экране таблица на семь дней с граммами и калориями, и выглядит это так солидно, что хочется сразу идти в магазин. Проблема в том, что аккуратная таблица ничего не говорит о том, подходит ли она именно вам и правильно ли в ней посчитаны цифры. Ниже о том, где нейросеть помогает, где вредит и как проверить ее меню. Опора на рекомендации ВОЗ, Минздрава, NHS, Роспотребнадзора и исследования чат-ботов, ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и три термина">Коротко: главное и три термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Нейросеть хороша в рутине: меню под продукты и бюджет, список покупок, замены, рецепты.</li>
+          <li>Калории по фото и описанию она оценивает приблизительно и часто занижает большие порции.</li>
+          <li>Безопасный ориентир: минус 0,5-1 кг в неделю и 5-10% веса за 3-6 месяцев.</li>
+          <li>Голодание, «детокс» и жесткие дефициты рекомендации не поддерживают.</li>
+          <li>При хронических болезнях, беременности, у подростков и при РПП меню составляет врач.</li>
+          <li>Анализы с ФИО, диагнозы и данные полиса в чат не отправляйте.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Дефицит калорий</dt><dd>Когда с едой и напитками вы получаете меньше энергии, чем тратите. Организм добирает разницу из запасов, и вес снижается.</dd>
+          <dt>Правило тарелки</dt><dd>Простой способ собрать порцию без весов: часть тарелки белковое блюдо, часть гарнир и овощи, в разумном размере тарелки.</dd>
+          <dt>Свободные сахара</dt><dd>Сахар, который добавили в еду и напитки на фабрике, на кухне или вы сами, плюс сахара меда, сиропов и соков. Сахар в цельных фруктах сюда не входит.</dd>
+        </dl>
+
+        <h2 id="chto-umeet" data-short="Что умеет нейросеть">Что нейросеть для похудения умеет на самом деле?</h2>
+        <p>Лучше всего она справляется со скучной частью питания, на которой большинство и сдается: придумать, что есть всю неделю, купить это и не потратить лишнего. Ошибка здесь обычно стоит недорого, максимум невкусный ужин.</p>
+        <ol class="steps">
+          <li><b>Меню на неделю под ваши условия.</b> Любимые и нелюбимые продукты, режим, время на готовку, бюджет. Чем подробнее условия, тем реальнее меню.</li>
+          <li><b>Список покупок.</b> Попросите свести меню в список по отделам магазина с примерным количеством, и в магазине не придется вспоминать, что нужно для среды.</li>
+          <li><b>Замены.</b> «Нет творога, чем заменить в завтраке» или «как сделать это блюдо менее жирным» нейросеть решает хорошо.</li>
+          <li><b>Рецепты из того, что есть.</b> Перечислите, что в холодильнике, и попросите три ужина на 20 минут.</li>
+          <li><b>Подсчет калорий по описанию.</b> Как прикидка, о точности ниже.</li>
+        </ol>
+        <p>Чего нейросеть не знает, так это вас. Ваших анализов, болезней, лекарств и реального расхода энергии за день. Все это она либо спросит, либо додумает, и додуманное выглядит в таблице так же уверенно.</p>
+
+        <h2 id="kalorii-po-foto" data-short="Калории по фото">Можно ли считать калории по фото через нейросеть?</h2>
+        <p>Можно как грубую прикидку, нельзя как точный учет. Еду на фото нейросеть узнает неплохо, а вес порции чаще занижает.</p>
+        <p>В исследовании, опубликованном в журнале Nutrients в 2025 году, ChatGPT-4 показали 114 фотографий обычных блюд, у которых заранее взвесили каждый продукт и посчитали состав. Из продуктов, которые модель назвала, 93% действительно были на фото. Вес маленьких порций она оценила близко к реальному, а средние и большие заметно занизила. По 13 из 16 пищевых веществ ошибка превышала 10%, и по 11 из 16 модель давала заниженные цифры. Авторы делают вывод прямо: еду нейросеть узнает хорошо, а точный состав блюда дает плохо.</p>
+        <table>
+          <thead><tr><th>Порция на фото</th><th>Реальный вес блюда, в среднем</th><th>Оценка ChatGPT, в среднем</th></tr></thead>
+          <tbody>
+            <tr><td>Маленькая</td><td>408 г</td><td>431 г</td></tr>
+            <tr><td>Средняя</td><td>581 г</td><td>426 г</td></tr>
+            <tr><td>Большая</td><td>798 г</td><td>530 г</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: O'Hara C. et al., Nutrients, 2025, раздел 3.2 «Portion Sizes».</p>
+        <p>Для похудения это важно: если нейросеть видит на тарелке меньше, чем там лежит, вы думаете, что съели меньше, чем на самом деле. С текстом не точнее: в исследовании в журнале Nutrition (2024) калорийность продуктов у ChatGPT в 97% случаев отличалась от базы USDA не больше чем на 40%. Для прикидки терпимо, для дневника питания много.</p>
+        <div class="callout callout-note"><p>Надежнее всего вес на кухонных весах и калорийность с этикетки. Нейросеть удобна, чтобы быстро сложить эти цифры, а не чтобы угадывать их по фото.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=pohudenie-s-neyrosetyu" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=pohudenie-s-neyrosetyu" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="temp" data-short="Безопасный темп">Сколько можно худеть в неделю без вреда?</h2>
+        <p>Ориентир в официальных источниках один и тот же: примерно 0,5-1 кг в неделю. NHS советует стремиться именно к такому темпу и не худеть резко с помощью диет. Российские клинические рекомендации «Ожирение» (2024) ставят цель снизить вес на 5-10% за 3-6 месяцев и удержать результат в течение года, а снижение калорийности питания на 500-1000 ккал в сутки, по тем же рекомендациям, как раз и дает минус 0,5-1 кг в неделю.</p>
+        <p>Там же две фразы против любой «чудо-системы» из чата. Большинство типов диет работают примерно одинаково, если ограничена общая калорийность, а главное, сможете ли вы этого питания придерживаться. И голодание не рекомендуется: нет данных, что в долгой перспективе оно помогает при ожирении и безопасно.</p>
+        <table>
+          <thead><tr><th>Что проверить в плане</th><th>Ориентир</th><th>Откуда</th></tr></thead>
+          <tbody>
+            <tr><td>Темп снижения веса</td><td>0,5-1 кг в неделю</td><td>КР «Ожирение», NHS</td></tr>
+            <tr><td>Цель на первые месяцы</td><td>минус 5-10% веса за 3-6 месяцев</td><td>КР «Ожирение»</td></tr>
+            <tr><td>Движение</td><td>не меньше 150 минут умеренной активности в неделю</td><td>ВОЗ, КР «Ожирение», NHS</td></tr>
+            <tr><td>Овощи и фрукты</td><td>не меньше 400 г в день</td><td>ВОЗ</td></tr>
+            <tr><td>Свободные сахара</td><td>меньше 10% калорийности, лучше меньше 5%</td><td>ВОЗ</td></tr>
+            <tr><td>Соль</td><td>меньше 5 г в день</td><td>ВОЗ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Ориентиры для взрослых, при хронических болезнях их уточняет врач. Источники: клинические рекомендации «Ожирение» (ID 28_3, 2024), информационный бюллетень ВОЗ «Здоровое питание», NHS «Tips to help you lose weight».</p>
+        <p>Таблица нужна, чтобы поймать план, вышедший за разумные рамки. Свою калорийность при большом лишнем весе или болезнях обсуждают с врачом.</p>
+
+        <h2 id="prompt" data-short="Промпт для меню">Какой промпт написать нейросети, чтобы составить меню на неделю?</h2>
+        <p>Такой, в котором есть ваши условия и есть границы. Без условий нейросеть составит среднее меню для среднего человека, а без границ может пообещать минус пять килограммов за неделю. Скопируйте шаблон и замените то, что в квадратных скобках.</p>
+        <div class="callout callout-note"><p>«Составь меню на 7 дней для взрослого человека, который хочет плавно снизить вес. Мои условия: [пол, возраст, рост, вес], активность [сидячая работа, шаги, тренировки]. Ем [3 или 4] раза в день. Не ем [продукты, аллергии]. Люблю [продукты]. Бюджет на неделю [сумма]. Готовлю не больше [30] минут в день, можно готовить на два дня. Правила: темп не быстрее 0,5-1 кг в неделю, никакого голодания, детоксов и монодиет, в каждом приеме пищи есть белковое блюдо и овощи, сладкие напитки не включай. Не советуй лекарства, добавки и препараты для похудения. Если для расчета не хватает данных, сначала задай мне вопросы. Если по моему описанию есть болезни, при которых питание назначает врач, скажи об этом в начале и предложи обсудить меню с врачом. В конце дай список покупок по отделам магазина и отметь, какие цифры калорий приблизительные».</p></div>
+        <p>Следующим сообщением можно попросить: «Проверь меню по сахару, соли и овощам по нормам ВОЗ». Свои ошибки нейросеть находит не всегда, так что окончательная проверка за вами, о ней ниже.</p>
+        <div class="callout callout-warn"><p>Что не писать в чат: ФИО, дату рождения, номер полиса, фото анализов и выписок с личными данными, точные диагнозы с названиями лекарств. Для меню хватит «женщина, 38 лет, сидячая работа». Если нужно разобраться с анализами, сначала уберите из них все личное, подробнее в статье <a href="/blog/rasshifrovka-analizov-neyrosetyu.html">«Расшифровка анализов нейросетью»</a>.</p></div>
+
+        <h2 id="gde-opasno" data-short="Где нейросеть опасна">Где нейросеть может навредить при похудении?</h2>
+        <p>Там, где нужно знать вас как пациента, и там, где план звучит как «быстрее и жестче».</p>
+        <ul>
+          <li><b>Жесткие дефициты.</b> Темп заметно быстрее 1 кг в неделю уже за рамками рекомендаций.</li>
+          <li><b>«Детокс», голодание, монодиеты.</b> Клинические рекомендации голодание для лечения ожирения не рекомендуют, а NHS прямо советует не худеть резко с помощью диет и не пропускать приемы пищи.</li>
+          <li><b>Болезни.</b> Диабет, болезни почек, желудка и кишечника, беременность и кормление, подростковый возраст. Диетологи, проверившие ChatGPT на питании при диабете 2 типа и метаболическом синдроме (European Journal of Clinical Nutrition, 2024), нашли пробелы как раз в советах по снижению веса и дефициту калорий, а в меню на 1500 ккал углеводы, жиры, витамин D и кальций расходились с рекомендациями. Эксперт проекта Роспотребнадзора говорит короче: диетотерапия это лечение, и самолечение недопустимо.</li>
+          <li><b>Расстройства пищевого поведения.</b> Если еда давно стала источником тревоги, вины или срывов, подсчет калорий может сделать хуже. Здесь нужен врач.</li>
+          <li><b>Выдуманные цифры.</b> Нормы, «исследования» и проценты в ответе модели бывают придуманными. Как проверить такой ответ по шагам, разобрано в статье <a href="/blog/kak-proverit-medicinskiy-sovet-neyroseti.html">«Как проверить медицинский совет нейросети»</a>.</li>
+        </ul>
+        <div class="hl-frame"><p><b>Нейросеть хорошо планирует покупки и плохо отвечает за последствия. Меню с ней, лечение с врачом.</b></p></div>
+
+        <h2 id="proverit" data-short="Как проверить меню">Как проверить меню, которое составила нейросеть?</h2>
+        <p>Пройдитесь по нему с обычной тарелкой в руках. Это несколько минут, и грубые ошибки ловятся сразу.</p>
+        <ol class="steps">
+          <li><b>Тарелка.</b> Проект Роспотребнадзора «Здоровое питание» описывает правило тарелки так: тарелка около 20 см в диаметре, белкового блюда до 100 г, гарнира до 200 г.</li>
+          <li><b>Белок и овощи.</b> В каждом основном приеме пищи есть белковое блюдо (мясо, рыба, птица, яйца, творог, бобовые) и овощи. За день набирается хотя бы 400 г овощей и фруктов, как советует ВОЗ.</li>
+          <li><b>Реальные порции.</b> Граммы в меню совпадают с тем, что вы реально съедите, а не с «ложкой каши». Взвесьте пару раз, чтобы откалибровать глаз.</li>
+          <li><b>Сахар и соль.</b> Сладкие напитки, соки, сиропы и мед в меню учтены, а не забыты. Готовая еда и колбасы добавляют соль, о которой меню молчит.</li>
+          <li><b>Выполнимость.</b> Вы сможете так есть не неделю, а месяцы. По рекомендациям именно это решает, будет ли результат.</li>
+        </ol>
+        <p>И зубной угол, раз уж я стоматолог. ВОЗ называет свободные сахара главным фактором риска кариеса и советует держать их ниже 10% калорийности, а лучше ниже 5%, так что меню, где сладкие напитки заменены водой, полезно и для эмали. Если без кофе и газировки никак, читайте <a href="/blog/gazirovka-kofe-i-zuby.html">«Газировка, кофе и зубы»</a>.</p>
+
+        <h2 id="k-vrachu" data-short="Когда к врачу">Когда с похудением нужно идти к врачу, а не в чат?</h2>
+        <div class="callout callout-warn"><p>Идите к врачу, а не в чат, если вес уходит без изменений в питании и движении (по NHS причиной может быть стресс или серьезная болезнь), если подозреваете у себя расстройство пищевого поведения, если есть диабет, болезни почек, сердца, желудка или другие хронические болезни, если вы беременны или кормите грудью, если худеть собирается подросток. Если вам назначены лекарства, менять из-за диеты их дозы и время приема без врача нельзя.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: худеете с нейросетью</h2>
+        <ul class="checklist">
+          <li>В запросе есть ваши условия: продукты, бюджет, время на готовку, режим.</li>
+          <li>В запросе есть границы: темп до 1 кг в неделю, без голодания, детоксов и лекарств.</li>
+          <li>Калории из ответа считаются прикидкой, а вес порций проверен на весах хотя бы пару раз.</li>
+          <li>Меню сверено с тарелкой: белок и овощи в каждом приеме, сладких напитков нет.</li>
+          <li>В чат не ушли ФИО, анализы с личными данными, полис.</li>
+          <li>При болезнях, беременности, у подростков и при проблемах с едой план обсуждается с врачом.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья не заменяет консультацию врача и не ставит диагноз. План снижения веса при ожирении, хронических болезнях, беременности, у детей и подростков составляет врач после осмотра.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Может ли нейросеть составить меню для похудения?</summary><p>Да, меню на неделю под ваши продукты, бюджет и время она составит быстро, вместе со списком покупок. Но ваших болезней и анализов она не знает, поэтому меню сверяют с правилом тарелки и темпом 0,5-1 кг в неделю, а при хронических болезнях и беременности обсуждают с врачом.</p></details>
+        <details class="faq"><summary>Какой промпт написать ChatGPT для похудения?</summary><p>Укажите пол, возраст, рост, вес, активность, что не едите, бюджет и время на готовку. Добавьте границы: темп до 0,5-1 кг в неделю, без голодания, детоксов и лекарств, при болезнях отправить к врачу. Готовый шаблон есть выше.</p></details>
+        <details class="faq"><summary>Точно ли нейросеть считает калории по фото?</summary><p>Нет, только приблизительно. В исследовании 2025 года ChatGPT верно узнавал продукты на фото, но средние и большие порции заметно занижал по весу, а по 13 из 16 пищевых веществ ошибался больше чем на 10%. Для точного учета нужны весы и этикетка.</p></details>
+        <details class="faq"><summary>Сколько килограммов в неделю можно сбрасывать безопасно?</summary><p>По российским клиническим рекомендациям по ожирению и по NHS около 0,5-1 кг в неделю, а цель на первые 3-6 месяцев минус 5-10% от исходного веса. Обещает больше, значит план надо пересмотреть.</p></details>
+        <details class="faq"><summary>Можно ли худеть на голодании, если нейросеть его советует?</summary><p>Клинические рекомендации «Ожирение» голодание не рекомендуют: нет данных, что в долгой перспективе оно помогает и безопасно. NHS советует не пропускать приемы пищи. Предложил чат голодание или «детокс», просите переделать меню.</p></details>
+        <details class="faq"><summary>Можно ли с диабетом составлять меню через нейросеть?</summary><p>Самостоятельно лучше не надо. Диетологи, проверившие ChatGPT на питании при диабете 2 типа, нашли пробелы в советах по снижению веса и расхождения с рекомендациями в меню. План питания при диабете подбирает врач, а нейросеть может помочь со списком покупок по его схеме.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://legalacts.ru/doc/klinicheskie-rekomendatsii-ozhirenie-odobreny-minzdravom-rossii/" rel="nofollow noopener" target="_blank">Клинические рекомендации «Ожирение» (взрослые). Российская ассоциация эндокринологов, Общество бариатрических хирургов, одобрены Научно-практическим советом Минздрава России, 2024. ID 28_3 в рубрикаторе клинических рекомендаций Минздрава. Полный текст на legalacts.ru</a></li>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" rel="nofollow noopener" target="_blank">World Health Organization. Healthy diet. Fact sheet</a>; <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" rel="nofollow noopener" target="_blank">Physical activity. Fact sheet</a>; <a href="https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries" rel="nofollow noopener" target="_blank">Sugars and dental caries. Fact sheet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/tips-to-help-you-lose-weight/" rel="nofollow noopener" target="_blank">NHS. Tips to help you lose weight</a> (<a href="https://www.nhs.uk/conditions/unintentional-weight-loss/" rel="nofollow noopener" target="_blank">Unintentional weight loss</a>)</li>
+          <li><a href="https://xn----8sbehgcimb3cfabqj3b.xn--p1ai/healthy-nutrition/articles/5-shagov-k-soblyudeniyu-formuly-zdorovogo-pitaniya-1-1-4/" rel="nofollow noopener" target="_blank">Проект Роспотребнадзора «Здоровое питание». 5 шагов к соблюдению формулы здорового питания 1:1:4</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11858203/" rel="nofollow noopener" target="_blank">O'Hara C. et al. An Evaluation of ChatGPT for Nutrient Content Estimation from Meal Photographs. Nutrients, 2025; 17(4): 607</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38194819/" rel="nofollow noopener" target="_blank">Haman M. et al. AI dietician: Unveiling the accuracy of ChatGPT's nutritional estimations. Nutrition, 2024; 119: 112325</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/39060542/" rel="nofollow noopener" target="_blank">Naja F. et al. Artificial intelligence chatbots for the nutrition management of diabetes and the metabolic syndrome. European Journal of Clinical Nutrition, 2024; 78(10): 887-896</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="pohudenie-s-neyrosetyu" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-proverit-medicinskiy-sovet-neyroseti.html"><span class="rel-meta">Нейросети и здоровье · 10 мин</span><b>Как проверить медицинский совет нейросети</b></a>
+    <a class="rel" href="/blog/podgotovka-k-priemu-vracha-s-neyrosetyu.html"><span class="rel-meta">Нейросети и здоровье · 13 мин</span><b>Как подготовиться к приему врача с нейросетью: список вопросов за 10 минут</b></a>
+    <a class="rel" href="/blog/smart-chasy-chto-izmeryayut-na-samom-dele.html"><span class="rel-meta">Нейросети и здоровье · 14 мин</span><b>Смарт-часы и фитнес-браслеты: что они измеряют на самом деле</b></a>
+    <a class="rel" href="/blog/fantomnaya-vibraciya-telefona.html"><span class="rel-meta">Нейросети и здоровье · 13 мин</span><b>Фантомная вибрация телефона: что это и стоит ли волноваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=pohudenie-s-neyrosetyu" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when">1 799 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=pohudenie-s-neyrosetyu" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=pohudenie-s-neyrosetyu" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и три термина</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">2. Что умеет нейросеть</a></li>
+    <li><a href="#kalorii-po-foto" data-toc="kalorii-po-foto">3. Калории по фото</a></li>
+    <li><a href="#temp" data-toc="temp">4. Безопасный темп</a></li>
+    <li><a href="#prompt" data-toc="prompt">5. Промпт для меню</a></li>
+    <li><a href="#gde-opasno" data-toc="gde-opasno">6. Где нейросеть опасна</a></li>
+    <li><a href="#proverit" data-toc="proverit">7. Как проверить меню</a></li>
+    <li><a href="#k-vrachu" data-toc="k-vrachu">8. Когда к врачу</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

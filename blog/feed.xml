@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Похудение с нейросетью: как составить меню и план без вреда</title>
+<link>https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/pohudenie-s-neyrosetyu.html</guid>
+<pubDate>Fri, 04 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети и здоровье</category>
+<description>Нейросеть хорошо составляет меню на неделю под ваши продукты и бюджет, список покупок и замены, но калории считает приблизительно и не знает ваших болезней. Разобрано: готовый промпт, безопасный темп по рекомендациям Минздрава и NHS, как проверить меню и когда идти к врачу.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/pohudenie-s-neyrosetyu.png" type="image/png"/>
+</item>
 <item>
 <title>Съемный протез: виды, бюгель, бабочка и как привыкнуть</title>
 <link>https://khairovmultiverse.com/blog/semnyy-protez-vidy-i-privykanie.html</link>
@@ -295,16 +305,6 @@
 <category>Нейросети и здоровье</category>
 <description>Фантомная вибрация телефона бывает у большинства, кто носит его в кармане, и обычно не опасна. Разбираем, почему мозг слышит сигнал, которого нет, что говорят исследования, как от нее избавиться и когда покалывание повод сходить к врачу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/fantomnaya-vibraciya-telefona.png" type="image/png"/>
-</item>
-<item>
-<title>Брекеты взрослым: плюсы, минусы и что будет с деснами</title>
-<link>https://khairovmultiverse.com/blog/brekety-vzroslym-plyusy-i-minusy.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/brekety-vzroslym-plyusy-i-minusy.html</guid>
-<pubDate>Mon, 30 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Брекеты взрослым ставят в любом возрасте, если зубы и десны здоровы. Разбираем плюсы и минусы, риски для десен и эмали, сравнение с элайнерами, уход за зубами и почему после снятия нужен ретейнер.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/brekety-vzroslym-plyusy-i-minusy.png" type="image/png"/>
 </item>
 </channel>
 </rss>
