@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroseti-na-telefone-kakie-postavit.png" type="image/png"/>
 </item>
 <item>
+<title>DeepSeek: как пользоваться бесплатно и какие лимиты</title>
+<link>https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html</guid>
+<pubDate>Thu, 03 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Чат DeepSeek бесплатный, но без регистрации не работает: нужен вход по почте или телефону. Разбираем модели V4 и R1, режимы рассуждений и поиска, что известно о лимитах, цены API, где хранятся данные и как запустить модель у себя.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/deepseek-kak-polzovatsya-besplatno.png" type="image/png"/>
+</item>
+<item>
 <title>Зуб шатается у взрослого: причины и что делать</title>
 <link>https://khairovmultiverse.com/blog/zub-shataetsya-u-vzroslogo.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/zub-shataetsya-u-vzroslogo.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>MCP (Model Context Protocol) это открытый стандарт, через который нейросеть подключается к почте, календарю, файлам и другим сервисам. Разбираем, как он устроен, как добавить коннектор в Claude и какие правила безопасности соблюдать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/mcp-prostymi-slovami.png" type="image/png"/>
-</item>
-<item>
-<title>Лечение зубов при беременности: что можно в каждом триместре</title>
-<link>https://khairovmultiverse.com/blog/lechenie-zubov-pri-beremennosti.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/lechenie-zubov-pri-beremennosti.html</guid>
-<pubDate>Sun, 29 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Лечить зубы при беременности можно в любом триместре: пломбы, лечение каналов, удаление, снимки и местная анестезия считаются безопасными. Разбираем, чем отличаются триместры, что лучше отложить до родов и почему больной зуб ждать не должен.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/lechenie-zubov-pri-beremennosti.png" type="image/png"/>
 </item>
 </channel>
 </rss>
