@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Сколько стоит свой ИИ-ассистент в месяц: чек по подпискам</title>
+<link>https://khairovmultiverse.com/blog/skolko-stoit-svoy-ii-assistent.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-stoit-svoy-ii-assistent.html</guid>
+<pubDate>Sat, 05 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Личный ассистент в Telegram обходится примерно от 10 до 150 долларов в месяц: модель, сервер, расшифровка голосовых и озвучка. Разбираем официальные цены на 05.12.2026, считаем три чека и показываем, где обычно переплачивают.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/skolko-stoit-svoy-ii-assistent.png" type="image/png"/>
+</item>
 <item>
 <title>Все на 4 импланта: сколько стоит, сроки и кому подходит</title>
 <link>https://khairovmultiverse.com/blog/vse-na-4-implanta.html</link>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Если корень крепкий, а над десной осталось достаточно своих тканей, зуб чаще выгоднее сохранить под коронкой. Имплант нужен, когда зуб спасти нельзя: трещина корня, разрушение под десну. Разбираем признаки, сроки службы по обзорам и логику цены.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/koronka-ili-implant.png" type="image/png"/>
-</item>
-<item>
-<title>ИИ-агент разбирает почту и напоминает о подписках: как это устроено</title>
-<link>https://khairovmultiverse.com/blog/ii-agent-razbiraet-pochtu-i-podpiski.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-razbiraet-pochtu-i-podpiski.html</guid>
-<pubDate>Tue, 01 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Агент раз в день читает почту через коннектор, раскладывает письма и за три дня предупреждает о списании за подписку. Разбираем, как это устроено, что ему можно доверить, чем опасен доступ к почте и есть ли способ проще.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-razbiraet-pochtu-i-podpiski.png" type="image/png"/>
 </item>
 </channel>
 </rss>
