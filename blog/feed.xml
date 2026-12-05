@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Sat, 05 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Бесплатно и на русском фото делают Алиса AI, Шедеврум и ГигаЧат с Кандинским, из зарубежных Pixlr и Fotor. Разбираем, что каждый умеет (генерация, фон, реставрация, оживление), лимиты, вход, права на картинки, 4 готовых промпта и какие фото не загружать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-foto-besplatno.png" type="image/png"/>
+</item>
 <item>
 <title>Сколько стоит свой ИИ-ассистент в месяц: чек по подпискам</title>
 <link>https://khairovmultiverse.com/blog/skolko-stoit-svoy-ii-assistent.html</link>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Локальная модель не отправляет ваши тексты в интернет, а облачный агент на вашем компьютере отправляет все, что прочитал. Разбираем, какие папки и права давать нейросети, зачем отдельный пользователь, бэкап перед работой агента и шифрование диска BitLocker или FileVault.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" type="image/png"/>
-</item>
-<item>
-<title>Claude Code для не-программистов: с чего начать</title>
-<link>https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/claude-code-dlya-neprogrammistov.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Claude Code это нейросеть-агент, который сам читает и меняет файлы и выполняет команды на вашем компьютере. Разбираем, где он запускается, какая подписка нужна, какие задачи дать первыми, как работают разрешения и режим планирования, что такое CLAUDE.md и как не испортить файлы.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/claude-code-dlya-neprogrammistov.png" type="image/png"/>
 </item>
 </channel>
 </rss>
