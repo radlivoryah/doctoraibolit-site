@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для работы с документами: как разобрать PDF, договор и таблицу</title>
+<meta name="description" content="Нейросеть пересказывает длинный PDF, находит в договоре автопродление и штрафы, сравнивает версии и переносит таблицу со скана. Разбираем ГигаЧат, Алису AI, ChatGPT, Claude и Gemini Notebook, лимиты на файлы по официальным справкам, проверку ответа по цитате, 5 промптов и что нельзя загружать." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-06" />
+<meta name="updated" content="2026-12-06" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html" />
+<meta property="og:title" content="Нейросеть читает договор за минуту. Подписываете все равно вы" />
+<meta property="og:description" content="Как разобрать PDF, договор и таблицу в ГигаЧате, Алисе AI и других сервисах, как проверить ответ по цитате и какие документы в чат не отправлять." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-raboty-s-dokumentami.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-06" />
+<meta property="article:modified_time" content="2026-12-06" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-raboty-s-dokumentami.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html#article",
+   "headline": "Нейросеть для работы с документами: как разобрать PDF, договор и таблицу",
+   "description": "Нейросеть пересказывает длинный PDF, находит в договоре автопродление и штрафы, сравнивает версии и переносит таблицу со скана. Разбираем ГигаЧат, Алису AI, ChatGPT, Claude и Gemini Notebook, лимиты на файлы по официальным справкам, проверку ответа по цитате, 5 промптов и что нельзя загружать.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-raboty-s-dokumentami.png",
+   "datePublished": "2026-12-06",
+   "dateModified": "2026-12-06",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для работы с документами: как разобрать PDF, договор и таблицу",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть для работы с документами бесплатно лучше?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Из того, что работает в России без настроек, бесплатно документы принимают ГигаЧат и Алиса AI. Обе пересказывают файл, ищут нужное и отвечают на вопросы по тексту. Лучше сравнить их на одном и том же документе и одном вопросе и оставить тот, чьи цитаты точнее совпадают с оригиналом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть сравнить между собой два разных документа?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, загрузите оба файла и прямо напишите, какой старый, а какой новый, и попросите таблицу «было, стало». В Алисе AI один файл на сообщение, поэтому отправляйте их по очереди. Для дословной сверки до запятой надежнее встроенное сравнение в Word."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли доверять нейросети проверку договора?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как первому чтению да, как окончательному нет. Нейросеть быстро найдет автопродление, штрафы и сроки, но может пропустить пункт или неверно его истолковать, и сами сервисы не гарантируют точность ответов. Проверяйте каждую цитату по оригиналу, а важный договор покажите юристу."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли нейросеть для работы с документами Word и Excel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Алиса AI принимает DOC и DOCX, ГигаЧат по справке принимает документы и таблицы, в API ГигаЧата среди форматов есть docx и xlsx. Claude работает с DOCX, CSV и XLSX, но официально недоступен в России. Таблицу проще всего получить в ответе и вставить в Excel."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему нейросеть не видит часть большого PDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Даже если файл прошел по размеру, у модели есть предел контекста, и все, что в него не поместилось, она не учтет. Еще одна причина: скан без текстового слоя, который нужно сначала распознать. Помогает делить документ на части и спрашивать по каждой."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли загружать в нейросеть паспорт или медицинские документы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не стоит. Соглашение ГигаЧата прямо запрещает загружать персональные данные, а сведения о здоровье по 152-ФЗ относятся к специальной категории. Если нужно разобрать такой документ, сначала уберите ФИО, номера и адреса."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>42</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>11</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>9</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>10</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>7</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>5</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 14 мин · обновлено 6 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для работы с документами: как разобрать PDF, договор и таблицу</h1>
+        <p class="lede">Обычный чат-бот уже умеет пересказать длинный PDF, найти в договоре автопродление и штрафы, сравнить две версии и перенести таблицу со скана в Excel. Какие сервисы для этого доступны в России, сколько файла они принимают, как поймать нейросеть на выдумке и какие документы в чат лучше не отправлять.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-raboty-s-dokumentami.png" alt="Нейросеть для работы с документами: как разобрать PDF, договор и таблицу, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-umeet">Что умеет с документами</a></li>
+  <li><a href="#servisy">Какие сервисы и лимиты</a></li>
+  <li><a href="#dogovor">Как проверить договор</a></li>
+  <li><a href="#tablica">Таблица из скана в Excel</a></li>
+  <li><a href="#proverka">Как проверить ответ</a></li>
+  <li><a href="#nelzya">Что нельзя загружать</a></li>
+  <li><a href="#prompty">5 готовых промптов</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Для работы с документами подойдет обычный чат-ассистент: в него загружают PDF, Word или фото страницы и задают вопросы обычным языком. В России без дополнительных настроек работают ГигаЧат от Сбера и Алиса AI от Яндекса, обе бесплатно принимают документы. ChatGPT, Claude и Gemini Notebook (бывший NotebookLM) умеют с файлами больше, но России нет в их списках поддерживаемых стран. Любой ответ проверяйте по цитате из документа с номером страницы, а паспорт, медицинские бумаги с ФИО и коммерческую тайну в чат не загружайте.</p></div>
+
+        <p>Договор аренды на двенадцать страниц мелким шрифтом, оферта фитнес-клуба с автопродлением где-то в середине, выписка в PDF, из которой нужна одна таблица. Раньше было два варианта: читать самому до конца или подписывать на доверии. Сейчас есть третий, и он занимает пару минут: отдать файл нейросети и спросить ровно то, что вас волнует. Работает это хорошо, но с одной оговоркой, которую стоит держать в голове с первой минуты: нейросеть умеет уверенно ошибаться, поэтому читать за вас она может, а отвечать за подпись нет. Все лимиты и условия ниже взяты из официальных справок сервисов, проверка 6 декабря 2026 года, ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Пересказать PDF, найти пункт в договоре, ответить на вопросы по тексту умеют и ГигаЧат, и Алиса AI, бесплатно.</li>
+          <li>В Алису AI можно загрузить документ до 100 МБ, один файл на сообщение.</li>
+          <li>Для длинных и сложных файлов зарубежные ассистенты сильнее, но официально в России они не работают.</li>
+          <li>Просите цитату с номером страницы или пункта и сверяйте ее с оригиналом.</li>
+          <li>Паспорт, СНИЛС, медицинские документы с ФИО, чужие персональные данные и коммерческую тайну работы не загружаем.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Чат-ассистент</dt><dd>Нейросеть в формате переписки: вы пишете вопрос или прикрепляете файл, она отвечает текстом.</dd>
+          <dt>Контекст</dt><dd>Объем текста, который нейросеть удерживает в одном разговоре. Если документ больше, часть она просто не увидит.</dd>
+          <dt>Распознавание (OCR)</dt><dd>Превращение картинки или скана в текст, который можно копировать и редактировать.</dd>
+          <dt>Галлюцинация</dt><dd>Уверенный ответ нейросети, которого нет в источнике: выдуманный пункт, цифра или цитата.</dd>
+        </dl>
+
+        <h2 id="chto-umeet" data-short="Что умеет с документами">Что умеет нейросеть с документами: PDF, договор, таблица?</h2>
+        <p>Пять вещей, которые сейчас делает любой крупный ассистент: краткое содержание длинного файла, поиск нужного места, ответы на вопросы по тексту, сравнение двух документов и перенос текста или таблицы с картинки. Справка ГигаЧата так и пишет: к сообщению можно прикрепить документ, таблицу или фотографию, а нейросеть перескажет отчет, найдет в договоре сроки и штрафы и распознает текст на снимке. Справка Алисы AI про документы похожая: найти информацию, ответить на вопросы по тексту, выделить главное, кратко пересказать.</p>
+        <p>Чего она не умеет, так это понимать, что важно лично вам. Попросите «перескажи договор» и получите аккуратный пересказ, в котором пункт о неустойке может уместиться в полстроки. Поэтому лучше спрашивать конкретно: не «о чем документ», а «сколько я заплачу, если уйду раньше срока, и где это написано». Как формулировать такие запросы, подробно разобрано в статье <a href="/blog/kak-pisat-prompty.html">«Как писать промпты для нейросети»</a>.</p>
+
+        <h2 id="servisy" data-short="Какие сервисы и лимиты">Какая нейросеть для работы с документами доступна в России бесплатно?</h2>
+        <p>Без дополнительных настроек из России работают ГигаЧат и Алиса AI. В FAQ ГигаЧата прямо сказано, что основными функциями можно пользоваться бесплатно на сайте, в приложении и в боте и что сервис открывается в России без дополнительных настроек. Анализ файлов в Алисе AI тоже бесплатный, но в часы высокой нагрузки без подписки Алиса Плюс он может быть недоступен, а текстовые ответы при этом остаются.</p>
+        <table>
+          <thead><tr><th>Сервис</th><th>Доступ из России</th><th>Что принимает</th><th>Лимит по официальной справке</th></tr></thead>
+          <tbody>
+            <tr><td>ГигаЧат</td><td>Да, бесплатно</td><td>Документ, таблица, фото</td><td>Для чата размер файла в справке не указан. В GigaChat API: текстовый файл до 40 МБ, изображение до 15 МБ</td></tr>
+            <tr><td>Алиса AI</td><td>Да, бесплатно</td><td>DOC, DOCX, PDF, TXT, изображения</td><td>Документ до 100 МБ, один файл на сообщение, изображение до 20 МБ, хранилище 10 ГБ</td></tr>
+            <tr><td>ChatGPT</td><td>России нет в списке поддерживаемых стран</td><td>Документы, таблицы, изображения</td><td>Документ до 512 МБ и 2 млн токенов, таблица около 50 МБ; на бесплатном тарифе 3 загрузки в день</td></tr>
+            <tr><td>Claude</td><td>России нет в списке поддерживаемых стран</td><td>PDF, DOCX, CSV, TXT, XLSX и другие</td><td>До 500 МБ на файл, до 20 файлов в чате; PDF до 100 страниц читает с картинками, до 1000 только текст</td></tr>
+            <tr><td>Gemini Notebook (бывший NotebookLM)</td><td>Работает в регионах приложения Gemini, России в списке нет</td><td>Ваши файлы как «источники» блокнота</td><td>До 500 000 слов или 200 МБ на источник, лимита страниц нет</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: справки и списки стран сервисов, проверка 06.12.2026, ссылки в разделе «Источники».</p>
+        <p>Мегабайты успокаивают зря: файл пройдет загрузку, но у модели есть предел контекста, и в документации API ГигаЧата прямо описана ошибка, когда текст файла в него не помещается. Что такое контекст и токены и почему длинный разговор вдруг «заканчивается», объясняет статья <a href="/blog/limity-i-tokeny-neyroseti.html">«Лимиты и токены в нейросетях простыми словами»</a>. Практический вывод простой: толстый документ лучше отдавать частями, по главам, и спрашивать по каждой.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-raboty-s-dokumentami" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-raboty-s-dokumentami" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="dogovor" data-short="Как проверить договор">Как проверить договор с помощью нейросети?</h2>
+        <p>Задать ей список того, что обычно прячут, и потребовать номер пункта к каждому ответу. В бытовых договорах это почти всегда одно и то же: автопродление и как от него отказаться, штрафы и неустойка, срок уведомления о расторжении, что будет с предоплатой, кто платит за ремонт или доставку, можно ли менять цену в одностороннем порядке. Нейросеть собирает все это в один список, и вы читаете уже не весь договор, а пять пунктов, на которые она указала.</p>
+        <p>Две версии одного договора сравнивать тоже можно. В Алисе AI один файл на сообщение, значит, загружайте версии двумя сообщениями подряд и пишите, какая старая, какая новая. В Claude в один чат можно положить до двадцати файлов. Но если вам нужна дословная разница до запятой, надежнее встроенное сравнение версий в Word (меню «Сравнение»): нейросеть хорошо объясняет, что поменялось по смыслу, а вот мелкую правку цифры может и пропустить.</p>
+        <div class="hl-frame"><p><b>Нейросеть показывает, куда смотреть. Решение подписать или нет остается за вами и, если сумма серьезная, за юристом.</b></p></div>
+
+        <h2 id="tablica" data-short="Таблица из скана в Excel">Как вытащить таблицу из скана или PDF в Excel?</h2>
+        <p>Отправить фото или скан страницы и попросить вернуть таблицу в виде таблицы, которую можно вставить в Excel. Распознавание текста на снимке есть и в ГигаЧате, и в Алисе AI, а Claude в PDF до 100 страниц разбирает не только текст, но и картинки, графики и схемы. Чем ровнее и четче снимок, тем меньше ошибок: снимайте страницу сверху, при дневном свете, без бликов и загнутых углов.</p>
+        <p>И главное: после переноса пересчитайте итоговую строку или хотя бы сверьте несколько чисел глазами. Цифры при распознавании путаются тихо: тройка становится восьмеркой, а таблица при этом выглядит идеально. Попросите нейросеть помечать неразборчивые ячейки знаком вопроса, а не угадывать, это заметно экономит время на сверке.</p>
+
+        <h2 id="proverka" data-short="Как проверить ответ">Как проверить, что нейросеть не выдумала ответ?</h2>
+        <p>Требовать дословную цитату с номером страницы или пункта и открывать документ на этом месте. Яндекс в условиях чата с Алисой AI прямо пишет, что не гарантирует точность и актуальность ответов, а соглашение ГигаЧата обязывает пользователя самому проверять точность и достоверность информации. То есть проверка не паранойя, а часть правил самих сервисов.</p>
+        <ol class="steps">
+          <li>В запросе сразу пишите: «к каждому ответу дай дословную цитату и номер страницы или пункта».</li>
+          <li>Добавьте: «если в документе этого нет, так и напиши, не додумывай».</li>
+          <li>Откройте оригинал на указанной странице и найдите цитату поиском (Ctrl+F). Нет такой фразы в документе, значит, ответ под вопросом.</li>
+          <li>Для важного задайте тот же вопрос другими словами или в другом сервисе и сравните.</li>
+          <li>Цифры, даты и суммы проверяйте всегда, даже если цитата нашлась.</li>
+        </ol>
+        <p>Gemini Notebook сделан как раз под такую работу: справка Google обещает, что сервис использует цитаты из ваших источников и по клику на ссылку открывает нужное место в документе. Удобно, но проверять все равно приходится вам.</p>
+
+        <h2 id="nelzya" data-short="Что нельзя загружать">Какие документы нельзя загружать в нейросеть?</h2>
+        <p>Все, где есть чужие персональные данные, ваши паспортные и медицинские данные и сведения, которые работодатель считает коммерческой тайной. Соглашение ГигаЧата прямо запрещает загружать контент с персональными данными пользователя и третьих лиц и пишет, что сервис не предназначен для таких запросов. Условия Алисы AI запрещают материалы с персональными данными третьих лиц без их согласия и разрешают Яндексу использовать запросы для улучшения сервисов (отказаться можно в настройках Яндекс ID).</p>
+        <div class="callout callout-warn"><p>Не отправляйте в чат-бот паспорт, СНИЛС, ИНН, банковскую карту, медицинские документы с ФИО, данные клиентов, коллег и пациентов, внутренние документы компании. Все загруженное уходит на серверы сервиса, а по условиям и Алисы AI, и ГигаЧата сервис получает право использовать то, что вы загрузили.</p></div>
+        <p>Теперь о законе. Закон о персональных данных (152-ФЗ) не распространяется на обработку данных обычным человеком для личных и семейных нужд, если не нарушаются права других людей. Но как только вы работаете с документами по работе, ситуация другая: статья 7 обязывает всех, кто получил доступ к персональным данным, не раскрывать их третьим лицам без согласия человека, а сведения о здоровье по статье 10 относятся к специальной категории с еще более жесткими условиями. Закон о коммерческой тайне (98-ФЗ) запрещает работнику разглашать такую информацию и обязывает возместить убытки, если разглашение было по его вине. Загрузить договор с клиентом в зарубежный чат-бот вполне может оказаться именно таким разглашением. Врачам эта тема разобрана отдельно в статье <a href="/blog/medicinskaya-dokumentaciya-i-neyroset.html">«Медицинская документация и нейросеть»</a>.</p>
+        <p>Выход простой: перед загрузкой замените ФИО, номера и адреса на «Клиент», «Квартира», «XXXX». На смысл договора это не влияет, а на риск влияет сильно.</p>
+
+        <h2 id="prompty" data-short="5 готовых промптов">Готовые промпты для работы с документами</h2>
+        <p>Копируйте и подставляйте свое. Все пять уже содержат требование цитаты, потому что без него ответ проверять нечем.</p>
+        <ol>
+          <li><b>Краткое содержание PDF</b>: «Перескажи этот документ в 7-10 пунктах простым языком. После каждого пункта укажи номер страницы. В конце отдельно перечисли сроки, суммы и обязанности, если они есть».</li>
+          <li><b>Подводные камни договора</b>: «Найди в договоре все пункты про автопродление, штрафы и неустойку, расторжение и срок уведомления, изменение цены, возврат предоплаты. Для каждого: номер пункта, дословная цитата, что это значит для меня одной фразой. Если чего-то нет, напиши "не найдено", не додумывай».</li>
+          <li><b>Сравнение двух версий</b>: «Первый файл старая версия, второй новая. Сделай таблицу: пункт, было (цитата), стало (цитата), что это меняет для меня. Отдельно отметь изменения в суммах, сроках и ответственности».</li>
+          <li><b>Таблица со скана</b>: «Перенеси таблицу с фото в таблицу с теми же столбцами, чтобы я мог вставить ее в Excel. Цифры не исправляй и не округляй. Неразборчивые ячейки помечай [?]».</li>
+          <li><b>Вопросы по документу</b>: «Отвечай только по этому документу. На каждый мой вопрос дай ответ, дословную цитату и номер страницы. Если ответа в документе нет, скажи об этом прямо». Дальше спрашивайте по одному вопросу.</li>
+        </ol>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: нейросеть для работы с документами</h2>
+        <ul class="checklist">
+          <li>Уберите из документа ФИО, номера паспорта и счетов, адреса.</li>
+          <li>Рабочий документ загружайте, только если это разрешает работодатель.</li>
+          <li>Толстый файл отдавайте частями, по главам.</li>
+          <li>Спрашивайте конкретно: что, сколько, когда, где написано.</li>
+          <li>Требуйте цитату и номер страницы к каждому ответу.</li>
+          <li>Находите цитату в оригинале поиском.</li>
+          <li>Цифры из распознанной таблицы сверяйте с оригиналом.</li>
+          <li>Важный договор перед подписанием покажите юристу.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает условия сервисов на 6 декабря 2026 года. Лимиты, тарифы и правила сервисы меняют без предупреждения. Статья не является юридической консультацией: перед подписанием договора на значимую сумму обратитесь к юристу.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть для работы с документами бесплатно лучше?</summary><p>Из того, что работает в России без настроек, бесплатно документы принимают ГигаЧат и Алиса AI. Обе пересказывают файл, ищут нужное и отвечают на вопросы по тексту. Лучше сравнить их на одном и том же документе и одном вопросе и оставить тот, чьи цитаты точнее совпадают с оригиналом.</p></details>
+        <details class="faq"><summary>Может ли нейросеть сравнить между собой два разных документа?</summary><p>Да, загрузите оба файла и прямо напишите, какой старый, а какой новый, и попросите таблицу «было, стало». В Алисе AI один файл на сообщение, поэтому отправляйте их по очереди. Для дословной сверки до запятой надежнее встроенное сравнение в Word.</p></details>
+        <details class="faq"><summary>Можно ли доверять нейросети проверку договора?</summary><p>Как первому чтению да, как окончательному нет. Нейросеть быстро найдет автопродление, штрафы и сроки, но может пропустить пункт или неверно его истолковать, и сами сервисы не гарантируют точность ответов. Проверяйте каждую цитату по оригиналу, а важный договор покажите юристу.</p></details>
+        <details class="faq"><summary>Есть ли нейросеть для работы с документами Word и Excel?</summary><p>Алиса AI принимает DOC и DOCX, ГигаЧат по справке принимает документы и таблицы, в API ГигаЧата среди форматов есть docx и xlsx. Claude работает с DOCX, CSV и XLSX, но официально недоступен в России. Таблицу проще всего получить в ответе и вставить в Excel.</p></details>
+        <details class="faq"><summary>Почему нейросеть не видит часть большого PDF?</summary><p>Даже если файл прошел по размеру, у модели есть предел контекста, и все, что в него не поместилось, она не учтет. Еще одна причина: скан без текстового слоя, который нужно сначала распознать. Помогает делить документ на части и спрашивать по каждой.</p></details>
+        <details class="faq"><summary>Можно ли загружать в нейросеть паспорт или медицинские документы?</summary><p>Не стоит. Соглашение ГигаЧата прямо запрещает загружать персональные данные, а сведения о здоровье по 152-ФЗ относятся к специальной категории. Если нужно разобрать такой документ, сначала уберите ФИО, номера и адреса.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://giga.chat/help/articles/how-to-start-work-with-gigachat" rel="nofollow noopener" target="_blank">ГигаЧат. Справка: как начать работу (анализ файлов, частые вопросы)</a>; <a href="https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/files-storage" rel="nofollow noopener" target="_blank">GigaChat API: хранилище файлов, форматы и ограничения</a>; <a href="https://developers.sber.ru/docs/ru/gigachat/api/working-with-files" rel="nofollow noopener" target="_blank">GigaChat API: работа с файлами</a>; <a href="https://developers.sber.ru/docs/ru/policies/gigachat/agreement" rel="nofollow noopener" target="_blank">Пользовательское соглашение GigaChat</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/assistant/chat/files" rel="nofollow noopener" target="_blank">Яндекс. Справка: работа с файлами в чате с Алисой AI</a>; <a href="https://yandex.ru/legal/alice_chat/ru/" rel="nofollow noopener" target="_blank">Условия использования чата с Алисой AI</a></li>
+          <li><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" rel="nofollow noopener" target="_blank">OpenAI Help: File Uploads FAQ</a>; <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" rel="nofollow noopener" target="_blank">ChatGPT Supported Countries</a>; <a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude" rel="nofollow noopener" target="_blank">Claude Help: Uploading files to Claude</a>; <a href="https://www.anthropic.com/supported-countries" rel="nofollow noopener" target="_blank">Anthropic: Supported countries and regions</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16269187?hl=en" rel="nofollow noopener" target="_blank">Gemini Notebook Help: Frequently asked questions</a>; <a href="https://support.google.com/gemininotebook/answer/16179559?hl=en" rel="nofollow noopener" target="_blank">Use chat in Gemini Notebook</a>; <a href="https://support.google.com/gemini/answer/13575153?hl=en" rel="nofollow noopener" target="_blank">Where Gemini Apps are available</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_61801/" rel="nofollow noopener" target="_blank">Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»</a> (статьи 1, 7, 10); <a href="https://www.consultant.ru/document/cons_doc_LAW_48699/3dfaa699693961f18fd0aa1da9b5a4f328df8b07/" rel="nofollow noopener" target="_blank">Федеральный закон № 98-ФЗ «О коммерческой тайне», статья 11</a>; <a href="https://support.microsoft.com/ru-RU/Word/combine-document-revisions" rel="nofollow noopener" target="_blank">Microsoft: объединение и сравнение редакций документа в Word</a>. КонсультантПлюс, Microsoft Support</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-raboty-s-dokumentami" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/claude-code-dlya-neprogrammistov.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Claude Code для не-программистов: с чего начать</b></a>
+    <a class="rel" href="/blog/navyki-skills-claude-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Навыки (skills) в Claude: что это и как ими пользоваться</b></a>
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-raboty-s-dokumentami" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">от 50 000 ₽</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=neyroset-dlya-raboty-s-dokumentami" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=neyroset-dlya-raboty-s-dokumentami" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи <span class="price">от 50 000 ₽</span></b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">2. Что умеет с документами</a></li>
+    <li><a href="#servisy" data-toc="servisy">3. Какие сервисы и лимиты</a></li>
+    <li><a href="#dogovor" data-toc="dogovor">4. Как проверить договор</a></li>
+    <li><a href="#tablica" data-toc="tablica">5. Таблица из скана в Excel</a></li>
+    <li><a href="#proverka" data-toc="proverka">6. Как проверить ответ</a></li>
+    <li><a href="#nelzya" data-toc="nelzya">7. Что нельзя загружать</a></li>
+    <li><a href="#prompty" data-toc="prompty">8. 5 готовых промптов</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

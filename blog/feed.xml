@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/professionalnaya-chistka-zubov.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть для работы с документами: как разобрать PDF, договор и таблицу</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Нейросеть пересказывает длинный PDF, находит в договоре автопродление и штрафы, сравнивает версии и переносит таблицу со скана. Разбираем ГигаЧат, Алису AI, ChatGPT, Claude и Gemini Notebook, лимиты на файлы по официальным справкам, проверку ответа по цитате, 5 промптов и что нельзя загружать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-raboty-s-dokumentami.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</title>
 <link>https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</guid>
@@ -295,16 +305,6 @@
 <category>Врачу</category>
 <description>Памятку после удаления зуба, гигиены или имплантации нейросеть оформит за пару минут из вашей надиктовки, если убрать из текста все, по чему узнают пациента. Шаблон промпта, что вырезать по 152-ФЗ, как проверить и пример готовой памятки.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/pamyatka-pacientu-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть-психолог: где помогает, а где опасно</title>
-<link>https://khairovmultiverse.com/blog/neyroset-psiholog-gde-pomogaet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-psiholog-gde-pomogaet.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети и здоровье</category>
-<description>Нейросеть-психолог годится для дневника, разбора мыслей и подготовки к приему, но не для кризиса. Что показали исследования чат-ботов, где бот опасен, что с данными и куда звонить, если плохо.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-psiholog-gde-pomogaet.png" type="image/png"/>
 </item>
 </channel>
 </rss>
