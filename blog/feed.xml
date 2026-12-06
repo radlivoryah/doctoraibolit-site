@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Зубная нить: как правильно пользоваться и нужна ли она на самом деле</title>
+<link>https://khairovmultiverse.com/blog/zubnaya-nit-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/zubnaya-nit-kak-polzovatsya.html</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Нужна: щетка не достает в промежутки между зубами, а нить или ершик достают. Разбираем, что говорят обзоры Кокрейн, откуда взялась история 2016 года, как пользоваться нитью по шагам, нить или ершик, почему кровит десна и когда к стоматологу.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/zubnaya-nit-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>Профессиональная чистка зубов: что входит, как часто делать и вредно ли это</title>
 <link>https://khairovmultiverse.com/blog/professionalnaya-chistka-zubov.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/professionalnaya-chistka-zubov.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Нейросеть помогает собрать ПК: подсказывает, что проверить в совместимости, объясняет руководство платы, расшифровывает индикаторы и код синего экрана. Финальное слово за сайтом производителя. Разбираем подбор, сборку, диагностику, ошибки нейросети и безопасность.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/remont-i-sborka-pk-s-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Памятка пациенту из записи приема: как сделать нейросетью за 2 минуты без данных пациента</title>
-<link>https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Врачу</category>
-<description>Памятку после удаления зуба, гигиены или имплантации нейросеть оформит за пару минут из вашей надиктовки, если убрать из текста все, по чему узнают пациента. Шаблон промпта, что вырезать по 152-ФЗ, как проверить и пример готовой памятки.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/pamyatka-pacientu-neyrosetyu.png" type="image/png"/>
 </item>
 </channel>
 </rss>
