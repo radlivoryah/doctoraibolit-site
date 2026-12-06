@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач</title>
+<meta name="description" content="Diagnocat и похожие программы размечают на КТ и панорамном снимке кариес, очаги у верхушек корней, пломбы, каналы и уровень кости. Но отчет это подсказка, а не диагноз. Разбираем точность по исследованиям, где программа ошибается, как читать отчет и стоит ли грузить снимок в ChatGPT." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="zdorovie" />
+<meta name="published" content="2026-12-06" />
+<meta name="updated" content="2026-12-06" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html" />
+<meta property="og:title" content="Нейросеть нашла у вас кариес на снимке. Что дальше?" />
+<meta property="og:description" content="Что умеет Diagnocat, насколько точны такие программы по исследованиям, где они ошибаются и почему лечение все равно решает врач." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/ii-na-snimkah-zubov-diagnocat.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-06" />
+<meta property="article:modified_time" content="2026-12-06" />
+<meta property="article:section" content="Нейросети и здоровье" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/ii-na-snimkah-zubov-diagnocat.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html#article",
+   "headline": "ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач",
+   "description": "Diagnocat и похожие программы размечают на КТ и панорамном снимке кариес, очаги у верхушек корней, пломбы, каналы и уровень кости. Но отчет это подсказка, а не диагноз. Разбираем точность по исследованиям, где программа ошибается, как читать отчет и стоит ли грузить снимок в ChatGPT.",
+   "image": "https://khairovmultiverse.com/blog/img/ii-na-snimkah-zubov-diagnocat.png",
+   "datePublished": "2026-12-06",
+   "dateModified": "2026-12-06",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html",
+   "articleSection": "Нейросети и здоровье",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети и здоровье",
+     "item": "https://khairovmultiverse.com/blog/zdorovie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач",
+     "item": "https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Diagnocat: что это в стоматологии?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это программа на нейросети, которая анализирует стоматологические снимки: КТ, панорамные и прицельные. Она размечает каждый зуб и подсвечивает возможный кариес, очаги у корней, пломбы, каналы и убыль кости, а затем собирает отчет. Пользуются ей врачи и клиники, окончательное решение принимает врач."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Диагнокат зарегистрирован как медицинское изделие?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Росздравнадзор выдал регистрационное удостоверение № РЗН 2024/23904 от 12 ноября 2024 года на программное обеспечение Diagnocat для обработки и анализа стоматологических рентгеновских снимков. Производитель указан как российская компания ООО «Диагнокат»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли доверять расшифровке КТ зубов нейросетью?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как подсказке можно, как диагнозу нет. В обзорах исследований такие программы находят большинство проблем, но и ошибаются в обе стороны: в одной работе по КТ коренных зубов почти каждую третью метку Diagnocat эндодонтисты не подтвердили. Поэтому каждую находку врач сверяет с осмотром."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли расшифровать снимок зубов онлайн самостоятельно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Загрузить снимок в чат-бот технически можно, но точность у универсальных нейросетей на стоматологических снимках низкая, а ответы на одном и том же снимке расходятся. Кроме того, на снимке ваши личные данные и сведения о здоровье. Надежнее попросить описание у врача или рентгенолога."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Программа нашла кариес, а врач говорит, что лечить не нужно. Кто прав?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Спросите врача, почему он не согласен с меткой: это нормальный вопрос. Программа может ошибиться: в исследованиях у таких систем есть и пропуски, и лишние метки. Врач видит зуб вживую, может проверить его другими способами и знает то, чего нет на снимке."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Заменит ли нейросеть стоматолога-рентгенолога?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По данным на сегодня нет. Обзоры исследований отмечают, что равенство таких программ с врачами не доказано, работ на реальных пациентах мало, и авторы рекомендуют использовать их как инструмент поддержки решения, а не замену клинического осмотра."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>41</b></a>
+    <a class="nav-item on" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>11</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>9</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>7</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>5</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/zdorovie/">Нейросети и здоровье</a></p>
+<p class="meta"><a href="/blog/zdorovie/">Нейросети и здоровье</a> · 13 мин · обновлено 6 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач</h1>
+        <p class="lede">Вам дали распечатку, где каждый зуб обведен цветной рамкой, а рядом проценты и слова «кариес», «очаг», «пародонтит». Стоматолог объясняет, что такая программа умеет, насколько ей можно верить и почему решение о лечении все равно за врачом.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/ii-na-snimkah-zubov-diagnocat.png" alt="ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Diagnocat: что это</a></li>
+  <li><a href="#chto-nahodit">Что программа находит</a></li>
+  <li><a href="#tochnost">Насколько это точно</a></li>
+  <li><a href="#oshibki">Где программа ошибается</a></li>
+  <li><a href="#ne-diagnoz">Почему отчет не диагноз</a></li>
+  <li><a href="#kak-chitat">Как читать отчет</a></li>
+  <li><a href="#chatgpt">Снимок в ChatGPT</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Diagnocat это программа на нейросети, которая за несколько минут размечает стоматологический снимок: КТ, панорамный или прицельный. Она подсвечивает возможный кариес, темные очаги у верхушек корней, пломбы, леченые и недолеченные каналы, убыль кости. В России она зарегистрирована Росздравнадзором как медицинское изделие, то есть это законный инструмент врача. Но отчет программы не диагноз и не план лечения: по исследованиям такие системы и пропускают, и находят лишнее, поэтому каждую метку врач сверяет с осмотром и вашими жалобами.</p></div>
+
+        <p>Если коротко, программа работает как очень внимательный второй читатель снимка, который не устает к концу смены и не пропускает зуб в углу кадра, но при этом ничего не знает о вас: болит ли зуб, реагирует ли он на холод, лечили ли его десять лет назад и что вы сами хотите от лечения. Снимок показывает тени. Диагноз ставится по теням плюс по живому человеку в кресле, и вторая половина у нейросети пока отсутствует.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Diagnocat создан в 2017 году, российская компания, программа зарегистрирована как медизделие.</li>
+          <li>Она размечает кариес, очаги у корней, пломбы, каналы и уровень кости на КТ и 2D-снимках.</li>
+          <li>В обзорах исследований чувствительность и специфичность таких систем чаще всего от 75 до 90%, но качество самих исследований низкое.</li>
+          <li>Ошибки бывают в обе стороны: пропуск очага и метка там, где болезни нет.</li>
+          <li>Отчет это подсказка для врача. Лечить или нет, решают после осмотра.</li>
+          <li>Свой снимок в ChatGPT грузить не стоит: точность низкая, а на снимке ваши данные о здоровье.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>КТ зубов (КЛКТ)</dt><dd>Конусно-лучевая компьютерная томография: объемный снимок челюстей, который можно листать слоями.</dd>
+          <dt>ОПТГ</dt><dd>Панорамный снимок: все зубы и обе челюсти на одной плоской картинке.</dd>
+          <dt>Периапикальный очаг</dt><dd>Темное пятно у верхушки корня на снимке. Чаще всего это след воспаления вокруг корня.</dd>
+          <dt>Чувствительность</dt><dd>Какую долю настоящих проблем программа нашла. Низкая чувствительность значит пропуски.</dd>
+          <dt>Специфичность</dt><dd>Какую долю здоровых зубов программа верно назвала здоровыми. Низкая специфичность значит лишние тревоги.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Diagnocat: что это">Diagnocat: что это в стоматологии и откуда он взялся?</h2>
+        <p>Это сервис для врачей и клиник: снимок загружают в программу, она находит каждый зуб, размечает его цветными масками и собирает отчет с описанием зуб за зубом. Компанию основал в 2017 году стоматолог-ортопед Владимир Александровский вместе с командой инженеров, по данным самой компании, сейчас сервис работает больше чем в 50 странах. Российское юрлицо называется ООО «Диагнокат», оно же указано производителем в регистрационном удостоверении.</p>
+        <p>Регистрация проверяемая: удостоверение Росздравнадзора № РЗН 2024/23904 от 12 ноября 2024 года выдано на «прикладное программное обеспечение Diagnocat для обработки и анализа стоматологических рентгеновских снимков», класс потенциального риска 3. Обратите внимание на формулировку: обработка и анализ снимков. Не «постановка диагноза» и не «назначение лечения». Похожие программы есть и у других разработчиков, и логика у всех одна.</p>
+        <div class="callout callout-note"><p>На сайте самой компании написано прямо: «ИИ подсвечивает находки на снимке. Решение принимает врач». С этим трудно спорить.</p></div>
+
+        <h2 id="chto-nahodit" data-short="Что программа находит">Что программа находит на КТ и панорамном снимке?</h2>
+        <p>Почти все, что врач обычно ищет глазами на снимке, только быстрее и по каждому зубу подряд. По описанию разработчика, на объемных снимках программа выделяет больше 60 состояний, на плоских больше 40, и делит их на группы: пародонт, реставрации, эндодонтия, анатомия.</p>
+        <ul>
+          <li><b>Кариес</b>, в том числе на контактных поверхностях между зубами, где его трудно увидеть в зеркало.</li>
+          <li><b>Очаги у верхушек корней</b>: темные зоны в кости, которые часто означают воспаление вокруг корня. Что это может быть, разобрано в статье <a href="/blog/granulema-i-kista-zuba.html">про гранулему и кисту зуба</a>.</li>
+          <li><b>Пломбы и коронки</b>.</li>
+          <li><b>Каналы</b>: запломбирован ли канал, на всю ли длину, есть ли незапломбированный.</li>
+          <li><b>Уровень кости</b> вокруг зубов, то есть признаки пародонтита и убыль кости.</li>
+          <li>Ретинированные зубы, имплантаты, анатомию для планирования.</li>
+        </ul>
+        <p>Что программа видит лучше на КТ, а что на панорамном снимке, зависит от самого снимка: у каждого метода свои слепые зоны, это подробно разобрано в статье <a href="/blog/kt-ili-panoramnyy-snimok-zubov.html">КТ или панорамный снимок зубов</a>. Нейросеть не добавит на плоский снимок того, чего на нем не видно.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=ii-na-snimkah-zubov-diagnocat" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=ii-na-snimkah-zubov-diagnocat" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="tochnost" data-short="Насколько это точно">Насколько точно нейросеть читает снимки зубов?</h2>
+        <p>В обзорах исследований цифры выглядят прилично: чувствительность и специфичность чаще всего от 75 до 90%. Но почти каждый обзор в выводах пишет одно и то же: большинство работ сделаны задним числом на архивных снимках, без проверки на данных из других клиник, и риск искажений высокий. То есть это точность в условиях исследования, а не гарантия на вашем снимке.</p>
+        <table>
+          <thead><tr><th>Что ищет программа</th><th>Чувствительность</th><th>Специфичность</th><th>Оговорка авторов</th></tr></thead>
+          <tbody>
+            <tr><td>Кариес на прикусных снимках</td><td>87% (на кариесе только в эмали 71%)</td><td>89%</td><td>Мало качественных и внешне проверенных работ</td></tr>
+            <tr><td>Очаги у верхушек корней на КТ</td><td>88%</td><td>85%</td><td>Достоверность доказательств очень низкая, равенство с врачами не доказано</td></tr>
+            <tr><td>Убыль кости вокруг зубов</td><td>92%</td><td>75% (разброс между работами от 18 до 97%)</td><td>Высокий риск искажений, программа должна оставаться помощником</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: метаанализы в Japanese Dental Science Review (2024), Diagnostics (2026) и Journal of Dentistry (2026), сводные оценки по включенным исследованиям.</p>
+        <p>Отдельно о самом раннем кариесе: в эмали программы находят его заметно хуже, чем в более глубоком слое, дентине. Так что «чистый» отчет еще не значит, что начального кариеса нет.</p>
+
+        <h2 id="oshibki" data-short="Где программа ошибается">Где нейросеть ошибается на снимках?</h2>
+        <p>В обе стороны, и это видно на исследованиях именно Diagnocat. Когда программу проверили на КТ коренных зубов, она нашла почти все очаги у корней (чувствительность около 94% по зубам), но специфичность была всего 65%, а из зубов, которые она пометила, эндодонтисты подтвердили около 72%. Почти каждая третья метка оказалась лишней. В зубах с уже запломбированными каналами лишних меток стало еще больше, подтвердилась только половина с небольшим. Авторы прямо пишут: без контроля врача есть риск гипердиагностики и ненужного лечения.</p>
+        <p>На плоских прицельных снимках картина обратная. В другой работе Diagnocat сравнили с опытными эндодонтистами, а правильный ответ брали с КТ. Врачи по тем же плоским снимкам нашли 65% очагов, программа 48%, то есть больше половины пропустила. Зато там, где очага не было, программа почти не ошибалась, специфичность около 95%.</p>
+        <div class="hl-frame"><p><b>Программа может найти то, чего нет, и не увидеть то, что есть. Поэтому ее отчет начинается с вопросов к врачу, а не с записи на лечение.</b></p></div>
+        <p>Есть и вещи, которых в отчете не будет никогда. Болит ли зуб, на что реагирует, шатается ли, кровит ли десна, какая глубина кармана при зондировании, что с этим зубом делали раньше. И еще одно: по одному снимку программа не скажет, растет очаг у корня или уменьшается после прошлого лечения. Для этого врач сравнивает снимки разных лет.</p>
+
+        <h2 id="ne-diagnoz" data-short="Почему отчет не диагноз">Почему отчет программы это не диагноз и не план лечения?</h2>
+        <p>Потому что диагноз ставят по совокупности: жалобы, осмотр, тесты, снимок. Снимок только одна часть, и программа анализирует только ее. Даже авторы самых оптимистичных обзоров пишут, что такие системы должны оставаться инструментом поддержки решения, а не заменой клинического осмотра, пока нет проспективных исследований на реальных пациентах.</p>
+        <p>С планом лечения еще сложнее. Один и тот же очаг у корня лечат по-разному, от лечения каналов до удаления зуба, и выбор зависит от того, что с коронкой зуба, сколько осталось тканей, что вы планируете дальше, и от десятка вещей, которых на снимке нет. Нейросеть разметит пятно одинаково во всех этих случаях.</p>
+        <div class="callout callout-warn"><p>Если зуб сильно болит, есть отек щеки или десны, поднялась температура, ждать разбора отчета не нужно. Это повод обратиться к стоматологу в тот же день, а при отеке, который нарастает, мешает глотать или дышать, вызывать скорую.</p></div>
+
+        <h2 id="kak-chitat" data-short="Как читать отчет">Как пациенту читать отчет Diagnocat и что спросить у врача?</h2>
+        <p>Отчет удобен как карта разговора с врачом. Читайте его не как приговор, а как список мест, о которых стоит спросить.</p>
+        <ol class="steps">
+          <li>Найдите, какой это был снимок: КТ, панорамный или прицельный. От этого зависит, насколько подробно программа вообще могла что-то увидеть.</li>
+          <li>Отметьте зубы с метками и сгруппируйте их: кариес, корни и каналы, кость и десны.</li>
+          <li>Проценты рядом с находками, если они есть, это оценка самой программы. Не принимайте их за вероятность того, что зуб нужно лечить.</li>
+          <li>Сверьте метки с ощущениями: какой зуб болел, на что реагировал, что лечили раньше. Это ровно то, чего программа не знает.</li>
+          <li>Принесите отчет на прием и пройдитесь по нему вместе с врачом.</li>
+        </ol>
+        <p>Вопросы, которые стоит задать:</p>
+        <ul>
+          <li>Вы согласны с этой меткой или считаете ее лишней? Почему?</li>
+          <li>Этот очаг новый или он был на старых снимках? Он растет?</li>
+          <li>Что будет, если этот зуб пока не трогать и наблюдать?</li>
+          <li>Какие варианты лечения есть, кроме предложенного?</li>
+          <li>Нужен ли еще один снимок или тест, чтобы подтвердить находку?</li>
+        </ul>
+
+        <h2 id="chatgpt" data-short="Снимок в ChatGPT">Можно ли самому расшифровать снимок зубов в ChatGPT или другой нейросети?</h2>
+        <p>Можно попробовать, но верить результату нельзя. Diagnocat и похожие системы учили именно на стоматологических снимках, а Diagnocat прошел регистрацию как медизделие. Универсальные чат-боты этого не проходили, и это видно по цифрам. В исследовании 2026 года GPT-5 и Gemini искали обызвествления в пульпе зубов на фрагментах панорамных снимков: общая точность около 57% у обеих моделей, а при повторной загрузке тех же снимков ответы заметно расходились между собой. Авторы делают вывод, что для клинического применения это пока не годится.</p>
+        <p>Вторая проблема это данные. На снимке обычно стоят фамилия, дата рождения и название клиники, а сам снимок это сведения о вашем здоровье. Закон о персональных данных (152-ФЗ, статья 10) относит такие сведения к специальной категории, и клиника, например, не может обращаться с ними как с обычными. Загружая снимок в зарубежный чат-бот, вы сами отдаете эти данные сервису, условия хранения которых не контролируете.</p>
+        <p>Если все же хочется спросить нейросеть, обрежьте с картинки все личное и используйте ответ как список вопросов к врачу, а не как вывод. Как проверять медицинские ответы чат-ботов, подробно разобрано в статье <a href="/blog/kak-proverit-medicinskiy-sovet-neyroseti.html">как проверить медицинский совет нейросети</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: вам выдали отчет нейросети по снимку</h2>
+        <ul class="checklist">
+          <li>Отчет это подсказка, а не диагноз. Лечение по нему не начинают.</li>
+          <li>Узнайте, по какому снимку сделан отчет: КТ или плоский.</li>
+          <li>Выпишите зубы с метками и вопросы к каждому.</li>
+          <li>Вспомните, какие зубы болели и что лечили раньше.</li>
+          <li>Спросите врача, с какими метками он согласен, а с какими нет.</li>
+          <li>Если программа нашла много, а вы ничего не чувствуете, уточните, что можно наблюдать.</li>
+          <li>Сильная боль, отек, температура: к стоматологу сразу, не дожидаясь разбора отчета.</li>
+          <li>Снимок с вашими данными в чат-боты не загружайте.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья не заменяет осмотр врача и не ставит диагноз. Отчет любой программы анализа снимков, как и эта статья, только помогает подготовиться к разговору со стоматологом. Диагноз и план лечения определяет врач после осмотра.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Diagnocat: что это в стоматологии?</summary><p>Это программа на нейросети, которая анализирует стоматологические снимки: КТ, панорамные и прицельные. Она размечает каждый зуб и подсвечивает возможный кариес, очаги у корней, пломбы, каналы и убыль кости, а затем собирает отчет. Пользуются ей врачи и клиники, окончательное решение принимает врач.</p></details>
+        <details class="faq"><summary>Диагнокат зарегистрирован как медицинское изделие?</summary><p>Да. Росздравнадзор выдал регистрационное удостоверение № РЗН 2024/23904 от 12 ноября 2024 года на программное обеспечение Diagnocat для обработки и анализа стоматологических рентгеновских снимков. Производитель указан как российская компания ООО «Диагнокат».</p></details>
+        <details class="faq"><summary>Можно ли доверять расшифровке КТ зубов нейросетью?</summary><p>Как подсказке можно, как диагнозу нет. В обзорах исследований такие программы находят большинство проблем, но и ошибаются в обе стороны: в одной работе по КТ коренных зубов почти каждую третью метку Diagnocat эндодонтисты не подтвердили. Поэтому каждую находку врач сверяет с осмотром.</p></details>
+        <details class="faq"><summary>Можно ли расшифровать снимок зубов онлайн самостоятельно?</summary><p>Загрузить снимок в чат-бот технически можно, но точность у универсальных нейросетей на стоматологических снимках низкая, а ответы на одном и том же снимке расходятся. Кроме того, на снимке ваши личные данные и сведения о здоровье. Надежнее попросить описание у врача или рентгенолога.</p></details>
+        <details class="faq"><summary>Программа нашла кариес, а врач говорит, что лечить не нужно. Кто прав?</summary><p>Спросите врача, почему он не согласен с меткой: это нормальный вопрос. Программа может ошибиться: в исследованиях у таких систем есть и пропуски, и лишние метки. Врач видит зуб вживую, может проверить его другими способами и знает то, чего нет на снимке.</p></details>
+        <details class="faq"><summary>Заменит ли нейросеть стоматолога-рентгенолога?</summary><p>По данным на сегодня нет. Обзоры исследований отмечают, что равенство таких программ с врачами не доказано, работ на реальных пациентах мало, и авторы рекомендуют использовать их как инструмент поддержки решения, а не замену клинического осмотра.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://diagnocat.ru/files/legal/registraczionnoe-udostoverenie-na-prikladnoe-po-diagnocat.pdf" rel="nofollow noopener" target="_blank">Регистрационное удостоверение на медицинское изделие № РЗН 2024/23904 от 12.11.2024. Прикладное программное обеспечение Diagnocat для обработки и анализа стоматологических рентгеновских снимков. Росздравнадзор (скан на сайте производителя)</a>; о компании: <a href="https://diagnocat.ru/about-us" rel="nofollow noopener" target="_blank">страница «О нас» Diagnocat</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/38450159/" rel="nofollow noopener" target="_blank">Diagnostic performance of artificial intelligence-aided caries detection on bitewing radiographs: a systematic review and meta-analysis. Japanese Dental Science Review, 2024</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/43028477/" rel="nofollow noopener" target="_blank">Diagnostic Performance of Artificial Intelligence for the Detection and Segmentation of Periapical Lesions on Cone-Beam Computed Tomography: A Systematic Review and Meta-Analysis. Diagnostics, 2026</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/43126268/" rel="nofollow noopener" target="_blank">Artificial intelligence for the detection of periodontal and alveolar bone loss in dental radiographs: A systematic review and meta-analysis. Journal of Dentistry, 2026</a></li>
+          <li>Исследования Diagnocat: <a href="https://pubmed.ncbi.nlm.nih.gov/40456383/" rel="nofollow noopener" target="_blank">Diagnostic accuracy of an artificial intelligence-based platform in detecting periapical radiolucencies on cone-beam computed tomography scans of molars. Journal of Dentistry, 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40317970/" rel="nofollow noopener" target="_blank">The detection of apical radiolucencies in periapical radiographs: A comparison between an artificial intelligence platform and expert endodontists with CBCT serving as the diagnostic benchmark. International Endodontic Journal, 2025</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/42892688/" rel="nofollow noopener" target="_blank">Diagnostic performance of multimodal large language models in detecting pulp stones on panoramic radiographs. BMC Oral Health, 2026</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных», статья 10. Специальные категории персональных данных</a></li>
+        </ol>
+      </section>
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="ii-na-snimkah-zubov-diagnocat" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/chatgpt-o-zdorove-mozhno-li.html"><span class="rel-meta">Нейросети и здоровье · 11 мин</span><b>Можно ли спрашивать ChatGPT о здоровье: что можно, что нельзя</b></a>
+    <a class="rel" href="/blog/neyroseti-v-medicine-primery.html"><span class="rel-meta">Нейросети и здоровье · 15 мин</span><b>Нейросети в медицине: 10 примеров, которые уже работают</b></a>
+    <a class="rel" href="/blog/fantomnaya-vibraciya-telefona.html"><span class="rel-meta">Нейросети и здоровье · 13 мин</span><b>Фантомная вибрация телефона: что это и стоит ли волноваться</b></a>
+    <a class="rel" href="/blog/rasshifrovka-analizov-neyrosetyu.html"><span class="rel-meta">Нейросети и здоровье · 13 мин</span><b>Расшифровка анализов нейросетью: как спросить и где она ошибается</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=ii-na-snimkah-zubov-diagnocat" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when">1 799 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=ii-na-snimkah-zubov-diagnocat" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=ii-na-snimkah-zubov-diagnocat" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Diagnocat: что это</a></li>
+    <li><a href="#chto-nahodit" data-toc="chto-nahodit">3. Что программа находит</a></li>
+    <li><a href="#tochnost" data-toc="tochnost">4. Насколько это точно</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">5. Где программа ошибается</a></li>
+    <li><a href="#ne-diagnoz" data-toc="ne-diagnoz">6. Почему отчет не диагноз</a></li>
+    <li><a href="#kak-chitat" data-toc="kak-chitat">7. Как читать отчет</a></li>
+    <li><a href="#chatgpt" data-toc="chatgpt">8. Снимок в ChatGPT</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

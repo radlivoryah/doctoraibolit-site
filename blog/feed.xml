@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-foto-besplatno.png" type="image/png"/>
 </item>
 <item>
+<title>ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач</title>
+<link>https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети и здоровье</category>
+<description>Diagnocat и похожие программы размечают на КТ и панорамном снимке кариес, очаги у верхушек корней, пломбы, каналы и уровень кости. Но отчет это подсказка, а не диагноз. Разбираем точность по исследованиям, где программа ошибается, как читать отчет и стоит ли грузить снимок в ChatGPT.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ii-na-snimkah-zubov-diagnocat.png" type="image/png"/>
+</item>
+<item>
 <title>Сколько стоит свой ИИ-ассистент в месяц: чек по подпискам</title>
 <link>https://khairovmultiverse.com/blog/skolko-stoit-svoy-ii-assistent.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-stoit-svoy-ii-assistent.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Да, за 10 минут, если текст готов: вставляете его в Gamma, выбираете режим и выгружаете PPTX или PDF. Разбираем шаги, бесплатный лимит Gamma, аналоги в России (ГигаЧат, Алиса AI), промпт для структуры и что нельзя загружать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-prezentaciy.png" type="image/png"/>
-</item>
-<item>
-<title>Навыки (skills) в Claude: что это и как ими пользоваться</title>
-<link>https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/navyki-skills-claude-chto-eto.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Навык в Claude это папка с файлом SKILL.md, инструкциями и скриптами, которую нейросеть подгружает только под подходящую задачу. Разбираем, где навыки работают, что включить в настройках, как сделать свой навык и почему чужие навыки ставят только из доверенных источников.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/navyki-skills-claude-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
