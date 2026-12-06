@@ -63,7 +63,7 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
     <p class="kick">Бесплатный PDF · 12 страниц</p>
     <h1>Первый вечер со <em>своим секретарем</em></h1>
     <p class="lead">Что купить и сколько это стоит в месяц, чего помощнику на нейросетях не давать никогда и пять заданий на первую неделю. Читается с телефона минут за десять, кода внутри нет.</p>
-    <a class="btn lm-cta" href="https://t.me/doctorAImetod_bot?start=lm-th" onclick="try{ym(113066474,'reachGoal','lm_pdf_click')}catch(e){}">Забрать PDF в Telegram</a>
+    <a class="btn lm-cta" href="https://t.me/doctorAImetod_bot?start=lm-site" onclick="try{ym(113066474,'reachGoal','lm_pdf_click')}catch(e){}">Забрать PDF в Telegram</a>
     <p class="lm-small">Бот пришлет файл сразу, оплачивать ничего не нужно.</p>
   </div>
   <div class="lm-pages" aria-label="Страницы PDF">
@@ -99,7 +99,7 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
 
 <section><div class="wrap lm-end">
   <h2>Забери и прочитай сегодня вечером</h2>
-  <a class="btn lm-cta" href="https://t.me/doctorAImetod_bot?start=lm-th" onclick="try{ym(113066474,'reachGoal','lm_pdf_click')}catch(e){}">Забрать PDF в Telegram</a>
+  <a class="btn lm-cta" href="https://t.me/doctorAImetod_bot?start=lm-site" onclick="try{ym(113066474,'reachGoal','lm_pdf_click')}catch(e){}">Забрать PDF в Telegram</a>
   <div class="lm-links">
     <a href="https://t.me/dr_khairov_multiverse">Канал @dr_khairov_multiverse</a>
     <a href="/ildar/">Обо мне и прием</a>
@@ -114,4 +114,8 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
   </div>
   <div class="soc"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div>
 </div></footer>
+<script>(function(){var q=new URLSearchParams(location.search),s=(q.get('utm_source')||'').toLowerCase(),r=document.referrer;
+var m={threads:'lm-th',instagram:'lm-ig',youtube:'lm-yt',tiktok:'lm-tt',telegram:'lm-tg'};
+var t=m[s]||(/threads\.(net|com)/.test(r)?'lm-th':/instagram\.com/.test(r)?'lm-ig':/youtube\.com|youtu\.be/.test(r)?'lm-yt':null);
+if(t)document.querySelectorAll('a.lm-cta').forEach(function(a){a.href=a.href.replace('start=lm-site','start='+t)});})();</script>
 </body></html>
