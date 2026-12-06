@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Профессиональная чистка зубов: что входит, как часто делать и вредно ли это</title>
+<link>https://khairovmultiverse.com/blog/professionalnaya-chistka-zubov.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/professionalnaya-chistka-zubov.html</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Профчистка у стоматолога снимает камень и налет, а не эмаль. Разбираем этапы (ультразвук, Air Flow, полировка, фтор), чем она отличается от отбеливания, как часто ее делать по рекомендациям, что нормально после, противопоказания, беременность, импланты и брекеты.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/professionalnaya-chistka-zubov.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</title>
 <link>https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Навык в Claude это папка с файлом SKILL.md, инструкциями и скриптами, которую нейросеть подгружает только под подходящую задачу. Разбираем, где навыки работают, что включить в настройках, как сделать свой навык и почему чужие навыки ставят только из доверенных источников.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/navyki-skills-claude-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</title>
-<link>https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Локальная модель не отправляет ваши тексты в интернет, а облачный агент на вашем компьютере отправляет все, что прочитал. Разбираем, какие папки и права давать нейросети, зачем отдельный пользователь, бэкап перед работой агента и шифрование диска BitLocker или FileVault.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" type="image/png"/>
 </item>
 </channel>
 </rss>
