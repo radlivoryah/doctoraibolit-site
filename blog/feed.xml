@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Музыка нейросетью: как сделать песню в Suno и кому принадлежат права на трек</title>
+<link>https://khairovmultiverse.com/blog/muzyka-neyrosetyu-suno.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/muzyka-neyrosetyu-suno.html</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Песню в Suno можно сделать бесплатно: текст, стиль, два варианта на запрос, продление трека. Но на бесплатном тарифе права у Suno и только личное использование. Разбираем шаги, тарифы на декабрь 2026, русский язык, YouTube и Content ID, альтернативы.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/muzyka-neyrosetyu-suno.png" type="image/png"/>
+</item>
 <item>
 <title>Зубная нить: как правильно пользоваться и нужна ли она на самом деле</title>
 <link>https://khairovmultiverse.com/blog/zubnaya-nit-kak-polzovatsya.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Память, SSD и видеокарты дорожают, потому что дата-центры под нейросети скупают серверную DRAM, HBM и корпоративные SSD, а производители отдают им мощности. Разбираем контрактные цены 2025-2026, отчеты Micron, SK hynix, NVIDIA и что это значит для обычного железа.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/rynok-zheleza-2026-pochemu-podorozhali.png" type="image/png"/>
-</item>
-<item>
-<title>Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить</title>
-<link>https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/remont-i-sborka-pk-s-neyrosetyu.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Нейросеть помогает собрать ПК: подсказывает, что проверить в совместимости, объясняет руководство платы, расшифровывает индикаторы и код синего экрана. Финальное слово за сайтом производителя. Разбираем подбор, сборку, диагностику, ошибки нейросети и безопасность.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/remont-i-sborka-pk-s-neyrosetyu.png" type="image/png"/>
 </item>
 </channel>
 </rss>
