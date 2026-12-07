@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/karies-nachalnaya-stadiya-bez-sverleniya.png" type="image/png"/>
 </item>
 <item>
+<title>Агент сказал «готово», а не работает: как проверять работу ИИ</title>
+<link>https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Нейросеть и агент пишут «готово» уверенно, даже когда ничего не сделано: так их учили отвечать. Проверять нужно результат, а не отчет. Разбираем, почему нейросеть врет, сколько ошибаются агенты по исследованиям и шесть простых правил проверки без программирования.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/agent-skazal-gotovo-kak-proveryat-rabotu-ii.png" type="image/png"/>
+</item>
+<item>
 <title>Зубная нить: как правильно пользоваться и нужна ли она на самом деле</title>
 <link>https://khairovmultiverse.com/blog/zubnaya-nit-kak-polzovatsya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/zubnaya-nit-kak-polzovatsya.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Для домашнего ИИ-сервера решает память, в которую влезет модель. Mac mini дает до 64 ГБ общей памяти и тишину, DGX Spark 128 ГБ под модели до 200 млрд параметров, Jetson подходит для небольших проектов, своя сборка гибче. Сравниваем по официальным данным: память, цены, шум и потребление.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/svoy-ii-server-doma.png" type="image/png"/>
-</item>
-<item>
-<title>Скол зуба: что делать сразу и как его восстанавливают</title>
-<link>https://khairovmultiverse.com/blog/skol-zuba-chto-delat.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/skol-zuba-chto-delat.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Откололся кусок зуба? Сохраните отломок в молоке или слюне и покажитесь стоматологу, а при боли, крови или розовой точке в тот же день. Разбираем первые часы, виды сколов, способы восстановления, сколы у детей и профилактику.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/skol-zuba-chto-delat.png" type="image/png"/>
 </item>
 </channel>
 </rss>
