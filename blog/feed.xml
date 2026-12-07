@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/muzyka-neyrosetyu-suno.png" type="image/png"/>
 </item>
 <item>
+<title>Медицинская нейросеть онлайн: какие сервисы для пациентов работают в России</title>
+<link>https://khairovmultiverse.com/blog/medicinskie-neyroseti-dlya-pacientov.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/medicinskie-neyroseti-dlya-pacientov.html</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети и здоровье</category>
+<description>Медицинская нейросеть онлайн в России есть: Алиса AI, ГигаЧат, помощник СберЗдоровья и сайты расшифровки анализов. Разбираем по официальным условиям, что умеет каждый сервис, где граница с врачом и какие данные туда не отправлять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/medicinskie-neyroseti-dlya-pacientov.png" type="image/png"/>
+</item>
+<item>
 <title>Кариес в начальной стадии: можно ли вылечить без сверления</title>
 <link>https://khairovmultiverse.com/blog/karies-nachalnaya-stadiya-bez-sverleniya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/karies-nachalnaya-stadiya-bez-sverleniya.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Нет, удалять зуб с гранулемой или кистой нужно не всегда: многие очаги у корня заживают после лечения каналов. Стоматолог объясняет, чем гранулема отличается от кисты, почему их не различить по снимку, как лечат и когда зуб все же удаляют.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/granulema-i-kista-zuba.png" type="image/png"/>
-</item>
-<item>
-<title>DeepSeek: как пользоваться бесплатно и какие лимиты</title>
-<link>https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html</guid>
-<pubDate>Thu, 03 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Чат DeepSeek бесплатный, но без регистрации не работает: нужен вход по почте или телефону. Разбираем модели V4 и R1, режимы рассуждений и поиска, что известно о лимитах, цены API, где хранятся данные и как запустить модель у себя.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/deepseek-kak-polzovatsya-besplatno.png" type="image/png"/>
 </item>
 </channel>
 </rss>
