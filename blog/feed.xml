@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/karies-nachalnaya-stadiya-bez-sverleniya.png" type="image/png"/>
 </item>
 <item>
+<title>Анестезия у стоматолога: сколько отходит заморозка и безопасно ли это</title>
+<link>https://khairovmultiverse.com/blog/anesteziya-u-stomatologa-skolko-othodit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/anesteziya-u-stomatologa-skolko-othodit.html</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Заморозка у стоматолога обычно отходит за два-три часа, нижняя челюсть держит дольше верхней. Разбираем виды анестезии, что нельзя, пока губа онемела, аллергию и реакцию на адреналин, беременность и давление, почему анестезия иногда не берет и когда звонить врачу.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/anesteziya-u-stomatologa-skolko-othodit.png" type="image/png"/>
+</item>
+<item>
 <title>Агент сказал «готово», а не работает: как проверять работу ИИ</title>
 <link>https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Винир это тонкая накладка на переднюю поверхность зуба: меняет цвет и форму, но зуб чаще всего немного обтачивают, и это навсегда. Разбираем виды виниров, отличие от коронки, кому они не подходят, можно ли без обточки и сколько служат.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/viniry-chto-eto-i-otlichie-ot-koronok.png" type="image/png"/>
-</item>
-<item>
-<title>Свой ИИ-сервер дома: Mac mini, NVIDIA DGX Spark/Jetson или своя сборка</title>
-<link>https://khairovmultiverse.com/blog/svoy-ii-server-doma.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/svoy-ii-server-doma.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Для домашнего ИИ-сервера решает память, в которую влезет модель. Mac mini дает до 64 ГБ общей памяти и тишину, DGX Spark 128 ГБ под модели до 200 млрд параметров, Jetson подходит для небольших проектов, своя сборка гибче. Сравниваем по официальным данным: память, цены, шум и потребление.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/svoy-ii-server-doma.png" type="image/png"/>
 </item>
 </channel>
 </rss>
