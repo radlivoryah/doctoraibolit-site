@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии</title>
+<meta name="description" content="Фамилии мало: пациента узнают по дате, редкому диагнозу, профессии, снимку и даже по реконструкции лица из МРТ. Разбираем 12 признаков, как убрать каждый, что делать со снимками и DICOM, что говорят 152-ФЗ и 323-ФЗ, и чек-лист перед отправкой случая в нейросеть." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="vrachu" />
+<meta name="published" content="2026-12-07" />
+<meta name="updated" content="2026-12-07" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html" />
+<meta property="og:title" content="Фамилию убрали. Пациента все равно узнают" />
+<meta property="og:description" content="12 признаков, которые выдают пациента в клиническом случае, и как убрать каждый до того, как вставить текст в нейросеть или показать коллегам." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/obezlichivanie-medicinskih-dannyh-priznaki.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-07" />
+<meta property="article:modified_time" content="2026-12-07" />
+<meta property="article:section" content="Врачу" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/obezlichivanie-medicinskih-dannyh-priznaki.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html#article",
+   "headline": "Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии",
+   "description": "Фамилии мало: пациента узнают по дате, редкому диагнозу, профессии, снимку и даже по реконструкции лица из МРТ. Разбираем 12 признаков, как убрать каждый, что делать со снимками и DICOM, что говорят 152-ФЗ и 323-ФЗ, и чек-лист перед отправкой случая в нейросеть.",
+   "image": "https://khairovmultiverse.com/blog/img/obezlichivanie-medicinskih-dannyh-priznaki.png",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html",
+   "articleSection": "Врачу",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Врачу",
+     "item": "https://khairovmultiverse.com/blog/vrachu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии",
+     "item": "https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое обезличивание медицинских данных простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это такая обработка данных, после которой без дополнительной информации уже нельзя понять, о каком человеке речь. Так его определяет пункт 9 статьи 3 закона 152-ФЗ. Для медицинских данных это значит убрать не только фамилию, но и все косвенные признаки: даты, номера, место, профессию, редкие детали."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Достаточно ли убрать ФИО, чтобы случай стал обезличенным?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. В работе Sweeney 87% жителей США однозначно определялись по индексу, полу и дате рождения, без всякого имени. В клиническом случае ту же роль играют дата операции, город, профессия и редкий диагноз."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли отправить в нейросеть рентгеновский снимок пациента?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Безопаснее отправлять скриншот нужного фрагмента, без шапки, подписей и с переименованным файлом. Исходный DICOM-файл содержит в служебных полях имя, дату рождения и учреждение, даже если на картинке их не видно. Для КТ и МРТ головы учитывайте, что по объемной реконструкции можно восстановить лицо."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как обезличить персональные данные в тексте: пример замены?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "«Иванова Мария, 12.03.1984 г. р., учитель школы № 5 в небольшом городе» превращается в «пациентка около 40 лет». Дата операции становится сроком: «через 3 месяца после удаления». Яркая деталь вроде «упала на свадьбе брата» заменяется на «травма при падении»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли согласие пациента, если случай обезличен?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если данные действительно обезличены, пациента по ним определить нельзя. Но редкий случай часто нельзя обезличить полностью, и тогда для публикации или показа нужно письменное согласие: статья 13 закона 323-ФЗ допускает разглашение для публикации и обучения с письменного согласия пациента или его законного представителя. Порядок оформления согласия в учреждении уточняйте у юриста клиники."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему голосовую запись приема нельзя просто отправить в нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Голос сам по себе узнают родственники и коллеги, а в записи приема почти всегда звучат имя пациента, даты и детали. Надежнее сначала получить текст расшифровки, вычистить из него все двенадцать признаков и только потом отправлять."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>45</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>11</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>10</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>11</b></a>
+    <a class="nav-item on" href="/blog/vrachu/"><span>Врачу</span><b>8</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>5</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/vrachu/">Врачу</a></p>
+<p class="meta"><a href="/blog/vrachu/">Врачу</a> · 13 мин · обновлено 7 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии</h1>
+        <p class="lede">Фамилию убрали, а пациента все равно узнают: по дате операции, по редкому диагнозу, по профессии, по шапке снимка. Разбираем 12 таких признаков и как убрать каждый, прежде чем случай уйдет в нейросеть, в чат коллег или в блог.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/obezlichivanie-medicinskih-dannyh-priznaki.png" alt="Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#priznaki">12 признаков пациента</a></li>
+  <li><a href="#pochemu-malo">Почему фамилии мало</a></li>
+  <li><a href="#snimki">Снимки и DICOM</a></li>
+  <li><a href="#zakon">Что говорит закон</a></li>
+  <li><a href="#kak-perepisat">Как переписать случай</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Обезличенными данные становятся не тогда, когда из них убрали фамилию, а когда по ним уже нельзя понять, о каком человеке речь. Пациента выдают даты, номера документов, город, профессия, редкий диагноз, лицо и татуировки на фото, служебные поля снимка, голос в записи, шапка документа с клиникой и врачом и любые запоминающиеся детали истории. Каждый из этих признаков по отдельности кажется безобидным, а вместе они складываются в конкретного человека. Перед отправкой случая в нейросеть уберите или обобщите все двенадцать, а снимки передавайте скриншотом без подписей, а не исходным файлом.</p></div>
+
+        <p>Ситуация знакомая: интересный случай, хочется спросить нейросеть про дифференциальный ряд, показать коллегам в чате или разобрать в блоге. Рука сама стирает фамилию и, кажется, дело сделано. Только по закону персональными данными считается любая информация о человеке, которого можно определить прямо или косвенно, и это «косвенно» как раз про все, что осталось в тексте после фамилии. Ниже двенадцать признаков, по которым узнают чаще всего, что с ними делать, отдельно про снимки и DICOM и короткий чек-лист в конце. Про то, можно ли вообще вести документацию с нейросетью и что с зарубежными сервисами, мы подробно писали в статье <a href="/blog/medicinskaya-dokumentaciya-i-neyroset.html">«Медицинская документация и нейросеть»</a>, здесь только практика: что вычеркивать.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Данные обезличены, только если без дополнительной информации нельзя понять, чьи они. Убранная фамилия этого не гарантирует.</li>
+          <li>В исследовании Sweeney 87% населения США однозначно определялись всего по трем полям: индекс, пол и дата рождения.</li>
+          <li>Самые опасные признаки в клинике: точные даты, редкий диагноз, место работы, лицо и служебные поля снимков.</li>
+          <li>Снимок отправляйте скриншотом нужного фрагмента, без шапки и подписей. Исходный DICOM-файл несет имя пациента внутри.</li>
+          <li>Сведения о здоровье по 152-ФЗ относятся к специальной категории данных, а сам факт обращения к врачу уже врачебная тайна по 323-ФЗ.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Обезличивание</dt><dd>Действия, после которых без дополнительной информации нельзя определить, какому человеку принадлежат данные (п. 9 ст. 3 152-ФЗ).</dd>
+          <dt>Реидентификация</dt><dd>Обратный процесс: человека узнают по остаткам данных, сопоставив их с другими источниками.</dd>
+          <dt>Косвенный идентификатор</dt><dd>Признак, который сам по себе не называет человека (возраст, город, профессия), но в сочетании с другими указывает на него.</dd>
+          <dt>DICOM-теги</dt><dd>Служебные поля внутри файла снимка: имя, дата рождения, номер исследования, учреждение, аппарат.</dd>
+        </dl>
+
+        <h2 id="priznaki" data-short="12 признаков пациента">Какие 12 признаков выдают пациента, кроме фамилии?</h2>
+        <p>Первые шесть называют человека почти напрямую, остальные шесть узнают в сочетании: коллега из того же города, родственник, сам пациент, который случайно наткнулся на пост. Таблицу удобно держать открытой, когда переписываете случай.</p>
+        <table>
+          <thead><tr><th>Признак</th><th>Почему узнают</th><th>Как убрать</th></tr></thead>
+          <tbody>
+            <tr><td>1. ФИО и инициалы</td><td>Инициалы плюс возраст и город часто сужают круг до одного человека</td><td>Убрать полностью, не заменять инициалами. Писать «пациент», «пациентка»</td></tr>
+            <tr><td>2. Даты рождения, приема, операции</td><td>Дата рождения входит в тройку полей из исследования Sweeney; дата операции совпадает с записью в расписании клиники</td><td>Возраст диапазоном («около 40»), события по относительной шкале: «через 3 месяца после удаления»</td></tr>
+            <tr><td>3. Номер карты, полиса, СНИЛС</td><td>Это прямые идентификаторы: по номеру человека находят в базе за секунды</td><td>Удалить. Номер карты часто прячется в шапке выписки и в названии файла</td></tr>
+            <tr><td>4. Адрес и город</td><td>При редком случае город почти равен фамилии: таких пациентов в регионе единицы</td><td>Убрать адрес совсем, город оставлять только если он нужен по смыслу, и то регионом</td></tr>
+            <tr><td>5. Телефон и почта</td><td>Прямой контакт, по нему находят и имя, и аккаунты в соцсетях</td><td>Удалить. Проверить подписи писем и пересланные сообщения в тексте</td></tr>
+            <tr><td>6. Место работы и профессия</td><td>«Хирург нашей больницы» или «солист местного театра» узнается без всякой фамилии</td><td>Оставлять только если профессия важна клинически, и то обобщенно: «работа с нагрузкой на голос»</td></tr>
+            <tr><td>7. Редкий диагноз или сочетание</td><td>Чем реже случай, тем меньше людей подходит под описание, иногда один</td><td>Не публиковать редкий случай без письменного согласия. В запросе к нейросети убрать все, кроме клинически нужного</td></tr>
+            <tr><td>8. Лицо, татуировки, украшения на фото</td><td>Лицо узнают люди и программы, татуировку и пирсинг узнают знакомые</td><td>Кадрировать только зону интереса. Черная полоса на глазах не гарантирует, что лицо не узнают</td></tr>
+            <tr><td>9. Метаданные снимков и DICOM-теги</td><td>Имя, дата рождения и учреждение записаны внутри файла, даже если на картинке их нет</td><td>Отправлять скриншот, а не файл. Подробно в разделе про снимки ниже</td></tr>
+            <tr><td>10. Голос в записи</td><td>Голос узнают родственники и коллеги, а в записи приема пациент еще и называет себя</td><td>Отправлять текст расшифровки, а не аудио. Из текста вычистить имена и обращения</td></tr>
+            <tr><td>11. Имя врача и клиники в шапке</td><td>Зная врача и дату, пациента вычисляют по расписанию; шапка выдает и вас самих</td><td>Копировать только содержательную часть документа, без бланка, печати и подписи</td></tr>
+            <tr><td>12. Запоминающиеся детали истории</td><td>«Упал с лошади на свадьбе брата» помнят все гости этой свадьбы</td><td>Заменить на клинически равноценное: «травма при падении с высоты своего роста»</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Признаки 1, 2, 4 опираются на определение персональных данных в ст. 3 152-ФЗ и работу Sweeney (2000), признаки 8 и 9 на исследование Schwarz (2019) и профиль обезличивания стандарта DICOM PS3.15. Источники в конце статьи.</p>
+        <div class="hl-frame"><p><b>Проверочный вопрос один: узнает ли этого человека тот, кто его знает? Если да, данные не обезличены.</b></p></div>
+
+        <h2 id="pochemu-malo" data-short="Почему фамилии мало">Почему убрать фамилию мало: что показали исследования реидентификации</h2>
+        <p>Потому что люди различаются не только именем. Латанья Суини (Latanya Sweeney) в 2000 году посчитала по данным переписи США 1990 года, сколько людей однозначно определяются тремя простыми полями. Результат: 87% населения, 216 из 248 миллионов человек, скорее всего узнаются только по почтовому индексу, полу и дате рождения. Если вместо индекса взять город, однозначно определяется около половины, 53%. Даже на уровне округа это 18%.</p>
+        <p>В той же работе Суини описывает, как это выглядит на практике. Медицинские базы штатов собирали и передавали без имен, но с индексом, датой рождения и полом. Список избирателей города Кембридж с именами и теми же тремя полями она купила за двадцать долларов. Совпадение полей привязывает диагнозы, процедуры и лекарства к конкретным людям с именами.</p>
+        <p>Со снимками история еще наглядней. В 2019 году группа из клиники Мэйо реконструировала лица 84 добровольцев по их МРТ головы и дала эти изображения обычной программе распознавания лиц. Для 70 из 84 человек, это 83%, программа первым вариантом выбрала правильный снимок к фотографии, а в первую пятерку правильный попал у 80 из 84. Снимок без имени в шапке все еще может быть лицом.</p>
+        <div class="callout callout-note"><p>Цифры Суини посчитаны для США, где индекс маленький и дату рождения легко найти. Для российского города точных цифр мы не нашли, но принцип тот же: каждое лишнее поле сужает круг, и для редкого случая хватает двух-трех.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Методичка «ИИ в практике врача».</strong> 1 799 ₽. 24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p>
+  <a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=metodichka&amp;utm_content=obezlichivanie-medicinskih-dannyh-priznaki" data-goal="cta_inline">Подробнее о методичке</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=metodichka&amp;utm_content=obezlichivanie-medicinskih-dannyh-priznaki" data-goal="article_third">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="snimki" data-short="Снимки и DICOM">Как обезличить снимок и DICOM-файл перед отправкой?</h2>
+        <p>Самый надежный путь для врача без инструментов: не отправлять файл вообще, а отправлять картинку нужного фрагмента. Внутри DICOM-файла, кроме изображения, лежит заголовок со служебными полями, среди них имя пациента, дата рождения, номер исследования, учреждение. Стандарт DICOM прямо перечисляет такие поля в профиле обезличивания и отдельно предупреждает: данные могут быть «впечатаны» прямо в пиксели изображения, а еще прятаться в частных полях производителя, которые обычный список не покрывает.</p>
+        <ol class="steps">
+          <li>Откройте снимок в просмотрщике и выведите на экран только зону интереса.</li>
+          <li>Сделайте скриншот так, чтобы в кадр не попали шапка с ФИО, дата, номер исследования, название клиники и аппарата.</li>
+          <li>Если подписи «впечатаны» в сам снимок, так что их не убрать настройками просмотрщика, обрежьте их или закрасьте сплошной заливкой, а не размытием.</li>
+          <li>Переименуйте файл. «Иванова_ОПТГ_12.03.png» в названии выдает все, что вы старательно обрезали.</li>
+          <li>Для КТ и МРТ головы не отправляйте объемные реконструкции с мягкими тканями: по МРТ головы лицо уже восстанавливали и узнавали программой, это исследование выше.</li>
+          <li>Если файл все же нужен целиком (например, коллеге для расчета), пусть его обезличит клиника штатным инструментом или вы передадите его по защищенному каналу внутри учреждения, а не через чат-бот.</li>
+        </ol>
+        <p>Про то, что программы на снимках зубов видят и где решает врач, мы писали в статье <a href="/blog/ii-na-snimkah-zubov-diagnocat.html">«ИИ на снимках зубов»</a>.</p>
+
+        <h2 id="zakon" data-short="Что говорит закон">Что такое обезличивание персональных данных по закону?</h2>
+        <p>По пункту 9 статьи 3 закона 152-ФЗ обезличивание это действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность персональных данных конкретному субъекту. А персональные данные по пункту 1 той же статьи это любая информация, относящаяся к прямо или косвенно определяемому человеку. Отсюда и вся логика этой статьи: пока пациента можно определить косвенно, данные остаются персональными.</p>
+        <p>Для медицины планка выше. Статья 10 152-ФЗ относит сведения о состоянии здоровья к специальным категориям персональных данных, их обработка не допускается, кроме случаев, перечисленных в законе. А статья 13 закона 323-ФЗ называет врачебной тайной не только диагноз, но и сам факт обращения за медицинской помощью, состояние здоровья и иные сведения, полученные при обследовании и лечении. Передавать их другим людям, в том числе для публикации в научных изданиях и использования в учебном процессе, можно с письменного согласия пациента или его законного представителя, кроме случаев, прямо перечисленных в той же статье.</p>
+        <div class="callout callout-warn"><p>Обезличенный текст и согласие пациента не взаимозаменяемы. Если случай редкий и полностью обезличить его не получается, а показать его нужно в блоге, на конференции или в публикации, нужно письменное согласие. Как оформлять его в вашем учреждении, решает клиника с юристом.</p></div>
+
+        <h2 id="kak-perepisat" data-short="Как переписать случай">Как обезличить клинический случай, чтобы вставить его в нейросеть?</h2>
+        <p>Задайте себе другой вопрос: что нейросети нужно, чтобы ответить. Почти всегда это возраст диапазоном, пол, жалобы, анамнез в общих словах, объективные данные, результаты исследований и ваш вопрос. Все остальное в запросе лишнее, и убирать его проще, чем потом жалеть.</p>
+        <ol class="steps">
+          <li>Скопируйте в отдельный файл только клиническую часть, без бланка и шапки.</li>
+          <li>Пройдитесь по двенадцати признакам из таблицы и вычеркните или обобщите каждый.</li>
+          <li>Точные даты замените интервалами: «два года назад», «на 5-е сутки».</li>
+          <li>Цифры анализов оставьте, а номера и даты исследований уберите.</li>
+          <li>Прочитайте текст глазами коллеги из того же города: узнает ли он пациента? Если сомневаетесь, обобщите еще.</li>
+          <li>Ответ нейросети сверяйте с рекомендациями, решение по пациенту остается за вами.</li>
+        </ol>
+        <p>Если хочется сразу начать с готовых безопасных формулировок, в боте <a href="https://t.me/doctorAImetod_bot?start=free">@doctorAImetod_bot</a> есть бесплатные «30 запросов для врача», а в методичке «ИИ в практике врача» (<a href="/metodichka.html">подробнее</a>) отдельно разобраны четыре зоны, куда нейросети пускать нельзя. Где хранятся данные в российских сервисах, смотрите в статье <a href="/blog/rossiyskie-neyroseti-dlya-vracha.html">«Российские нейросети для врача»</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как вставить случай в чат</h2>
+        <ul class="checklist">
+          <li>Нет ФИО, инициалов и обращений по имени.</li>
+          <li>Нет точных дат: возраст диапазоном, сроки относительно событий.</li>
+          <li>Нет номеров карты, полиса, СНИЛС, исследований, телефонов и почты.</li>
+          <li>Нет адреса, города, места работы и профессии, если они не нужны клинически.</li>
+          <li>Редкий диагноз обобщен или есть письменное согласие пациента.</li>
+          <li>На фото только зона интереса: без лица, татуировок, украшений.</li>
+          <li>Снимок отправлен скриншотом без шапки и подписей, файл переименован.</li>
+          <li>Вместо аудио текст расшифровки, вычищенный от имен.</li>
+          <li>Нет бланка, печати, имени врача и названия клиники.</li>
+          <li>Нет запоминающихся бытовых деталей истории.</li>
+          <li>Финальная проверка: коллега из вашего города не узнает пациента.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает практику и пересказывает нормы законов со ссылками на их тексты. Она не заменяет консультацию юриста и внутренние правила вашей медицинской организации. Решения о лечении принимает только врач, ответ нейросети остается справочным.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое обезличивание медицинских данных простыми словами?</summary><p>Это такая обработка данных, после которой без дополнительной информации уже нельзя понять, о каком человеке речь. Так его определяет пункт 9 статьи 3 закона 152-ФЗ. Для медицинских данных это значит убрать не только фамилию, но и все косвенные признаки: даты, номера, место, профессию, редкие детали.</p></details>
+        <details class="faq"><summary>Достаточно ли убрать ФИО, чтобы случай стал обезличенным?</summary><p>Нет. В работе Sweeney 87% жителей США однозначно определялись по индексу, полу и дате рождения, без всякого имени. В клиническом случае ту же роль играют дата операции, город, профессия и редкий диагноз.</p></details>
+        <details class="faq"><summary>Можно ли отправить в нейросеть рентгеновский снимок пациента?</summary><p>Безопаснее отправлять скриншот нужного фрагмента, без шапки, подписей и с переименованным файлом. Исходный DICOM-файл содержит в служебных полях имя, дату рождения и учреждение, даже если на картинке их не видно. Для КТ и МРТ головы учитывайте, что по объемной реконструкции можно восстановить лицо.</p></details>
+        <details class="faq"><summary>Как обезличить персональные данные в тексте: пример замены?</summary><p>«Иванова Мария, 12.03.1984 г. р., учитель школы № 5 в небольшом городе» превращается в «пациентка около 40 лет». Дата операции становится сроком: «через 3 месяца после удаления». Яркая деталь вроде «упала на свадьбе брата» заменяется на «травма при падении».</p></details>
+        <details class="faq"><summary>Нужно ли согласие пациента, если случай обезличен?</summary><p>Если данные действительно обезличены, пациента по ним определить нельзя. Но редкий случай часто нельзя обезличить полностью, и тогда для публикации или показа нужно письменное согласие: статья 13 закона 323-ФЗ допускает разглашение для публикации и обучения с письменного согласия пациента или его законного представителя. Порядок оформления согласия в учреждении уточняйте у юриста клиники.</p></details>
+        <details class="faq"><summary>Почему голосовую запись приема нельзя просто отправить в нейросеть?</summary><p>Голос сам по себе узнают родственники и коллеги, а в записи приема почти всегда звучат имя пациента, даты и детали. Надежнее сначала получить текст расшифровки, вычистить из него все двенадцать признаков и только потом отправлять.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_61801/4f41fe599ce341751e4e34dc50a4b676674c1416/" rel="nofollow noopener" target="_blank">Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных», статья 3 (пункты 1 и 9: персональные данные и обезличивание)</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10 (специальные категории персональных данных)</a>. КонсультантПлюс</li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон от 21.11.2011 № 323-ФЗ «Об основах охраны здоровья граждан в Российской Федерации», статья 13 «Соблюдение врачебной тайны». КонсультантПлюс</a></li>
+          <li><a href="https://dataprivacylab.org/projects/identifiability/paper1.pdf" rel="nofollow noopener" target="_blank">Sweeney L. Simple Demographics Often Identify People Uniquely. Carnegie Mellon University, Data Privacy Working Paper 3. Pittsburgh, 2000</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7091256/" rel="nofollow noopener" target="_blank">Schwarz C. G. et al. Identification of Anonymous MRI Research Participants with Face-Recognition Software. New England Journal of Medicine, 2019; 381(17): 1684-1686</a></li>
+          <li><a href="https://dicom.nema.org/medical/dicom/current/output/chtml/part15/chapter_E.html" rel="nofollow noopener" target="_blank">DICOM PS3.15, Annex E: Attribute Confidentiality Profiles (профиль обезличивания снимков). NEMA</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="obezlichivanie-medicinskih-dannyh-priznaki" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/pamyatka-pacientu-neyrosetyu.html"><span class="rel-meta">Врачу · 15 мин</span><b>Памятка пациенту из записи приема: как сделать нейросетью за 2 минуты без данных пациента</b></a>
+    <a class="rel" href="/blog/medicinskaya-dokumentaciya-i-neyroset.html"><span class="rel-meta">Врачу · 13 мин</span><b>Медицинская документация и нейросеть: что можно врачу, а что запрещает 152-ФЗ</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-vracha-s-chego-nachat.html"><span class="rel-meta">Врачу · 10 мин</span><b>Нейросеть для врача: с чего начать</b></a>
+    <a class="rel" href="/blog/pacient-s-diagnozom-ot-chatgpt.html"><span class="rel-meta">Врачу · 13 мин</span><b>Пациент пришел с диагнозом от ChatGPT: как разговаривать врачу</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=obezlichivanie-medicinskih-dannyh-priznaki" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when">1 799 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=obezlichivanie-medicinskih-dannyh-priznaki" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=obezlichivanie-medicinskih-dannyh-priznaki" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#priznaki" data-toc="priznaki">2. 12 признаков пациента</a></li>
+    <li><a href="#pochemu-malo" data-toc="pochemu-malo">3. Почему фамилии мало</a></li>
+    <li><a href="#snimki" data-toc="snimki">4. Снимки и DICOM</a></li>
+    <li><a href="#zakon" data-toc="zakon">5. Что говорит закон</a></li>
+    <li><a href="#kak-perepisat" data-toc="kak-perepisat">6. Как переписать случай</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">7. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">8. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">30 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs" data-goal="footer">Курс «Собери своего Альфреда», 9 900 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

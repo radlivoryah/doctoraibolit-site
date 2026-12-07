@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Mon, 07 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии</title>
+<link>https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/obezlichivanie-medicinskih-dannyh-priznaki.html</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Фамилии мало: пациента узнают по дате, редкому диагнозу, профессии, снимку и даже по реконструкции лица из МРТ. Разбираем 12 признаков, как убрать каждый, что делать со снимками и DICOM, что говорят 152-ФЗ и 323-ФЗ, и чек-лист перед отправкой случая в нейросеть.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/obezlichivanie-medicinskih-dannyh-priznaki.png" type="image/png"/>
+</item>
+<item>
 <title>Музыка нейросетью: как сделать песню в Suno и кому принадлежат права на трек</title>
 <link>https://khairovmultiverse.com/blog/muzyka-neyrosetyu-suno.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/muzyka-neyrosetyu-suno.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Зуб у взрослого шатается чаще всего из-за пародонтита, реже после удара, от перегрузки или воспаления у корня. Стоматолог объясняет, когда идти к врачу срочно, что делать дома до приема, как врач укрепляет зуб и когда его можно сохранить.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/zub-shataetsya-u-vzroslogo.png" type="image/png"/>
-</item>
-<item>
-<title>Виниры: что это, кому подходят и чем отличаются от коронок</title>
-<link>https://khairovmultiverse.com/blog/viniry-chto-eto-i-otlichie-ot-koronok.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/viniry-chto-eto-i-otlichie-ot-koronok.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Винир это тонкая накладка на переднюю поверхность зуба: меняет цвет и форму, но зуб чаще всего немного обтачивают, и это навсегда. Разбираем виды виниров, отличие от коронки, кому они не подходят, можно ли без обточки и сколько служат.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/viniry-chto-eto-i-otlichie-ot-koronok.png" type="image/png"/>
 </item>
 </channel>
 </rss>
