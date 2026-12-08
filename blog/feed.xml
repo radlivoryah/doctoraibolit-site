@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Tue, 08 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Зуб болит при надкусывании: причины и что делать</title>
+<link>https://khairovmultiverse.com/blog/zub-bolit-pri-nadkusyvanii.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/zub-bolit-pri-nadkusyvanii.html</guid>
+<pubDate>Wed, 09 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Боль при надкусывании почти всегда значит, что зубу нужен стоматолог: трещина, завышенная пломба или воспаление у корня. Разбираем семь причин, как отличить их по признакам, что сделать до визита и когда идти к врачу в тот же день.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/zub-bolit-pri-nadkusyvanii.png" type="image/png"/>
+</item>
 <item>
 <title>Временная пломба: сколько можно с ней ходить и что нельзя делать</title>
 <link>https://khairovmultiverse.com/blog/vremennaya-plomba-skolko-mozhno-hodit.html</link>
@@ -295,16 +305,6 @@
 <category>Нейросети и здоровье</category>
 <description>Нейросеть хорошо составляет меню на неделю под ваши продукты и бюджет, список покупок и замены, но калории считает приблизительно и не знает ваших болезней. Разобрано: готовый промпт, безопасный темп по рекомендациям Минздрава и NHS, как проверить меню и когда идти к врачу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/pohudenie-s-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Можно ли восстановить эмаль зубов: что работает, а что маркетинг</title>
-<link>https://khairovmultiverse.com/blog/mozhno-li-vosstanovit-emal-zubov.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/mozhno-li-vosstanovit-emal-zubov.html</guid>
-<pubDate>Fri, 04 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Эмаль не отрастает: в ней нет живых клеток. Но начальный кариес в стадии белого пятна можно укрепить и остановить. Стоматолог разбирает, что работает (фтор, гидроксиапатит, инфильтрация), что спорно и почему сода, уголь и лимон эмаль не вернут.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/mozhno-li-vosstanovit-emal-zubov.png" type="image/png"/>
 </item>
 </channel>
 </rss>
