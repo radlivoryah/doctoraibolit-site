@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/vremennaya-plomba-skolko-mozhno-hodit.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть-бот в Телеграме: какие бывают и как сделать своего без программирования</title>
+<link>https://khairovmultiverse.com/blog/neyroset-bot-v-telegram.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-bot-v-telegram.html</guid>
+<pubDate>Tue, 08 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Нейросеть-бот в Телеграме почти всегда сторонний сервис: ссылку берите с официального сайта, пароли, коды и карты не давайте. Разбираем виды ботов, признаки мошенников, подвох бесплатных и как сделать своего через BotFather без кода.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-bot-v-telegram.png" type="image/png"/>
+</item>
+<item>
 <title>Какую коронку поставить: металлокерамика или цирконий</title>
 <link>https://khairovmultiverse.com/blog/koronka-metallokeramika-ili-cirkoniy.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/koronka-metallokeramika-ili-cirkoniy.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Эмаль не отрастает: в ней нет живых клеток. Но начальный кариес в стадии белого пятна можно укрепить и остановить. Стоматолог разбирает, что работает (фтор, гидроксиапатит, инфильтрация), что спорно и почему сода, уголь и лимон эмаль не вернут.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/mozhno-li-vosstanovit-emal-zubov.png" type="image/png"/>
-</item>
-<item>
-<title>Маркировка ИИ-контента: что требует закон в 2026 году</title>
-<link>https://khairovmultiverse.com/blog/markirovka-ii-kontenta-zakon.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/markirovka-ii-kontenta-zakon.html</guid>
-<pubDate>Fri, 04 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Обязательной маркировки контента от нейросетей в России на декабрь 2026 года нет: закон 243-ФЗ с 1 марта 2027 года дает авторам право ставить пометку, а крупным площадкам велит дать для этого кнопку. Разобрано: законопроекты, реклама, правила YouTube, Instagram и TikTok, дипфейки, медицина, AI Act.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/markirovka-ii-kontenta-zakon.png" type="image/png"/>
 </item>
 </channel>
 </rss>
