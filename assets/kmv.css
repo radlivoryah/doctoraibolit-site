@@ -93,3 +93,4 @@ footer .fl p{margin-bottom:8px}
 footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
 footer .docs a{text-decoration:underline;text-underline-offset:2px}
 footer .soc{flex-wrap:wrap;gap:8px 16px}
+.checks{list-style:none;padding:0;margin:8px 0 12px}.checks li{position:relative;padding-left:24px;margin:6px 0;color:var(--mut);font-size:15px;line-height:1.5}.checks li:before{content:"\2714";position:absolute;left:0;color:var(--acc)}
