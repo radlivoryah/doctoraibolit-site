@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Второй мозг: как вести заметки с нейросетью в Obsidian</title>
+<link>https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html</guid>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Второй мозг это папка заметок, которые сами находятся и связываются, а нейросеть помогает их разбирать. Разобрано: почему Obsidian, чем он отличается от Notion и Яндекс Заметок, три способа подключить нейросеть, шесть сценариев с промптами и что нельзя ей отдавать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png" type="image/png"/>
+</item>
+<item>
 <title>Щелкает челюсть при открывании рта: причины и когда идти к врачу</title>
 <link>https://khairovmultiverse.com/blog/shchelkaet-chelyust-pri-otkryvanii-rta.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/shchelkaet-chelyust-pri-otkryvanii-rta.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Пульпит это воспаление нерва зуба. Если он обратимый, нерв часто можно сохранить, если нет, лечат каналы. Разбираем симптомы, отличие от кариеса и периодонтита, классификацию, методы лечения, число визитов и что делать до врача.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/pulpit-zuba-simptomy-i-lechenie.png" type="image/png"/>
-</item>
-<item>
-<title>Периимплантит: симптомы, причины и лечение воспаления вокруг импланта</title>
-<link>https://khairovmultiverse.com/blog/periimplantit-simptomy-i-lechenie.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/periimplantit-simptomy-i-lechenie.html</guid>
-<pubDate>Sat, 05 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Периимплантит это воспаление вокруг импланта с потерей кости, а мукозит его ранняя, обратимая стадия только в десне. Разбираем симптомы, как часто бывает, причины и факторы риска, диагностику, лечение по шагам и уход, который защищает имплант.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/periimplantit-simptomy-i-lechenie.png" type="image/png"/>
 </item>
 </channel>
 </rss>

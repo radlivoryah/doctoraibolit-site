@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Второй мозг: как вести заметки с нейросетью в Obsidian</title>
+<meta name="description" content="Второй мозг это папка заметок, которые сами находятся и связываются, а нейросеть помогает их разбирать. Разобрано: почему Obsidian, чем он отличается от Notion и Яндекс Заметок, три способа подключить нейросеть, шесть сценариев с промптами и что нельзя ей отдавать." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="v-zhizni" />
+<meta name="published" content="2026-12-10" />
+<meta name="updated" content="2026-12-10" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html" />
+<meta property="og:title" content="Второй мозг в Obsidian: заметки, которые работают на вас" />
+<meta property="og:description" content="Папка с файлами, ссылки между заметками и нейросеть, которая их читает. Три способа подключить, шесть готовых промптов и план на один вечер." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-10" />
+<meta property="article:modified_time" content="2026-12-10" />
+<meta property="article:section" content="Нейросети в жизни" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html#article",
+   "headline": "Второй мозг: как вести заметки с нейросетью в Obsidian",
+   "description": "Второй мозг это папка заметок, которые сами находятся и связываются, а нейросеть помогает их разбирать. Разобрано: почему Obsidian, чем он отличается от Notion и Яндекс Заметок, три способа подключить нейросеть, шесть сценариев с промптами и что нельзя ей отдавать.",
+   "image": "https://khairovmultiverse.com/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png",
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-10",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html",
+   "articleSection": "Нейросети в жизни",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети в жизни",
+     "item": "https://khairovmultiverse.com/blog/v-zhizni/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Второй мозг: как вести заметки с нейросетью в Obsidian",
+     "item": "https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Obsidian это что за программа?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это приложение для заметок, которое хранит их обычными текстовыми файлами Markdown в папке на вашем компьютере. Заметки связываются ссылками, есть поиск, граф связей и плагины. Есть версии для компьютера и телефона."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Obsidian бесплатный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, сама программа бесплатна без ограничений, в том числе для работы. Платные только дополнения: синхронизация Obsidian Sync и публикация заметок сайтом Obsidian Publish. Синхронизировать папку можно и бесплатно, через свой облачный диск."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что лучше, Obsidian или Notion?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для второго мозга с нейросетью удобнее Obsidian: заметки лежат файлами у вас и любой агент или плагин читает их напрямую. Notion живет в облаке и с сентября 2024 года закрыл доступ пользователям из России. Notion удобнее для совместной работы команды, если он вам доступен."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как подключить Claude или ChatGPT к Obsidian?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Самый простой путь: копировать заметку в чат. Удобнее плагин вроде Copilot for Obsidian, где чат открывается рядом с заметками и работает с вашим ключом или локальной моделью. Самый мощный вариант: агент вроде Claude Code, запущенный в папке хранилища, он сам читает и правит файлы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какие плагины для Obsidian с нейросетью лучшие?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Самые известные на конец 2026 года: Copilot for Obsidian (чат и агенты по хранилищу), Smart Connections (поиск похожих по смыслу заметок, локальная модель без ключа) и Text Generator (генерация текста через разные нейросети). Все три с открытым кодом на GitHub. Ставьте только то, чему доверяете: плагин получает доступ к файлам и интернету."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли вести второй мозг в Obsidian на телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, у Obsidian есть мобильные приложения. Сложность одна: папку надо синхронизировать между компьютером и телефоном, платно через Obsidian Sync или бесплатно через облачный диск. Агентные функции плагина Copilot, по его описанию, работают только на компьютере."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Вселенные</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Вселенные</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>53</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>12</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>10</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>7</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/v-zhizni/">Нейросети в жизни</a></p>
+<p class="meta"><a href="/blog/v-zhizni/">Нейросети в жизни</a> · 14 мин · обновлено 10 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Второй мозг: как вести заметки с нейросетью в Obsidian</h1>
+        <p class="lede">Второй мозг это папка заметок, которые сами находятся и связываются, а нейросеть помогает их разбирать. Почему Obsidian, как подключить к нему нейросеть, шесть сценариев с готовыми промптами и что ей отдавать нельзя.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png" alt="Второй мозг: как вести заметки с нейросетью в Obsidian, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что такое второй мозг</a></li>
+  <li><a href="#pochemu-obsidian">Почему Obsidian</a></li>
+  <li><a href="#kak-podklyuchit">Как подключить нейросеть</a></li>
+  <li><a href="#scenarii">Шесть сценариев с промптами</a></li>
+  <li><a href="#nelzya">Что нельзя отдавать</a></li>
+  <li><a href="#s-chego-nachat">С чего начать за вечер</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Второй мозг это все ваши заметки в одном месте, связанные ссылками так, что нужная мысль находится за секунды. В Obsidian заметки лежат обычными текстовыми файлами в папке на вашем компьютере, программа бесплатна, а ссылки между заметками ставятся двумя квадратными скобками. Нейросеть подключается тремя способами: скопировать заметку в чат, поставить плагин внутри Obsidian или дать агенту на компьютере читать папку целиком. Пароли, медицинские данные и чужие персональные данные в эту папку для нейросети не кладут.</p></div>
+
+        <p>Голова плохо хранит и хорошо думает, а мы обычно заставляем ее делать наоборот: помнить номер договора, мысль из подкаста, идею для поста, которая пришла в машине, и список того, что обещали сделать к пятнице. Второй мозг забирает хранение на себя. Заметки живут в одной папке, ссылаются друг на друга, а нейросеть умеет по этой папке искать, пересказывать и собирать из разрозненных кусков что-то цельное. Дальше по порядку: что это, почему Obsidian, как подключить нейросеть и с чего начать за один вечер.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Второй мозг это система заметок вне головы, где мысль легко записать и потом легко найти.</li>
+          <li>Obsidian хранит заметки текстовыми файлами в папке на вашем диске и бесплатен без ограничений.</li>
+          <li>Самый простой способ подключить нейросеть: скопировать заметку в чат. Дальше плагины и агенты.</li>
+          <li>Нейросеть хорошо разбирает голосовые, ищет по теме, собирает обзор недели и список дел.</li>
+          <li>Пароли, диагнозы и чужие персональные данные в папку, которую читает нейросеть, не кладем.</li>
+          <li>Для старта хватит трех папок и одного шаблона дня.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Второй мозг</dt><dd>Внешнее хранилище для всего, что вы узнаете и придумываете: заметки, идеи, конспекты, планы.</dd>
+          <dt>Хранилище (vault)</dt><dd>Так Obsidian называет папку с заметками. Это обычная папка на диске, вместе с подпапками.</dd>
+          <dt>Markdown</dt><dd>Простая разметка текста: решетка перед строкой делает заголовок, звездочки делают жирный. Файл читается любым блокнотом.</dd>
+          <dt>Ссылка между заметками</dt><dd>Название другой заметки в двойных квадратных скобках. По ней можно перейти и увидеть, кто ссылается на текущую заметку.</dd>
+          <dt>Агент</dt><dd>Нейросеть, которая сама открывает файлы, ищет в них и вносит правки по вашему заданию, а не только отвечает в чате.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое второй мозг">Второй мозг: что это простыми словами?</h2>
+        <p>Второй мозг это заметки, которые вы не теряете: записали один раз, а потом они сами находятся поиском и цепляются друг за друга ссылками. Термин популяризировал Тьяго Форте, автор книги «Второй мозг», он описывает его как внешнее централизованное цифровое хранилище для всего, что вы узнаете. Звучит солидно, а на деле это одна папка вместо десяти мест, где сейчас живут ваши мысли: избранное в Telegram, скриншоты, бумажный блокнот, заметки в телефоне и черновики в почте.</p>
+        <p>Нейросеть добавляет к этой папке то, чего раньше не было: с заметками теперь можно разговаривать. Спросить «что я уже записывал про отпуск в Казани», попросить собрать из двадцати разрозненных мыслей план статьи или разложить сумбурное голосовое по полочкам. Хранение остается за файлами, думать по-прежнему вам, а рутину между этими двумя шагами забирает нейросеть.</p>
+        <p>Автор этого блога сам ведет так базу знаний и контент: идеи, черновики, планы и конспекты лежат в одной папке заметок, а агент на компьютере читает ее, находит нужное и готовит черновики. Ничего волшебного в этом нет, просто файлы и привычка записывать.</p>
+
+        <h2 id="pochemu-obsidian" data-short="Почему Obsidian">Obsidian или Notion: что выбрать для второго мозга?</h2>
+        <p>Для заметок с нейросетью удобнее Obsidian, потому что ваши заметки это обычные файлы на вашем диске, а не записи в чужом облаке. В справке Obsidian так и написано: заметки хранятся в формате Markdown как простой текст, хранилище это папка в вашей файловой системе, и эти файлы можно открывать и править любыми другими программами. Значит, любая нейросеть, которой вы разрешите доступ к папке, прочитает их без экспорта и без посредников.</p>
+        <p>Сама программа бесплатна, на странице цен написано «Free without limits». Платные только дополнения: синхронизация между устройствами (Sync) от 4 долларов в месяц при оплате за год и публикация заметок сайтом (Publish) от 8 долларов. Коммерческая лицензия для работы есть, но, по словам самой компании, платить за нее не обязательно. Синхронизироваться можно и бесплатно, через любой облачный диск, на который вы положите папку.</p>
+        <table>
+          <thead><tr><th>Приложение</th><th>Где лежат заметки</th><th>Что важно для работы с нейросетью</th></tr></thead>
+          <tbody>
+            <tr><td>Obsidian</td><td>Папка с файлами Markdown на вашем компьютере</td><td>Любой агент или плагин читает файлы напрямую. Работает без интернета</td></tr>
+            <tr><td>Notion</td><td>Облако Notion</td><td>С 9 сентября 2024 года закрыл доступ пользователям из России</td></tr>
+            <tr><td>Заметки в Яндекс Диске</td><td>Яндекс Диск</td><td>До 500 заметок и до 50 000 знаков в одной, по справке Яндекса</td></tr>
+            <tr><td>Apple Заметки</td><td>Устройство и iCloud</td><td>Удобно внутри техники Apple, но для внешней нейросети заметки придется копировать вручную</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: справка и страница цен Obsidian, справка Яндекс Диска, новость Т-Ж об уходе Notion (ссылки в конце).</p>
+        <p>Честно о минусах Obsidian: интерфейс поначалу пустой и непривычный, порядок в папке придется наводить самому, а синхронизацию с телефоном настраивать. Notion был красивее из коробки, а Заметки в Яндекс Диске проще. Но если цель именно второй мозг с нейросетью, файлы у себя выигрывают.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=vtoroy-mozg-zametki-s-neyrosetyu" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=vtoroy-mozg-zametki-s-neyrosetyu" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kak-podklyuchit" data-short="Как подключить нейросеть">Как подключить нейросеть к Obsidian: три способа</h2>
+        <p>Подключить нейросеть к заметкам можно тремя путями, от самого простого к самому мощному. Начинать лучше с первого, он ничего не требует.</p>
+        <ol class="steps">
+          <li><b>Копировать заметку в чат.</b> Открыли заметку, выделили текст, вставили в любую нейросеть с промптом. Ноль настроек, и вы точно видите, что отдаете наружу. Минус один: нейросеть видит только то, что вы вставили.</li>
+          <li><b>Плагин внутри Obsidian.</b> Copilot for Obsidian дает чат прямо рядом с заметками: можно спрашивать по хранилищу, а свежие версии умеют подключать агентов. Бесплатно работает со своим ключом от нейросети или с локальной моделью, платные тарифы дают облачные модели самого плагина. Smart Connections показывает заметки, похожие по смыслу на ту, что открыта сейчас: по описанию автора, модель для этого работает локально и ключ не нужен. Есть и Text Generator, который дописывает текст через разные нейросети, включая локальные.</li>
+          <li><b>Агент на компьютере.</b> Claude Code и похожие агенты запускаются в папке и сами читают файлы, ищут по ним и правят их по вашему заданию. Хранилище Obsidian это просто папка, поэтому агент работает с ним как с любым проектом. Как начать без навыков программиста, разобрано в статье <a href="/blog/claude-code-dlya-neprogrammistov.html">Claude Code для не-программистов</a>.</li>
+        </ol>
+        <div class="callout callout-warn"><p>Плагины сообщества в Obsidian по умолчанию выключены: программа стартует в ограниченном режиме. В справке прямо сказано, что плагин получает те же права, что и сам Obsidian: он может читать файлы на компьютере и выходить в интернет. Ставьте только известные плагины с открытым кодом, а облачная нейросеть в любом из вариантов видит текст, который вы ей отправили.</p></div>
+        <p>Если не хочется отправлять заметки в облако вообще, нейросеть можно запустить у себя: как это сделать, рассказано в статье <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">Своя нейросеть на компьютере без облака</a>. Модели там слабее облачных, но для поиска и пересказа своих заметок их часто хватает. И еще деталь про доступ: Claude официально недоступен в России, в списке поддерживаемых стран на сайте Anthropic ее нет, поэтому выбирайте инструмент, который вам реально доступен.</p>
+
+        <h2 id="scenarii" data-short="Шесть сценариев с промптами">Что делать с нейросетью в заметках: шесть сценариев с промптами</h2>
+        <p>Вот задачи, на которых второй мозг с нейросетью окупает себя за первую неделю. Промпты рабочие: скопируйте, замените то, что в квадратных скобках. Как писать свои, подробно разобрано в статье <a href="/blog/kak-pisat-prompty.html">Как писать промпты для нейросети</a>.</p>
+
+        <h3>1. Голосовое в заметку</h3>
+        <p>Наговорили мысль на ходу, расшифровали (бесплатные способы есть в статье <a href="/blog/rasshifrovka-audio-v-tekst-besplatno.html">Расшифровка аудио в текст бесплатно</a>) и отдали текст нейросети.</p>
+        <div class="callout callout-note"><p>«Ниже расшифровка моего голосового. Сделай из нее заметку в Markdown: заголовок, суть в трех предложениях, список идей, список дел с глаголом в начале. Мои слова не переписывай, только убери повторы и слова-паразиты. Если что-то непонятно, отметь [?], не додумывай. Текст: [вставить]»</p></div>
+
+        <h3>2. Найти все про тему</h3>
+        <div class="callout callout-note"><p>«Найди в моих заметках все, что касается [темы: ремонт кухни, подготовка к марафону]. Выдай список: название заметки, одна строка о чем она, дата. Потом в пяти пунктах сведи, что я уже решил, а что осталось открытым.»</p></div>
+        <p>Этот промпт для агента или плагина, которые видят папку. В обычном чате вставьте заметки вручную.</p>
+
+        <h3>3. Еженедельный обзор</h3>
+        <div class="callout callout-note"><p>«Вот мои ежедневные заметки за неделю: [вставить или указать папку]. Собери обзор: что сделано, что зависло и почему, какие идеи повторялись больше одного раза. В конце три вопроса, которые мне стоит задать себе на следующую неделю. Без оценок и мотивации.»</p></div>
+
+        <h3>4. Список дел из заметок</h3>
+        <div class="callout callout-note"><p>«Пройдись по заметкам за [период] и выпиши все обещания и дела: кому, что, к какому сроку. Если срока нет, пиши "без срока". Сгруппируй по проектам, дубли объедини. Ничего не придумывай сверх текста.»</p></div>
+
+        <h3>5. Конспект книги или видео</h3>
+        <div class="callout callout-note"><p>«Ниже мои выписки из [книги или расшифровка видео]. Сделай конспект на одну страницу: главная мысль, пять тезисов с примерами из текста, что из этого я могу применить в [своя сфера]. В конце предложи, с какими моими заметками по названию это стоит связать: [список названий].»</p></div>
+
+        <h3>6. Связать разрозненное</h3>
+        <div class="callout callout-note"><p>«Вот десять моих заметок с идеями: [вставить]. Найди, какие из них про одно и то же, и предложи три темы, вокруг которых их можно собрать. Для каждой темы: какие заметки в нее входят и одна фраза, чего в теме не хватает.»</p></div>
+        <div class="hl-frame"><p><b>Нейросеть не заменяет записывание. Она работает только с тем, что вы успели положить в папку.</b></p></div>
+
+        <h2 id="nelzya" data-short="Что нельзя отдавать">Что нельзя отдавать нейросети из своих заметок?</h2>
+        <p>Нельзя отдавать то, утечка чего ударит по вам или по другим людям: пароли и коды, медицинские данные, чужие персональные данные. Облачная нейросеть получает текст на свои серверы, плагин может выйти в интернет, а агент видит всю папку, которую вы ему открыли. Поэтому правило простое: в папку, с которой работает нейросеть, такое не кладут.</p>
+        <ul>
+          <li><b>Пароли, ключи, коды восстановления.</b> Их место в менеджере паролей, а не в заметках.</li>
+          <li><b>Медицинские данные.</b> Свои анализы и диагнозы лучше держать отдельно. Сведения о здоровье закон о персональных данных относит к специальным категориям, обрабатывать их можно только в случаях, которые прямо перечислены в законе. Врачу данные пациентов в такие заметки класть нельзя совсем.</li>
+          <li><b>Чужие персональные данные.</b> ФИО, телефоны, адреса, переписка коллег и клиентов. Это не ваши данные, и решать за людей, куда они уходят, вы не можете.</li>
+          <li><b>Финансы и документы.</b> Номера карт, паспорта, договоры с реквизитами.</li>
+        </ul>
+        <div class="callout callout-note"><p>Удобный прием: заведите отдельное хранилище для личного и закрытого, а нейросеть пускайте только в рабочее. В Obsidian можно держать несколько хранилищ и переключаться между ними.</p></div>
+
+        <h2 id="s-chego-nachat" data-short="С чего начать за вечер">Как начать вести второй мозг в Obsidian за один вечер?</h2>
+        <p>Хватит трех папок, одного шаблона и встроенного плагина ежедневных заметок. Сложные системы на сто тегов можно отложить: они нужны, когда заметок уже сотни.</p>
+        <ol class="steps">
+          <li>Скачайте Obsidian с официального сайта obsidian.md и создайте новое хранилище, это и будет ваша папка.</li>
+          <li>Сделайте три папки: «Входящие» (все новое сюда, не думая), «Проекты» (то, у чего есть результат и срок), «Знания» (конспекты, идеи, справочное).</li>
+          <li>Создайте папку «Шаблоны» и заметку «Шаблон дня» с текстом ниже.</li>
+          <li>В настройках включите встроенный плагин «Ежедневные заметки» и укажите в нем этот шаблон.</li>
+          <li>Перенесите в «Входящие» пять-десять мыслей из телефона и избранного Telegram. Без сортировки.</li>
+          <li>Свяжите хотя бы две заметки ссылкой: наберите две квадратные скобки и начните вводить название.</li>
+        </ol>
+        <div class="callout callout-note"><p>Шаблон дня:<br />
+# {{date}}<br />
+## Главное сегодня<br />
+- <br />
+## Мысли и идеи<br />
+- <br />
+## Дела, которые появились<br />
+- [ ] <br />
+## Ссылки на заметки<br />
+- </p></div>
+        <p>Раз в неделю потратьте пятнадцать минут: разберите «Входящие» по двум другим папкам и прогоните ежедневные заметки через промпт еженедельного обзора. Через месяц у вас будет база, по которой нейросеть ищет лучше, чем вы по памяти.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: второй мозг с нейросетью</h2>
+        <ul class="checklist">
+          <li>Все новые мысли идут в одну папку «Входящие», а не в пять приложений.</li>
+          <li>Ежедневная заметка создается по шаблону одним нажатием.</li>
+          <li>Нейросеть сначала подключена самым простым способом: копированием в чат.</li>
+          <li>Плагины только известные, с открытым кодом, и вы понимаете, куда они отправляют текст.</li>
+          <li>Пароли, медицинские и чужие персональные данные лежат отдельно от папки для нейросети.</li>
+          <li>Раз в неделю: разбор «Входящих» и обзор недели с нейросетью.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья рассказывает об инструментах для заметок и не заменяет консультацию юриста или специалиста по защите данных. Возможности, цены и доступность сервисов описаны по их официальным страницам на дату публикации и могут измениться. Нейросеть ошибается и может выдумывать факты, поэтому проверяйте ее выводы по своим заметкам. Вопросы здоровья решает только врач на очном приеме: нейросеть не ставит диагноз и не назначает лечение.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Obsidian это что за программа?</summary><p>Это приложение для заметок, которое хранит их обычными текстовыми файлами Markdown в папке на вашем компьютере. Заметки связываются ссылками, есть поиск, граф связей и плагины. Есть версии для компьютера и телефона.</p></details>
+        <details class="faq"><summary>Obsidian бесплатный?</summary><p>Да, сама программа бесплатна без ограничений, в том числе для работы. Платные только дополнения: синхронизация Obsidian Sync и публикация заметок сайтом Obsidian Publish. Синхронизировать папку можно и бесплатно, через свой облачный диск.</p></details>
+        <details class="faq"><summary>Что лучше, Obsidian или Notion?</summary><p>Для второго мозга с нейросетью удобнее Obsidian: заметки лежат файлами у вас и любой агент или плагин читает их напрямую. Notion живет в облаке и с сентября 2024 года закрыл доступ пользователям из России. Notion удобнее для совместной работы команды, если он вам доступен.</p></details>
+        <details class="faq"><summary>Как подключить Claude или ChatGPT к Obsidian?</summary><p>Самый простой путь: копировать заметку в чат. Удобнее плагин вроде Copilot for Obsidian, где чат открывается рядом с заметками и работает с вашим ключом или локальной моделью. Самый мощный вариант: агент вроде Claude Code, запущенный в папке хранилища, он сам читает и правит файлы.</p></details>
+        <details class="faq"><summary>Какие плагины для Obsidian с нейросетью лучшие?</summary><p>Самые известные на конец 2026 года: Copilot for Obsidian (чат и агенты по хранилищу), Smart Connections (поиск похожих по смыслу заметок, локальная модель без ключа) и Text Generator (генерация текста через разные нейросети). Все три с открытым кодом на GitHub. Ставьте только то, чему доверяете: плагин получает доступ к файлам и интернету.</p></details>
+        <details class="faq"><summary>Можно ли вести второй мозг в Obsidian на телефоне?</summary><p>Да, у Obsidian есть мобильные приложения. Сложность одна: папку надо синхронизировать между компьютером и телефоном, платно через Obsidian Sync или бесплатно через облачный диск. Агентные функции плагина Copilot, по его описанию, работают только на компьютере.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://obsidian.md/help/data-storage" rel="nofollow noopener" target="_blank">Справка Obsidian: как хранятся данные</a>; <a href="https://obsidian.md/help/plugin-security" rel="nofollow noopener" target="_blank">безопасность плагинов</a>; <a href="https://obsidian.md/help/plugins/daily-notes" rel="nofollow noopener" target="_blank">ежедневные заметки</a>; <a href="https://obsidian.md/pricing" rel="nofollow noopener" target="_blank">цены</a></li>
+          <li><a href="https://github.com/logancyang/obsidian-copilot" rel="nofollow noopener" target="_blank">Copilot for Obsidian, репозиторий на GitHub</a>; <a href="https://github.com/brianpetro/obsidian-smart-connections" rel="nofollow noopener" target="_blank">Smart Connections</a>; <a href="https://github.com/nhaouari/obsidian-textgenerator-plugin" rel="nofollow noopener" target="_blank">Text Generator</a></li>
+          <li><a href="https://fortelabs.com/blog/basboverview/" rel="nofollow noopener" target="_blank">Tiago Forte. Building a Second Brain: The Definitive Introductory Guide. Forte Labs</a></li>
+          <li><a href="https://t-j.ru/news/notion-uhodit/" rel="nofollow noopener" target="_blank">Т-Ж: Notion закроет доступ пользователям из России 9 сентября</a>; <a href="https://www.yandex.ru/support/disk/notes/notes-web.html" rel="nofollow noopener" target="_blank">справка Яндекс Диска: Заметки</a>; <a href="https://www.anthropic.com/supported-countries" rel="nofollow noopener" target="_blank">Anthropic: поддерживаемые страны</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных», статья 10. Специальные категории персональных данных</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="vtoroy-mozg-zametki-s-neyrosetyu" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-prezentaciy.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Презентация нейросетью из текста за 10 минут: Gamma и аналоги</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-foto-besplatno.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</b></a>
+    <a class="rel" href="/blog/neyroseti-na-telefone-kakie-postavit.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросети на телефоне: какие приложения поставить и зачем</b></a>
+    <a class="rel" href="/blog/remont-i-sborka-pk-s-neyrosetyu.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Ремонт и сборка своего ПК с нейросетью: как ИИ помогает подобрать, собрать и починить</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=vtoroy-mozg-zametki-s-neyrosetyu" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when">4 999 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=vtoroy-mozg-zametki-s-neyrosetyu" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=vtoroy-mozg-zametki-s-neyrosetyu" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое второй мозг</a></li>
+    <li><a href="#pochemu-obsidian" data-toc="pochemu-obsidian">3. Почему Obsidian</a></li>
+    <li><a href="#kak-podklyuchit" data-toc="kak-podklyuchit">4. Как подключить нейросеть</a></li>
+    <li><a href="#scenarii" data-toc="scenarii">5. Шесть сценариев с промптами</a></li>
+    <li><a href="#nelzya" data-toc="nelzya">6. Что нельзя отдавать</a></li>
+    <li><a href="#s-chego-nachat" data-toc="s-chego-nachat">7. С чего начать за вечер</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs" data-goal="footer">Курс «Собери своего Альфреда», 9 900 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
