@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Wed, 09 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Щелкает челюсть при открывании рта: причины и когда идти к врачу</title>
+<link>https://khairovmultiverse.com/blog/shchelkaet-chelyust-pri-otkryvanii-rta.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/shchelkaet-chelyust-pri-otkryvanii-rta.html</guid>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Щелчок в челюсти без боли чаще всего безопасен и лечения не требует. Разбираем, что такое ВНЧС, почему он щелкает, какие признаки тревожные, к какому врачу идти, что делать дома и как лечат боль и ограничение открывания рта.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/shchelkaet-chelyust-pri-otkryvanii-rta.png" type="image/png"/>
+</item>
 <item>
 <title>Зуб болит при надкусывании: причины и что делать</title>
 <link>https://khairovmultiverse.com/blog/zub-bolit-pri-nadkusyvanii.html</link>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Периимплантит это воспаление вокруг импланта с потерей кости, а мукозит его ранняя, обратимая стадия только в десне. Разбираем симптомы, как часто бывает, причины и факторы риска, диагностику, лечение по шагам и уход, который защищает имплант.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/periimplantit-simptomy-i-lechenie.png" type="image/png"/>
-</item>
-<item>
-<title>OpenEvidence: что это и как врачу зарегистрироваться</title>
-<link>https://khairovmultiverse.com/blog/openevidence-chto-eto-i-registraciya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/openevidence-chto-eto-i-registraciya.html</guid>
-<pubDate>Sat, 05 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Врачу</category>
-<description>OpenEvidence это нейросеть для врачей, которая отвечает на клинические вопросы со ссылками на статьи и рекомендации. Доступ только после проверки медработника: в США по номеру NPI. Разобрано, как зарегистрироваться, где скачать приложение, сколько стоит и что с доступом из России.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/openevidence-chto-eto-i-registraciya.png" type="image/png"/>
 </item>
 </channel>
 </rss>
