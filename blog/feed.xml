@@ -47,6 +47,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/shchelkaet-chelyust-pri-otkryvanii-rta.png" type="image/png"/>
 </item>
 <item>
+<title>Реклама медицинских услуг в блоге врача: что требует закон и как писать посты с нейросетью</title>
+<link>https://khairovmultiverse.com/blog/reklama-medicinskih-uslug-blog-vracha.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/reklama-medicinskih-uslug-blog-vracha.html</guid>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Пост врача становится рекламой, когда продвигает услугу, клинику или самого врача. Тогда нужны предупреждение о противопоказаниях, маркировка и отказ от историй излечения и «лучший». Разобраны 38-ФЗ, врачебная тайна, штрафы и промпт для проверки поста нейросетью.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/reklama-medicinskih-uslug-blog-vracha.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть и лекарства: можно ли спрашивать про дозы и совместимость</title>
 <link>https://khairovmultiverse.com/blog/neyroset-i-lekarstva-sovmestimost.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-i-lekarstva-sovmestimost.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Бесплатно и на русском фото делают Алиса AI, Шедеврум и ГигаЧат с Кандинским, из зарубежных Pixlr и Fotor. Разбираем, что каждый умеет (генерация, фон, реставрация, оживление), лимиты, вход, права на картинки, 4 готовых промпта и какие фото не загружать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-foto-besplatno.png" type="image/png"/>
-</item>
-<item>
-<title>ИИ на снимках зубов: что видит программа вроде Diagnocat и что решает врач</title>
-<link>https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-na-snimkah-zubov-diagnocat.html</guid>
-<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети и здоровье</category>
-<description>Diagnocat и похожие программы размечают на КТ и панорамном снимке кариес, очаги у верхушек корней, пломбы, каналы и уровень кости. Но отчет это подсказка, а не диагноз. Разбираем точность по исследованиям, где программа ошибается, как читать отчет и стоит ли грузить снимок в ChatGPT.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ii-na-snimkah-zubov-diagnocat.png" type="image/png"/>
 </item>
 </channel>
 </rss>
