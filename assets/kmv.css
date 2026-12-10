@@ -94,3 +94,15 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
 footer .docs a{text-decoration:underline;text-underline-offset:2px}
 footer .soc{flex-wrap:wrap;gap:8px 16px}
 .checks{list-style:none;padding:0;margin:8px 0 12px}.checks li{position:relative;padding-left:24px;margin:6px 0;color:var(--mut);font-size:15px;line-height:1.5}.checks li:before{content:"\2714";position:absolute;left:0;color:var(--acc)}
+/* Whole-card links (10.12, Shef 7179): one link per card, small arrow instead of a button,
+   the buy button lives only on the product page. */
+a.card{display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s,transform .2s}
+a.card:hover{border-color:var(--acc2);box-shadow:0 10px 30px #0F14181A;transform:translateY(-2px)}
+a.card:focus-visible,a.person:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+a.card .price{margin-top:auto}
+.card .go{display:block;color:var(--acc);font-weight:700;font-size:15px}
+.card .go.off{color:var(--mut);margin-top:auto}
+a.card > .go:not(.price + .go){margin-top:auto}
+.arr{display:inline-block;transition:transform .2s}
+a.card:hover .arr,a.person:hover .arr{transform:translateX(4px)}
+@media (prefers-reduced-motion:reduce){a.card,.arr{transition:none}a.card:hover{transform:none}}

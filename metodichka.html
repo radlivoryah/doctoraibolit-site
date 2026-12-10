@@ -150,6 +150,13 @@
 <footer class="foot">
   <div class="wrap">© khairovmultiverse.com</div>
 </footer>
+<script>
+// Pass utm marks of this visit (site cards, bot, channel) on to the checkout; page works without it.
+(function(){try{var q=new URLSearchParams(location.search),keys=['utm_source','utm_medium','utm_campaign','utm_content'];
+if(!keys.some(function(k){return q.get(k)}))return;
+document.querySelectorAll('a.buybtn').forEach(function(a){var u=new URL(a.href);
+keys.forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});a.href=u.toString();});}catch(e){}})();
+</script>
 <script>document.querySelectorAll('a.buybtn').forEach(function(a){a.addEventListener('click',function(){try{ym(113066474,'reachGoal','metodichka_buy')}catch(e){}})});</script>
 </body>
 </html>
