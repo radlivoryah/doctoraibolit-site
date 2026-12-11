@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Транскрибатор для врача: как нейросеть пишет протокол приема</title>
+<meta name="description" content="Медицинский транскрибатор записывает разговор на приеме, расшифровывает его и собирает черновик протокола, а врач проверяет и подписывает. Какие решения есть в России, как взять согласие пациента, шаблон промпта, типичные ошибки и что показали исследования." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="vrachu" />
+<meta name="published" content="2026-12-11" />
+<meta name="updated" content="2026-12-11" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html" />
+<meta property="og:title" content="Черновик протокола пишет нейросеть, подпись ставите вы" />
+<meta property="og:description" content="Транскрибатор на приеме: варианты в России, согласие пациента, промпт по разделам и ошибки, которые надо ловить до подписи." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/transkribator-dlya-vracha-protokol-priema.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-11" />
+<meta property="article:modified_time" content="2026-12-11" />
+<meta property="article:section" content="Врачу" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/transkribator-dlya-vracha-protokol-priema.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html#article",
+   "headline": "Транскрибатор для врача: как нейросеть пишет протокол приема",
+   "description": "Медицинский транскрибатор записывает разговор на приеме, расшифровывает его и собирает черновик протокола, а врач проверяет и подписывает. Какие решения есть в России, как взять согласие пациента, шаблон промпта, типичные ошибки и что показали исследования.",
+   "image": "https://khairovmultiverse.com/blog/img/transkribator-dlya-vracha-protokol-priema.png",
+   "datePublished": "2026-12-11",
+   "dateModified": "2026-12-11",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html",
+   "articleSection": "Врачу",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Врачу",
+     "item": "https://khairovmultiverse.com/blog/vrachu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Транскрибатор для врача: как нейросеть пишет протокол приема",
+     "item": "https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Может ли врач вести аудиозапись приема?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Может, если пациент заранее предупрежден и дал письменное согласие. В записи приема врачебная тайна и сведения о здоровье, а это особая категория персональных данных."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое медицинский транскрибатор?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это связка из распознавания речи и языковой модели: первое превращает разговор на приеме в текст, второе раскладывает текст по разделам протокола. Обычный транскрибатор дает только сплошной текст, медицинский добавляет структуру под шаблон врача."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли ИИ-ассистент для врача бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Бесплатно расшифровать можно открытыми моделями Whisper и GigaAM на своем компьютере, аудио никуда не уходит. Разложить текст по разделам придется отдельным запросом, и только обезличенным. Бесплатные онлайн-сервисы расшифровки для записей с данными пациентов не подходят."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли так заполнять протокол приема врача-стоматолога?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Можно, но со стоматологической спецификой: номера зубов, стороны и зубная формула чаще всего искажаются при шуме в кабинете. Находки лучше проговаривать вслух по зубам, номера писать по FDI и сверять каждый с черновиком."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Кто отвечает, если нейросеть ошиблась в протоколе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Тот, кто протокол подписал. Сервис готовит черновик, а документом его делает подпись врача. Поэтому диагноз, план и номера зубов врач проверяет сам."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли хранить аудиозапись после того, как протокол готов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Закон о персональных данных исходит из того, что данные хранят не дольше, чем этого требует цель. Если цель записи только черновик протокола, ее разумно удалять после подписи, а срок и порядок закрепить в правилах клиники и в согласии пациента."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Вселенные</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Вселенные</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>56</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>13</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/vrachu/"><span>Врачу</span><b>12</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>8</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/vrachu/">Врачу</a></p>
+<p class="meta"><a href="/blog/vrachu/">Врачу</a> · 14 мин · обновлено 11 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Транскрибатор для врача: как нейросеть пишет протокол приема</h1>
+        <p class="lede">Запись разговора, расшифровка, черновик по разделам и ваша подпись. Разбираем, какие решения есть в России, что сказать пациенту до включения микрофона, каким запросом собирать протокол и где расшифровка ошибается.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/transkribator-dlya-vracha-protokol-priema.png" alt="Транскрибатор для врача: как нейросеть пишет протокол приема, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#kak-rabotaet">Как это работает</a></li>
+  <li><a href="#varianty">Какие бывают решения</a></li>
+  <li><a href="#audiozapis">Можно ли записывать прием</a></li>
+  <li><a href="#chat-bot">Почему не в зарубежный чат-бот</a></li>
+  <li><a href="#shablon-prompta">Шаблон промпта</a></li>
+  <li><a href="#oshibki">Где ошибается расшифровка</a></li>
+  <li><a href="#issledovaniya">Что показали исследования</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Транскрибатор для врача работает в четыре шага: запись разговора на приеме, расшифровка в текст, черновик протокола по вашему шаблону (жалобы, анамнез, объективно, диагноз, план) и проверка врачом с подписью. Расшифровывать можно на своем компьютере, в российском облаке или в готовом медицинском сервисе. Зарубежный чат-бот для записи с данными пациента не подходит: в ней врачебная тайна и сведения о здоровье. Исследования 2025 года показывают, что время на записи сокращается, но ошибки остаются, поэтому протокол целиком читает и подписывает врач.</p></div>
+
+        <p>Знакомая картина: часть приема уходит на то, чтобы смотреть в монитор и печатать, а вечером еще добиваешь карты, которые не успел заполнить между пациентами. Идея медицинского транскрибатора простая: вы разговариваете с пациентом, микрофон пишет, нейросеть раскладывает сказанное по разделам протокола, а вам остается прочитать, поправить и подписать. С сентября 2026 года такой помощник работает у участковых врачей Москвы, так что вопрос уже в другом: как устроить это у себя и не подписать чужую ошибку.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Связка из четырех шагов: запись, расшифровка, черновик по шаблону, проверка и подпись врачом.</li>
+          <li>Расшифровывать можно локально (Whisper, GigaAM), в российском облаке или в готовом медицинском сервисе.</li>
+          <li>Запись приема содержит врачебную тайну и сведения о здоровье: пациента предупреждают до записи и берут письменное согласие.</li>
+          <li>Ни аудио, ни расшифровку с данными пациента не отправляют в зарубежный чат-бот.</li>
+          <li>Чаще всего ошибки в номерах зубов, латыни, названиях препаратов и отрицаниях.</li>
+          <li>В рандомизированном исследовании 2025 года экономия времени оказалась скромной, а заметные неточности врачи отмечали «время от времени».</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Транскрибатор (распознавание речи)</dt><dd>Программа, которая переводит аудио в текст. Сама по себе она ничего не понимает и по разделам не раскладывает.</dd>
+          <dt>«Слушающий ассистент» (ambient scribe)</dt><dd>Сервис, который записывает весь разговор на приеме и сам собирает из него черновик записи в карте.</dd>
+          <dt>Голосовой ввод</dt><dd>Врач сам надиктовывает заключение в микрофон, программа печатает. Разговора с пациентом в записи нет.</dd>
+          <dt>WER (word error rate)</dt><dd>Доля слов, распознанных с ошибкой. Основная мера точности расшифровки.</dd>
+        </dl>
+
+        <h2 id="kak-rabotaet" data-short="Как это работает">Как медицинский транскрибатор превращает разговор в протокол приема?</h2>
+        <p>Здесь работают две технологии: распознавание речи превращает аудио в сплошной текст, а языковая модель раскладывает его по разделам вашего шаблона. Ошибаются они по-разному, и проверять приходится оба слоя.</p>
+        <ol class="steps">
+          <li>Пациента предупредили, он подписал согласие на аудиозапись. Микрофон включается только после этого.</li>
+          <li>Разговор расшифровывается в текст, лучше с разметкой «врач» и «пациент».</li>
+          <li>Нейросеть раскладывает текст по разделам: жалобы, анамнез, объективно, диагноз, план.</li>
+          <li>Вы читаете черновик, сверяете с тем, что видели сами, правите и только потом переносите в карту и подписываете.</li>
+          <li>Аудиозапись удаляется или хранится по правилам клиники: где, сколько и у кого есть доступ.</li>
+        </ol>
+        <p>Вариант попроще, голосовой ввод: врач сам надиктовывает заключение в гарнитуру, как в Voice2Med группы ЦРТ (среди специальностей там есть и стоматологи). С согласием проще, чужой речи в записи нет, но диктовать все равно приходится вам.</p>
+
+        <h2 id="varianty" data-short="Какие бывают решения">Какой транскрибатор выбрать врачу: свой компьютер, российское облако или готовый сервис?</h2>
+        <p>Главный вопрос при выборе не точность, а то, куда уходит запись: от этого зависят согласие пациента и договор с поставщиком.</p>
+        <table>
+          <thead><tr><th>Вариант</th><th>Примеры</th><th>Где аудио</th><th>Что учесть</th></tr></thead>
+          <tbody>
+            <tr><td>Локально, на своем компьютере</td><td>Whisper (открытая модель OpenAI), GigaAM (открытая модель Сбера для русской речи)</td><td>У вас</td><td>Нужен мощный компьютер и немного настройки. Текст в протокол раскладывать отдельно.</td></tr>
+            <tr><td>Российское облако распознавания</td><td>Yandex SpeechKit, SaluteSpeech</td><td>У провайдера в России</td><td>Это передача данных третьему лицу: договор с провайдером и согласие пациента.</td></tr>
+            <tr><td>Готовый медицинский ассистент</td><td>ИИ-помощник в ЕМИАС у участковых врачей Москвы, пилот ассистента Яндекса для клиник, голосовые ассистенты в стоматологических МИС (например, Future Assist в Future IT Dent)</td><td>Зависит от поставщика: внутри контура клиники или в облаке</td><td>Спросить, где хранится аудио и сколько, кто видит расшифровки, есть ли договор поручения обработки, работает ли с вашей МИС.</td></tr>
+            <tr><td>Зарубежные сервисы</td><td>DAX Copilot (Microsoft), Abridge, Nabla</td><td>За рубежом</td><td>Для российской практики не вариант: трансграничная передача сведений о здоровье и врачебная тайна. Интересны как ориентир, на что технология способна.</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: сайты проектов, сообщение Департамента здравоохранения Москвы от 9 сентября 2026 года, ComNews о пилоте Яндекса (25.06.2026) и о Voice2Med (2023). Цены не приводим: они зависят от договора.</p>
+        <p>Московский помощник работает внутри городской системы ЕМИАС: это сервис для государственных поликлиник, а не продукт для частной клиники. Ассистент Яндекса пока в пилоте (неврологи, пульмонологи, терапевты и педиатры в двух поликлиниках), ставится в облаке или внутри контура клиники, а цифры «точность выше 90%» и «на 40% меньше времени на документы» дает сам разработчик. Как поставить Whisper на свой компьютер и не платить за расшифровку, подробно разобрано в статье <a href="/blog/rasshifrovka-audio-v-tekst-besplatno.html">«Расшифровка аудио в текст бесплатно»</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Методичка «ИИ в практике врача».</strong> 1 799 ₽. 24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p>
+  <a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=metodichka&amp;utm_content=transkribator-dlya-vracha-protokol-priema" data-goal="cta_inline">Подробнее о методичке</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=metodichka&amp;utm_content=transkribator-dlya-vracha-protokol-priema" data-goal="article_third">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="audiozapis" data-short="Можно ли записывать прием">Можно ли вести аудиозапись на приеме у врача?</h2>
+        <p>Можно, но не тайком. В записи приема оказывается ровно то, что статья 13 закона 323-ФЗ называет врачебной тайной: факт обращения, состояние здоровья, диагноз и все, что выяснилось при обследовании. Для закона 152-ФЗ это специальная категория персональных данных (статья 10): сведения о здоровье обрабатывать нельзя, кроме случаев, которые закон перечисляет прямо.</p>
+        <p>Медработник, обязанный хранить врачебную тайну, может обрабатывать такие данные в медицинских целях. Но если запись уходит во внешний сервис, сведения получает третье лицо, а по части 3 статьи 13 323-ФЗ это допускается с письменного согласия пациента. Поэтому до включения микрофона пациент подписывает отдельное согласие, где сказано:</p>
+        <ul>
+          <li>что прием записывается и зачем (черновик протокола);</li>
+          <li>какой сервис обрабатывает запись и где он хранит данные;</li>
+          <li>сколько хранится аудио и когда удаляется;</li>
+          <li>что от записи можно отказаться, и лечение от этого не изменится.</li>
+        </ul>
+        <p>Текст согласия готовит юрист клиники: общие требования к согласию на обработку данных с 1 сентября 2025 года разобраны в статье <a href="/blog/soglasie-na-obrabotku-personalnyh-dannyh-pacienta.html">о согласии пациента</a>, а вся юридическая рамка работы с картами и нейросетью в материале <a href="/blog/medicinskaya-dokumentaciya-i-neyroset.html">«Медицинская документация и нейросеть»</a>. Хранить записи нужно в базах на территории России (часть 5 статьи 18 152-ФЗ), а не на личном телефоне или в мессенджере.</p>
+
+        <h2 id="chat-bot" data-short="Почему не в зарубежный чат-бот">Почему нельзя загружать запись приема в зарубежный чат-бот?</h2>
+        <p>Потому что аудиозапись приема почти невозможно обезличить. В нем голос пациента, имя, которое вы произносите в начале, возраст, работа, даты и детали, по которым человека узнают и без фамилии (подробно в статье <a href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html">об обезличивании медицинских данных</a>). Отправить такой файл в зарубежный сервис значит передать сведения о здоровье за границу, а это трансграничная передача со своими требованиями (статья 12 152-ФЗ), и одновременно раскрыть врачебную тайну третьему лицу без нужного согласия.</p>
+        <p>Российский чат-бот тоже не «можно по умолчанию»: бесплатный чат и API по договору живут по разным правилам, см. <a href="/blog/rossiyskie-neyroseti-dlya-vracha.html">«Российские нейросети для врача»</a>. Если вы работаете с общим чат-ботом, отправляйте туда только расшифровку, из которой вручную вычищено все, что указывает на человека, а аудио оставляйте у себя.</p>
+        <div class="hl-frame"><p><b>Расшифровать можно чем угодно у себя на компьютере. Отдать запись наружу можно только туда, где есть договор, согласие пациента и серверы в России.</b></p></div>
+
+        <h2 id="shablon-prompta" data-short="Шаблон промпта">Шаблон промпта: из расшифровки в протокол приема по разделам</h2>
+        <p>Главное правило запроса: только то, что прозвучало. Без этого ограничения модель охотно дописывает типовые находки осмотра, которых вы не делали, и в протоколе может появиться «перкуссия безболезненна» там, где никакой перкуссии не было. Второе правило: пустой раздел так и остается пустым, с пометкой.</p>
+        <div class="callout callout-note">
+          <p><b>Ты помогаешь врачу-[специальность] оформить черновик протокола приема.</b> Ниже расшифровка разговора врача и пациента. Данные, по которым можно узнать пациента, из текста удалены.</p>
+          <p>Правила:<br />1. Используй только то, что сказано в расшифровке. Ничего не добавляй от себя: ни жалоб, ни находок осмотра, ни диагнозов, ни назначений.<br />2. Разделы: Жалобы; Анамнез заболевания; Анамнез жизни (аллергии, принимаемые препараты, хронические болезни); Объективно; Диагноз; План (обследование, лечение, рекомендации, следующий визит).<br />3. Если для раздела в расшифровке нет данных, напиши «в записи нет». Не заполняй по смыслу.<br />4. Номера зубов пиши двумя цифрами по FDI, как их назвал врач. Если номер звучит неразборчиво или противоречит другим местам, поставь [проверить].<br />5. Названия препаратов, диагнозы и латинские термины перенеси как в расшифровке. Если слово похоже на искажение, поставь [проверить]. Дозы не добавляй.<br />6. Отрицания сохраняй дословно: «аллергии нет», «боли при накусывании нет».<br />7. Слова пациента не превращай в выводы врача. Диагноз и план бери только из речи врача.<br />8. В конце два списка: «Неясно или противоречит» и «Врач говорил, но в разделы не попало».</p>
+          <p>Расшифровка: [вставьте текст]</p>
+        </div>
+        <p>Раздел «Объективно» в разговоре обычно звучит обрывками, поэтому находки удобно проговаривать вслух прямо во время осмотра, тогда они попадут в расшифровку и в протокол. Как записывать номера зубов, чтобы их одинаково понимали вы, программа и коллеги, разобрано в статье <a href="/blog/numeraciya-zubov-fdi-i-universal.html">о нумерации зубов FDI</a>. Больше готовых запросов под прием и четыре зоны, куда нейросеть пускать нельзя, собраны в методичке «ИИ в практике врача» (<a href="/metodichka.html">подробнее</a>), а бесплатные «20 запросов для врача» лежат в боте <a href="https://t.me/doctorAImetod_bot?start=free">@doctorAImetod_bot</a>.</p>
+
+        <h2 id="oshibki" data-short="Где ошибается расшифровка">Где расшифровка ошибается и почему врач обязан вычитать протокол?</h2>
+        <p>Распознавание речи хорошо справляется с диктовкой и заметно хуже с живым разговором. В систематическом обзоре 2025 года (29 исследований) доля ошибочных слов колебалась от 0,087, то есть около девяти на сто слов, при диктовке в спокойных условиях до более чем 50% в разговоре нескольких людей. Авторы отдельно отмечают стойкие ошибки в специальной терминологии и в речи с акцентом. На стоматологическом приеме все это вместе: шум наконечника, пациент говорит с открытым ртом, номера зубов звучат на ходу.</p>
+        <p>Где смотреть в первую очередь:</p>
+        <ul>
+          <li><b>Номера зубов и стороны.</b> «Тридцать шесть» легко превращается в «три и шесть» или в соседний номер, правая сторона в левую.</li>
+          <li><b>Латынь и термины.</b> Похожие по звучанию диагнозы сливаются, аббревиатуры раскрываются неправильно.</li>
+          <li><b>Препараты.</b> Созвучные названия подменяют друг друга, и такую ошибку без вычитки не заметить.</li>
+          <li><b>Отрицания.</b> Пропавшее «не» переворачивает смысл: «аллергии нет» становится «аллергия».</li>
+          <li><b>Кто говорил.</b> Догадка пациента («наверное, это нерв») попадает в протокол как вывод врача.</li>
+          <li><b>Додуманное.</b> Языковая модель дописывает типовую находку или рекомендацию, которой на приеме не было.</li>
+        </ul>
+        <div class="callout callout-warn"><p>Протокол с вашей подписью остается вашим документом, кто бы ни набирал текст. Не подписывайте черновик, который не прочитали целиком, особенно разделы «Диагноз» и «План».</p></div>
+
+        <h2 id="issledovaniya" data-short="Что показали исследования">Сколько времени экономит ИИ-ассистент врача: что показали исследования?</h2>
+        <p>Экономит, но меньше, чем обещают презентации, и вычитку не отменяет.</p>
+        <table>
+          <thead><tr><th>Исследование</th><th>Что сделали</th><th>Что получили</th></tr></thead>
+          <tbody>
+            <tr><td>Duggan и соавт., JAMA Network Open, 2025</td><td>46 врачей 17 специальностей, сравнение до и после внедрения, без контрольной группы</td><td>Время на запись приема меньше на 20,4% (с 10,3 до 8,2 минуты), работа после смены меньше на 30%</td></tr>
+            <tr><td>Lukac и соавт., NEJM AI, 2025, рандомизированное</td><td>238 врачей 14 специальностей, два сервиса (DAX и Nabla) против обычной работы, два месяца</td><td>С Nabla время на записи меньше на 9,5%, с DAX значимой разницы нет. Нагрузка и выгорание немного снизились. Клинически значимые неточности врачи отмечали «время от времени»</td></tr>
+            <tr><td>Reddy и соавт., Annals of Internal Medicine, 2026</td><td>11 нейросетевых сервисов против 18 людей на пяти стандартных случаях, оценка вслепую</td><td>Записи людей оценили выше во всех случаях и по всем десяти критериям, сильнее всего по полноте и порядку</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: аннотации исследований в PubMed, ссылки ниже.</p>
+        <p>По московскому сервису департамент сообщает, что эксперты оценили протоколы ассистента на 4,8 балла из 5, как протоколы, заполненные человеком. Это данные городской системы, а не независимая публикация. Опубликованных исследований для русской речи и стоматологии найти не удалось, так что зарубежные цифры переносите осторожно.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: транскрибатор на приеме</h2>
+        <ul class="checklist">
+          <li>Пациент предупрежден до записи и подписал согласие: цель, сервис, срок хранения, право отказаться.</li>
+          <li>Аудио не лежит на личном телефоне, в мессенджере или в домашнем облаке.</li>
+          <li>Сервис хранит данные в России, с поставщиком есть договор.</li>
+          <li>В зарубежный чат-бот не уходит ни аудио, ни расшифровка с данными пациента.</li>
+          <li>Находки осмотра проговорены вслух во время приема.</li>
+          <li>Промпт запрещает добавлять то, чего не было в разговоре.</li>
+          <li>Номера зубов, препараты, латынь и отрицания сверены вручную.</li>
+          <li>Протокол прочитан целиком до подписи, аудио удалено в срок.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья не является юридической консультацией: текст согласия и договор с сервисом согласуйте с юристом клиники. Нейросеть готовит только черновик, диагноз и лечение определяет врач на приеме, и за запись в медицинской карте отвечает тот, кто ее подписал.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Может ли врач вести аудиозапись приема?</summary><p>Может, если пациент заранее предупрежден и дал письменное согласие. В записи приема врачебная тайна и сведения о здоровье, а это особая категория персональных данных.</p></details>
+        <details class="faq"><summary>Что такое медицинский транскрибатор?</summary><p>Это связка из распознавания речи и языковой модели: первое превращает разговор на приеме в текст, второе раскладывает текст по разделам протокола. Обычный транскрибатор дает только сплошной текст, медицинский добавляет структуру под шаблон врача.</p></details>
+        <details class="faq"><summary>Есть ли ИИ-ассистент для врача бесплатно?</summary><p>Бесплатно расшифровать можно открытыми моделями Whisper и GigaAM на своем компьютере, аудио никуда не уходит. Разложить текст по разделам придется отдельным запросом, и только обезличенным. Бесплатные онлайн-сервисы расшифровки для записей с данными пациентов не подходят.</p></details>
+        <details class="faq"><summary>Можно ли так заполнять протокол приема врача-стоматолога?</summary><p>Можно, но со стоматологической спецификой: номера зубов, стороны и зубная формула чаще всего искажаются при шуме в кабинете. Находки лучше проговаривать вслух по зубам, номера писать по FDI и сверять каждый с черновиком.</p></details>
+        <details class="faq"><summary>Кто отвечает, если нейросеть ошиблась в протоколе?</summary><p>Тот, кто протокол подписал. Сервис готовит черновик, а документом его делает подпись врача. Поэтому диагноз, план и номера зубов врач проверяет сам.</p></details>
+        <details class="faq"><summary>Нужно ли хранить аудиозапись после того, как протокол готов?</summary><p>Закон о персональных данных исходит из того, что данные хранят не дольше, чем этого требует цель. Если цель записи только черновик протокола, ее разумно удалять после подписи, а срок и порядок закрепить в правилах клиники и в согласии пациента.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/41497288/" rel="nofollow noopener" target="_blank">Lukac P. J. et al. Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI, 2025; 2(12)</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/39969880/" rel="nofollow noopener" target="_blank">Duggan M. J. et al. Clinician Experiences With Ambient Scribe Technology to Assist With Documentation Burden and Efficiency. JAMA Network Open, 2025; 8(2): e2460637</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/40598136/" rel="nofollow noopener" target="_blank">Ng J. J. W. et al. Evaluating the performance of artificial intelligence-based speech recognition for clinical documentation: a systematic review. BMC Medical Informatics and Decision Making, 2025; 25(1): 236</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/41996184/" rel="nofollow noopener" target="_blank">Reddy A. et al. Rapid Evaluation of Artificial Intelligence Technology Used for Ambient Dictation in Primary Care. Annals of Internal Medicine, 2026; 179(6): 765-772</a></li>
+          <li>Федеральный закон от 27.07.2006 N 152-ФЗ «О персональных данных»: <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/e4ebbe1780de623c7cf32a59ca82a7bb523a25dd/" rel="nofollow noopener" target="_blank">статья 12</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/" rel="nofollow noopener" target="_blank">статья 18</a>; Федеральный закон от 21.11.2011 N 323-ФЗ, <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">статья 13 «Соблюдение врачебной тайны»</a>. КонсультантПлюс</li>
+          <li><a href="https://www.mos.ru/news/item/175489073/" rel="nofollow noopener" target="_blank">Сообщение mos.ru от 9 сентября 2026 года: ИИ-помощник заполняет протоколы приема у участковых врачей Москвы</a></li>
+          <li><a href="https://www.comnews.ru/digital-economy/content/246021/2026-06-25/2026-w26/1012/yandeks-zapustil-ii-assistenta-dlya-medicinskikh-uchrezhdeniy" rel="nofollow noopener" target="_blank">ComNews, 25.06.2026: «Яндекс» запустил ИИ-ассистента для медицинских учреждений</a>; <a href="https://www.comnews.ru/digital-economy/content/226489/2023-05-31/2023-w22/gruppa-crt-sdelala-dostupnym-golosovoy-vvod-dlya-vrachey-devyati-specialnostey" rel="nofollow noopener" target="_blank">ComNews, 31.05.2023: голосовой ввод Voice2Med для врачей девяти специальностей</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="transkribator-dlya-vracha-protokol-priema" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/medicinskaya-dokumentaciya-i-neyroset.html"><span class="rel-meta">Врачу · 13 мин</span><b>Медицинская документация и нейросеть: что можно врачу, а что запрещает 152-ФЗ</b></a>
+    <a class="rel" href="/blog/pamyatka-pacientu-neyrosetyu.html"><span class="rel-meta">Врачу · 15 мин</span><b>Памятка пациенту из записи приема: как сделать нейросетью за 2 минуты без данных пациента</b></a>
+    <a class="rel" href="/blog/reklama-medicinskih-uslug-blog-vracha.html"><span class="rel-meta">Врачу · 15 мин</span><b>Реклама медицинских услуг в блоге врача: что требует закон и как писать посты с нейросетью</b></a>
+    <a class="rel" href="/blog/ids-v-stomatologii-neyroset.html"><span class="rel-meta">Врачу · 13 мин</span><b>Информированное добровольное согласие в стоматологии: как сделать его понятным пациенту с помощью нейросети</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=transkribator-dlya-vracha-protokol-priema" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when">1 799 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=transkribator-dlya-vracha-protokol-priema" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/ildar/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=transkribator-dlya-vracha-protokol-priema" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#kak-rabotaet" data-toc="kak-rabotaet">2. Как это работает</a></li>
+    <li><a href="#varianty" data-toc="varianty">3. Какие бывают решения</a></li>
+    <li><a href="#audiozapis" data-toc="audiozapis">4. Можно ли записывать прием</a></li>
+    <li><a href="#chat-bot" data-toc="chat-bot">5. Почему не в зарубежный чат-бот</a></li>
+    <li><a href="#shablon-prompta" data-toc="shablon-prompta">6. Шаблон промпта</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">7. Где ошибается расшифровка</a></li>
+    <li><a href="#issledovaniya" data-toc="issledovaniya">8. Что показали исследования</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs" data-goal="footer">Курс «Собери своего Альфреда», 9 900 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

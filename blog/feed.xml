@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/vypala-plomba-chto-delat.png" type="image/png"/>
 </item>
 <item>
+<title>Транскрибатор для врача: как нейросеть пишет протокол приема</title>
+<link>https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/transkribator-dlya-vracha-protokol-priema.html</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Медицинский транскрибатор записывает разговор на приеме, расшифровывает его и собирает черновик протокола, а врач проверяет и подписывает. Какие решения есть в России, как взять согласие пациента, шаблон промпта, типичные ошибки и что показали исследования.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/transkribator-dlya-vracha-protokol-priema.png" type="image/png"/>
+</item>
+<item>
 <title>Зуб крошится: почему это происходит и что делать</title>
 <link>https://khairovmultiverse.com/blog/zub-kroshitsya-chto-delat.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/zub-kroshitsya-chto-delat.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Нужна: щетка не достает в промежутки между зубами, а нить или ершик достают. Разбираем, что говорят обзоры Кокрейн, откуда взялась история 2016 года, как пользоваться нитью по шагам, нить или ершик, почему кровит десна и когда к стоматологу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/zubnaya-nit-kak-polzovatsya.png" type="image/png"/>
-</item>
-<item>
-<title>Профессиональная чистка зубов: что входит, как часто делать и вредно ли это</title>
-<link>https://khairovmultiverse.com/blog/professionalnaya-chistka-zubov.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/professionalnaya-chistka-zubov.html</guid>
-<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Профчистка у стоматолога снимает камень и налет, а не эмаль. Разбираем этапы (ультразвук, Air Flow, полировка, фтор), чем она отличается от отбеливания, как часто ее делать по рекомендациям, что нормально после, противопоказания, беременность, импланты и брекеты.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/professionalnaya-chistka-zubov.png" type="image/png"/>
 </item>
 </channel>
 </rss>
