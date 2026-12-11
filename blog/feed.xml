@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Выпала пломба: что делать до визита к стоматологу</title>
+<link>https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Здоровые зубы</category>
+<description>Выпала пломба: прополоскать рот, не жевать этой стороной, закрыть зуб воском или временным материалом из аптеки и записаться к врачу в ближайшие дни. Разбираем, когда ехать срочно, чего не делать и почему пломбы выпадают.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/vypala-plomba-chto-delat.png" type="image/png"/>
+</item>
 <item>
 <title>Зуб крошится: почему это происходит и что делать</title>
 <link>https://khairovmultiverse.com/blog/zub-kroshitsya-chto-delat.html</link>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Профчистка у стоматолога снимает камень и налет, а не эмаль. Разбираем этапы (ультразвук, Air Flow, полировка, фтор), чем она отличается от отбеливания, как часто ее делать по рекомендациям, что нормально после, противопоказания, беременность, импланты и брекеты.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/professionalnaya-chistka-zubov.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для работы с документами: как разобрать PDF, договор и таблицу</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-raboty-s-dokumentami.html</guid>
-<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Нейросеть пересказывает длинный PDF, находит в договоре автопродление и штрафы, сравнивает версии и переносит таблицу со скана. Разбираем ГигаЧат, Алису AI, ChatGPT, Claude и Gemini Notebook, лимиты на файлы по официальным справкам, проверку ответа по цитате, 5 промптов и что нельзя загружать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-raboty-s-dokumentami.png" type="image/png"/>
 </item>
 </channel>
 </rss>
