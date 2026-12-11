@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/ogolilas-sheyka-zuba-chto-delat.png" type="image/png"/>
 </item>
 <item>
+<title>ИИ-агент и банковский счет: безопасно ли давать доступ к деньгам</title>
+<link>https://khairovmultiverse.com/blog/ii-agent-i-bankovskiy-schet-bezopasno-li.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-i-bankovskiy-schet-bezopasno-li.html</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Давать ИИ-агенту доступ к банковскому счету опасно: его можно обмануть текстом на странице или в письме. Разбираем, что агенты умеют с деньгами сейчас, что доступно в России, чем рискуете и как пользоваться нейросетью для финансов без доступа к счету.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-i-bankovskiy-schet-bezopasno-li.png" type="image/png"/>
+</item>
+<item>
 <title>Зуб крошится: почему это происходит и что делать</title>
 <link>https://khairovmultiverse.com/blog/zub-kroshitsya-chto-delat.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/zub-kroshitsya-chto-delat.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Заморозка у стоматолога обычно отходит за два-три часа, нижняя челюсть держит дольше верхней. Разбираем виды анестезии, что нельзя, пока губа онемела, аллергию и реакцию на адреналин, беременность и давление, почему анестезия иногда не берет и когда звонить врачу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/anesteziya-u-stomatologa-skolko-othodit.png" type="image/png"/>
-</item>
-<item>
-<title>Агент сказал «готово», а не работает: как проверять работу ИИ</title>
-<link>https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html</guid>
-<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Нейросеть и агент пишут «готово» уверенно, даже когда ничего не сделано: так их учили отвечать. Проверять нужно результат, а не отчет. Разбираем, почему нейросеть врет, сколько ошибаются агенты по исследованиям и шесть простых правил проверки без программирования.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/agent-skazal-gotovo-kak-proveryat-rabotu-ii.png" type="image/png"/>
 </item>
 </channel>
 </rss>
