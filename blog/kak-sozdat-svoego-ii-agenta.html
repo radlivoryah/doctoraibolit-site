@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как создать своего ИИ-агента бесплатно: пошагово без программирования</title>
+<meta name="description" content="Своего ИИ-агента можно собрать бесплатно за вечер: проект с инструкцией и файлами в ChatGPT или Claude, а агента с инструментами в n8n. Разбираем, с какой задачи начать, как написать инструкцию, что изменилось с GPTs и где границы безопасности." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-12" />
+<meta name="updated" content="2026-12-12" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html" />
+<meta property="og:title" content="Свой ИИ-агент за вечер и без кода" />
+<meta property="og:description" content="Проект с инструкцией, агент в n8n, шаблон инструкции и что изменилось с GPTs в 2026 году." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-12" />
+<meta property="article:modified_time" content="2026-12-12" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html#article",
+   "headline": "Как создать своего ИИ-агента бесплатно: пошагово без программирования",
+   "description": "Своего ИИ-агента можно собрать бесплатно за вечер: проект с инструкцией и файлами в ChatGPT или Claude, а агента с инструментами в n8n. Разбираем, с какой задачи начать, как написать инструкцию, что изменилось с GPTs и где границы безопасности.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT10M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как создать своего ИИ-агента бесплатно: пошагово без программирования",
+     "item": "https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Можно ли создать своего ИИ-агента бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Помощника под одну задачу собирают в бесплатных проектах ChatGPT или Claude: инструкция плюс файлы. Агента с инструментами можно собрать в бесплатной версии n8n на своем компьютере, но модель для него будет либо платной по API, либо локальной через Ollama."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как создать ИИ-агента в ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Через проект: создайте его, добавьте инструкцию и файлы, и каждый чат в проекте будет начинаться с этого контекста. Новые GPTs на личных аккаунтах, по справке OpenAI, сейчас создавать нельзя, даже на платных тарифах, а готовыми пользоваться можно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем ИИ-агент отличается от чат-бота?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чат-бот отвечает на вопрос. Агент выполняет задачу по шагам и сам решает, какие инструменты для этого вызвать: поиск, таблицу, почту. Проект с инструкцией стоит посередине: он еще не действует сам, но уже работает по вашим правилам."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как создать ИИ-агента в n8n?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Поставьте бесплатную Community Edition, добавьте триггер, узел AI Agent с инструкцией, модель и хотя бы один инструмент, по документации n8n без инструмента узел не работает. Результат отправляйте себе в мессенджер или в таблицу."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли уметь программировать, чтобы сделать своего агента?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для первого уровня нет: инструкция пишется обычными словами. Для n8n код тоже не обязателен, блоки соединяются мышкой, но нужно разобраться с установкой и ключами сервисов. Писать код придется, только если захотите нестандартных интеграций."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли дать агенту доступ к почте и банку?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "К чтению почты можно, если понимаете риски. Отправку писем лучше оставлять с вашим подтверждением. Доступ к деньгам, картам и паролям агенту не давайте: его ошибка там необратима."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Вселенные</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Вселенные</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>60</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>15</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>14</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>13</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>8</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 10 мин · обновлено 12 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как создать своего ИИ-агента бесплатно: пошагово без программирования</h1>
+        <p class="lede">Чтобы собрать своего ИИ-агента, не нужно быть программистом и платить подписку. Разбираем три уровня, от проекта с инструкцией до агента с инструментами, и пошаговый план на один вечер.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-sozdat-svoego-ii-agenta.png" alt="Как создать своего ИИ-агента бесплатно: пошагово без программирования, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Из чего состоит агент</a></li>
+  <li><a href="#v-chatgpt">Агент в ChatGPT и Claude</a></li>
+  <li><a href="#instrukciya">Шаблон инструкции</a></li>
+  <li><a href="#n8n">Агент с инструментами в n8n</a></li>
+  <li><a href="#bezopasnost">Что агенту нельзя давать</a></li>
+  <li><a href="#s-chego-nachat">С какой задачи начать</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+            <div class="prose">
+        <div class="callout callout-main"><p>Своего ИИ-агента можно создать бесплатно и без программирования, если начать с малого. Первый уровень: проект в ChatGPT или Claude, куда вы кладете постоянную инструкцию и свои файлы. Это помощник под одну задачу, и собирается он за вечер. Второй уровень: агент с инструментами в бесплатной версии n8n, который сам ходит в почту, таблицы или поиск. Начинайте с одной повторяющейся задачи, а не с «помощника на все случаи».</p></div>
+
+        <p>Фраза, которую слышишь чаще всего: «мне бы такого агента, но я же не айтишник». Хорошая новость в том, что половина того, что люди называют агентом, это просто нейросеть, которой один раз хорошо объяснили, кто она, для кого работает и в каком виде отдавать результат. Это делается словами, не кодом. Код и серверы нужны позже, когда помощнику понадобятся руки: доступ к почте, календарю, файлам. Дальше по порядку: что такое агент на практике, три уровня сборки, шаблон инструкции и где границы безопасности.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Агент на практике: инструкция плюс знания плюс инструменты. Для старта хватает первых двух.</li>
+          <li>Проекты есть в бесплатных версиях ChatGPT и Claude, у каждого свои лимиты по файлам и числу проектов.</li>
+          <li>Создавать новые GPTs на личных аккаунтах ChatGPT больше нельзя, даже на платных тарифах. Пользоваться готовыми можно.</li>
+          <li>Агент с инструментами без кода собирают в n8n: бесплатная версия ставится на свой компьютер или сервер.</li>
+          <li>Начинайте с одной задачи, которую делаете хотя бы раз в неделю.</li>
+          <li>Доступ к деньгам, паролям и отправке писем без вашего подтверждения агенту не давайте.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>ИИ-агент</dt><dd>Нейросеть, которая не только отвечает, но и сама выбирает, какой инструмент вызвать, чтобы довести задачу до конца.</dd>
+          <dt>Инструкция (системный промпт)</dt><dd>Постоянный текст, который нейросеть читает перед каждым разговором: кто она, для кого работает, что можно и что нельзя.</dd>
+          <dt>Знания проекта</dt><dd>Ваши файлы, которые нейросеть учитывает в ответах: регламенты, шаблоны, примеры.</dd>
+          <dt>Инструмент</dt><dd>Подключенный сервис, которым агент пользуется сам: поиск, почта, таблица, календарь.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Из чего состоит агент">Из чего состоит свой ИИ-агент на практике?</h2>
+        <p>Из трех частей: инструкции, знаний и инструментов. Инструкция задает роль и правила, знания дают ему ваши материалы, инструменты позволяют действовать, а не только писать текст. Чем агент отличается от обычного чат-бота, мы подробно разбирали в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>, здесь коротко: чат-бот отвечает на вопрос, агент выполняет задачу по шагам и сам решает, что для этого вызвать.</p>
+        <table>
+          <thead><tr><th>Уровень</th><th>Что внутри</th><th>Где собрать бесплатно</th><th>Сколько времени</th></tr></thead>
+          <tbody>
+            <tr><td>1. Помощник под задачу</td><td>Инструкция и файлы</td><td>Проекты ChatGPT или Claude</td><td>Вечер</td></tr>
+            <tr><td>2. Агент с инструментами</td><td>Инструкция, модель, инструменты, память</td><td>n8n Community Edition на своем компьютере или сервере</td><td>Несколько вечеров</td></tr>
+            <tr><td>3. Агент, который работает сам</td><td>Все выше плюс расписание и доступ к файлам</td><td>Обычно уже платно: подписка или оплата модели</td><td>Недели настройки</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Таблица составлена автором; возможности и лимиты бесплатных версий по справкам OpenAI, Anthropic и n8n (см. источники).</p>
+
+        <h2 id="v-chatgpt" data-short="Агент в ChatGPT и Claude">Как создать ИИ-агента в ChatGPT или Claude бесплатно?</h2>
+        <p>Через проекты. Проект это папка, в которой у нейросети есть постоянная инструкция и ваши файлы, и каждый новый чат в ней начинается уже с этим контекстом. По справке OpenAI, проекты доступны и на бесплатном тарифе ChatGPT, число проектов не ограничено, а файлов на бесплатном тарифе можно положить 5 в один проект. В Claude проекты тоже есть у бесплатных пользователей, их можно создать до пяти, в каждый добавить инструкцию и файлы.</p>
+        <div class="callout callout-note"><p>Про GPTs. Раньше «своего агента в ChatGPT» делали через GPTs. Сейчас, по справке OpenAI, создавать и публиковать новые GPTs на личных аккаунтах нельзя, включая Free, Go, Plus и Pro: это осталось только в рабочих пространствах Business, Enterprise и Edu. Готовыми GPTs пользоваться можно. Похожая история у Google: по справке Gemini, с ноября 2026 года Gems на личных аккаунтах уходят и переходят в навыки.</p></div>
+        <p>Пошагово для любого из двух сервисов:</p>
+        <ol class="steps">
+          <li>Создайте проект и назовите его по задаче: «Ответы клиентам», «Разбор чеков», «Посты для канала».</li>
+          <li>Вставьте инструкцию по шаблону из раздела ниже.</li>
+          <li>Добавьте 2-5 файлов: ваш шаблон, пример хорошего результата, список частых вопросов.</li>
+          <li>Откройте в проекте новый чат и дайте пять реальных задач из своей жизни.</li>
+          <li>Каждую ошибку превращайте в строку инструкции: «Никогда не обещай сроки», «Цены не называй».</li>
+        </ol>
+        <p>Если ваши задачи связаны с документами, пригодится статья <a href="/blog/neyroset-dlya-raboty-s-dokumentami.html">нейросеть для работы с документами</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=kak-sozdat-svoego-ii-agenta" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=kak-sozdat-svoego-ii-agenta" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="instrukciya" data-short="Шаблон инструкции">Как написать инструкцию для своего агента?</h2>
+        <p>Инструкция отвечает на пять вопросов: кто ты, для кого работаешь, что делаешь, в каком виде отдаешь результат и чего не делаешь никогда. Большинство «глупых» ответов нейросети случаются не потому, что модель слабая, а потому, что ей не сказали одну из этих пяти вещей.</p>
+        <div class="hl-frame"><p><b>«Ты помощник [кого] по задаче [что]. Твои читатели: [кто, какой уровень]. Делаешь: [2-4 действия]. Результат отдаешь так: [формат, длина, язык]. Никогда: [3-5 запретов]. Если данных не хватает, задай один уточняющий вопрос, а не придумывай»</b></p></div>
+        <p>Последняя строка важнее, чем кажется. Без нее нейросеть охотно дорисует недостающее, и вы получите уверенный, гладкий и выдуманный ответ. Общие правила хороших запросов мы собирали в статье <a href="/blog/kak-pisat-prompty.html">как писать промпты</a>, они работают и для инструкции агента.</p>
+
+        <h2 id="n8n" data-short="Агент с инструментами в n8n">Как создать ИИ-агента в n8n без программирования?</h2>
+        <p>Собрать его из готовых блоков на экране. n8n это конструктор автоматизаций, где действия соединяются стрелками, как в схеме. Бесплатная версия Community Edition ставится на свой компьютер или сервер, по документации n8n она включает почти все возможности и работает без лицензионного ключа. Для агента там есть узел AI Agent: вы подключаете к нему модель и хотя бы один инструмент, и агент сам решает, какой инструмент вызвать, чтобы выполнить задачу.</p>
+        <p>Как это выглядит на деле:</p>
+        <ol class="steps">
+          <li>Триггер: новое сообщение в чате, новое письмо или расписание «каждое утро в 8:00».</li>
+          <li>Узел AI Agent с вашей инструкцией.</li>
+          <li>Модель: облачная по ключу API (это обычно платно, по факту расхода) или локальная через Ollama, тогда бесплатно, но нужен достаточно мощный компьютер.</li>
+          <li>Инструменты: таблица, поиск, календарь. Начните с одного.</li>
+          <li>Результат: сообщение вам в мессенджер или строка в таблице.</li>
+        </ol>
+        <p>Что значит «локальная модель» и сколько для нее нужно памяти, разобрано в статье <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">своя нейросеть на компьютере без облака</a>. Честное предупреждение: бесплатно здесь сам конструктор и локальная модель, а время на настройку вы потратите свое, и первые вечера уйдут на то, чтобы разобраться, куда что подключается.</p>
+
+        <h2 id="bezopasnost" data-short="Что агенту нельзя давать">Что нельзя доверять своему ИИ-агенту?</h2>
+        <p>Необратимые действия без вашего подтверждения. Агент может ошибиться так же уверенно, как ошибается чат, только последствия уже не текст на экране, а отправленное письмо или удаленный файл. Поэтому правило простое: читать агенту можно многое, а отправлять, платить и удалять только после вашего «да».</p>
+        <div class="callout callout-warn"><p>Не давайте агенту доступ к банковскому счету, паролям и платежным картам, не загружайте в проект чужие персональные данные и документы. Подробно про деньги в статье <a href="/blog/ii-agent-i-bankovskiy-schet-bezopasno-li.html">ИИ-агент и банковский счет</a>, а как проверять, что агент действительно сделал работу, в статье <a href="/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html">агент сказал «готово»</a>.</p></div>
+
+        <h2 id="s-chego-nachat" data-short="С какой задачи начать">С какой задачи начать, чтобы агент прижился?</h2>
+        <p>С той, которую вы делаете регулярно, по шаблону и с понятным результатом. Хорошие первые задачи: ответы на типовые вопросы клиентов, разбор длинных писем в три строки, черновики постов в вашем стиле, план недели из списка дел, сводка по чекам за месяц. Плохая первая задача: «будь моим помощником во всем». У такой нет критерия, справился агент или нет, и через неделю вы его забросите.</p>
+        <p>Через пару недель станет видно, где агенту не хватает рук. Вот тогда и стоит переходить на второй уровень, а не раньше.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: свой ИИ-агент за вечер</h2>
+        <ul class="checklist">
+          <li>Выбрали одну задачу, которую делаете хотя бы раз в неделю.</li>
+          <li>Создали проект в ChatGPT или Claude под эту задачу.</li>
+          <li>Написали инструкцию: роль, для кого, что делает, формат, запреты.</li>
+          <li>Добавили строку «если данных не хватает, задай вопрос».</li>
+          <li>Положили 2-5 файлов с примерами.</li>
+          <li>Проверили на пяти реальных задачах и дописали инструкцию по ошибкам.</li>
+          <li>Отправка, оплата и удаление только после вашего подтверждения.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Возможности и лимиты бесплатных версий указаны по справкам сервисов на декабрь 2026 года и могут меняться, сверяйтесь с сайтами сервисов. Доступность зарубежных сервисов зависит от вашей страны и их правил.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Можно ли создать своего ИИ-агента бесплатно?</summary><p>Да. Помощника под одну задачу собирают в бесплатных проектах ChatGPT или Claude: инструкция плюс файлы. Агента с инструментами можно собрать в бесплатной версии n8n на своем компьютере, но модель для него будет либо платной по API, либо локальной через Ollama.</p></details>
+        <details class="faq"><summary>Как создать ИИ-агента в ChatGPT?</summary><p>Через проект: создайте его, добавьте инструкцию и файлы, и каждый чат в проекте будет начинаться с этого контекста. Новые GPTs на личных аккаунтах, по справке OpenAI, сейчас создавать нельзя, даже на платных тарифах, а готовыми пользоваться можно.</p></details>
+        <details class="faq"><summary>Чем ИИ-агент отличается от чат-бота?</summary><p>Чат-бот отвечает на вопрос. Агент выполняет задачу по шагам и сам решает, какие инструменты для этого вызвать: поиск, таблицу, почту. Проект с инструкцией стоит посередине: он еще не действует сам, но уже работает по вашим правилам.</p></details>
+        <details class="faq"><summary>Как создать ИИ-агента в n8n?</summary><p>Поставьте бесплатную Community Edition, добавьте триггер, узел AI Agent с инструкцией, модель и хотя бы один инструмент, по документации n8n без инструмента узел не работает. Результат отправляйте себе в мессенджер или в таблицу.</p></details>
+        <details class="faq"><summary>Нужно ли уметь программировать, чтобы сделать своего агента?</summary><p>Для первого уровня нет: инструкция пишется обычными словами. Для n8n код тоже не обязателен, блоки соединяются мышкой, но нужно разобраться с установкой и ключами сервисов. Писать код придется, только если захотите нестандартных интеграций.</p></details>
+        <details class="faq"><summary>Можно ли дать агенту доступ к почте и банку?</summary><p>К чтению почты можно, если понимаете риски. Отправку писем лучше оставлять с вашим подтверждением. Доступ к деньгам, картам и паролям агенту не давайте: его ошибка там необратима.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" rel="nofollow noopener" target="_blank">OpenAI Help Center: Projects in ChatGPT (доступность и лимиты файлов по тарифам)</a></li>
+          <li><a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq" rel="nofollow noopener" target="_blank">OpenAI Help Center: ChatGPT Free Tier FAQ (создание GPTs на личных аккаунтах)</a></li>
+          <li><a href="https://support.claude.com/en/articles/9517075-what-are-projects" rel="nofollow noopener" target="_blank">Claude Help Center: What are projects? (проекты на бесплатном тарифе, до пяти)</a></li>
+          <li><a href="https://support.google.com/gemini/answer/15146780?hl=ru" rel="nofollow noopener" target="_blank">Справка Gemini: Gems в приложениях Gemini (переход Gems в навыки с ноября 2026)</a></li>
+          <li><a href="https://docs.n8n.io/hosting/community-edition-features/" rel="nofollow noopener" target="_blank">n8n Docs: Community edition features</a>; <a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/" rel="nofollow noopener" target="_blank">AI Agent node</a>; <a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/" rel="nofollow noopener" target="_blank">Ollama Chat Model node</a></li>
+        </ol>
+      </section>
+
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-sozdat-svoego-ii-agenta" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/claude-code-dlya-neprogrammistov.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Claude Code для не-программистов: с чего начать</b></a>
+    <a class="rel" href="/blog/navyki-skills-claude-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Навыки (skills) в Claude: что это и как ими пользоваться</b></a>
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+    <a class="rel" href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Своя нейросеть на компьютере без облака: Ollama и LM Studio простыми словами</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-sozdat-svoego-ii-agenta" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">от 50 000 ₽</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=kak-sozdat-svoego-ii-agenta" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/ildar/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=kak-sozdat-svoego-ii-agenta" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи <span class="price">от 50 000 ₽</span></b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Из чего состоит агент</a></li>
+    <li><a href="#v-chatgpt" data-toc="v-chatgpt">3. Агент в ChatGPT и Claude</a></li>
+    <li><a href="#instrukciya" data-toc="instrukciya">4. Шаблон инструкции</a></li>
+    <li><a href="#n8n" data-toc="n8n">5. Агент с инструментами в n8n</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">6. Что агенту нельзя давать</a></li>
+    <li><a href="#s-chego-nachat" data-toc="s-chego-nachat">7. С какой задачи начать</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs" data-goal="footer">Курс «Собери своего Альфреда», 9 900 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram*</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+<script src="/js/goals.js" defer></script>
+</body>
+</html>

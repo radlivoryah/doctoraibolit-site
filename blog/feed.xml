@@ -57,6 +57,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-izucheniya-angliyskogo.png" type="image/png"/>
 </item>
 <item>
+<title>Как создать своего ИИ-агента бесплатно: пошагово без программирования</title>
+<link>https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html</guid>
+<pubDate>Sat, 12 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Своего ИИ-агента можно собрать бесплатно за вечер: проект с инструкцией и файлами в ChatGPT или Claude, а агента с инструментами в n8n. Разбираем, с какой задачи начать, как написать инструкцию, что изменилось с GPTs и где границы безопасности.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png" type="image/png"/>
+</item>
+<item>
 <title>Выпала пломба: что делать до визита к стоматологу</title>
 <link>https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</guid>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Металлокерамика и цирконий по пятилетней выживаемости почти равны, разница в эстетике, сколах облицовки и цене. Разбираем, что ставить на передние и жевательные зубы, на импланты, при бруксизме и аллергии, сколько служат коронки и сколько зуба под них сошлифовывают.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/koronka-metallokeramika-ili-cirkoniy.png" type="image/png"/>
-</item>
-<item>
-<title>Информированное добровольное согласие в стоматологии: как сделать его понятным пациенту с помощью нейросети</title>
-<link>https://khairovmultiverse.com/blog/ids-v-stomatologii-neyroset.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ids-v-stomatologii-neyroset.html</guid>
-<pubDate>Tue, 08 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Врачу</category>
-<description>ИДС в стоматологии обязательно по ст. 20 323-ФЗ, форма утверждена приказом Минздрава 1051н. Что в согласии менять нельзя, почему пациенты подписывают не читая и как нейросеть помогает с пояснениями, памятками и переводом без данных пациента.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ids-v-stomatologii-neyroset.png" type="image/png"/>
 </item>
 </channel>
 </rss>
