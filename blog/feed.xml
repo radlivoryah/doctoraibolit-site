@@ -67,6 +67,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png" type="image/png"/>
 </item>
 <item>
+<title>Галлюцинации нейросети: что это такое и как с ними бороться</title>
+<link>https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html</guid>
+<pubDate>Sat, 12 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Галлюцинации нейросети это уверенные, но ложные ответы: выдуманные факты, цифры и ссылки. Разбираем, почему модель угадывает вместо «не знаю», что показали исследования про выдуманные источники и пять приемов, которые снижают риск.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/gallyucinacii-neyroseti.png" type="image/png"/>
+</item>
+<item>
 <title>Выпала пломба: что делать до визита к стоматологу</title>
 <link>https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Нейросеть-бот в Телеграме почти всегда сторонний сервис: ссылку берите с официального сайта, пароли, коды и карты не давайте. Разбираем виды ботов, признаки мошенников, подвох бесплатных и как сделать своего через BotFather без кода.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-bot-v-telegram.png" type="image/png"/>
-</item>
-<item>
-<title>Какую коронку поставить: металлокерамика или цирконий</title>
-<link>https://khairovmultiverse.com/blog/koronka-metallokeramika-ili-cirkoniy.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/koronka-metallokeramika-ili-cirkoniy.html</guid>
-<pubDate>Tue, 08 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Металлокерамика и цирконий по пятилетней выживаемости почти равны, разница в эстетике, сколах облицовки и цене. Разбираем, что ставить на передние и жевательные зубы, на импланты, при бруксизме и аллергии, сколько служат коронки и сколько зуба под них сошлифовывают.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/koronka-metallokeramika-ili-cirkoniy.png" type="image/png"/>
 </item>
 </channel>
 </rss>

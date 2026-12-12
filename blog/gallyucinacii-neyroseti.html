@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Галлюцинации нейросети: что это такое и как с ними бороться</title>
+<meta name="description" content="Галлюцинации нейросети это уверенные, но ложные ответы: выдуманные факты, цифры и ссылки. Разбираем, почему модель угадывает вместо «не знаю», что показали исследования про выдуманные источники и пять приемов, которые снижают риск." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-12" />
+<meta name="updated" content="2026-12-12" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html" />
+<meta property="og:title" content="Нейросеть врет уверенно. Почему и что с этим делать" />
+<meta property="og:description" content="Откуда берутся галлюцинации, где они чаще всего и пять приемов, чтобы не попасться." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/gallyucinacii-neyroseti.png" />
+<meta property="og:site_name" content="Ильдар Хайров" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-12" />
+<meta property="article:modified_time" content="2026-12-12" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/gallyucinacii-neyroseti.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html#article",
+   "headline": "Галлюцинации нейросети: что это такое и как с ними бороться",
+   "description": "Галлюцинации нейросети это уверенные, но ложные ответы: выдуманные факты, цифры и ссылки. Разбираем, почему модель угадывает вместо «не знаю», что показали исследования про выдуманные источники и пять приемов, которые снижают риск.",
+   "image": "https://khairovmultiverse.com/blog/img/gallyucinacii-neyroseti.png",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT10M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Галлюцинации нейросети: что это такое и как с ними бороться",
+     "item": "https://khairovmultiverse.com/blog/gallyucinacii-neyroseti.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое галлюцинации нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это уверенные и правдоподобные, но ложные ответы языковой модели: выдуманные факты, цифры, цитаты, книги или ссылки. Выглядят они так же убедительно, как правильные ответы, поэтому их легко пропустить."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему нейросеть постоянно врет?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Она не врет намеренно, а угадывает. Модель учится предсказывать правдоподобный текст, а при проверке за угаданный ответ получает балл, за «не знаю» ноль. Поэтому без явного разрешения не знать она склонна отвечать в любом случае."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как бороться с галлюцинациями нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Давайте модели источник и просите отвечать только по нему, разрешайте ответ «не знаю», проверяйте каждую ссылку и конкретные факты, задавайте сомнительный вопрос повторно. Сложную задачу делите на шаги: сначала факты, потом текст."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли доверять ссылкам, которые дает нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Только после проверки. В исследованиях 2023-2024 годов модели выдумывали от 18% до 91% ссылок в зависимости от версии и задачи. Открывайте каждую ссылку и убеждайтесь, что страница существует и говорит то же, что написала нейросеть."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Галлюцинации бывают только у ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, это свойство языковых моделей вообще, их находят у всех крупных чат-ботов. Отличается частота: она зависит от модели, ее версии, задачи и того, есть ли у модели доступ к источнику."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Исчезнут ли галлюцинации в новых версиях?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Новые модели ошибаются реже, и исследователи считают, что галлюцинации можно снизить, если поощрять модели честно признавать неуверенность. Но гарантий, что они исчезнут полностью, сейчас нет, поэтому проверка важных фактов остается за человеком."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Ильдар <span>Хайров</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/blog/">Статьи</a>
+      <a class="hide-m" href="/ob-avtore/">Об авторе</a>
+      <a class="hide-m" href="/produkty/">Вселенные</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram-канал</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <a class="nav-item" href="/produkty/">Вселенные</a>
+    <p class="grp">Рубрики</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>60</b></a>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>15</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>14</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>13</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>9</b></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 10 мин · обновлено 12 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Галлюцинации нейросети: что это такое и как с ними бороться</h1>
+        <p class="lede">Нейросеть может уверенно назвать несуществующую книгу, дату или закон. Разбираем, почему так происходит, где ошибки встречаются чаще всего и как проверять ответы без лишней паранойи.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/gallyucinacii-neyroseti.png" alt="Галлюцинации нейросети: что это такое и как с ними бороться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что такое галлюцинации</a></li>
+  <li><a href="#pochemu">Почему нейросеть врет</a></li>
+  <li><a href="#gde-chashche">Где ошибки чаще</a></li>
+  <li><a href="#kak-borotsya">Как бороться</a></li>
+  <li><a href="#obman">Это намеренный обман?</a></li>
+  <li><a href="#kakaya">Какая нейросеть ошибается меньше</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+            <div class="prose">
+        <div class="callout callout-main"><p>Галлюцинация нейросети это ответ, который звучит уверенно и правдоподобно, но не соответствует действительности: выдуманный факт, цифра, цитата, книга или ссылка. Это не намеренный обман. Модель предсказывает правдоподобный текст, и при обучении угадывание выгоднее, чем честное «не знаю». Полностью избавиться от галлюцинаций пользователь не может, но может сильно снизить риск: давать модели источник, разрешать ей не знать и проверять имена, цифры, даты и ссылки.</p></div>
+
+        <p>Вы просите нейросеть подобрать три книги по теме, она выдает аккуратный список с авторами и годами, вы идете искать, а одной книги нет вообще. Не плохой перевод, не другое издание, ее просто никогда не существовало. Это и называют галлюцинацией, и самое неприятное в ней не ошибка (люди тоже ошибаются), а тон: выдуманное подается так же спокойно и уверенно, как правда. Дальше по порядку: почему так происходит, где ошибки встречаются чаще всего и что с этим делать на практике.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Галлюцинация: правдоподобный, но ложный ответ, поданный уверенно.</li>
+          <li>Причина не в злом умысле: модель учат так, что угадать выгоднее, чем признаться в незнании.</li>
+          <li>Чаще всего выдумываются редкие конкретные факты: имена, даты, цифры, названия статей и ссылки.</li>
+          <li>Новые модели ошибаются реже старых, но не перестают ошибаться совсем.</li>
+          <li>Главный прием защиты: дать нейросети источник и попросить отвечать только по нему.</li>
+          <li>Разные ответы на один и тот же вопрос сигнализируют, что модель угадывает.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Галлюцинация (конфабуляция)</dt><dd>Уверенный ответ нейросети, который не подтверждается фактами. Исследователи иногда отдельно выделяют конфабуляции: случайные выдумки, которые меняются от запроса к запросу.</dd>
+          <dt>Языковая модель</dt><dd>Программа, обученная продолжать текст самым вероятным образом. На ней работают ChatGPT, Claude, ГигаЧат, Алиса AI и другие чат-боты.</dd>
+          <dt>Опора на источник</dt><dd>Способ работы, при котором вы даете модели документ или поиск и просите отвечать только по нему.</dd>
+          <dt>Отказ от ответа</dt><dd>Честное «не знаю» или «в источнике этого нет» вместо догадки.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что такое галлюцинации">Что такое галлюцинации нейросети простыми словами?</h2>
+        <p>Это правдоподобные, но ложные утверждения, которые выдает языковая модель. Так их определяет OpenAI в статье 2025 года, посвященной именно этой проблеме. Там же приведен показательный пример: чат-бот спросили, как называется диссертация одного из авторов исследования, и он трижды дал три разных названия, все неверные. С днем рождения того же человека вышло то же самое.</p>
+        <p>Термин выглядит странно, ведь у программы нет восприятия, но прижился потому, что точно передает суть: модель «видит» то, чего нет, и описывает это убедительно. Галлюцинацией не называют спорное мнение или устаревшие данные, а именно выдуманное содержание, которое ни на чем не стоит.</p>
+
+        <h2 id="pochemu" data-short="Почему нейросеть врет">Почему нейросеть врет и выдумывает факты?</h2>
+        <p>Потому что ее учили угадывать. Исследователи OpenAI объясняют это так: на этапе обучения модель предсказывает следующее слово в огромном массиве текстов, и никто не размечает, что из этого правда, а что нет. Регулярные закономерности (грамматика, орфография, устойчивые факты) она усваивает хорошо, а редкие и произвольные факты, вроде дня рождения конкретного человека, из закономерностей вывести невозможно. Там и появляются ошибки.</p>
+        <p>Вторая причина в том, как модели проверяют. Большинство тестов считают только долю правильных ответов. Представьте экзамен, где за «не знаю» ставят ноль, а за угаданный ответ полный балл: выгоднее угадывать всегда. Авторы приводят пример: если модель наугад назовет дату рождения, у нее есть шанс 1 из 365 попасть, а «не знаю» гарантирует ноль. Так модели и становятся хорошими сдающими экзамены, которые уверенно отвечают, когда не уверены.</p>
+        <div class="hl-frame"><p><b>Нейросеть не врет в человеческом смысле. Она угадывает, потому что угадывание поощряли. Поэтому разрешение сказать «не знаю» нужно давать ей явно.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=gallyucinacii-neyroseti" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=gallyucinacii-neyroseti" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="gde-chashche" data-short="Где ошибки чаще">Где галлюцинации встречаются чаще всего?</h2>
+        <p>Там, где нужен конкретный редкий факт: ссылки на источники, имена, даты, цифры, цитаты, номера законов и статей. Лучше всего изучены выдуманные ссылки, потому что их легко проверить.</p>
+        <table>
+          <thead><tr><th>Исследование</th><th>Что проверяли</th><th>Что нашли</th></tr></thead>
+          <tbody>
+            <tr><td>Walters, Wilder, Scientific Reports, 2023</td><td>636 ссылок в коротких обзорах литературы по 42 темам</td><td>Выдуманы 55% ссылок у GPT-3.5 и 18% у GPT-4. Еще в 43% и 24% настоящих ссылок были существенные ошибки</td></tr>
+            <tr><td>Chelli и соавт., JMIR, 2024</td><td>471 ссылку при попытке повторить систематические обзоры в медицине</td><td>Доля выдуманных: 39,6% у GPT-3.5, 28,6% у GPT-4 и 91,4% у Bard (сейчас Gemini)</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: Walters, Wilder 2023; Chelli et al. 2024 (ссылки в конце статьи). Это модели 2023 года, современные версии ошибаются реже, но исследований с такой же проверкой для них меньше.</p>
+        <p>Из этой таблицы стоит вынести не проценты, а тенденцию: каждое новое поколение ошибается реже, но ни одно не дошло до нуля. Отдельно авторы исследования в Nature упоминают выдуманные судебные прецеденты и риски в медицине, где ошибка стоит дороже всего. Про медицинские советы у нас есть отдельная статья: <a href="/blog/kak-proverit-medicinskiy-sovet-neyroseti.html">как проверить медицинский совет нейросети</a>.</p>
+
+        <h2 id="kak-borotsya" data-short="Как бороться">Как бороться с галлюцинациями нейросети?</h2>
+        <p>Совсем убрать их со стороны пользователя нельзя, но пять приемов заметно снижают риск. Они простые и работают в любом чат-боте.</p>
+        <ol class="steps">
+          <li>Дайте источник. Вставьте текст, документ или включите поиск и напишите: «Отвечай только по этому тексту. Если в нем нет ответа, так и скажи».</li>
+          <li>Разрешите не знать. Добавьте в запрос: «Если не уверен, скажи "не знаю", догадки помечай как догадки».</li>
+          <li>Просите источник к каждому факту и открывайте его сами. Ссылка в ответе еще не доказательство, что страница существует и говорит то же самое.</li>
+          <li>Задайте вопрос два-три раза или в новом чате. Если ответы по смыслу расходятся, модель скорее угадывает.</li>
+          <li>Дробите задачу. Вместо «напиши статью с цифрами и ссылками» сначала соберите факты, проверьте их, потом пишите текст.</li>
+        </ol>
+        <p>Четвертый прием опирается на исследование в Nature 2024 года: авторы предложили ловить конфабуляции по тому, насколько сильно расходятся по смыслу несколько ответов на один вопрос. Чем больше разброс, тем вероятнее выдумка. Вы делаете то же самое вручную. Больше о том, как устроить запрос, чтобы модель меньше фантазировала, в статье <a href="/blog/kak-pisat-prompty.html">как писать промпты</a>.</p>
+        <div class="callout callout-warn"><p>Особенно внимательно проверяйте ответы про здоровье, лекарства, деньги, законы и документы. Здесь уверенная выдумка может стоить дорого, а проверка по первоисточнику занимает несколько минут.</p></div>
+
+        <h2 id="obman" data-short="Это намеренный обман?">Галлюцинации нейросети: это намеренный обман со стороны ИИ?</h2>
+        <p>Нет. У модели нет цели ввести вас в заблуждение, есть привычка дать правдоподобный ответ любой ценой, которую в нее заложили обучение и проверки. Исследователи OpenAI прямо пишут, что галлюцинации не загадочны и не неизбежны: модель может воздерживаться от ответа, когда не уверена, а снизить их можно, если начать штрафовать уверенные ошибки сильнее, чем честное «не знаю».</p>
+        <p>Для вас как пользователя это хорошая новость: раз это не характер, а настройка, на нее можно влиять запросом. Модель, которой явно разрешили не знать и дали источник, выдумывает заметно реже, чем модель, которую просят «ответить в любом случае».</p>
+
+        <h2 id="kakaya" data-short="Какая нейросеть ошибается меньше">Какая нейросеть галлюцинирует меньше?</h2>
+        <p>Обычно новые и более мощные модели, особенно в режиме с поиском или рассуждением, но разница зависит от задачи и меняется с каждым обновлением. Надежного рейтинга «на все случаи» нет: модель, которая лучше всех отвечает про историю, может путаться в законах. Сравнение популярных чат-ботов по другим параметрам есть в статье <a href="/blog/claude-ili-chatgpt-chto-luchshe.html">Claude или ChatGPT: что лучше</a>. Практическое правило проще любого рейтинга: чем дороже ошибка, тем обязательнее проверка, какую бы модель вы ни выбрали.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как не попасться на галлюцинацию</h2>
+        <ul class="checklist">
+          <li>Важный вопрос задаю вместе с источником: текстом, документом или поиском.</li>
+          <li>В запросе разрешаю ответ «не знаю».</li>
+          <li>Имена, даты, цифры, цитаты и номера законов проверяю отдельно.</li>
+          <li>Каждую ссылку открываю и смотрю, что там написано на самом деле.</li>
+          <li>Сомнительный ответ задаю повторно в новом чате.</li>
+          <li>Сначала собираю и проверяю факты, потом прошу текст.</li>
+          <li>Про здоровье, деньги и документы иду к первоисточнику или специалисту.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает общие свойства языковых моделей по опубликованным исследованиям. Цифры относятся к конкретным моделям и условиям этих исследований, в других задачах и у других версий доля ошибок может отличаться.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое галлюцинации нейросети?</summary><p>Это уверенные и правдоподобные, но ложные ответы языковой модели: выдуманные факты, цифры, цитаты, книги или ссылки. Выглядят они так же убедительно, как правильные ответы, поэтому их легко пропустить.</p></details>
+        <details class="faq"><summary>Почему нейросеть постоянно врет?</summary><p>Она не врет намеренно, а угадывает. Модель учится предсказывать правдоподобный текст, а при проверке за угаданный ответ получает балл, за «не знаю» ноль. Поэтому без явного разрешения не знать она склонна отвечать в любом случае.</p></details>
+        <details class="faq"><summary>Как бороться с галлюцинациями нейросети?</summary><p>Давайте модели источник и просите отвечать только по нему, разрешайте ответ «не знаю», проверяйте каждую ссылку и конкретные факты, задавайте сомнительный вопрос повторно. Сложную задачу делите на шаги: сначала факты, потом текст.</p></details>
+        <details class="faq"><summary>Можно ли доверять ссылкам, которые дает нейросеть?</summary><p>Только после проверки. В исследованиях 2023-2024 годов модели выдумывали от 18% до 91% ссылок в зависимости от версии и задачи. Открывайте каждую ссылку и убеждайтесь, что страница существует и говорит то же, что написала нейросеть.</p></details>
+        <details class="faq"><summary>Галлюцинации бывают только у ChatGPT?</summary><p>Нет, это свойство языковых моделей вообще, их находят у всех крупных чат-ботов. Отличается частота: она зависит от модели, ее версии, задачи и того, есть ли у модели доступ к источнику.</p></details>
+        <details class="faq"><summary>Исчезнут ли галлюцинации в новых версиях?</summary><p>Новые модели ошибаются реже, и исследователи считают, что галлюцинации можно снизить, если поощрять модели честно признавать неуверенность. Но гарантий, что они исчезнут полностью, сейчас нет, поэтому проверка важных фактов остается за человеком.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://openai.com/index/why-language-models-hallucinate/" rel="nofollow noopener" target="_blank">OpenAI: Why language models hallucinate, 5 сентября 2025</a>; полный текст: <a href="https://arxiv.org/abs/2509.04664" rel="nofollow noopener" target="_blank">Kalai A. T., Nachum O., Vempala S. S., Zhang E. Why Language Models Hallucinate. arXiv, 2025</a></li>
+          <li><a href="https://www.nature.com/articles/s41598-023-41032-5" rel="nofollow noopener" target="_blank">Walters W. H., Wilder E. I. Fabrication and errors in the bibliographic citations generated by ChatGPT. Scientific Reports, 2023; 13: 14045</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11153973/" rel="nofollow noopener" target="_blank">Chelli M. et al. Hallucination Rates and Reference Accuracy of ChatGPT and Bard for Systematic Reviews: Comparative Analysis. Journal of Medical Internet Research, 2024; 26: e53164</a></li>
+          <li><a href="https://www.nature.com/articles/s41586-024-07421-0" rel="nofollow noopener" target="_blank">Farquhar S., Kossen J., Kuhn L., Gal Y. Detecting hallucinations in large language models using semantic entropy. Nature, 2024; 630: 625-630</a></li>
+        </ol>
+      </section>
+
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="gallyucinacii-neyroseti" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+    <a class="rel" href="/blog/alisa-ai-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Алиса AI: что умеет и как включить режим «Эксперт»</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=gallyucinacii-neyroseti" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when">4 999 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=gallyucinacii-neyroseti" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/produkty/">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=gallyucinacii-neyroseti" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что такое галлюцинации</a></li>
+    <li><a href="#pochemu" data-toc="pochemu">3. Почему нейросеть врет</a></li>
+    <li><a href="#gde-chashche" data-toc="gde-chashche">4. Где ошибки чаще</a></li>
+    <li><a href="#kak-borotsya" data-toc="kak-borotsya">5. Как бороться</a></li>
+    <li><a href="#obman" data-toc="obman">6. Это намеренный обман?</a></li>
+    <li><a href="#kakaya" data-toc="kakaya">7. Какая нейросеть ошибается меньше</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Ильдар Хайров</b><br /><span>Стоматолог-ортопед. Нейросети в медицине и в жизни</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs" data-goal="footer">Курс «Собери своего Альфреда», 9 900 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a></div></div>
+    <div><p class="fh">Блог</p><div class="links"><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=channel" data-goal="footer">Telegram-канал</a></div></div>
+    <div><p class="fh">Соцсети</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram*</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+<script src="/js/goals.js" defer></script>
+</body>
+</html>
