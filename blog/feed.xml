@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Программное обеспечение как медицинское изделие: когда нужна регистрация в Росздравнадзоре</title>
+<link>https://khairovmultiverse.com/blog/programmnoe-obespechenie-kak-medicinskoe-izdelie.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/programmnoe-obespechenie-kak-medicinskoe-izdelie.html</guid>
+<pubDate>Sat, 12 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Врачу</category>
+<description>Программа для врача - медицинское изделие, если она сама интерпретирует данные пациента для клинических решений. Разбираем 4 критерия Росздравнадзора, что не считается медизделием, классы риска, нейросети и как проверить регистрацию в реестре.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/programmnoe-obespechenie-kak-medicinskoe-izdelie.png" type="image/png"/>
+</item>
 <item>
 <title>Выпала пломба: что делать до визита к стоматологу</title>
 <link>https://khairovmultiverse.com/blog/vypala-plomba-chto-delat.html</link>
@@ -295,16 +305,6 @@
 <category>Врачу</category>
 <description>Фамилии мало: пациента узнают по дате, редкому диагнозу, профессии, снимку и даже по реконструкции лица из МРТ. Разбираем 12 признаков, как убрать каждый, что делать со снимками и DICOM, что говорят 152-ФЗ и 323-ФЗ, и чек-лист перед отправкой случая в нейросеть.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/obezlichivanie-medicinskih-dannyh-priznaki.png" type="image/png"/>
-</item>
-<item>
-<title>Музыка нейросетью: как сделать песню в Suno и кому принадлежат права на трек</title>
-<link>https://khairovmultiverse.com/blog/muzyka-neyrosetyu-suno.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/muzyka-neyrosetyu-suno.html</guid>
-<pubDate>Mon, 07 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Песню в Suno можно сделать бесплатно: текст, стиль, два варианта на запрос, продление трека. Но на бесплатном тарифе права у Suno и только личное использование. Разбираем шаги, тарифы на декабрь 2026, русский язык, YouTube и Content ID, альтернативы.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/muzyka-neyrosetyu-suno.png" type="image/png"/>
 </item>
 </channel>
 </rss>
