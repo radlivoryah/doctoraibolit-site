@@ -1,9 +1,11 @@
 /**
  * Yandex Metrika click goals: club, shop, bot, channel.
+ * On /zoya/ pages goal ids get the zoya_ prefix.
  * Goal ids must match JS-event goals created in the Metrika UI.
  */
 (function () {
   var COUNTER_ID = 113066474;
+  var PREFIX = location.pathname.indexOf('/zoya/') === 0 ? 'zoya_' : '';
   var RULES = [
     [/tribute/i, 'club_click'],
     [/pay\.doctoraibolit\.online/i, 'shop_click'],
@@ -15,7 +17,7 @@
     if (!a || typeof window.ym !== 'function') return;
     for (var i = 0; i < RULES.length; i++) {
       if (RULES[i][0].test(a.href)) {
-        window.ym(COUNTER_ID, 'reachGoal', RULES[i][1]);
+        window.ym(COUNTER_ID, 'reachGoal', PREFIX + RULES[i][1]);
         return;
       }
     }
