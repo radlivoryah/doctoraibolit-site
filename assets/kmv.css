@@ -163,6 +163,11 @@ footer .meta-note{max-width:1160px;margin:12px auto 0;padding:0 20px;font-size:1
   .soclist{grid-template-columns:1fr}
   .formbox{padding:18px 14px}
 }
+/* Business offer banner on the home page (Shef 13.12, 7629). */
+.biz{display:flex;align-items:center;justify-content:space-between;gap:28px;background:var(--card);border:1px solid var(--acc2);border-radius:22px;padding:30px;box-shadow:0 10px 40px var(--glow)}
+.biz h2{margin-bottom:12px}.biz p:not(.kick){color:var(--mut);max-width:680px}
+.biz-go{display:flex;flex-wrap:wrap;gap:12px;flex:none}
+@media (max-width:1000px){.biz{flex-direction:column;align-items:flex-start;padding:22px}.biz-go{flex:auto}}
 /* Dark theme details (Shef 7537): borders, focus and form controls on the dark background. */
 .person,.card,.rail,.catalog,.formbox,.fact,.soclist a{border-color:var(--line)}
 .person img,.ph img,.duo img,.pod img{border-color:var(--line2)}
