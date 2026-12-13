@@ -57,6 +57,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-otlichit-foto-neyroseti.png" type="image/png"/>
 </item>
 <item>
+<title>Как обучить нейросеть под себя и свои задачи без программирования</title>
+<link>https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html</guid>
+<pubDate>Sun, 13 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Обучать модель почти никогда не нужно: хватает постоянной инструкции, 3-5 примеров, файлов и памяти. Разбираем настройку ChatGPT, Claude, Gemini и Алисы по шагам, даем шаблон инструкции, список файлов, которые загружать нельзя, и проверку на пяти задачах.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-obuchit-neyroset-pod-sebya.png" type="image/png"/>
+</item>
+<item>
 <title>Болит зуб, отдает в ухо и висок: что делать</title>
 <link>https://khairovmultiverse.com/blog/bolit-zub-otdaet-v-uho-i-visok.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/bolit-zub-otdaet-v-uho-i-visok.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Универсального победителя нет: Claude сильнее в длинных документах и работе с кодом в терминале, ChatGPT шире по картинкам, голосу и бесплатным функциям, DeepSeek бесплатен и открыт, но хранит данные в Китае. Разбор по задачам, тарифам и приватности.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/claude-ili-chatgpt-chto-luchshe.png" type="image/png"/>
-</item>
-<item>
-<title>Зуб болит при надкусывании: причины и что делать</title>
-<link>https://khairovmultiverse.com/blog/zub-bolit-pri-nadkusyvanii.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/zub-bolit-pri-nadkusyvanii.html</guid>
-<pubDate>Wed, 09 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Боль при надкусывании почти всегда значит, что зубу нужен стоматолог: трещина, завышенная пломба или воспаление у корня. Разбираем семь причин, как отличить их по признакам, что сделать до визита и когда идти к врачу в тот же день.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/zub-bolit-pri-nadkusyvanii.png" type="image/png"/>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как обучить нейросеть под себя и свои задачи без программирования</title>
+<meta name="description" content="Обучать модель почти никогда не нужно: хватает постоянной инструкции, 3-5 примеров, файлов и памяти. Разбираем настройку ChatGPT, Claude, Gemini и Алисы по шагам, даем шаблон инструкции, список файлов, которые загружать нельзя, и проверку на пяти задачах." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-13" />
+<meta name="updated" content="2026-12-13" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html" />
+<meta property="og:title" content="Хватит объяснять чату одно и то же" />
+<meta property="og:description" content="Инструкция, примеры, файлы и память: как настроить нейросеть под себя за вечер и не отдать ей лишнего." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-obuchit-neyroset-pod-sebya.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-13" />
+<meta property="article:modified_time" content="2026-12-13" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-obuchit-neyroset-pod-sebya.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html#article",
+   "headline": "Как обучить нейросеть под себя и свои задачи без программирования",
+   "description": "Обучать модель почти никогда не нужно: хватает постоянной инструкции, 3-5 примеров, файлов и памяти. Разбираем настройку ChatGPT, Claude, Gemini и Алисы по шагам, даем шаблон инструкции, список файлов, которые загружать нельзя, и проверку на пяти задачах.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-obuchit-neyroset-pod-sebya.png",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как обучить нейросеть под себя и свои задачи без программирования",
+     "item": "https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как обучить нейросеть под себя бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Заполните постоянную инструкцию и добавьте 3-5 своих примеров. Пользовательские инструкции ChatGPT, по справке OpenAI, доступны на всех тарифах, а в Claude проекты с инструкциями есть и у бесплатных аккаунтов. Если в вашем сервисе такой настройки нет, храните текст в заметках и вставляйте первым сообщением."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как обучить нейросеть на своих данных?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Загрузите документы в проект и попросите отвечать по ним, а если ответа в файлах нет, так и говорить. Это поиск по документам, сама модель не меняется. Чужие персональные данные, медкарты, пароли и договоры с реквизитами людей не загружайте."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Запоминает ли нейросеть то, что я ей пишу?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от сервиса и настроек. ChatGPT с включенной памятью может помнить факты и предпочтения, но не каждую подробность, Алиса тоже учитывает то, что вы упоминали в беседе. Все, что должно работать всегда, надежнее записать в инструкцию."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как научить нейросеть писать в моем стиле?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Дайте 3-5 своих текстов одного жанра и попросите сохранять длину фраз, тон и обращение. Добавьте, что факты из примеров переносить нельзя. Потом проверьте на новой теме: если стиль держится только на похожих темах, поменяйте примеры на более разные."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему нейросеть не слушается инструкции?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чаще всего инструкция слишком длинная, расплывчатая или спорит сама с собой. Оставьте правила, которые можно проверить: объем, формат, обращение. Начните новый чат и повторите ту же задачу."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>64</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>17</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>14</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>15</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>10</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 13 мин · обновлено 13 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как обучить нейросеть под себя и свои задачи без программирования</h1>
+        <p class="lede">Устали каждый раз объяснять чату, кто вы и как вам отвечать? Разбираем, что настроить в ChatGPT, Claude, Gemini и Алисе, какие файлы дать, что не загружать никогда и как проверить, что сработало.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-obuchit-neyroset-pod-sebya.png" alt="Как обучить нейросеть под себя и свои задачи без программирования, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#nuzhno-li">Нужно ли обучать модель</a></li>
+  <li><a href="#kak-nastroit">Настройка по шагам</a></li>
+  <li><a href="#shablon">Шаблон инструкции</a></li>
+  <li><a href="#svoi-dannye">Какие файлы давать</a></li>
+  <li><a href="#otklyuchit-obuchenie">Как закрыть переписку</a></li>
+  <li><a href="#doobuchenie">Когда нужно дообучение</a></li>
+  <li><a href="#proverka">Проверка и обновление</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Чтобы обучить нейросеть под себя, программировать не нужно, и саму модель обучать тоже почти никогда не нужно. Напишите постоянную инструкцию: кто вы, для кого результат, в каком виде его отдавать. Добавьте 3-5 примеров своих текстов, положите рабочие файлы в проект и проверьте настройку на пяти одинаковых задачах. Модель от этого не меняется, зато каждый новый разговор начинается с вашего контекста, а не с нуля.</p></div>
+
+        <p>Вы в десятый раз пишете чату, что вы врач, что читает это пациент, что канцелярит вам не нужен, а таблица лучше простыни текста. Он соглашается, исправляется, а завтра в новом чате все сначала. Отсюда и желание взять и обучить его раз и навсегда. Хорошая новость: почти все, что люди называют обучением, делается в настройках обычными словами. Названия кнопок и правила сервисов ниже взяты из официальных справок, проверено 13 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Начинайте с инструкции и примеров. До дообучения дело обычно не доходит.</li>
+          <li>Общие правила держите в настройках аккаунта, правила одной задачи в проекте.</li>
+          <li>Память удобна, но это не архив: важное записывайте в инструкцию сами.</li>
+          <li>Чужие персональные данные, медкарты и пароли не загружайте никуда.</li>
+          <li>Использование переписки для обучения моделей отключается отдельно от памяти.</li>
+          <li>Сработала настройка или нет, покажут пять задач до и после.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Запрос (промпт)</dt><dd>То, что вы пишете в чат прямо сейчас. Действует в этом разговоре.</dd>
+          <dt>Постоянная инструкция</dt><dd>Текст в настройках или в проекте, который нейросеть учитывает в каждом новом чате.</dd>
+          <dt>Память</dt><dd>Факты о вас, которые сервис сам сохранил из разговоров или по вашей просьбе.</dd>
+          <dt>Поиск по документам (RAG)</dt><dd>Нейросеть находит в ваших файлах подходящие куски и отвечает по ним. Сама модель при этом не меняется.</dd>
+          <dt>Дообучение (fine-tuning)</dt><dd>Готовую модель дополнительно тренируют на множестве пар «запрос и правильный ответ». Вот это уже обучение в прямом смысле.</dd>
+        </dl>
+
+        <h2 id="nuzhno-li" data-short="Нужно ли обучать модель">Нужно ли обучать нейросеть под свои задачи на самом деле?</h2>
+        <p>В прямом смысле почти никогда. Даже OpenAI в руководстве для разработчиков ставит первым делом запрос, контекст и примеры и пишет, что этой работы может хватить для отличного результата. Как с новым сотрудником: профессии его учить не надо, надо один раз объяснить, как принято у вас, и показать хорошие образцы.</p>
+        <table>
+          <thead><tr><th>Что нужно</th><th>Какой способ</th><th>Кому подходит</th></tr></thead>
+          <tbody>
+            <tr><td>Разовый ответ под ситуацию</td><td>Подробный запрос</td><td>Всем, с него и начинают</td></tr>
+            <tr><td>Чтобы всегда помнил, кто вы и как отвечать</td><td>Постоянная инструкция</td><td>Тем, кто повторяет одно и то же в каждом чате</td></tr>
+            <tr><td>Чтобы писал похоже на вас</td><td>3-5 примеров вместе с инструкцией</td><td>Тем, кто пишет письма, посты, памятки</td></tr>
+            <tr><td>Чтобы держал в голове мелкие факты о вас</td><td>Память</td><td>Для быта и личных дел</td></tr>
+            <tr><td>Чтобы отвечал по вашим документам</td><td>Проект с файлами</td><td>Тем, у кого есть регламенты, прайсы, конспекты</td></tr>
+            <tr><td>Тысячи однотипных ответов строго в одном виде</td><td>Дообучение</td><td>Компаниям, где есть специалист и набор примеров</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Таблица составлена автором. Описание способов сверено со справками OpenAI и Anthropic.</p>
+
+        <h2 id="kak-nastroit" data-short="Настройка по шагам">Как настроить ChatGPT и другие нейросети под себя по шагам?</h2>
+        <p>Идите от общего к частному: сначала правила для всех чатов, потом отдельный проект под задачу, потом примеры.</p>
+        <ol class="steps">
+          <li><b>Запишите, что вы повторяете.</b> Откройте последние чаты и выпишите свои поправки: «короче», «без канцелярита», «я не программист».</li>
+          <li><b>Внесите общие правила в настройки.</b> Где они лежат, смотрите в списке под шагами.</li>
+          <li><b>Создайте проект под одну задачу</b> и впишите в него отдельную инструкцию. В ChatGPT это меню из трех точек в проекте, затем «Настройки проекта» и поле «Инструкции». По справке OpenAI, инструкции проекта действуют только внутри него и важнее общих.</li>
+          <li><b>Добавьте файлы</b>, по которым нужно отвечать. Два точных документа полезнее папки «все подряд».</li>
+          <li><b>Покажите 3-5 примеров своего стиля.</b> Берите тексты, которые писали сами и которыми довольны, одного жанра: пять писем или пять постов, а не все вперемешку.</li>
+        </ol>
+        <p>Где искать общую инструкцию:</p>
+        <ul>
+          <li><b>ChatGPT:</b> «Настройки», «Персонализация», «Пользовательские инструкции». На тарифах Free и Go помещается до 1 500 символов (<a href="https://help.openai.com/ru-ru/articles/8096356-chatgpt-custom-instructions" rel="nofollow noopener" target="_blank">справка OpenAI</a>).</li>
+          <li><b>Claude:</b> Settings, затем Your Claude, поле Instructions. Проекты со своими инструкциями есть и у бесплатных аккаунтов, до пяти штук.</li>
+          <li><b>Gemini:</b> «Настройки», «Персональный ИИ», «Инструкции для Gemini», «Добавить» (<a href="https://support.google.com/gemini/answer/16598625?hl=ru" rel="nofollow noopener" target="_blank">справка Google</a>).</li>
+          <li><b>Алиса:</b> она учитывает факты, которые вы упоминали в беседе. Можно прямо рассказать, как к вам обращаться и какие темы важны.</li>
+          <li><b>ГигаЧат:</b> в <a href="https://giga.chat/help/articles/how-to-start-work-with-gigachat" rel="nofollow noopener" target="_blank">руководстве для начинающих</a> постоянная инструкция не описана, а раздел «Проекты» там про документы и презентации. Обход простой: храните инструкцию в заметках и вставляйте ее первым сообщением.</li>
+        </ul>
+        <p>Помощник, который сам ходит в почту и таблицы, это следующий уровень. О нем в статье <a href="/blog/kak-sozdat-svoego-ii-agenta.html">как создать своего ИИ-агента</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=kak-obuchit-neyroset-pod-sebya" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=kak-obuchit-neyroset-pod-sebya" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="shablon" data-short="Шаблон инструкции">Что написать в инструкции: готовый шаблон</h2>
+        <p>Пишите то, что меняет ответ. «Будь полезным и умным» не меняет ничего, а «сначала вывод, потом объяснение, до 150 слов» меняет сразу. Скопируйте, замените квадратные скобки и выбросьте лишнее:</p>
+        <div class="callout callout-note"><p><b>Обо мне.</b> Я [профессия или роль]. Чаще всего прошу тебя [2-3 задачи]. В теме [такой-то] я разбираюсь, в [такой-то] объясняй с нуля.</p>
+        <p><b>Для кого результат.</b> Мои тексты читают [пациенты, клиенты, коллеги]. Обращение на [вы / ты].</p>
+        <p><b>Как отвечать.</b> Сначала вывод одной фразой, потом объяснение. Объем до [150] слов, если я не просил подробнее. Короткие абзацы, простые слова. Сравнения давай таблицей.</p>
+        <p><b>Мой стиль.</b> Вот [3-5] моих текстов: [вставить]. Повторяй длину фраз, тон и обращение. Факты из примеров в новые тексты не переноси.</p>
+        <p><b>Границы.</b> Если данных не хватает, задай один вопрос. Если не уверен, так и напиши. Цифры, даты и ссылки не придумывай.</p></div>
+        <p>Строка про факты из примеров здесь не для красоты. Дадите пять писем со скидкой для Марины, и в шестом письме легко всплывет и скидка, и Марина. Длинные примеры удобнее положить в проект отдельным файлом, а в инструкции на него сослаться. Как формулировать сами запросы, подробно написано в статье <a href="/blog/kak-pisat-prompty.html">как писать промпты</a>.</p>
+
+        <h2 id="svoi-dannye" data-short="Какие файлы давать">Как обучить нейросеть на своих данных и что загружать нельзя?</h2>
+        <p>Положите документы в проект: нейросеть будет отвечать с опорой на них, ничего тренировать не придется. Файл должен легко читаться: понятное название, один документ на одну тему, дата внутри, никаких трех версий прайса рядом.</p>
+        <table>
+          <thead><tr><th>Можно загружать</th><th>Не загружайте</th></tr></thead>
+          <tbody>
+            <tr><td>Свои тексты, посты, шаблоны писем</td><td>Пароли, коды, ключи, данные карт</td></tr>
+            <tr><td>Памятки и регламенты, если на них нет запрета у работодателя</td><td>Медкарты, снимки и анализы с именами, списки пациентов</td></tr>
+            <tr><td>Открытый прайс, описание услуг, частые вопросы</td><td>Договоры с чужими паспортами, адресами, телефонами</td></tr>
+            <tr><td>Свои конспекты и заметки</td><td>Переписку с людьми, которые на это не соглашались</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Таблица составлена автором, это правила осторожности, а не цитата из закона.</p>
+        <div class="callout callout-warn"><p>Врачам: убрать фамилию мало. Дата рождения, номер карты, редкий диагноз вместе с городом тоже выдают человека. Для примеров возьмите придуманного пациента, стиль ответа от этого не пострадает.</p></div>
+
+        <h2 id="otklyuchit-obuchenie" data-short="Как закрыть переписку">Как запретить нейросети учиться на вашей переписке?</h2>
+        <p>Отключите это в настройках каждого сервиса. С памятью не путайте: память настраивает ответы для вас, а этот переключатель решает, пойдут ли ваши чаты на улучшение моделей для всех.</p>
+        <ul>
+          <li><b>ChatGPT:</b> «Настройки», «Элементы управления данными», выключить «Улучшать модель для всех». На личных аккаунтах Free, Plus и Pro она включена по умолчанию. История чатов при отключении остается.</li>
+          <li><b>Claude:</b> Settings, Privacy, переключатель Help Improve our AI models. Действует на новые чаты, а из уже начатого обучения данные не изымут (<a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" rel="nofollow noopener" target="_blank">справка Anthropic</a>).</li>
+          <li><b>Gemini:</b> «Настройки», «История Gemini», снять флажок «Контент чата, включая текст и загруженные файлы» (<a href="https://support.google.com/gemini/answer/13278892?hl=ru" rel="nofollow noopener" target="_blank">справка Google</a>).</li>
+          <li><b>Алиса:</b> Яндекс ID, «Данные», «Доступы к данным», «Алиса», снять галочку. Новые диалоги в обучение не попадут.</li>
+          <li><b>ГигаЧат:</b> в руководстве и общих вопросах справки такой переключатель не описан. Пока не увидите его сами в настройках, личное туда не пишите.</li>
+        </ul>
+        <div class="callout callout-note"><p>Тонкость у ChatGPT: если поставить ответу палец вверх или вниз, OpenAI может использовать для обучения весь этот разговор, даже когда переключатель выключен.</p></div>
+        <p>И отключенный переключатель не делает чат сейфом: текст все равно уходит на серверы компании. Список из правой колонки таблицы остается в силе.</p>
+
+        <h2 id="doobuchenie" data-short="Когда нужно дообучение">Когда нужно дообучить свою нейросеть по-настоящему?</h2>
+        <p>Когда инструкция и примеры уже испробованы, а нужен поток однотипных ответов: разложить тысячи обращений по категориям, всегда выдавать один и тот же формат. Для этого собирают набор правильных ответов, готовят его в нужном виде, запускают тренировку и сравнивают результат на отдельных примерах. OpenAI сама предупреждает, что процесс бывает долгим. Обычно им занимается специалист: плохие примеры модель усвоит так же старательно, как хорошие.</p>
+        <p>Есть и более приземленная причина не начинать с дообучения. OpenAI его сворачивает: по ее документации, с 15 декабря 2026 года новые задания на самостоятельное дообучение через ее платформу не принимают. У других поставщиков и у открытых моделей условия свои.</p>
+        <p><b>А обучить локальную нейросеть?</b> Начинать стоит с того же самого: инструкция, примеры, документы, только модель работает на вашем компьютере. Дообучить открытую модель тоже можно, но это отдельная работа с подготовкой данных и мощным железом. Как поставить такую модель и чего от нее ждать, читайте в статье <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">своя нейросеть на компьютере без облака</a>.</p>
+        <p><b>А обучить нейросеть своему голосу?</b> Это другая задача и другие сервисы: они делают копию голоса по записи речи. Правило одно: только свой голос или голос человека, который дал на это согласие, лучше письменное и с указанием, где запись прозвучит.</p>
+
+        <h2 id="proverka" data-short="Проверка и обновление">Как проверить, что настройка сработала, и когда ее обновлять?</h2>
+        <p>Дайте нейросети одни и те же пять задач до настройки и после и сравните ответы.</p>
+        <ol class="steps">
+          <li>Выберите пять настоящих задач: письмо, пересказ, таблица, объяснение новичку и вопрос, на который в ваших файлах ответа нет.</li>
+          <li>Прогоните их без инструкции. В ChatGPT подойдет временный чат, в нем до начала разговора можно отключить персонализацию.</li>
+          <li>Включите инструкцию и повторите те же запросы слово в слово, каждый в новом чате.</li>
+          <li>Отметьте по каждому ответу: верный ли формат, похож ли тон, нет ли выдумок, сколько правок понадобилось.</li>
+          <li>Одну повторяющуюся ошибку превратите в одну строку инструкции и проверьте снова.</li>
+        </ol>
+        <p>Пятая задача самая полезная. Правильный ответ на нее: «в файлах этого нет». Если вместо него приходит гладкая выдумка, усиливайте раздел «Границы».</p>
+        <p>Забывать и путать нейросеть все равно будет. OpenAI прямо пишет, что память ChatGPT сохраняет не все подробности разговоров (<a href="https://help.openai.com/ru-ru/articles/8590148-memory-in-chatgpt" rel="nofollow noopener" target="_blank">справка о памяти</a>). В длинном чате правила могут размываться, старый факт может спорить с новым. ChatGPT можно прямо написать, что сведения устарели.</p>
+        <p>Инструкцию перечитывайте раз в месяц и после каждой перемены: новая работа, другой прайс, другая аудитория. Меняйте по одной строке, прежнюю версию храните в заметках с датой. И удаляйте. Инструкция, в которую год только дописывали, начинает противоречить сама себе.</p>
+        <div class="hl-frame"><p><b>Поправили ответ дважды одинаково? Третий раз пишите это уже в инструкцию.</b></p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: нейросеть под себя за один вечер</h2>
+        <ul class="checklist">
+          <li>Выписали поправки, которые повторяете в каждом чате.</li>
+          <li>Заполнили общую инструкцию в настройках.</li>
+          <li>Создали проект под одну задачу и дали ему свою инструкцию.</li>
+          <li>Добавили 3-5 своих текстов одного жанра.</li>
+          <li>Проверили файлы: нет чужих данных, паролей и старых версий.</li>
+          <li>Решили, разрешаете ли использовать переписку для обучения моделей.</li>
+          <li>Сравнили пять задач до и после.</li>
+          <li>Поставили напоминание перечитать инструкцию через месяц.</li>
+        </ul>
+        <p>Врачам для первых проб пригодятся бесплатные «20 запросов для врача» в боте <a href="https://t.me/doctorAImetod_bot?start=free">@doctorAImetod_bot</a>: их удобно брать как те самые пять задач.</p>
+
+        <div class="callout callout-legal"><p>Статья справочная и не заменяет консультацию юриста по персональным данным. Медицинские ответы настроенной нейросети тоже остаются черновиком: она не осматривает пациента, диагноз и лечение определяет только врач. Меню и условия сервисов меняются, доступность зависит от страны и тарифа, сверяйтесь со справкой.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Как обучить нейросеть под себя бесплатно?</summary><p>Заполните постоянную инструкцию и добавьте 3-5 своих примеров. Пользовательские инструкции ChatGPT, по справке OpenAI, доступны на всех тарифах, а в Claude проекты с инструкциями есть и у бесплатных аккаунтов. Если в вашем сервисе такой настройки нет, храните текст в заметках и вставляйте первым сообщением.</p></details>
+        <details class="faq"><summary>Как обучить нейросеть на своих данных?</summary><p>Загрузите документы в проект и попросите отвечать по ним, а если ответа в файлах нет, так и говорить. Это поиск по документам, сама модель не меняется. Чужие персональные данные, медкарты, пароли и договоры с реквизитами людей не загружайте.</p></details>
+        <details class="faq"><summary>Запоминает ли нейросеть то, что я ей пишу?</summary><p>Зависит от сервиса и настроек. ChatGPT с включенной памятью может помнить факты и предпочтения, но не каждую подробность, Алиса тоже учитывает то, что вы упоминали в беседе. Все, что должно работать всегда, надежнее записать в инструкцию.</p></details>
+        <details class="faq"><summary>Как научить нейросеть писать в моем стиле?</summary><p>Дайте 3-5 своих текстов одного жанра и попросите сохранять длину фраз, тон и обращение. Добавьте, что факты из примеров переносить нельзя. Потом проверьте на новой теме: если стиль держится только на похожих темах, поменяйте примеры на более разные.</p></details>
+        <details class="faq"><summary>Почему нейросеть не слушается инструкции?</summary><p>Чаще всего инструкция слишком длинная, расплывчатая или спорит сама с собой. Оставьте правила, которые можно проверить: объем, формат, обращение. Начните новый чат и повторите ту же задачу.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" rel="nofollow noopener" target="_blank">OpenAI Help Center. Projects in ChatGPT: файлы и инструкции проекта</a>. Проверено 13.12.2026</li>
+          <li><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" rel="nofollow noopener" target="_blank">OpenAI Help Center. Data controls in ChatGPT: обучение моделей, временный чат, оценки ответов</a>. Проверено 13.12.2026</li>
+          <li><a href="https://developers.openai.com/api/docs/guides/model-optimization" rel="nofollow noopener" target="_blank">OpenAI, документация для разработчиков. Model optimization: запросы, примеры и дообучение</a>. Проверено 13.12.2026</li>
+          <li><a href="https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features" rel="nofollow noopener" target="_blank">Claude Help Center. Use Claude’s personalization features: общие инструкции и инструкции проекта</a>. Проверено 13.12.2026</li>
+          <li><a href="https://alice.yandex.ru/security" rel="nofollow noopener" target="_blank">Яндекс. Алиса про безопасность: персонализация, обучение на диалогах, инкогнито-чат</a>. Проверено 13.12.2026</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-obuchit-neyroset-pod-sebya" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-raboty-s-dokumentami.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Нейросеть для работы с документами: как разобрать PDF, договор и таблицу</b></a>
+    <a class="rel" href="/blog/kak-sozdat-svoego-ii-agenta.html"><span class="rel-meta">Свой ИИ-ассистент · 10 мин</span><b>Как создать своего ИИ-агента бесплатно: пошагово без программирования</b></a>
+    <a class="rel" href="/blog/navyki-skills-claude-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Навыки (skills) в Claude: что это и как ими пользоваться</b></a>
+    <a class="rel" href="/blog/claude-code-dlya-neprogrammistov.html"><span class="rel-meta">Свой ИИ-ассистент · 14 мин</span><b>Claude Code для не-программистов: с чего начать</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-obuchit-neyroset-pod-sebya" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">Под ваши задачи</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=kak-obuchit-neyroset-pod-sebya" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=kak-obuchit-neyroset-pod-sebya" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи</b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#nuzhno-li" data-toc="nuzhno-li">2. Нужно ли обучать модель</a></li>
+    <li><a href="#kak-nastroit" data-toc="kak-nastroit">3. Настройка по шагам</a></li>
+    <li><a href="#shablon" data-toc="shablon">4. Шаблон инструкции</a></li>
+    <li><a href="#svoi-dannye" data-toc="svoi-dannye">5. Какие файлы давать</a></li>
+    <li><a href="#otklyuchit-obuchenie" data-toc="otklyuchit-obuchenie">6. Как закрыть переписку</a></li>
+    <li><a href="#doobuchenie" data-toc="doobuchenie">7. Когда нужно дообучение</a></li>
+    <li><a href="#proverka" data-toc="proverka">8. Проверка и обновление</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 999 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs#kurs" data-goal="footer">Курс «Собери своего Альфреда»: лист ожидания</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
