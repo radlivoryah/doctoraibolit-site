@@ -266,3 +266,6 @@ body.theme-dark{background:var(--bg);color:var(--text)}
 .site-header .logo span{color:#2BD4A0}
 .site-footer .meta-note,.theme-dark .meta-note{opacity:1!important;color:#9AA8AE}
 .theme-dark .btn{color:#04251B}
+/* Shef 7577: blog call-to-action buttons («Открыть канал») in the site mint. */
+.btn{background:#2BD4A0;color:#04251B}
+.btn:hover{background:#24B98B;color:#04251B}
