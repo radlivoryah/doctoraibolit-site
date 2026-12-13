@@ -1,0 +1,11 @@
+/* Khairov's Multiverse dark premium theme (Shef 7537): the palette of /podkast/ for the whole
+   site. One source of the colors: every other stylesheet takes them from these variables.
+   The blog (list and articles) keeps its white layout; only its header and footer use them. */
+:root{
+  --bg:#0A0F12;--bg2:#0F161A;--card:#121A1F;--line:#1F2B31;--line2:#2F3D44;
+  --txt:#F2F5F4;--mut:#9AA8AE;--acc:#2BD4A0;--acc2:#2BD4A0;--acc-ink:#04251B;
+  --err:#FF7A7A;--glow:#2BD4A033;--shadow:#00000066;
+  color-scheme:dark;
+}
+html{background:var(--bg)}
+::selection{background:#2BD4A055;color:var(--txt)}

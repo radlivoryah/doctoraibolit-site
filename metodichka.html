@@ -26,52 +26,52 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="blog/styles.css" />
+<link rel="stylesheet" href="/assets/theme.css"><link rel="stylesheet" href="blog/styles.css" />
 <style>
   .fill { background: #ffe9a8; color: #4a3a00; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
 
   .prod-hero { margin: 8px 0 34px; }
   .prod-kicker {
     font-family: Montserrat, system-ui, sans-serif; font-size: 12px; letter-spacing: .18em;
-    text-transform: uppercase; color: #b07d12; margin-bottom: 14px;
+    text-transform: uppercase; color: var(--acc); margin-bottom: 14px;
   }
   .prod-lead { font-size: 19px; line-height: 1.6; }
 
   .buybox {
-    border: 2px solid #e8a020; border-radius: 14px; padding: 26px 28px;
-    margin: 34px 0; background: #fffdf7; color: #1a1a1a;
+    border: 2px solid var(--acc); border-radius: 14px; padding: 26px 28px;
+    margin: 34px 0; background: var(--card); color: var(--txt);
   }
   .price { font-family: Montserrat, system-ui, sans-serif; font-size: 38px; font-weight: 800; }
-  .price small { font-size: 15px; font-weight: 600; color: #7a7266; margin-left: 10px; }
+  .price small { font-size: 15px; font-weight: 600; color: var(--mut); margin-left: 10px; }
   .buybtn {
     display: inline-block; margin-top: 18px; padding: 15px 34px; border-radius: 999px;
-    background: #e8a020; color: #1a1a1a; font-family: Montserrat, system-ui, sans-serif;
+    background: var(--acc); color: var(--acc-ink); font-family: Montserrat, system-ui, sans-serif;
     font-weight: 800; font-size: 17px; text-decoration: none;
   }
-  .buybtn:hover { background: #d4900f; }
-  .buynote { margin-top: 14px; font-size: 14px; color: #6f675c; }
+  .buybtn:hover { background: #24B98B; }
+  .buynote { margin-top: 14px; font-size: 14px; color: var(--mut); }
 
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
   @media (max-width: 640px) { .grid2 { grid-template-columns: 1fr; } }
   .card {
-    border: 1px solid #e2ddd2; border-left: 3px solid #0d7377;
-    border-radius: 8px; padding: 16px 18px; background: #fbfaf7; color: #1a1a1a;
+    border: 1px solid var(--line); border-left: 3px solid var(--acc);
+    border-radius: 8px; padding: 16px 18px; background: var(--card); color: var(--txt);
   }
   .card b { display: block; margin-bottom: 6px; font-family: Montserrat, system-ui, sans-serif; }
-  .card.stop { border-left-color: #c0392b; }
+  .card.stop { border-left-color: var(--err); }
 
   .toc { counter-reset: sec; margin-top: 18px; }
   .toc div {
-    padding: 11px 0; border-bottom: 1px solid #ece7dd;
+    padding: 11px 0; border-bottom: 1px solid var(--line);
   }
   .toc div::before {
     counter-increment: sec; content: "0" counter(sec);
-    font-family: Montserrat, system-ui, sans-serif; color: #b07d12;
+    font-family: Montserrat, system-ui, sans-serif; color: var(--acc);
     font-size: 13px; margin-right: 14px;
   }
   .who { margin-top: 18px; }
   .who li { margin-bottom: 9px; }
-  .notfor { color: #6f675c; }
+  .notfor { color: var(--mut); }
 </style>
 </head>
 <body>
@@ -141,7 +141,7 @@
       <div class="buynote">Вопросы до покупки: <a href="mailto:il.khairov@gmail.com">il.khairov@gmail.com</a></div>
     </div>
 
-    <p style="font-size:14px;color:#6f675c">Материал носит информационный характер, не является медицинской услугой и не заменяет очного обращения к врачу.</p>
+    <p style="font-size:14px;color:var(--mut)">Материал носит информационный характер, не является медицинской услугой и не заменяет очного обращения к врачу.</p>
 
     <a class="backlink" href="/">← На главную</a>
   </article>

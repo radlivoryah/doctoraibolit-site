@@ -1,11 +1,12 @@
 /* Блог «Полезные статьи» — статические SEO-страницы в бренд-эстетике лендинга */
 :root{
-  --bg:#FFFFFF; --bg-2:#F6F7F9; --bg-3:#EEF0F3;
-  --gold:#B97A12; --gold-light:#E8A020; --gold-soft:rgba(232,160,32,0.14);
-  --gold-line:rgba(26,46,74,0.14); --teal:#0D7377; --teal-light:#0F8F8C;
-  --white:#14161A; --muted:rgba(20,22,26,0.58); --muted-2:rgba(20,22,26,0.72); --muted-3:rgba(20,22,26,0.85);
-  --card-bg:#F6F7F9; --card-border:rgba(26,46,74,0.12); --card-border-hover:rgba(232,160,32,0.45);
-  --navy:#1A2E4A;
+  /* Dark theme (Shef 7537): values come from /assets/theme.css; names kept for old rules. */
+  --bg-2:var(--bg2); --bg-3:var(--card);
+  --gold:var(--acc); --gold-light:#6FE6C1; --gold-soft:#2BD4A01F;
+  --gold-line:var(--line); --teal:var(--acc); --teal-light:var(--acc);
+  --white:var(--txt); --muted:var(--mut); --muted-2:#B9C4C8; --muted-3:#DCE3E5;
+  --card-bg:var(--card); --card-border:var(--line); --card-border-hover:#2BD4A073;
+  --navy:var(--card);
   --maxw:720px; --font-head:'Montserrat',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
 }
 *{box-sizing:border-box}
@@ -19,7 +20,7 @@ a:hover{color:var(--gold-light)}
 
 /* Шапка */
 .top{border-bottom:1px solid var(--gold-line);padding:22px 0;position:sticky;top:0;
-  background:rgba(255,255,255,0.9);backdrop-filter:blur(8px);z-index:10}
+  background:#0A0F12E6;backdrop-filter:blur(8px);z-index:10}
 .top .wrap{display:flex;align-items:center;justify-content:space-between}
 .brand{font-family:var(--font-head);font-weight:800;letter-spacing:.02em;color:var(--white)}
 .brand span{color:var(--gold)}
@@ -43,7 +44,7 @@ a:hover{color:var(--gold-light)}
 .card{display:flex;flex-direction:column;background:var(--card-bg);border:1px solid var(--card-border);
   border-radius:16px;overflow:hidden;transition:.2s;height:100%}
 .card:hover{border-color:var(--card-border-hover);transform:translateY(-3px)}
-.card .thumb{aspect-ratio:1200/630;width:100%;object-fit:cover;background:#FFFFFF;display:block;border-bottom:1px solid var(--card-border)}
+.card .thumb{aspect-ratio:1200/630;width:100%;object-fit:cover;background:var(--card);display:block;border-bottom:1px solid var(--card-border)}
 .card .body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
 .tag{display:inline-block;align-self:flex-start;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
   color:var(--teal-light);border:1px solid rgba(13,115,119,0.4);border-radius:999px;
@@ -88,7 +89,7 @@ article.post .product{background:var(--card-bg);border:1px solid var(--gold);bor
 article.post .product-kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
 article.post .product-title{font-family:var(--font-head);font-weight:700;font-size:21px;color:var(--white);margin-bottom:8px}
 article.post .product p{margin:0 0 16px;color:var(--muted)}
-article.post .product-btn{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;
+article.post .product-btn{display:inline-block;background:var(--gold);color:var(--acc-ink);border-radius:999px;
   padding:10px 20px;font-weight:600;font-size:15px}
 article.post .product-btn:hover{opacity:.9}
 article.post .related{margin:36px 0 24px}
@@ -117,7 +118,7 @@ article.post .glossary{background:var(--card-bg);border:1px solid var(--card-bor
 article.post .glossary dt{font-weight:600;color:var(--white);margin-top:10px}
 article.post .glossary dt:first-child{margin-top:0}
 article.post .glossary dd{margin:2px 0 0;color:var(--muted-2)}
-article.post .warn{border:1px solid rgba(200,60,40,.35);background:rgba(200,60,40,.06);border-radius:12px;padding:16px 20px;margin:24px 0}
+article.post .warn{border:1px solid rgba(200,60,40,.35);background:#FF7A7A14;border-radius:12px;padding:16px 20px;margin:24px 0}
 article.post .checklist{list-style:none;padding:0;margin:16px 0 24px}
 article.post .checklist li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--card-border)}
 article.post .checklist li:before{content:"✓";position:absolute;left:4px;color:var(--gold);font-weight:700}

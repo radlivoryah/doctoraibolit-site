@@ -1,17 +1,18 @@
-/* Khairov Multiverse hub mockup: dark premium, emerald accent. */
-:root{--bg:#F7F8F6;--card:#FFFFFF;--line:#E2E6E9;--txt:#0F1418;--mut:#55606A;--acc:#0F8A68;--acc2:#0F8A68;--todo:#B7791F}
+/* Khairov Multiverse pages. Colors come from /assets/theme.css (dark premium, mint),
+   linked before this file; only layout lives here. */
+:root{--todo:#F2C14E}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--txt);font-family:Inter,sans-serif;font-size:17px;line-height:1.55}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:5;background:#F7F8F6E6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:#0A0F12E6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{font-family:Montserrat,sans-serif;font-weight:900;font-size:19px;letter-spacing:.5px;text-transform:uppercase}
 .logo b{color:var(--acc)}
 nav{display:flex;gap:22px;font-weight:600;font-size:15px;color:var(--mut)}
 nav a:hover{color:var(--txt)}
-.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:700;padding:13px 22px;border-radius:12px;font-size:16px}
-.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.btn{display:inline-block;background:var(--acc);color:var(--acc-ink);font-weight:800;box-shadow:0 10px 30px var(--glow);padding:13px 22px;border-radius:12px;font-size:16px}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line2);box-shadow:none}
 h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:900;line-height:1.05;letter-spacing:-.5px}
 h1{font-size:64px;text-transform:uppercase}
 h1 em{font-style:normal;color:var(--acc)}
@@ -24,9 +25,9 @@ section{padding:64px 0;border-bottom:1px solid var(--line)}
 .duo{position:relative;height:520px}
 .duo img{position:absolute;bottom:0;height:500px;width:300px;object-fit:cover;border-radius:22px;border:1px solid var(--line)}
 .duo .a{left:0;transform:rotate(-3deg)}.duo .b{right:10px;top:0;transform:rotate(3deg)}
-.duo::before{content:"";position:absolute;inset:40px;background:radial-gradient(circle,#0F8A6826,transparent 65%)}
+.duo::before{content:"";position:absolute;inset:40px;background:radial-gradient(circle,#2BD4A02E,transparent 65%)}
 .people{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.person{display:grid;grid-template-columns:180px 1fr;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 6px 24px #0F14180D;transition:border-color .2s}
+.person{display:grid;grid-template-columns:180px 1fr;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 6px 24px var(--shadow);transition:border-color .2s}
 .person:hover{border-color:var(--acc2)}
 .person img{width:180px;height:230px;object-fit:cover;border-radius:14px}
 .person p{color:var(--mut);font-size:15px;margin-bottom:14px}
@@ -36,10 +37,10 @@ section{padding:64px 0;border-bottom:1px solid var(--line)}
 .pod{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
 .pod img{width:100%;border-radius:18px;border:1px solid var(--line)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 6px 24px #0F14180D}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 6px 24px var(--shadow)}
 .card p{color:var(--mut);font-size:15px;margin-bottom:12px}
 .price{font-family:Montserrat,sans-serif;font-weight:900;font-size:26px;color:var(--txt);margin:6px 0 14px}
-.todo{background:#FFF4D6;border:1px dashed var(--todo);color:var(--todo);border-radius:6px;padding:1px 6px;font-size:.92em}
+.todo{background:#F2C14E1A;border:1px dashed var(--todo);color:var(--todo);border-radius:6px;padding:1px 6px;font-size:.92em}
 footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer .soc{display:flex;gap:16px;font-weight:600;color:var(--txt)}
@@ -71,7 +72,7 @@ footer .soc{display:flex;gap:16px;font-weight:600;color:var(--txt)}
 @media (max-width:820px){.list.cols{columns:1}.ph img{object-position:center 20%}}
 
 /* Digital products rail: fixed on the right on wide screens, a block in the flow on narrow ones. */
-.rail{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 8px 28px #0F14181A;margin:0 20px 24px}
+.rail{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 8px 28px var(--shadow);margin:0 20px 24px}
 .rail-h{font-family:Montserrat,sans-serif;font-weight:800;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
 .ri{display:block;padding:10px 0;border-top:1px solid var(--line)}
 .ri b{display:block;font-size:14px;line-height:1.3;margin:2px 0}
@@ -97,7 +98,7 @@ footer .soc{flex-wrap:wrap;gap:8px 16px}
 /* Whole-card links (10.12, Shef 7179): one link per card, small arrow instead of a button,
    the buy button lives only on the product page. */
 a.card{display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s,transform .2s}
-a.card:hover{border-color:var(--acc2);box-shadow:0 10px 30px #0F14181A;transform:translateY(-2px)}
+a.card:hover{border-color:var(--acc2);box-shadow:0 10px 30px var(--shadow);transform:translateY(-2px)}
 a.card:focus-visible,a.person:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 a.card .price{margin-top:auto}
 .card .go{display:block;color:var(--acc);font-weight:700;font-size:15px}
@@ -108,7 +109,6 @@ a.card:hover .arr,a.person:hover .arr{transform:translateX(4px)}
 @media (prefers-reduced-motion:reduce){a.card,.arr{transition:none}a.card:hover{transform:none}}
 /* Site rework 13.12 (Shef 7551): one page per doctor, product groups, socials, forms, mobile menu.
    Only theme variables are used, so the dark podcast theme can replace the palette in one place. */
-:root{--err:#C0392B}
 .h1s{font-size:48px}
 .grp{font-size:18px;margin:30px 0 14px;color:var(--mut);letter-spacing:0;text-transform:none}
 .lead + .grp,.lead + p + .grp{margin-top:0}
@@ -159,3 +159,16 @@ footer .meta-note{max-width:1160px;margin:12px auto 0;padding:0 20px;font-size:1
   .soclist{grid-template-columns:1fr}
   .formbox{padding:18px 14px}
 }
+/* Dark theme details (Shef 7537): borders, focus and form controls on the dark background. */
+.person,.card,.rail,.catalog,.formbox,.fact,.soclist a{border-color:var(--line)}
+.person img,.ph img,.duo img,.pod img{border-color:var(--line2)}
+.tags span{border-color:var(--line2)}
+.field input,.field textarea{background:var(--bg2);border-color:var(--line2)}
+.field input::placeholder,.field textarea::placeholder{color:#7D8B91}
+.consent input{accent-color:var(--acc)}
+.msg.ok{background:#2BD4A014}
+.msg.err{background:#FF7A7A14}
+footer{background:var(--bg2);border-top:1px solid var(--line)}
+footer a:hover,nav a:hover{color:var(--acc)}
+/* AA contrast: the Meta note was dimmed with opacity (inline style on older pages). */
+.meta-note{opacity:1!important;color:var(--mut)}

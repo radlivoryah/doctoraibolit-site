@@ -241,3 +241,28 @@ dl.glossary dd{margin:2px 0 0}
   .bar nav a.hide-m{display:inline;font-size:14px}
   .bar nav .btn-tg{padding:6px 12px;font-size:14px}
 }
+
+/* Dark theme (Shef 7537). The blog list and articles stay white; the header, the footer and
+   the service pages (ob-avtore, redpolitika: body.theme-dark) take the site palette, the same
+   values as /assets/theme.css (this file is loaded alone, so they are repeated here once). */
+.theme-dark,.site-header,.site-footer{
+  --bg:#0A0F12;--card:#121A1F;--soft:#0F161A;--ink:#F2F5F4;--text:#DCE3E5;--muted:#9AA8AE;
+  --line:#1F2B31;--navy:#2BD4A0;--gold:#2BD4A0;--gold-2:#2BD4A0;--gold-soft:#2BD4A01F;
+  --teal:#2BD4A0;--teal-soft:#2BD4A01A;--link:#6FE6C1;--red:#FF7A7A;--red-soft:#FF7A7A14;
+  color-scheme:dark}
+body.theme-dark{background:var(--bg);color:var(--text)}
+.site-header{background:#0A0F12F0;border-bottom-color:var(--line)}
+.site-header .bar nav a{color:var(--text)}
+.site-header .btn-tg{color:#04251B!important}
+.site-footer{background:var(--bg);color:var(--muted)}
+.site-footer a{color:var(--text)}
+.theme-dark{--navy:#14332B}
+.site-header,.site-footer{--navy:#2BD4A0}
+.theme-dark .nav-item:hover,.theme-dark .nav-item.on,.theme-dark .callout-practice,
+.theme-dark .faq details,.theme-dark .like,.theme-dark .rel,.theme-dark .chip,.theme-dark .acard,
+.theme-dark .tab{background:var(--card)}
+/* AA contrast fixes (13.12): muted grey on white was 3.98:1, mint logo on the dark header. */
+:root{--muted:#646A73}
+.site-header .logo span{color:#2BD4A0}
+.site-footer .meta-note,.theme-dark .meta-note{opacity:1!important;color:#9AA8AE}
+.theme-dark .btn{color:#04251B}
