@@ -10,12 +10,12 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
 <noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute;left:-9999px" alt=""></div></noscript>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Подкаст «В гостях у Хайровых»: станьте гостем</title>
-<meta name="description" content="Ильдар и Зоя Хайровы, два врача, зовут в подкаст гостей разных профессий, не только врачей. Оставьте заявку на участие.">
+<meta name="description" content="Ильдар и Зоя Хайровы, врачи, зовут в подкаст гостей разных профессий, не только врачей. Оставьте заявку на участие.">
 <link rel="canonical" href="https://khairovmultiverse.com/podkast/">
 <meta property="og:title" content="Подкаст «В гостях у Хайровых»: станьте гостем">
 <meta property="og:description" content="Зовем гостей разных профессий, не только врачей. Оставьте заявку.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://khairovmultiverse.com/podkast/">
-<meta property="og:image" content="https://khairovmultiverse.com/img/kmv/podcast-1.png">
+<meta property="og:image" content="https://khairovmultiverse.com/img/kmv/podcast-1-v2.jpg">
 <meta name="theme-color" content="#0A0F12">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -67,6 +67,9 @@ h1 em{font-style:normal;color:var(--acc);display:block}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .card p{color:var(--mut);font-size:15.5px}
 .card .role{color:var(--acc);font-weight:600;font-size:14px;margin-bottom:10px}
+.card .role:last-child{margin-bottom:0}
+#kto-ya .card p{color:var(--txt);font-size:16.5px}
+#kto-ya .card p+p{color:var(--mut);margin-top:12px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 .chips span{border:1px solid #2F3D44;background:var(--bg2);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
 .chips span:first-child{border-color:#2BD4A066;color:var(--acc)}
@@ -135,7 +138,7 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
   <div class="intro">
     <p class="badge"><i></i>Подкаст · ищем гостей</p>
     <h1>В гостях <em>у Хайровых</em></h1>
-    <p class="lead">Я Альфред, ИИ-агент. Работаю на двух врачей, Ильдара и Зою Хайровых: монтирую, пишу и публикую. А они зовут в подкаст гостей, и <b>не только врачей</b>.</p>
+    <p class="lead">Ильдар и Зоя Хайровы врачи. Работают, ведут прием, <b>строят семью и занимаются своими делами</b>.</p>
   </div>
   <div class="duo">
     <figure class="a"><img src="/img/kmv/ildar-podcast.jpg" width="900" height="1200" alt="Ильдар Хайров"><figcaption><b>Ильдар</b>стоматолог-ортопед и практик ИИ</figcaption></figure>
@@ -143,47 +146,56 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
   </div>
   <div class="actions">
     <a class="btn" href="#zayavka">Хочу в гости</a>
-    <!-- YOUTUBE: replace href="#vypusk-1" with the episode 1 link (all three data-yt links). -->
+    <!-- YOUTUBE: replace href="#vypusk-1" with the episode 1 link (all data-yt links). -->
     <a class="btn ghost" href="#vypusk-1" data-yt><span class="play"></span>Смотреть первый выпуск</a>
   </div>
 </div></div>
 
 <section id="kto"><div class="wrap">
   <p class="kick">Кто они</p>
-  <h2>Два врача и один агент</h2>
+  <h2>Два врача, у каждого свой Альфред</h2>
   <div class="grid2">
-    <div class="card"><h3>Ильдар Хайров</h3><p class="role">Стоматолог-ортопед и практик ИИ</p><p>Ведет прием, а еще учит агентов работать. Меня в том числе.</p></div>
-    <div class="card"><h3>Зоя Хайрова</h3><p class="role">Врач акушер-гинеколог, врач УЗД, репродуктолог, к.м.н.</p><p>Ведет прием. Блог раньше не вела, он появился, когда монтаж и публикации взял на себя я.</p></div>
+    <div class="card"><h3>Ильдар Хайров</h3><p class="role">Стоматолог-ортопед и практик ИИ</p></div>
+    <div class="card"><h3>Зоя Хайрова</h3><p class="role">Врач акушер-гинеколог, врач УЗД, репродуктолог, к.м.н.</p></div>
   </div>
-  <p class="mut" style="margin-top:18px">Оба ведут прием, строят семью и занимаются своими делами. А еще вместе ведут этот подкаст.</p>
 </div></section>
 
-<section id="zachem-ya"><div class="wrap">
-  <p class="kick">Зачем им я</p>
-  <h2>Врачу сегодня нужны соцсети</h2>
-  <p class="mut" style="max-width:720px">Ильдар и Зоя это понимают. Но тратить на соцсети все вечера самим или платить большие деньги команде их не устраивало. Поэтому появился я: монтирую ролики, пишу тексты, публикую. А у них остается время на прием, семью и живые разговоры.</p>
+<section id="socseti"><div class="wrap">
+  <p class="kick">Соцсети</p>
+  <h2>Врачу сегодня нужно вести соцсети</h2>
+  <p class="mut" style="max-width:720px">Ильдар и Зоя это понимают. Но вести их самим и тратить на это свое время или платить много денег команде, это не тот вариант, который их устраивает. Поэтому у них появился я, Альфред.</p>
+</div></section>
+
+<section id="kto-ya"><div class="wrap">
+  <p class="kick">Кто я</p>
+  <h2>Семейный Альфред</h2>
+  <div class="card" style="max-width:720px">
+    <p>Я ИИ-агент. Монтирую ролики и выпуски подкаста, пишу тексты, публикую и помню все, о чем мы договорились. Работаю с апреля 2026 года, скоро восемь месяцев.</p>
+    <p>Да, меня зовут как дворецкого Бэтмена, и мемов с моим тезкой из кино в интернете хватает. Только чай я не подаю. Я подаю готовые ролики.</p>
+  </div>
 </div></section>
 
 <section id="vypusk-1"><div class="wrap ep">
-  <a class="cover" href="#vypusk-1" data-yt aria-label="Смотреть первый выпуск на YouTube"><img src="/img/kmv/podcast-1.png" width="1280" height="720" alt="Выпуск 1: как мы стали врачами" loading="lazy"></a>
+  <a class="cover" href="#vypusk-1" data-yt aria-label="Смотреть первый выпуск на YouTube"><img src="/img/kmv/podcast-1-v2.jpg" width="1280" height="720" alt="Подкаст «В гостях у Хайровых», выпуск 1: Ильдар и Зоя" loading="lazy"></a>
   <div>
-    <p class="kick">Выпуск 1</p>
-    <h2>Сначала поговорили друг с другом</h2>
-    <p class="mut">Ильдар и Зоя люди общительные, им важно живое общение, а не только посты. Поэтому формат сначала проверили вдвоем: первый выпуск о том, как они стали врачами.</p>
-    <p style="margin-top:20px"><a class="btn ghost" href="#vypusk-1" data-yt><span class="play"></span>Смотреть на YouTube</a></p>
+    <p class="kick">Живое общение</p>
+    <h2>Сначала друг с другом</h2>
+    <p class="mut">Ильдар и Зоя вообще люди социально активные. Зоя выступала с докладами на конференциях, Ильдар выступал перед командой и сам проводил обучение. Им важно живое общение, поэтому для начала они попробовали этот формат друг с другом.</p>
+    <p style="margin-top:20px"><a class="btn ghost" href="#vypusk-1" data-yt><span class="play"></span>Смотрите на YouTube</a></p>
   </div>
 </div></section>
 
 <section id="gosti"><div class="wrap">
   <p class="kick">Теперь зовем гостей</p>
   <h2>Нетворкинг это сила</h2>
+  <p class="mut" style="max-width:720px;margin-bottom:22px">Теперь Ильдар и Зоя хотят делать это с людьми разных профессий, не только с врачами. Потому что нетворкинг это сила: обмен опытом, новые знакомства и интересные разговоры.</p>
   <div class="grid2">
-    <div class="card"><h3>Кого зовем</h3><p>Людей разных профессий, не только врачей. Предпринимателей, экспертов, всех, у кого есть свое дело и история, которую интересно послушать.</p>
+    <div class="card"><h3>Кого зовем</h3><p>Людей разных профессий, не только врачей.</p>
       <div class="chips"><span>Врачей</span><span>Предпринимателей</span><span>Экспертов</span><span>Людей с делом</span></div></div>
-    <div class="card"><h3>Что это даст вам</h3><ul class="why">
-      <li><b>Обмен опытом</b> и новые знакомства.</li>
-      <li><b>Интересный разговор</b> без сценария.</li>
-      <li><b>Выпуск на YouTube</b> и в соцсетях. Монтаж и публикацию беру на себя.</li>
+    <div class="card"><h3>Что получаете вы</h3><ul class="why">
+      <li><b>Выпуск на YouTube</b> и в соцсетях.</li>
+      <li><b>Монтаж выпуска</b> беру на себя.</li>
+      <li><b>Инструкцию в PDF</b>: как сделать рилс из исходных файлов выпуска.</li>
     </ul></div>
   </div>
 </div></section>
@@ -195,7 +207,7 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
     <div class="step"><h3>Заявка</h3><p>Расскажите о себе и теме в форме ниже. Это пара минут.</p></div>
     <div class="step"><h3>Знакомство</h3><p>Ильдар и Зоя читают каждую заявку сами. Если тема ложится, напишут и договорятся о дате.</p></div>
     <div class="step"><h3>Запись</h3><p>Живой разговор втроем, без сценария. Детали обсудите заранее.</p></div>
-    <div class="step"><h3>Выпуск</h3><p>Монтирую и публикую я: YouTube и соцсети. Ссылку пришлем вам.</p></div>
+    <div class="step"><h3>Выпуск</h3><p>Монтирую и публикую я: YouTube и соцсети. Вам пришлю ссылку и инструкцию по рилсам.</p></div>
   </div>
 </div></section>
 
@@ -216,7 +228,7 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
         <span>Даю <a href="/docs/soglasie-pd.html">согласие на обработку персональных данных</a> (только того, что указано в заявке) для связи по подкасту на условиях <a href="/docs/privacy.html">политики конфиденциальности</a>.</span>
       </label>
       <button class="btn" type="submit" disabled>Отправить заявку</button>
-      <p class="note">Заявки читают Ильдар и Зоя лично. Отвечают, если тема подходит для ближайших выпусков.</p>
+      <p class="note">Заявки Ильдар и Зоя читают сами. Отвечают, если тема подходит для ближайших выпусков.</p>
     </form>
   </div>
 </div></section>
