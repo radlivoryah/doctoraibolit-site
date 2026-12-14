@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для таблиц Excel: как получить формулу и проверить ее</title>
+<meta name="description" content="Нейросеть напишет формулу Excel по описанию столбцов, файл для этого загружать не обязательно. Внутри 4 готовых запроса с СУММЕСЛИ, СУММЕСЛИМН, ЕСЛИ, ВПР и ПРОСМОТРX, проверка на маленьком примере, типичные ошибки и список того, что в чат не отправляют." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="v-zhizni" />
+<meta name="published" content="2026-12-14" />
+<meta name="updated" content="2026-12-14" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html" />
+<meta property="og:title" content="Формулу пишет нейросеть, проверяете вы" />
+<meta property="og:description" content="4 готовых запроса для домашних таблиц и проверка формулы на маленьком примере." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-tablic-excel.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-14" />
+<meta property="article:modified_time" content="2026-12-14" />
+<meta property="article:section" content="Нейросети в жизни" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-tablic-excel.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html#article",
+   "headline": "Нейросеть для таблиц Excel: как получить формулу и проверить ее",
+   "description": "Нейросеть напишет формулу Excel по описанию столбцов, файл для этого загружать не обязательно. Внутри 4 готовых запроса с СУММЕСЛИ, СУММЕСЛИМН, ЕСЛИ, ВПР и ПРОСМОТРX, проверка на маленьком примере, типичные ошибки и список того, что в чат не отправляют.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-tablic-excel.png",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html",
+   "articleSection": "Нейросети в жизни",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети в жизни",
+     "item": "https://khairovmultiverse.com/blog/v-zhizni/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для таблиц Excel: как получить формулу и проверить ее",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Есть ли нейросеть для таблиц бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По справке на 14 декабря 2026 года основными функциями ГигаЧата можно пользоваться бесплатно. У Алисы AI бесплатна и отправка файлов, но при высокой нагрузке часть функций без платной опции может быть недоступна, а возможность получать текстовые ответы остается. Для запроса о формуле достаточно текста."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем заменить Excel, если программы нет на компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft предлагает бесплатный Excel для Интернета, он работает в браузере с учетной записью Майкрософт. В Google Таблицах создавать таблицы может любой пользователь с аккаунтом Google. Доступна ли регистрация в вашей стране, проверьте на странице сервиса."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Подойдет ли формула из Excel для Google Таблиц?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Часто да, но проверьте имя функции. В русском списке функций Google есть СУММЕСЛИ, СУММЕСЛИМН и ВПР, а аналог ПРОСМОТРX записан как XLOOKUP. Сразу скажите нейросети, в какой программе работаете."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что выбрать: ВПР или ПРОСМОТРX?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если таблицу открывают в Excel 2016 или 2019, берите ВПР: второй функции в этих версиях нет. В новых удобнее ПРОСМОТРX, она по умолчанию ищет точное совпадение и может брать значение слева от столбца поиска. ВПР ищет только в первом столбце диапазона."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть составить таблицу с нуля?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Структуру предложит. Опишите цель, например план ремонта на две комнаты, и попросите список столбцов, формат каждого и три выдуманные строки. Если нужен еще и порядок работ по дням, пригодится статья про нейросеть для планирования задач , а меню и список покупок разобраны в статье про нейросеть для рецептов ."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item on" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>8</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>6</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/v-zhizni/">Нейросети в жизни</a></p>
+<p class="meta"><a href="/blog/v-zhizni/">Нейросети в жизни</a> · 12 мин · обновлено 14 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для таблиц Excel: как получить формулу и проверить ее</h1>
+        <p class="lede">Нейросеть напишет формулу Excel по описанию столбцов, файл для этого загружать не обязательно. Внутри 4 готовых запроса с СУММЕСЛИ, СУММЕСЛИМН, ЕСЛИ, ВПР и ПРОСМОТРX, проверка на маленьком примере, типичные ошибки и список того, что в чат не отправляют.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-tablic-excel.png" alt="Нейросеть для таблиц Excel: как получить формулу и проверить ее, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-umeet">Что умеет нейросеть</a></li>
+  <li><a href="#kak-opisat">Как описать таблицу</a></li>
+  <li><a href="#zaprosy">4 готовых запроса</a></li>
+  <li><a href="#kak-proverit">Как проверить формулу</a></li>
+  <li><a href="#oshibki">Типичные ошибки</a></li>
+  <li><a href="#kto-schitaet">Кто считает сумму</a></li>
+  <li><a href="#chto-ne-zagruzhat">Что не загружать</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Назовите нейросети столбцы таблицы с их буквами, дайте две-три придуманные строки и напишите, какой результат нужен и в какой ячейке. Попросите формулу для русского Excel с пояснением каждой части. Вставьте ее в маленькую пробную таблицу, где ответ вы уже посчитали на калькуляторе. Сошлось, включая пару неудобных случаев, тогда переносите в копию основной и поправьте границы диапазонов под ее длину.</p></div>
+
+        <p>Домашняя таблица обычно начинается с трех столбцов, а через месяц в ней хочется видеть, сколько ушло на продукты и где ремонт вылез за план. Названия функций при этом помнить не обязательно, задачу можно описать обычными словами. Все таблицы, суммы и ответы ниже составлены для примера, это не выдача конкретного сервиса. Справки, на которые есть ссылки, прочитаны 14 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Для одной формулы файл загружать не нужно, хватает описания текстом.</li>
+          <li>В русском Excel части формулы обычно разделяет точка с запятой, но это зависит от настроек.</li>
+          <li>Формула без сообщения об ошибке тоже бывает неверной: пропустила строку или взяла не тот столбец.</li>
+          <li>Числа, сохраненные как текст, СУММ молча пропускает.</li>
+          <li>Чужие данные, реквизиты и рабочие документы в чат не отправляют.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Диапазон</dt><dd>Группа ячеек, с которой работает формула. <code>C2:C6</code> это столбец C со второй строки по шестую.</dd>
+          <dt>Аргументы</dt><dd>То, что стоит в скобках после имени функции: где искать, что искать, что складывать.</dd>
+          <dt>Относительная ссылка</dt><dd>Адрес вроде <code>E1</code>, который сдвигается, когда формулу копируют.</dd>
+          <dt>Абсолютная ссылка</dt><dd>Адрес со знаками доллара, <code>$E$1</code>. При копировании он остается прежним.</dd>
+        </dl>
+
+        <h2 id="chto-umeet" data-short="Что умеет нейросеть">Что нейросеть умеет делать с таблицами Excel?</h2>
+        <p>В обычном текстовом чате ее можно попросить о четырех вещах:</p>
+        <ul>
+          <li><b>Написать формулу</b> по описанию или объяснить чужую, по частям.</li>
+          <li><b>Найти ошибку</b> в формуле, если вы приложите ее текст и скажете, что ждали и что получили.</li>
+          <li><b>Предложить структуру:</b> какие столбцы завести для бюджета, счетчиков или ремонта.</li>
+          <li><b>Превратить список в таблицу.</b> Попросите одну строку на запись и табуляцию между столбцами, потом проверьте на двух строках, что все легло в свои ячейки.</li>
+        </ul>
+        <p>С готовыми файлами сложнее, условия у сервисов разные. В справке Алисы AI для документов названы форматы DOC, DOCX, PDF и TXT, файлов Excel в этом списке нет. В руководстве ГигаЧата сказано, что к сообщению можно прикрепить документ, таблицу или фотографию, но подходят ли файлы XLS и XLSX, из этой фразы не понять. Текстового описания это не касается: вы пишете обычное сообщение.</p>
+
+        <h2 id="kak-opisat" data-short="Как описать таблицу">Как описать таблицу словами, не загружая файл?</h2>
+        <p>Перечислите столбцы с буквами, покажите несколько выдуманных строк и назовите ожидаемый ответ. Вот учебная таблица трат, к ней относятся следующие примеры:</p>
+        <table>
+          <thead><tr><th>Строка</th><th>A: Дата</th><th>B: Категория</th><th>C: Сумма</th><th>D: Кто платил</th></tr></thead>
+          <tbody>
+            <tr><td>2</td><td>01.12</td><td>Продукты</td><td>2400</td><td>Аня</td></tr>
+            <tr><td>3</td><td>03.12</td><td>Транспорт</td><td>600</td><td>Олег</td></tr>
+            <tr><td>4</td><td>05.12</td><td>Продукты</td><td>1800</td><td>Олег</td></tr>
+            <tr><td>5</td><td>07.12</td><td>Дом</td><td>950</td><td>Аня</td></tr>
+            <tr><td>6</td><td>09.12</td><td>Продукты</td><td>3100</td><td>Аня</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Данные придуманы. Числа слева это номера строк Excel, в саму таблицу их не переносите. В строке 1 стоят заголовки: «Дата» в A1, «Категория» в B1 и так далее.</p>
+        <ol class="steps">
+          <li>Назовите программу: Excel и его версию или Google Таблицы. Не все функции есть везде.</li>
+          <li>Перечислите столбцы: «A дата, B категория, C сумма числом, D кто платил».</li>
+          <li>Укажите, с какой строки начинаются данные и где они заканчиваются.</li>
+          <li>Добавьте две-три выдуманные строки в том же виде, что у вас.</li>
+          <li>Опишите результат: «в ячейке F2 нужна сумма по категории Продукты».</li>
+        </ol>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-tablic-excel" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="zaprosy" data-short="4 готовых запроса">Какие запросы написать, чтобы получить формулу?</h2>
+        <p>Ниже четыре запроса для частых домашних задач. Квадратные скобки замените своими данными.</p>
+        <p><b>Запрос 1. Сумма по условию.</b> «Таблица в русском Excel [версия]. Столбцы: A дата, B категория, C сумма, D кто платил. Данные в строках 2-6. Напиши две формулы: сумма по категории Продукты и сумма по Продуктам, которые оплатила Аня. Разделитель точка с запятой. Объясни каждый аргумент».</p>
+        <p>Подходящий ответ для нашей таблицы: <code>=СУММЕСЛИ(B2:B6;"Продукты";C2:C6)</code>, должно получиться 7300. Для двух условий <code>=СУММЕСЛИМН(C2:C6;B2:B6;"Продукты";D2:D6;"Аня")</code>, результат 5500. Обратите внимание на порядок: в СУММЕСЛИМН диапазон суммирования стоит первым, а в СУММЕСЛИ третьим. Microsoft пишет, что на этом часто спотыкаются.</p>
+        <p><b>Запрос 2. Перерасход.</b> «План ремонта: A работа, B план, C факт. Данные со строки 2. В столбце D покажи, на сколько факт больше плана, а если не больше, поставь 0. Дай формулу для D2, которую можно протянуть вниз».</p>
+        <p>Здесь работает ЕСЛИ: <code>=ЕСЛИ(C2&gt;B2;C2-B2;0)</code>. При плане 12000 и факте 13500 формула даст 1500, при плане 4000 и факте 3600 будет 0.</p>
+        <p><b>Запрос 3. Цена из справочника.</b> «Список покупок: A товар, B количество. Справочник на том же листе: E товар, F цена, строки 2-4. В C2 нужна цена товара из A2, совпадение только точное. Дай вариант с ВПР и вариант с ПРОСМОТРX, чтобы формулу можно было протянуть вниз».</p>
+        <p>Допустим, в справочнике рис 95, молоко 80, чай 210, а в A2 написано «Молоко». Обе формулы вернут 80:</p>
+        <ul>
+          <li><code>=ВПР(A2;$E$2:$F$4;2;ЛОЖЬ)</code></li>
+          <li><code>=ПРОСМОТРX(A2;$E$2:$E$4;$F$2:$F$4;"нет цены")</code></li>
+        </ul>
+        <p>Слово ЛОЖЬ в ВПР не выбрасывайте. Без него функция по умолчанию ищет приблизительное совпадение, и в несортированном списке может вернуть не то. ПРОСМОТРX сама ищет точное, но в Excel 2016 и 2019 ее нет. Имя лучше выбрать из подсказки программы, а не набирать: последняя буква похожа и на русскую, и на латинскую, даже на странице Microsoft встречаются оба написания.</p>
+        <p><b>Запрос 4. Поиск ошибки.</b> Сначала повторите ошибку на выдуманных строках и уберите из формулы настоящие имена и названия файлов. «Формула [текст формулы] выдает на этих строках [результат], а вручную получилось [число]. Столбцы: [описание]. Пример строк: [2-3 придуманные строки]. Найди возможные причины, начни с самой вероятной и скажи, как проверить каждую. Исправленную формулу дай отдельно».</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-tablic-excel" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="kak-proverit" data-short="Как проверить формулу">Как проверить формулу, которую написала нейросеть?</h2>
+        <p>На маленькой таблице с известным ответом. Продукты в примере складываются на калькуляторе: 2400 + 1800 + 3100 = 7300. Формула показала другое, значит, дальше ее не несем.</p>
+        <ol class="steps">
+          <li>Создайте пробный лист и перепишите туда пять-шесть строк.</li>
+          <li>Посчитайте ответ сами, до того как вставили формулу.</li>
+          <li>Вставьте формулу и сравните.</li>
+          <li>Измените одну сумму по продуктам, например 2400 на 2500: итог вырастет ровно на 100. Потом измените трату на транспорт: итог по продуктам меняться не должен.</li>
+          <li>Добавьте неудобный случай: пустую ячейку, новую категорию, товар, которого нет в справочнике.</li>
+          <li>Протяните формулу на две строки вниз и посмотрите, какие адреса в ней поменялись.</li>
+        </ol>
+        <p>Длинную формулу в Excel можно пройти по шагам: вкладка «Формулы», группа «Зависимости формул», кнопка «Вычислить формулу». Программа покажет промежуточные значения, и место, где результат свернул не туда, найти проще.</p>
+
+        <h2 id="oshibki" data-short="Типичные ошибки">Почему формула не работает или считает неправильно?</h2>
+        <p>Начните с четырех причин из таблицы. Первая обычно видна сразу, остальные три могут дать аккуратное, но неверное число.</p>
+        <table>
+          <thead><tr><th>Причина</th><th>Как выглядит</th><th>Что проверить</th></tr></thead>
+          <tbody>
+            <tr><td>Не тот разделитель</td><td>Формула не работает</td><td>Запятая или точка с запятой. Зависит от языковых настроек системы и параметров Excel</td></tr>
+            <tr><td>Короткий диапазон</td><td><code>=СУММЕСЛИ(B2:B5;"Продукты";C2:C5)</code> дает 4200 вместо 7300</td><td>Входит ли последняя строка</td></tr>
+            <tr><td>Нет знаков доллара</td><td>В первой строке верно, ниже ноль или чужое число</td><td>Закреплена ли общая ячейка или справочник</td></tr>
+            <tr><td>Число записано как текст</td><td>СУММ по ячейкам 100, «200» текстом и 300 дает 400</td><td>Зеленый треугольник в углу ячейки, число прижато влево</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: справка Microsoft о неработающих формулах, типах ссылок, функции СУММ и числах в текстовом формате. Суммы в примерах посчитаны по учебным данным.</p>
+        <p>Знаки доллара проще понять на счетчике воды. В B2, B3 и B4 показания 120, 131 и 145, в E1 условный тариф 50. Формула в C3 такая: <code>=(B3-B2)*$E$1</code>, это 550. Протянули вниз, в C4 получилось <code>=(B4-B3)*$E$1</code>, то есть 700. Если знаков нет, вторая формула возьмет тариф из пустой E2 и покажет 0.</p>
+
+        <h2 id="kto-schitaet" data-short="Кто считает сумму">Почему сумму должна считать таблица, а не чат?</h2>
+        <p>Языковая модель составляет ответ как текст, и число в нем может оказаться неверным. В работе Faith and Fate (2023) модели просили сразу, без примеров, перемножить два трехзначных числа. GPT-4 дала верный ответ в 59% случаев. Это старая модель и одна задача, на нынешние сервисы процент переносить нельзя.</p>
+        <p>Некоторые сервисы умеют запускать код. OpenAI пишет в справке, что для части задач с данными ChatGPT выполняет расчет на Python, и советует просмотреть код, результат и допущения, прежде чем полагаться на итог. Это пример устройства, а не совет выбрать сервис: России в списке стран OpenAI нет. В домашней таблице путь короче: формула лежит в ячейке, и видно, какие строки она берет. После изменения суммы убедитесь, что итог пересчитался.</p>
+        <p>Сложные задачи с таблицами моделям тоже давались тяжело. В SpreadsheetBench (2024) собрали 912 реальных вопросов с форумов по Excel. GPT-4o с одной попытки полностью решила около 15% из них: решение засчитывали, только если оно давало верный результат на всех проверочных файлах. Модель там писала код, а не формулы для ячейки, и задачи были труднее домашнего бюджета. Вывод отсюда скромный: проверка нужна.</p>
+        <div class="hl-frame"><p><b>Нейросеть пишет формулу, таблица считает, вы сверяете с ручным примером.</b></p></div>
+
+        <h2 id="chto-ne-zagruzhat" data-short="Что не загружать">Какие таблицы нельзя отправлять в нейросеть?</h2>
+        <p>Те, где есть чужие или закрытые сведения. Формуле имена и суммы не нужны, ей нужны столбцы, поэтому настоящие строки замените выдуманными.</p>
+        <div class="callout callout-warn"><ul>
+          <li>Списки людей с телефонами, адресами, датами рождения, в том числе соседей и родителей класса.</li>
+          <li>Номера карт и счетов, банковские выписки, пароли, коды из сообщений.</li>
+          <li>Рабочие таблицы. Для вопроса о формуле составьте отдельный пример с выдуманными данными.</li>
+          <li>Данные пациентов. Врачебной тайной закон считает и сам факт обращения за медицинской помощью.</li>
+        </ul></div>
+        <p>Скриншот проверяйте так же: в кадр легко попадают соседние столбцы и названия других листов.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: формула от нейросети</h2>
+        <ul class="checklist">
+          <li>В запросе есть программа, буквы столбцов, строки и нужный результат.</li>
+          <li>Примеры строк выдуманы.</li>
+          <li>Я понимаю, что делает каждый аргумент.</li>
+          <li>Ответ на пробном листе совпал с ручным подсчетом.</li>
+          <li>Последняя строка входит в диапазон, общие ячейки закреплены.</li>
+          <li>Копия исходной таблицы сохранена.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья рассказывает о формулах, это не финансовая и не налоговая консультация. Функции программ и условия сервисов меняются, сверяйтесь с официальными страницами.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Есть ли нейросеть для таблиц бесплатно?</summary><p>По справке на 14 декабря 2026 года основными функциями ГигаЧата можно пользоваться бесплатно. У Алисы AI бесплатна и отправка файлов, но при высокой нагрузке часть функций без платной опции может быть недоступна, а возможность получать текстовые ответы остается. Для запроса о формуле достаточно текста.</p></details>
+        <details class="faq"><summary>Чем заменить Excel, если программы нет на компьютере?</summary><p>Microsoft предлагает бесплатный Excel для Интернета, он работает в браузере с учетной записью Майкрософт. В Google Таблицах создавать таблицы может любой пользователь с аккаунтом Google. Доступна ли регистрация в вашей стране, проверьте на странице сервиса.</p></details>
+        <details class="faq"><summary>Подойдет ли формула из Excel для Google Таблиц?</summary><p>Часто да, но проверьте имя функции. В русском списке функций Google есть СУММЕСЛИ, СУММЕСЛИМН и ВПР, а аналог ПРОСМОТРX записан как XLOOKUP. Сразу скажите нейросети, в какой программе работаете.</p></details>
+        <details class="faq"><summary>Что выбрать: ВПР или ПРОСМОТРX?</summary><p>Если таблицу открывают в Excel 2016 или 2019, берите ВПР: второй функции в этих версиях нет. В новых удобнее ПРОСМОТРX, она по умолчанию ищет точное совпадение и может брать значение слева от столбца поиска. ВПР ищет только в первом столбце диапазона.</p></details>
+        <details class="faq"><summary>Может ли нейросеть составить таблицу с нуля?</summary><p>Структуру предложит. Опишите цель, например план ремонта на две комнаты, и попросите список столбцов, формат каждого и три выдуманные строки. Если нужен еще и порядок работ по дням, пригодится статья про <a href="/blog/neyroset-dlya-planirovaniya-zadach.html">нейросеть для планирования задач</a>, а меню и список покупок разобраны в статье про <a href="/blog/neyroset-dlya-receptov.html">нейросеть для рецептов</a>.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://support.microsoft.com/ru-ru/excel/functions/sumif-function" rel="nofollow noopener" target="_blank">Microsoft. Функция СУММЕСЛИ</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/functions/sumifs-function" rel="nofollow noopener" target="_blank">Microsoft. Функция СУММЕСЛИМН</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/functions/if-function" rel="nofollow noopener" target="_blank">Microsoft. Функция ЕСЛИ</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/functions/vlookup-function" rel="nofollow noopener" target="_blank">Microsoft. Функция ВПР</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/functions/xlookup-function" rel="nofollow noopener" target="_blank">Microsoft. Функция ПРОСМОТРX</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/functions/sum-function" rel="nofollow noopener" target="_blank">Microsoft. Функция СУММ</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/how-to-avoid-broken-formulas-in-excel" rel="nofollow noopener" target="_blank">Microsoft. Рекомендации, позволяющие избежать появления неработающих формул</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/switch-between-relative-absolute-and-mixed-references" rel="nofollow noopener" target="_blank">Microsoft. Изменение типа ссылки: относительная, абсолютная, смешанная</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/fix-text-formatted-numbers-by-applying-a-number-format" rel="nofollow noopener" target="_blank">Microsoft. Преобразование чисел из текстового формата в числовой</a></li>
+          <li><a href="https://support.microsoft.com/ru-ru/excel/evaluate-a-nested-formula-one-step-at-a-time" rel="nofollow noopener" target="_blank">Microsoft. Вычисление вложенной формулы по шагам</a></li>
+          <li><a href="https://www.microsoft.com/ru-ru/microsoft-365/free-office-online-for-the-web" rel="nofollow noopener" target="_blank">Microsoft. Бесплатные приложения Microsoft 365 в Интернете</a></li>
+          <li><a href="https://workspace.google.com/intl/ru/products/sheets/" rel="nofollow noopener" target="_blank">Google Workspace. Google Таблицы</a></li>
+          <li><a href="https://support.google.com/docs/table/25273?hl=ru" rel="nofollow noopener" target="_blank">Google. Список функций Google Таблиц</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/assistant/chat/files" rel="nofollow noopener" target="_blank">Справка Алисы AI. Работа с файлами в чате</a></li>
+          <li><a href="https://giga.chat/help/articles/how-to-start-work-with-gigachat" rel="nofollow noopener" target="_blank">База знаний ГигаЧат. Как начать работу с ГигаЧат</a></li>
+          <li><a href="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt" rel="nofollow noopener" target="_blank">OpenAI Help Center. Data analysis with ChatGPT</a></li>
+          <li><a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" rel="nofollow noopener" target="_blank">OpenAI Help Center. ChatGPT and OpenAI API supported countries and territories</a></li>
+          <li><a href="https://arxiv.org/abs/2305.18654" rel="nofollow noopener" target="_blank">Dziri N. et al. Faith and Fate: Limits of Transformers on Compositionality. arXiv:2305.18654, 2023</a></li>
+          <li><a href="https://arxiv.org/abs/2406.14991" rel="nofollow noopener" target="_blank">Ma Z. et al. SpreadsheetBench: Towards Challenging Real World Spreadsheet Manipulation. arXiv:2406.14991, 2024</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон от 21.11.2011 N 323-ФЗ, статья 13 «Соблюдение врачебной тайны»</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-tablic-excel" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-receptov.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросеть для рецептов: что приготовить из продуктов, которые есть дома</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-izucheniya-angliyskogo.html"><span class="rel-meta">Нейросети в жизни · 12 мин</span><b>Нейросеть для изучения английского языка: как заниматься бесплатно с нуля</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-ucheby.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Нейросеть для учебы: 10 сценариев для школьника и студента</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-foto-besplatno.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-tablic-excel" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when">4 999 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-tablic-excel" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-tablic-excel" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">2. Что умеет нейросеть</a></li>
+    <li><a href="#kak-opisat" data-toc="kak-opisat">3. Как описать таблицу</a></li>
+    <li><a href="#zaprosy" data-toc="zaprosy">4. 4 готовых запроса</a></li>
+    <li><a href="#kak-proverit" data-toc="kak-proverit">5. Как проверить формулу</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">6. Типичные ошибки</a></li>
+    <li><a href="#kto-schitaet" data-toc="kto-schitaet">7. Кто считает сумму</a></li>
+    <li><a href="#chto-ne-zagruzhat" data-toc="chto-ne-zagruzhat">8. Что не загружать</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 999 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs#kurs" data-goal="footer">Курс «Собери своего Альфреда»: лист ожидания</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/skolko-zubov-u-cheloveka.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть для таблиц Excel: как получить формулу и проверить ее</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-tablic-excel.html</guid>
+<pubDate>Mon, 14 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Нейросеть напишет формулу Excel по описанию столбцов, файл для этого загружать не обязательно. Внутри 4 готовых запроса с СУММЕСЛИ, СУММЕСЛИМН, ЕСЛИ, ВПР и ПРОСМОТРX, проверка на маленьком примере, типичные ошибки и список того, что в чат не отправляют.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-tablic-excel.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть для рецептов: что приготовить из продуктов, которые есть дома</title>
 <link>https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html</guid>
