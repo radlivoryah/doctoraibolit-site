@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для планирования задач: как собрать план дня и недели</title>
+<meta name="description" content="Шесть запросов для копирования: разбор кучи дел, вопросы при нехватке данных, план дня по реальным часам, план недели, большое дело по шагам и вечерний перенос. Плюс что умеют напоминания и календари в ChatGPT, Алисе AI, Claude и Gemini." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-14" />
+<meta name="updated" content="2026-12-14" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-planirovaniya-zadach.html" />
+<meta property="og:title" content="Куча дел в голове: разложите ее с нейросетью" />
+<meta property="og:description" content="6 готовых запросов для дня и недели и список того, что в готовом плане надо проверить." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-planirovaniya-zadach.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-planirovaniya-zadach.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-14" />
+<meta property="article:modified_time" content="2026-12-14" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-planirovaniya-zadach.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-planirovaniya-zadach.html#article",
+   "headline": "Нейросеть для планирования задач: как собрать план дня и недели",
+   "description": "Шесть запросов для копирования: разбор кучи дел, вопросы при нехватке данных, план дня по реальным часам, план недели, большое дело по шагам и вечерний перенос. Плюс что умеют напоминания и календари в ChatGPT, Алисе AI, Claude и Gemini.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-planirovaniya-zadach.png",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-planirovaniya-zadach.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для планирования задач: как собрать план дня и недели",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-planirovaniya-zadach.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть подойдет для планирования задач?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чтобы разобрать список и получить таблицу на день, хватит текстового чата, которым вы уже пользуетесь. Сервис имеет смысл выбирать, если нужны задачи по расписанию или доступ к календарю: в справках ChatGPT, Алисы AI, Claude и Gemini они описаны с разными условиями. Что есть без оплаты, собрано в статье бесплатные нейросети 2026 ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть сама поставить напоминание?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Может, если в сервисе есть такая функция и она вам доступна. В ChatGPT это раздел Scheduled, на бесплатном плане до трех активных задач. В Алисе AI напоминания по расписанию присылает агент «Действуй!» с опцией Алиса Плюс. После создания проверьте, что уведомления разрешены."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли надиктовать дела голосом?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, в ChatGPT и в чате с Алисой AI есть значок микрофона: речь становится текстом, который можно исправить до отправки. По справке OpenAI, запись диктовки хранится, пока чат остается в истории."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем ИИ-планировщик отличается от обычного чата?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чат раскладывает то, что вы ему прислали, и ждет следующего сообщения. Планировщик или помощник с подключениями хранит ваши задачи, видит открытый ему календарь и может написать первым по расписанию, хотя уведомление иногда опаздывает."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что делать, если план получился нереальным?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Попросите показать расчет: свободные часы, сумма по делам и разница. Затем укажите, что сдвинуть нельзя, и попросите три варианта, что убрать или перенести."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>2</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>0</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>7</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>6</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 14 мин · обновлено 14 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для планирования задач: как собрать план дня и недели</h1>
+        <p class="lede">Шесть запросов для копирования: разбор кучи дел, вопросы при нехватке данных, план дня по реальным часам, план недели, большое дело по шагам и вечерний перенос. Плюс что умеют напоминания и календари в ChatGPT, Алисе AI, Claude и Gemini.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-planirovaniya-zadach.png" alt="Нейросеть для планирования задач: как собрать план дня и недели, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#vygruzit">Выгрузить дела из головы</a></li>
+  <li><a href="#plan-dnya">План дня</a></li>
+  <li><a href="#plan-nedeli">План недели</a></li>
+  <li><a href="#bolshoe-delo">Большое дело по шагам</a></li>
+  <li><a href="#perenos">Вечерний перенос</a></li>
+  <li><a href="#napominaniya">Напоминания и календарь</a></li>
+  <li><a href="#oshibki">Где ошибается</a></li>
+  <li><a href="#chto-ne-otpravlyat">Что не отправлять</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Выпишите или надиктуйте все дела подряд, сразу без чужих имен, диагнозов и паролей. Отправьте список в чат и попросите сначала разобрать его, а не планировать. Потом дайте нейросети то, чего она сама не знает: сколько у вас свободных часов, какие встречи уже стоят и какие сроки настоящие. После этого просите план на день или неделю. Часы пересчитайте сами. Напоминание поставьте отдельно, потому что обычный ответ в чате в нужное время не зазвонит.</p></div>
+
+        <p>Позвонить в сервис, дописать отчет, купить подарок, записать машину на осмотр, ответить на письмо, которое лежит с понедельника. Пока это крутится в голове, непонятно даже, сколько там всего. До плана остается несколько вопросов, на которые ответить можете только вы. Справки сервисов, на которые есть ссылки, открыты 14 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Один запрос на одну работу: разобрать, уточнить, разложить по часам, перенести.</li>
+          <li>Настоящий срок и срок, который вы придумали себе сами, помечайте по-разному.</li>
+          <li>Запретите нейросети додумывать сроки и длительность, пусть спрашивает.</li>
+          <li>Задачи по расписанию и доступ к календарю есть не в каждом тарифе, условия в таблице ниже.</li>
+          <li>Имена клиентов и пациентов, пароли и коды в список дел не попадают.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Запрос (промпт)</dt><dd>Текст, который вы пишете нейросети: что есть, что нужно получить и в каком виде.</dd>
+          <dt>Жесткий срок</dt><dd>Дата, которую назначили не вы: сдача отчета, прием, поезд. Ее в плане не двигают.</dd>
+          <dt>Задача по расписанию</dt><dd>Функция сервиса: он сам выполняет ваш запрос в заданное время и присылает результат.</dd>
+          <dt>Ошибка планирования</dt><dd>Так называют склонность недооценивать, сколько времени займет дело.</dd>
+        </dl>
+
+        <h2 id="vygruzit" data-short="Выгрузить дела из головы">Как выгрузить дела из головы и отдать нейросети?</h2>
+        <p>Одной кучей, без порядка и красоты. Сортировать будет чат, от вас нужна полнота. Можно и голосом: в ChatGPT и в чате с Алисой AI есть значок микрофона, речь превращается в текст, и его можно поправить перед отправкой. Названия, даты и цифры проверьте.</p>
+        <ol class="steps">
+          <li>Выписывайте дела подряд, пока не закончатся, крупные и мелкие вместе.</li>
+          <li>Рядом поставьте срок, если он есть, и пометьте, кто его назначил.</li>
+          <li>Напишите, сколько дело займет, хотя бы на глаз. Не знаете, так и пишите: «не знаю».</li>
+          <li>Чужие имена и диагнозы не вписывайте и не произносите вслух: запись диктовки тоже может храниться. «Перезвонить клиенту по договору» для плана достаточно.</li>
+        </ol>
+        <p><b>Запрос 1. Разбор кучи.</b> «Ниже мои дела вперемешку. Пока не составляй план. Разложи их на группы: есть жесткий срок, можно двигать, можно отдать другому, непонятно, что делать. Одинаковые объедини. Если под одним пунктом скрыто несколько дел, раздели. Сроки и длительность не придумывай: где их нет, напиши «нет данных». Список: [текст]».</p>
+        <p><b>Запрос 2. Вопросы, если данных мало.</b> «Прежде чем планировать, задай мне до пяти вопросов, без ответов на которые план получится выдуманным. Задавай по одному и жди ответа. Если я отвечу «не знаю», отметь это в плане как допущение».</p>
+        <p>Ответ на второй запрос может выглядеть так (пример составлен для статьи, это не выдача сервиса): «Вопрос 1. У отчета указана пятница. Это срок начальника или ваш собственный? От этого зависит, можно ли его двигать».</p>
+
+        <h2 id="plan-dnya" data-short="План дня">Как составить план дня с учетом реальных часов?</h2>
+        <p>Сначала посчитайте свободное время, потом раскладывайте дела. Рабочий день с 10 до 19 это девять часов только на бумаге. Вычтите час на обед, два часа встреч и час на дорогу между ними, останется пять. Оставите час на непредвиденное, будет четыре.</p>
+        <p><b>Запрос 3. План дня.</b> «Сегодня [дата, день недели]. Я свободен с [время] до [время]. Уже занято: [встречи, дорога, обед]. На непредвиденное оставь [сколько] минут. Дела с длительностью: [список]. Сначала покажи расчет: сколько часов свободно и сколько нужно делам. Если не помещается, скажи, на сколько минут, и предложи, что перенести, решу я сам. Потом дай таблицу: время, дело, сколько минут».</p>
+        <table>
+          <thead><tr><th>Дело</th><th>Сколько нужно</th></tr></thead>
+          <tbody>
+            <tr><td>Отчет</td><td>2 ч</td></tr>
+            <tr><td>Презентация</td><td>1 ч 30 мин</td></tr>
+            <tr><td>Звонки</td><td>45 мин</td></tr>
+            <tr><td>Письма</td><td>30 мин</td></tr>
+            <tr><td><b>Всего</b></td><td><b>4 ч 45 мин при четырех свободных часах</b></td></tr>
+          </tbody>
+        </table>
+        <p class="src">Пример составлен для статьи, цифры условные.</p>
+        <p>Не помещается 45 минут. Можно перенести на завтра звонки, можно урезать презентацию, но решать это удобнее утром, чем в семь вечера.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-planirovaniya-zadach" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-planirovaniya-zadach" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="plan-nedeli" data-short="План недели">Как составить план на неделю?</h2>
+        <p>Начните с того, что сдвинуть нельзя, и только потом раскладывайте остальное. Расписывать неделю по минутам не нужно, хватит двух-трех главных дел на день.</p>
+        <p><b>Запрос 4. План недели.</b> «Составь план с [дата, день недели] по [дата, день недели]. Свободные часы по дням: [пн 3, вт 5 и так далее]. Встречи и поездки из свободных часов уже вычтены, их не двигай. Дела со сроком: [дело, длительность, крайний срок]. Остальные дела: [дело, длительность]. Сначала поставь дела со сроком, по возможности с запасом в день. Если какой-то срок под угрозой, скажи об этом. На каждый день не больше трех главных дел. Сумма часов за день не должна быть больше свободных. Все, что не вошло, вынеси отдельным списком, не прячь. Ответ таблицей: день, дела, часы занято, часы свободно».</p>
+        <p>Список «не вошло» прочитайте сами: что из него перенести, отдать или вычеркнуть, решаете вы.</p>
+
+        <h2 id="bolshoe-delo" data-short="Большое дело по шагам">Как разбить большое дело на шаги?</h2>
+        <p>Попросите дойти до шага, который можно начать сегодня без подготовки. Не «сделать ремонт», а «измерить кухню и записать размеры».</p>
+        <p><b>Запрос 5. Большое дело.</b> «Дело: [что нужно получить в итоге], срок: [дата]. Разбей на шаги, каждый не длиннее [60] минут. У каждого шага укажи, чем он заканчивается и от какого шага зависит. Отдельно отметь, где нужно ждать других людей. Длительность я поставлю сам, ты задай вопрос, если шаг непонятен. Самый первый шаг должен быть таким, чтобы начать сегодня».</p>
+        <p>О длительности по шагам есть работа 2008 года в журнале Memory &amp; Cognition. В трех экспериментах люди отводили время на дело целиком и отдельно на каждую его часть. На целое каждый раз выделяли меньше, чем набиралось в сумме по частям. Стали ли оценки точнее, в аннотации не сказано, так что сумма по шагам это повод перепроверить себя, а не гарантия.</p>
+        <p>Есть и обзор 2005 года в Psychological Bulletin. Его авторы пишут, что люди часто недооценивают, сколько займет дело, и предлагают одно из объяснений: прошлые дела мы тоже помним короче, чем они были. Поэтому, если отчет вы пишете каждый месяц, один раз засеките время и дайте нейросети эту цифру.</p>
+
+        <h2 id="perenos" data-short="Вечерний перенос">Что делать вечером с тем, что не успели?</h2>
+        <p>Переносить осознанно, а не копировать весь хвост на завтра. Вернитесь в тот же чат, где составляли план, и допишите, как все вышло на самом деле.</p>
+        <p><b>Запрос 6. Вечерний перенос.</b> «Вот план на сегодня: [план]. Сделано: [список, сколько заняло на самом деле]. Не сделано: [список]. Завтра свободно [число] часов, уже стоит: [список]. По каждому несделанному делу предложи один вариант: завтра, другой день, отдать, убрать, и объясни одной фразой. Сколько раз дело уже переносили: [список]. Если выходит третий перенос, покажи его отдельно. Завтрашний план не перегружай: если не входит, скажи».</p>
+        <p>Чтобы не вставлять вводные каждый вечер, сохраните рабочие часы и правила постоянной инструкцией. Как это сделать, рассказано в статье <a href="/blog/kak-obuchit-neyroset-pod-sebya.html">как обучить нейросеть под себя</a>.</p>
+
+        <h2 id="napominaniya" data-short="Напоминания и календарь">Напомнит ли нейросеть о деле и видит ли она календарь?</h2>
+        <p>Обычный чат отвечает, когда вы ему написали. Для напоминаний и календаря нужны отдельные функции, и вот что о них сказано в официальных справках:</p>
+        <table>
+          <thead><tr><th>Сервис</th><th>Напоминания и задачи по расписанию</th><th>Календарь</th></tr></thead>
+          <tbody>
+            <tr><td>ChatGPT</td><td>Разовые и повторяющиеся задачи, раздел Scheduled. Активных одновременно: 3 на Free и Go, 5 на Plus, 15 на Pro. На Free повтор не чаще раза в день и не точное время, а окно: утро, день или вечер. На платных планах, где можно выбрать точное время, запуск могут назначить на пять минут раньше или позже, а сам старт и уведомление могут задержаться. Уведомления: push, почта или оба.</td><td>Google Календарь подключается как отдельное приложение, с вашего разрешения</td></tr>
+            <tr><td>Алиса AI</td><td>ИИ-агент «Действуй!» выполняет задачи по расписанию, в том числе присылает напоминания. Нужна опция Алиса Плюс, работает только в России.</td><td>«Действуй!» обращается к Календарю. На Станции через Алису можно добавить событие в Яндекс Календарь, но сама она о событиях не напоминает, напоминание ставят отдельно. У владельцев наушников Яндекс Дропс порядок другой, он описан в справке</td></tr>
+            <tr><td>Claude</td><td>Задачи по расписанию есть в Claude Cowork на всех платных планах: каждый час, день, неделю или по будням. Можно запускать и вручную.</td><td>Подключение Google Календаря есть на всех планах, включая бесплатный. Claude читает, добавляет, меняет и удаляет события. В некоторых режимах меняет без вопроса, поэтому проверьте настройку подтверждений</td></tr>
+            <tr><td>Gemini</td><td>До 10 активных расписаний. В личных аккаунтах функция появляется постепенно, нужна включенная история. В мобильном приложении приходит уведомление. Расписание может отключиться само, если им не пользоваться.</td><td>Создает, находит и меняет события в Google Календаре после подключения Google Workspace, сохранение действий (Keep Activity) должно быть включено</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: справки OpenAI, Яндекса, Anthropic и Google из списка в конце статьи, прочитаны 14 декабря 2026 года. Условия, тарифы и доступность в вашей стране проверяйте на сайте сервиса.</p>
+        <p>Отсюда и разница с помощником, которого собирают под себя. Если это настроено, он помнит ваши правила между разговорами, видит календарь, который вы ему открыли, и пишет первым по расписанию. Подробнее в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>. Ошибается он тоже, поэтому, если сервис позволяет, начните с доступа только на чтение и включите подтверждение перед каждой правкой.</p>
+        <div class="callout callout-warn"><p>Поезд, суд, прием у врача, срочную оплату не доверяйте одному напоминанию из чата. В справке OpenAI прямо сказано, что запуск задачи может задержаться, а уведомление прийти позже. Продублируйте такое дело будильником или календарем телефона.</p></div>
+
+        <h2 id="oshibki" data-short="Где ошибается">Где нейросеть ошибается в планах?</h2>
+        <p>Проверяйте в первую очередь часы, сроки и порядок дел. Аккуратная таблица ничего не гарантирует: в справке OpenAI сказано, что ChatGPT может ошибаться и звучать при этом уверенно. Что проверить:</p>
+        <ul>
+          <li><b>Сумма часов.</b> Сложите длительности сами, на калькуляторе.</li>
+          <li><b>Накладки.</b> Встреча кончается в 12:00, следующее дело стоит тоже на 12:00, а между ними дорога.</li>
+          <li><b>Придуманные сроки.</b> Сравните каждую дату с вашим списком. Если вы ее не писали, она лишняя.</li>
+          <li><b>Потерянные дела.</b> Сверьте каждый пункт своего списка с планом и со списком «не вошло». При объединении похожих дел проверьте, что сроки не пропали.</li>
+        </ul>
+        <p>Насколько это трудно для моделей, проверяли исследователи в работе 2024 года NATURAL PLAN. Одна из задач была такая: найти время для рабочей встречи, зная расписания участников и ограничения. Ответ засчитывали, только если он полностью совпал с правильным. У Gemini 1.5 Pro таких ответов было 48,9%. Это препринт, задания в нем искусственные, модели двухлетней давности, новые могут справляться иначе. Переносить этот процент на ваш чат нельзя.</p>
+        <div class="hl-frame"><p><b>Раскладывать дела может нейросеть. Обещать сроки другим людям будете вы, поэтому последняя проверка ваша.</b></p></div>
+
+        <h2 id="chto-ne-otpravlyat" data-short="Что не отправлять">Что нельзя писать в список дел для нейросети?</h2>
+        <p>Все, что позволяет узнать другого человека или войти в ваши аккаунты. Чтобы занять место в плане, записи «звонок в 15:00, 20 минут» достаточно, фамилия и диагноз там лишние.</p>
+        <ul>
+          <li>Имена, телефоны и адреса клиентов и пациентов, диагнозы, номера карт и договоров.</li>
+          <li>Пароли, коды из сообщений, данные банковских карт.</li>
+          <li>Документы и условия сделок, которые вам доверили на работе.</li>
+        </ul>
+        <p>Google в справке Gemini просит не вводить конфиденциальную информацию, которую вы не хотели бы показать проверяющему. OpenAI предупреждает о другом: если поделиться задачей по ссылке, инструкцию целиком прочитает любой, кто может эту ссылку открыть. Календарь с записями пациентов или клиентов к помощнику не подключайте: вместе с доступом откроются фамилии, описания и участники встреч. Заведите отдельный календарь, где стоят только занятые часы.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: план от нейросети перед началом дня</h2>
+        <ul class="checklist">
+          <li>В запросе указаны дата и день недели.</li>
+          <li>Свободные часы посчитаны без встреч, дороги и обеда.</li>
+          <li>Сумма часов проверена руками.</li>
+          <li>Каждый срок в плане есть в вашем исходном списке.</li>
+          <li>На важное стоит напоминание вне чата.</li>
+          <li>В тексте нет чужих имен, диагнозов, паролей и кодов.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная: она о том, как составлять запросы, и не обещает, что вы будете успевать больше. Примеры ответов составлены для статьи. Функции и условия сервисов меняются, проверяйте их на официальных страницах.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть подойдет для планирования задач?</summary><p>Чтобы разобрать список и получить таблицу на день, хватит текстового чата, которым вы уже пользуетесь. Сервис имеет смысл выбирать, если нужны задачи по расписанию или доступ к календарю: в справках ChatGPT, Алисы AI, Claude и Gemini они описаны с разными условиями. Что есть без оплаты, собрано в статье <a href="/blog/besplatnye-neyroseti.html">бесплатные нейросети 2026</a>.</p></details>
+        <details class="faq"><summary>Может ли нейросеть сама поставить напоминание?</summary><p>Может, если в сервисе есть такая функция и она вам доступна. В ChatGPT это раздел Scheduled, на бесплатном плане до трех активных задач. В Алисе AI напоминания по расписанию присылает агент «Действуй!» с опцией Алиса Плюс. После создания проверьте, что уведомления разрешены.</p></details>
+        <details class="faq"><summary>Можно ли надиктовать дела голосом?</summary><p>Да, в ChatGPT и в чате с Алисой AI есть значок микрофона: речь становится текстом, который можно исправить до отправки. По справке OpenAI, запись диктовки хранится, пока чат остается в истории.</p></details>
+        <details class="faq"><summary>Чем ИИ-планировщик отличается от обычного чата?</summary><p>Чат раскладывает то, что вы ему прислали, и ждет следующего сообщения. Планировщик или помощник с подключениями хранит ваши задачи, видит открытый ему календарь и может написать первым по расписанию, хотя уведомление иногда опаздывает.</p></details>
+        <details class="faq"><summary>Что делать, если план получился нереальным?</summary><p>Попросите показать расчет: свободные часы, сумма по делам и разница. Затем укажите, что сдвинуть нельзя, и попросите три варианта, что убрать или перенести.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt" rel="nofollow noopener" target="_blank">OpenAI Help Center. Scheduled tasks in ChatGPT</a></li>
+          <li><a href="https://help.openai.com/en/articles/10408842-google-app-data-controls-faq" rel="nofollow noopener" target="_blank">OpenAI Help Center. Google app data controls FAQ: подключение Gmail, Календаря и Диска к ChatGPT</a></li>
+          <li><a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq" rel="nofollow noopener" target="_blank">OpenAI Help Center. Voice Dictation FAQ</a></li>
+          <li><a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth" rel="nofollow noopener" target="_blank">OpenAI Help Center. Does ChatGPT tell the truth?</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/assistant/chat/agent-act" rel="nofollow noopener" target="_blank">Справка Алисы AI. ИИ-агент «Действуй!»</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/station/settings/calendar" rel="nofollow noopener" target="_blank">Справка Яндекса. Настроить календарь на Станции</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/assistant/chat-alice" rel="nofollow noopener" target="_blank">Справка Алисы AI. Чат с Алисой AI</a></li>
+          <li><a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork" rel="nofollow noopener" target="_blank">Claude Help Center. Schedule recurring tasks in Claude Cowork</a></li>
+          <li><a href="https://claude.com/docs/connectors/google/calendar" rel="nofollow noopener" target="_blank">Документация Claude. Google Calendar</a></li>
+          <li><a href="https://support.google.com/gemini/answer/16316416?hl=ru" rel="nofollow noopener" target="_blank">Справка Gemini. Расписания в приложениях Gemini</a></li>
+          <li><a href="https://support.google.com/gemini/answer/15305236?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini. Create &amp; manage your calendar events with Gemini Apps</a></li>
+          <li><a href="https://support.google.com/gemini/answer/13594961?hl=en" rel="nofollow noopener" target="_blank">Gemini Apps Privacy Hub</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/18604961/" rel="nofollow noopener" target="_blank">Forsyth D. K., Burt C. D. Allocating time to future tasks: the effect of task segmentation on planning fallacy bias. Memory &amp; Cognition, 2008; 36(4): 791-798. PMID 18604961</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/16187856/" rel="nofollow noopener" target="_blank">Roy M. M., Christenfeld N. J., McKenzie C. R. Underestimating the duration of future events: memory incorrectly used or memory bias? Psychological Bulletin, 2005; 131(5): 738-756. PMID 16187856</a></li>
+          <li><a href="https://arxiv.org/abs/2406.04520" rel="nofollow noopener" target="_blank">Zheng H. S. et al. NATURAL PLAN: Benchmarking LLMs on Natural Language Planning. arXiv:2406.04520, 2024 (препринт)</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-planirovaniya-zadach" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-obuchit-neyroset-pod-sebya.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Как обучить нейросеть под себя и свои задачи без программирования</b></a>
+    <a class="rel" href="/blog/kak-sozdat-svoego-ii-agenta.html"><span class="rel-meta">Свой ИИ-ассистент · 10 мин</span><b>Как создать своего ИИ-агента бесплатно: пошагово без программирования</b></a>
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+    <a class="rel" href="/blog/ii-agent-chto-eto-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>ИИ-агент простыми словами: чем отличается от чат-бота</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-planirovaniya-zadach" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="ИИ-агент под ключ">
+  <div><span class="when">Под ваши задачи</span>
+    <h2>Соберу помощника под ваши задачи</h2>
+    <p>Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</p></div>
+  <div><a class="btn" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=neyroset-dlya-planirovaniya-zadach" data-goal="lead_block">Обсудить задачу в Telegram</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=neyroset-dlya-planirovaniya-zadach" data-goal="offer_side">
+  <span class="body"><span class="k">ИИ-агент под ключ</span><b>Соберу помощника под ваши задачи</b><span class="txt">Агент живет в Telegram, понимает голосовые, работает на вашем сервере и помнит контекст. Работающий помощник за 1-2 недели и месяц сопровождения.</span></span>
+  <span class="btn">Обсудить задачу в Telegram</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#vygruzit" data-toc="vygruzit">2. Выгрузить дела из головы</a></li>
+    <li><a href="#plan-dnya" data-toc="plan-dnya">3. План дня</a></li>
+    <li><a href="#plan-nedeli" data-toc="plan-nedeli">4. План недели</a></li>
+    <li><a href="#bolshoe-delo" data-toc="bolshoe-delo">5. Большое дело по шагам</a></li>
+    <li><a href="#perenos" data-toc="perenos">6. Вечерний перенос</a></li>
+    <li><a href="#napominaniya" data-toc="napominaniya">7. Напоминания и календарь</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">8. Где ошибается</a></li>
+    <li><a href="#chto-ne-otpravlyat" data-toc="chto-ne-otpravlyat">9. Что не отправлять</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 999 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs#kurs" data-goal="footer">Курс «Собери своего Альфреда»: лист ожидания</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
