@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для рецептов: что приготовить из продуктов, которые есть дома</title>
+<meta name="description" content="Нейросеть предложит блюда по списку продуктов или фото холодильника, но пропорции, время и калории в ее ответе надо проверять. Внутри 6 готовых запросов: блюда из остатков, меню ужинов под бюджет, пересчет порций. И правила хранения еды по официальным источникам." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="v-zhizni" />
+<meta name="published" content="2026-12-14" />
+<meta name="updated" content="2026-12-14" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html" />
+<meta property="og:title" content="Холодильник открыт, идей нет: спросите нейросеть" />
+<meta property="og:description" content="6 готовых запросов, меню под бюджет, пересчет порций и цифры, которым в ответе верить нельзя." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-receptov.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-14" />
+<meta property="article:modified_time" content="2026-12-14" />
+<meta property="article:section" content="Нейросети в жизни" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-receptov.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html#article",
+   "headline": "Нейросеть для рецептов: что приготовить из продуктов, которые есть дома",
+   "description": "Нейросеть предложит блюда по списку продуктов или фото холодильника, но пропорции, время и калории в ее ответе надо проверять. Внутри 6 готовых запросов: блюда из остатков, меню ужинов под бюджет, пересчет порций. И правила хранения еды по официальным источникам.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-receptov.png",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html",
+   "articleSection": "Нейросети в жизни",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети в жизни",
+     "item": "https://khairovmultiverse.com/blog/v-zhizni/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для рецептов: что приготовить из продуктов, которые есть дома",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-receptov.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть подойдет для рецептов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для рецепта по списку продуктов хватит обычного текстового чата, которым вы уже пользуетесь. Для фото нужен сервис, который принимает картинки: в справках ChatGPT и Алисы AI такая возможность описана. Что дают сервисы без оплаты, собрано в статье бесплатные нейросети 2026 ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что приготовить из продуктов, которые есть дома, если их совсем мало?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Перечислите все, включая крупы, консервы и заморозку, и попросите три блюда только из этого списка. Добавьте, что без спроса можно использовать соль, масло и воду. Если нейросеть все равно вписывает лишнее, попросите пометить такие продукты и назвать замену из вашего списка."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли доверять рецепту от нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как идее да, как точной инструкции нет. Нейросеть может ошибиться в пропорциях и времени и написать об этом уверенно. Сверьте граммы с похожим проверенным рецептом, а готовность мяса проверяйте внутри куска."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Считает ли нейросеть калории по фото?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Число она назовет, но это оценка. В исследовании 2025 года ChatGPT-4 хорошо узнавал продукты на фотографиях, но плохо оценивал вес средних и больших порций. Когда блюда разделили на четыре группы по калорийности, в правильную группу он отнес 48%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как пересчитать торт на форму другого диаметра?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Разделите новый диаметр на старый и возведите в квадрат. Для перехода с 20 на 26 см получится 1,69, на это число умножают все продукты, если высота коржа прежняя. Время выпечки не умножайте, проверяйте готовность."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли Алиса читать рецепт вслух?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, в справке Яндекс Станции описано, что Алиса находит рецепт, диктует ингредиенты с количеством, переходит между шагами и ставит таймер. Это удобно, когда руки в муке. Проверять сам рецепт это не отменяет."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>1</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>0</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>6</b></a>
+    <a class="nav-item on" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>7</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>6</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/v-zhizni/">Нейросети в жизни</a></p>
+<p class="meta"><a href="/blog/v-zhizni/">Нейросети в жизни</a> · 14 мин · обновлено 14 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для рецептов: что приготовить из продуктов, которые есть дома</h1>
+        <p class="lede">Нейросеть предложит блюда по списку продуктов или фото холодильника, но пропорции, время и калории в ее ответе надо проверять. Внутри 6 готовых запросов: блюда из остатков, меню ужинов под бюджет, пересчет порций. И правила хранения еды по официальным источникам.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-receptov.png" alt="Нейросеть для рецептов: что приготовить из продуктов, которые есть дома, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#iz-produktov">Рецепт из того, что есть</a></li>
+  <li><a href="#po-foto">Рецепт по фото холодильника</a></li>
+  <li><a href="#menyu">Меню и список покупок</a></li>
+  <li><a href="#porcii">Пересчет порций</a></li>
+  <li><a href="#oshibki">Где нейросеть ошибается</a></li>
+  <li><a href="#bezopasnost">Хранение и готовность</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Напишите нейросети список продуктов с количеством или пришлите фото полки холодильника, добавьте, на сколько человек готовите, сколько есть времени и какая техника, и попросите три варианта блюд. Выберите один и только потом просите подробный рецепт. Ответ считайте черновиком: граммы и минуты сверьте с похожим проверенным рецептом, калории не принимайте за точные. Готовность мяса и сроки хранения берите не из чата, а из официальных правил, они есть ниже.</p></div>
+
+        <p>Вечер, в холодильнике половина кабачка, три яйца, остаток сыра и курица, которую пора готовить сегодня. Продукты вроде есть, а еды нет. Если блюдо еще не выбрано, удобно идти от полки: дать нейросети список и попросить несколько сочетаний. Плиты она при этом не видит и вкуса не знает, поэтому дальше и запросы, которые можно скопировать, и места, где ей верить не надо. Страницы сервисов и правила хранения, на которые есть ссылки, открыты 14 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Список текстом с граммами надежнее фото: на снимке не видно, сколько чего осталось и когда открыто.</li>
+          <li>Сначала просите три идеи, потом один подробный рецепт.</li>
+          <li>Запретите добавлять продукты, которых у вас нет, кроме соли, масла и воды.</li>
+          <li>Цены для меню на неделю давайте свои, из чека или приложения магазина.</li>
+          <li>Пропорции, время и калории в ответе могут быть неверными, даже если написано уверенно.</li>
+          <li>Свежий ли продукт и готово ли мясо, по фото и по переписке не определить.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Запрос (промпт)</dt><dd>Текст, который вы пишете нейросети: что есть, что нужно, в каком виде ответить.</dd>
+          <dt>Галлюцинация</dt><dd>Уверенный ответ нейросети, в котором факт придуман. В рецепте это может быть лишний стакан муки или неверное время.</dd>
+          <dt>Базовые продукты</dt><dd>То, что вы разрешаете добавлять без спроса: например, соль, перец, растительное масло, вода.</dd>
+          <dt>Коэффициент пересчета</dt><dd>Число, на которое умножают все продукты, когда меняется количество порций или размер формы.</dd>
+        </dl>
+
+        <h2 id="iz-produktov" data-short="Рецепт из того, что есть">Как получить рецепт из того, что есть в холодильнике?</h2>
+        <p>Дайте нейросети пять вещей: продукты с количеством, число едоков, время, технику и запрет на лишние покупки. Без них она напишет рецепт для воображаемой кухни, где всегда есть сливки, пармезан и свободный час.</p>
+        <ol class="steps">
+          <li>Выпишите продукты хотя бы примерно: «курица 600 г, 3 яйца, половина кабачка, сыр 100 г».</li>
+          <li>Отметьте, что надо съесть первым. Срок годности посмотрите на упаковке сами.</li>
+          <li>Попросите три варианта по одной строке, без рецептов.</li>
+          <li>Выберите вариант и попросите подробный рецепт именно для него.</li>
+          <li>Прочитайте рецепт целиком до того, как включили плиту. Странную пропорцию видно сразу, если сравнить с обычным рецептом такого же блюда.</li>
+        </ol>
+        <p><b>Запрос 1. Три идеи из остатков.</b> «У меня есть: [продукты и количество]. Готовлю на [число] человек, есть [время] минут, плита и духовка. Предложи 3 разных блюда только из этих продуктов. Добавлять можно соль, перец, растительное масло и воду. Если чего-то не хватает, скажи прямо, ничего не подставляй. Пока без рецептов: название, что уйдет, сколько времени займет».</p>
+        <p><b>Запрос 2. Подробный рецепт.</b> «Беру вариант 2. Напиши рецепт на [число] порций: продукты в граммах и штуках, шаги по порядку, на каждом шаге признак готовности, который можно увидеть или проверить. Отдельно перечисли, в каких цифрах ты не уверен и что мне сверить с обычным рецептом этого блюда».</p>
+        <p>На первый запрос может прийти примерно такой ответ (это составленный пример, а не выдача конкретного сервиса): «1. Курица с кабачком под сыром, духовка. 2. Омлет с кабачком и сыром, сковорода. 3. Рубленые куриные оладьи с кабачком, сковорода. Для третьего варианта может понадобиться мука, в списке ее нет». Последняя фраза здесь самая полезная, ради нее в запросе и стоит просьба ничего не подставлять.</p>
+
+        <h2 id="po-foto" data-short="Рецепт по фото холодильника">Может ли нейросеть составить рецепт по фото холодильника?</h2>
+        <p>Может предложить, если сервис принимает картинки, только список с фото обязательно проверьте. Что написано об этом в справках двух сервисов:</p>
+        <table>
+          <thead><tr><th>Сервис</th><th>Что сказано в справке про фото</th></tr></thead>
+          <tbody>
+            <tr><td>ChatGPT</td><td>Картинки можно добавлять и на бесплатном, и на платных планах, в пределах лимитов плана. Значок «+» в строке сообщения, затем Add photos &amp; files. До 20 МБ на снимок, форматы PNG, JPEG и GIF без анимации.</td></tr>
+            <tr><td>Алиса AI</td><td>Отвечает на вопросы о том, что изображено на фото. В одном сообщении один снимок до 20 МБ. Бесплатно, но при высокой нагрузке анализ изображений без опции Алиса Плюс может быть временно недоступен.</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: справка OpenAI и справка Алисы AI, прочитаны 14 декабря 2026 года. Отдельной функции «рецепт по фото холодильника» на этих страницах нет, это обычный вопрос к снимку. Условия и доступность меняются.</p>
+        <p>В той же справке OpenAI перечислены ограничения: модель может неверно описать снимок и считает предметы приблизительно. Для холодильника это значит, что банка за пакетом молока останется незамеченной, а четыре яйца легко станут шестью. Снимайте полки по отдельности, при хорошем свете, этикетками к камере. И сначала просите список, а не рецепт.</p>
+        <p><b>Запрос 3. Фото полки.</b> «На фото полка моего холодильника. Сначала перечисли продукты, которые видишь, в две колонки: уверен и сомневаюсь. Количество не угадывай, спроси у меня. Рецепты предложи только после того, как я исправлю список».</p>
+        <div class="callout callout-note"><p>Перед отправкой посмотрите на снимок еще раз. На дверце холодильника часто висят записки с телефонами, квитанции и детские фотографии, рецепту они точно не нужны.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 4 999 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-receptov" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-receptov" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="menyu" data-short="Меню и список покупок">Как составить меню на неделю и список покупок под бюджет?</h2>
+        <p>Попросите меню, в котором продукты переходят из блюда в блюдо, а цены продиктуйте сами. Сколько сегодня стоит курица в вашем магазине, нейросеть без поиска знать не может. Если она сама назвала цену, сверьте ее с магазином до того, как считать бюджет.</p>
+        <p><b>Запрос 4. Меню на неделю.</b> «Составь ужины на 7 дней для [число] человек. Бюджет [сумма] рублей. Уже есть дома: [список]. Не едим: [список]. В будни на готовку не больше [время] минут. Планируй так, чтобы купленное не оставалось: если берем упаковку, используй ее в двух или трех блюдах. Ответ таблицей: день, блюдо, что уходит».</p>
+        <p><b>Запрос 5. Список покупок.</b> «По этому меню собери один список покупок. Сложи одинаковые продукты, вычти то, что уже есть дома, раздели по отделам магазина. Цены я впишу сам. Когда впишу, посчитай сумму и, если вышли за бюджет, предложи, что заменить».</p>
+        <p>Сумму и вычитание перепроверьте хотя бы по двум-трем строкам. Если готовите для одной и той же семьи каждую неделю, не пишите вводные заново: сохраните их постоянной инструкцией, как это сделать, рассказано в статье <a href="/blog/kak-obuchit-neyroset-pod-sebya.html">как обучить нейросеть под себя</a>.</p>
+        <p>К Новому году тот же прием помогает разложить готовку по времени. Дайте меню стола, час, к которому садитесь, и попросите план от конца к началу: что сделать накануне, что утром, что в последний час. С салатами план поправьте сами. Роспотребнадзор советует хранить нарезанные компоненты незаправленными при температуре от +2 до +6 °C не дольше 6 часов, а заправлять прямо перед подачей. Нейросеть вполне может предложить заправить оливье накануне вечером, чтобы «настоялся».</p>
+
+        <h2 id="porcii" data-short="Пересчет порций">Как пересчитать рецепт на другое количество порций или форму?</h2>
+        <p>Разделите нужное число порций на исходное и умножьте на результат каждый продукт. Было на 4, надо на 10: коэффициент 2,5, и 300 г муки превращаются в 750 г. С круглой формой для торта сложнее, там считают площадь. Диаметр 26 см вместо 20 см это не «чуть больше»: 26 разделить на 20 и возвести в квадрат, получится 1,69. При той же высоте коржа теста нужно почти на 70% больше.</p>
+        <p><b>Запрос 6. Пересчет.</b> «Пересчитай рецепт с [4] порций на [10]. Сначала покажи коэффициент, потом таблицу: продукт, было, стало. Если яиц получилось дробное число, покажи его точно и предложи, как отмерить. Время приготовления не умножай, отметь, что его надо проверять по готовности. Рецепт: [текст]».</p>
+        <p>Простую проверку сделайте сами: возьмите два продукта из таблицы и умножьте на калькуляторе. Время оставьте как ориентир и смотрите на само блюдо, потому что большой противень и маленькая форма прогреваются по-разному.</p>
+
+        <h2 id="oshibki" data-short="Где нейросеть ошибается">Где нейросеть ошибается в рецептах и калориях?</h2>
+        <p>Там, где нужна точная цифра. OpenAI в своей справке пишет, что ChatGPT может дать неверный ответ и звучать при этом уверенно, и советует считать ответ первым черновиком, а не последней инстанцией. Рецепт читается гладко в любом случае, есть в нем ошибка или нет.</p>
+        <ul>
+          <li><b>Пропорции.</b> Лишний стакан муки в тексте глаз не режет, а тесто испортит. Сверяйте с рецептом такого же блюда из книги или с сайта, где его действительно готовили.</li>
+          <li><b>Время и температура.</b> Число минут ничего не знает о вашей духовке и толщине куска.</li>
+          <li><b>Источник.</b> Ссылку на кулинарную книгу нейросеть может выдумать. Откройте и проверьте.</li>
+          <li><b>Калории.</b> По тарелке на фото это оценка на глаз.</li>
+        </ul>
+        <p>Про калории есть исследование. В 2025 году в журнале Nutrients вышла работа, где ChatGPT-4 показали 114 фотографий блюд с известным составом. Из продуктов, которые он назвал, верными оказались 93%. Медианы калорийности, расчетная и настоящая, почти совпали: около 525 ккал. А с отдельной тарелкой хуже. Вес средних и больших порций модель оценивала плохо, и когда блюда разложили на четыре группы от самых легких до самых калорийных, в свою группу попало меньше половины, 48%. Проверяли одну модель, новые могут считать иначе.</p>
+        <div class="hl-frame"><p><b>Идею для ужина у нейросети брать можно. Точную цифру сначала проверьте.</b></p></div>
+
+        <h2 id="bezopasnost" data-short="Хранение и готовность">Что проверить по безопасности продуктов без нейросети?</h2>
+        <p>Холодильник, время на столе и готовность мяса. Эти вещи лучше один раз взять из официальных правил, чем каждый раз спрашивать в чате. Ниже материалы Роспотребнадзора и британского Агентства по пищевым стандартам (FSA).</p>
+        <table>
+          <thead><tr><th>Что проверяем</th><th>Что говорят правила</th><th>Чье правило</th></tr></thead>
+          <tbody>
+            <tr><td>Температура в холодильнике</td><td>Ниже +5 °C; у FSA от 0 до 5 °C</td><td>Роспотребнадзор, FSA</td></tr>
+            <tr><td>Готовое блюдо на столе</td><td>Не дольше 2 часов, остыло и сразу в холодильник</td><td>Роспотребнадзор</td></tr>
+            <tr><td>Остатки в холодильнике</td><td>Съесть за 48 часов или заморозить</td><td>FSA</td></tr>
+            <tr><td>Вареный рис</td><td>Охладить как можно быстрее, лучше за час; в холодильнике до разогрева не больше суток</td><td>FSA</td></tr>
+            <tr><td>Птица, свинина, фарш</td><td>Прогреть насквозь: в середине 70 °C в течение 2 минут, мерить чистым кухонным термометром</td><td>FSA</td></tr>
+            <tr><td>Сырое мясо, птица, рыба</td><td>В закрытой емкости внизу холодильника, нож и доска отдельные от готовой еды</td><td>FSA, Роспотребнадзор</td></tr>
+            <tr><td>Продукт с плесенью</td><td>Выбросить целиком, а не срезать пятно</td><td>Роспотребнадзор</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: страницы Роспотребнадзора и FSA из списка в конце статьи. Срок на упаковке важнее общей таблицы: если он короче, действует он.</p>
+        <p>Для некоторых блюд срок короче двух суток. Управление Роспотребнадзора по Рязанской области для отварного мяса и отварной птицы называет 24 часа и уточняет, что эти сроки взяты из санитарных правил и относятся прежде всего к общепиту. Если цифры в двух источниках разные, дома спокойнее выбрать меньшую.</p>
+        <div class="callout callout-warn"><p>Не спрашивайте у нейросети, можно ли еще съесть продукт, и не присылайте ей для этого фото. Запах тоже не проверка, если истек срок «употребить до»: FSA прямо пишет, что бактерии, которые вызывают отравление, унюхать нельзя.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: рецепт от нейросети перед готовкой</h2>
+        <ul class="checklist">
+          <li>Список продуктов проверен руками, даже если его составили по фото.</li>
+          <li>В запросе есть количество, число порций, время, техника и запрет на лишние продукты.</li>
+          <li>Сроки годности посмотрели на упаковках.</li>
+          <li>Граммы и время сверили с обычным рецептом похожего блюда.</li>
+          <li>После пересчета порций проверили две строки на калькуляторе.</li>
+          <li>Готовность мяса и птицы проверяете внутри куска, а не по минутам из чата.</li>
+          <li>Остатки уберете в холодильник в течение двух часов, рис лучше за час.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья про кухню и нейросети, это не медицинская консультация и не рекомендации по питанию. При аллергии и болезнях нейросеть не решает, что вам можно есть. Возможности и условия сервисов меняются, проверяйте их на официальных страницах.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть подойдет для рецептов?</summary><p>Для рецепта по списку продуктов хватит обычного текстового чата, которым вы уже пользуетесь. Для фото нужен сервис, который принимает картинки: в справках ChatGPT и Алисы AI такая возможность описана. Что дают сервисы без оплаты, собрано в статье <a href="/blog/besplatnye-neyroseti.html">бесплатные нейросети 2026</a>.</p></details>
+        <details class="faq"><summary>Что приготовить из продуктов, которые есть дома, если их совсем мало?</summary><p>Перечислите все, включая крупы, консервы и заморозку, и попросите три блюда только из этого списка. Добавьте, что без спроса можно использовать соль, масло и воду. Если нейросеть все равно вписывает лишнее, попросите пометить такие продукты и назвать замену из вашего списка.</p></details>
+        <details class="faq"><summary>Можно ли доверять рецепту от нейросети?</summary><p>Как идее да, как точной инструкции нет. Нейросеть может ошибиться в пропорциях и времени и написать об этом уверенно. Сверьте граммы с похожим проверенным рецептом, а готовность мяса проверяйте внутри куска.</p></details>
+        <details class="faq"><summary>Считает ли нейросеть калории по фото?</summary><p>Число она назовет, но это оценка. В исследовании 2025 года ChatGPT-4 хорошо узнавал продукты на фотографиях, но плохо оценивал вес средних и больших порций. Когда блюда разделили на четыре группы по калорийности, в правильную группу он отнес 48%.</p></details>
+        <details class="faq"><summary>Как пересчитать торт на форму другого диаметра?</summary><p>Разделите новый диаметр на старый и возведите в квадрат. Для перехода с 20 на 26 см получится 1,69, на это число умножают все продукты, если высота коржа прежняя. Время выпечки не умножайте, проверяйте готовность.</p></details>
+        <details class="faq"><summary>Может ли Алиса читать рецепт вслух?</summary><p>Да, в справке Яндекс Станции описано, что Алиса находит рецепт, диктует ингредиенты с количеством, переходит между шагами и ставит таймер. Это удобно, когда руки в муке. Проверять сам рецепт это не отменяет.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://xn----8sbehgcimb3cfabqj3b.xn--p1ai/healthy-nutrition/articles/gigiena-prezhde-vsego/" rel="nofollow noopener" target="_blank">Проект Роспотребнадзора «Здоровое питание». Гигиена прежде всего! 20.10.2023</a></li>
+          <li><a href="https://zpp.rospotrebnadzor.ru/news/regional/508662" rel="nofollow noopener" target="_blank">Роспотребнадзор, портал защиты прав потребителей. День приготовления пищи. 25.09.2024</a></li>
+          <li><a href="http://62.rospotrebnadzor.ru/content/sroki-godnosti-gotovyh-blyud" rel="nofollow noopener" target="_blank">Управление Роспотребнадзора по Рязанской области. Сроки годности готовых блюд. 21.02.2026</a></li>
+          <li><a href="https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food" rel="nofollow noopener" target="_blank">Food Standards Agency. Cooking your food (температура и признаки готовности, остатки)</a></li>
+          <li><a href="https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely" rel="nofollow noopener" target="_blank">Food Standards Agency. How to chill, freeze and defrost food safely</a></li>
+          <li><a href="https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker" rel="nofollow noopener" target="_blank">Food Standards Agency. Home food fact checker (рис, запах и сроки). Обновлено 21.08.2026</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/40004936/" rel="nofollow noopener" target="_blank">O'Hara C. et al. An Evaluation of ChatGPT for Nutrient Content Estimation from Meal Photographs. Nutrients, 2025; 17(4): 607. PMID 40004936</a></li>
+          <li><a href="https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq" rel="nofollow noopener" target="_blank">OpenAI Help Center. ChatGPT Image Inputs FAQ</a></li>
+          <li><a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth" rel="nofollow noopener" target="_blank">OpenAI Help Center. Does ChatGPT tell the truth?</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/assistant/chat/files" rel="nofollow noopener" target="_blank">Справка Алисы AI. Работа с файлами в чате с Алисой AI</a></li>
+          <li><a href="https://alice.yandex.ru/support/ru/station/skills/alice-recipe" rel="nofollow noopener" target="_blank">Справка Яндекса. Рецепты с Алисой на Яндекс Станции</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-receptov" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-ucheby.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Нейросеть для учебы: 10 сценариев для школьника и студента</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-izucheniya-angliyskogo.html"><span class="rel-meta">Нейросети в жизни · 12 мин</span><b>Нейросеть для изучения английского языка: как заниматься бесплатно с нуля</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-foto-besplatno.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</b></a>
+    <a class="rel" href="/blog/neyroseti-na-telefone-kakie-postavit.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросети на телефоне: какие приложения поставить и зачем</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-receptov" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when">4 999 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-receptov" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-receptov" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price">4 999 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#iz-produktov" data-toc="iz-produktov">2. Рецепт из того, что есть</a></li>
+    <li><a href="#po-foto" data-toc="po-foto">3. Рецепт по фото холодильника</a></li>
+    <li><a href="#menyu" data-toc="menyu">4. Меню и список покупок</a></li>
+    <li><a href="#porcii" data-toc="porcii">5. Пересчет порций</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">6. Где нейросеть ошибается</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">7. Хранение и готовность</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 999 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 4 999 ₽</a><a href="https://web.tribute.tg/s/1fg0?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача», 849 ₽ первый месяц</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=kurs#kurs" data-goal="footer">Курс «Собери своего Альфреда»: лист ожидания</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=konsult" data-goal="footer">Персональная консультация по ИИ, 25 000 ₽</a><a href="https://t.me/il_khairov?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">ИИ-агент под ключ</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
