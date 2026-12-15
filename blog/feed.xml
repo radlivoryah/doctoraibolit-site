@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/videokarta-dlya-neyrosetey.png" type="image/png"/>
 </item>
 <item>
+<title>Вайб-кодинг что это такое простыми словами: с чего начать и какие минусы</title>
+<link>https://khairovmultiverse.com/blog/vayb-koding-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/vayb-koding-chto-eto.html</guid>
+<pubDate>Tue, 15 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Вайб-кодинг это когда программу пишет нейросеть по вашим словам, а вы не читаете код и смотрите только на результат. Разбираем, откуда взялся термин, что так можно сделать без программирования, с чего начать и какие у вайб-кодинга минусы: безопасность, деньги и личные данные.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/vayb-koding-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</title>
 <link>https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>MCP (Model Context Protocol) это открытый стандарт, через который нейросеть подключается к почте, календарю, файлам и другим сервисам. Разбираем, как он устроен, как добавить коннектор в Claude и какие правила безопасности соблюдать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/mcp-prostymi-slovami.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для учебы: 10 сценариев для школьника и студента</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-ucheby.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-ucheby.html</guid>
-<pubDate>Sat, 28 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Нейросеть помогает учиться, если она спрашивает и проверяет, а не решает за вас. 10 сценариев с готовыми запросами: объяснение темы, разбор ошибок, план к экзамену, карточки, язык, конспект, доклад, источники, устный ответ, расписание. Плюс честно о выдуманных ссылках, правилах школы и возрасте.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-ucheby.png" type="image/png"/>
 </item>
 </channel>
 </rss>
