@@ -1,0 +1,61 @@
+/**
+ * Request form "Твой персональный агент" on /razbor/ (POST https://pay.doctoraibolit.online/razbor).
+ * Submit stays disabled until consent; the receiver answers with ?r=ok or ?r=<code>.
+ * utm marks of the link go along with the form, so we see which post brought the person.
+ * A draft lives in sessionStorage so an error does not wipe the text.
+ */
+(function () {
+  var COUNTER_ID = 113066474;
+  var DRAFT_KEY = 'lead-draft';
+  var FIELDS = ['name', 'job', 'task', 'request', 'contact'];
+  var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  var ERRORS = {
+    fields: 'Заполни, пожалуйста, все обязательные поля.',
+    consent: 'Отметь согласие на обработку персональных данных.',
+    limit: 'Слишком много попыток. Подожди минуту и отправь снова.',
+    server: 'Не получилось отправить. Попробуй еще раз через минуту.'
+  };
+  var form = document.getElementById('lead-form');
+  if (!form) return;
+  var store = { get: function () {
+    try { return JSON.parse(sessionStorage.getItem(DRAFT_KEY) || '{}'); } catch (e) { return {}; }
+  }, set: function (v) {
+    try { sessionStorage.setItem(DRAFT_KEY, JSON.stringify(v)); } catch (e) {}
+  } };
+  var query = new URLSearchParams(location.search);
+  var draft = store.get();
+  var box = form.querySelector('input[name="consent"]');
+  var button = form.querySelector('button[type="submit"]');
+  var sync = function () { button.disabled = !box.checked; };
+  box.addEventListener('change', sync);
+  UTM.forEach(function (n) {
+    // After an error the page comes back without marks: take them from the draft.
+    var value = query.get(n) || draft[n];
+    if (!value) return;
+    var input = document.createElement('input');
+    input.type = 'hidden'; input.name = n; input.value = value;
+    form.appendChild(input);
+  });
+  var code = query.get('r');
+  if (code === 'ok') {
+    document.getElementById('lead-ok').hidden = false;
+    form.hidden = true;
+    store.set({});
+    if (typeof window.ym === 'function') window.ym(COUNTER_ID, 'reachGoal', 'lead_call');
+  } else {
+    if (code) {
+      var err = document.getElementById('lead-err');
+      err.textContent = ERRORS[code] || ERRORS.server;
+      err.hidden = false;
+    }
+    FIELDS.forEach(function (n) { if (draft[n]) form.elements[n].value = draft[n]; });
+  }
+  form.addEventListener('submit', function () {
+    var next = {};
+    FIELDS.concat(UTM).forEach(function (n) {
+      if (form.elements[n]) next[n] = form.elements[n].value;
+    });
+    store.set(next);
+  });
+  sync();
+})();

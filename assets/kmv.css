@@ -181,3 +181,13 @@ footer{background:var(--bg2);border-top:1px solid var(--line)}
 footer a:hover,nav a:hover{color:var(--acc)}
 /* AA contrast: the Meta note was dimmed with opacity (inline style on older pages). */
 .meta-note{opacity:1!important;color:var(--mut)}
+/* Shef 15.12: two-button card "Твой персональный агент" (form + Telegram), status badge of the
+   club in development, status line in the rail and the catalog. */
+.grid1{display:grid;grid-template-columns:1fr;gap:20px}
+.duo-card{display:flex;align-items:center;justify-content:space-between;gap:28px;border-color:var(--acc2)!important;box-shadow:0 10px 40px var(--glow)}
+.duo-card p:not(.kick){max-width:640px;margin-bottom:0}
+.duo-go{display:flex;flex-wrap:wrap;gap:12px;flex:none}
+.hub-agent{margin-top:22px}
+.badge{display:inline-block;align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.5px;color:var(--acc);border:1px dashed var(--acc);border-radius:20px;padding:2px 10px;margin:0 0 12px}
+.rp.rs{color:var(--mut);font-family:Inter,sans-serif;font-weight:600;font-size:13px}
+@media (max-width:1000px){.duo-card{flex-direction:column;align-items:flex-start}.duo-go{flex:auto}}
