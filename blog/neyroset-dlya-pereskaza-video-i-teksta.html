@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для пересказа видео и текста: как получить краткое содержание и не потерять смысл</title>
+<meta name="description" content="Пересказать видео с YouTube, VK Видео или Rutube, статью и PDF умеют Яндекс Браузер с Алисой AI, ChatGPT и Gemini. Разбираем, где что работает, какие ограничения, почему пересказ ошибается и как просить краткое содержание, которое можно проверить." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="v-zhizni" />
+<meta name="published" content="2026-12-15" />
+<meta name="updated" content="2026-12-15" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-pereskaza-video-i-teksta.html" />
+<meta property="og:title" content="Пересказ видео и текста нейросетью: час за две минуты, но с проверкой" />
+<meta property="og:description" content="Где сделать краткий пересказ ролика с YouTube или длинной статьи, сколько длится видео, которое возьмут в работу, и как не поверить пересказу на слово." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-pereskaza-video-i-teksta.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-pereskaza-video-i-teksta.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-15" />
+<meta property="article:modified_time" content="2026-12-15" />
+<meta property="article:section" content="Нейросети в жизни" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-pereskaza-video-i-teksta.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-pereskaza-video-i-teksta.html#article",
+   "headline": "Нейросеть для пересказа видео и текста: как получить краткое содержание и не потерять смысл",
+   "description": "Пересказать видео с YouTube, VK Видео или Rutube, статью и PDF умеют Яндекс Браузер с Алисой AI, ChatGPT и Gemini. Разбираем, где что работает, какие ограничения, почему пересказ ошибается и как просить краткое содержание, которое можно проверить.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-pereskaza-video-i-teksta.png",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-pereskaza-video-i-teksta.html",
+   "articleSection": "Нейросети в жизни",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети в жизни",
+     "item": "https://khairovmultiverse.com/blog/v-zhizni/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для пересказа видео и текста: как получить краткое содержание и не потерять смысл",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-pereskaza-video-i-teksta.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть пересказывает видео с ютуба?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Яндекс Браузер с Алисой AI пересказывает ролики с YouTube прямо в плеере, по справке от 40 секунд до 4 часов. Видео на YouTube также пересказывает сайт 300.ya.ru после входа с Яндекс ID. Из зарубежных сервисов ролики YouTube умеет разбирать Gemini от Google."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как сделать пересказ видео по ссылке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Откройте ролик в Яндекс Браузере, наведите указатель на видео и нажмите «Пересказать» в верхнем углу. Еще вариант: сайт 300.ya.ru, который по описанию на странице пересказывает видео на YouTube после входа с Яндекс ID. Внутри Браузера можно попросить Алису AI в чате пересказать открытое видео."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли бесплатная нейросеть для пересказа текста?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пересказ страниц и документов встроен в Яндекс Браузер, отдельной платы за эту функцию в справке не указано. У ChatGPT есть бесплатный тариф: по справке OpenAI на нем до трех загрузок файлов в день, а короткий текст можно вставить в чат; доступность сервиса в России справка не описывает. Условия меняются, сверяйтесь со справкой сервиса."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пересказать нейросетью книгу?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Можно, но удобнее по главам. В исследовании 2023 года GPT-3.5 и ChatGPT чаще ошибались при пересказе длинных медицинских текстов, а короткий кусок проще сверить с оригиналом. Пересказ каждой главы с цитатами потом легко проверить и собрать в общий конспект."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему пересказ нейросети бывает неточным?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нейросеть сама решает, что главное, и пишет своими словами: при этом она может пропустить важное, перепутать цифры или добавить то, чего в источнике нет. Сервис 300.ya.ru прямо предупреждает, что в пересказах могут быть ошибки и неточности. Поэтому важные тезисы сверяйте с оригиналом по тайм-коду или цитате."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли загружать в нейросеть медицинские документы для пересказа?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чужие медицинские документы в сторонний сервис лучше не загружать: это вопрос конфиденциальности, а для врача еще и врачебной тайны (ст. 13 закона № 323-ФЗ). Если непонятен термин из своей выписки, его можно спросить отдельно, без файла и личных данных. Пересказ нейросети не заменяет консультацию врача."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item on" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>9</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>10</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/v-zhizni/">Нейросети в жизни</a></p>
+<p class="meta"><a href="/blog/v-zhizni/">Нейросети в жизни</a> · 13 мин · обновлено 15 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для пересказа видео и текста: как получить краткое содержание и не потерять смысл</h1>
+        <p class="lede">Часовое видео, на которое нет часа, или статья на сорок экранов, из которой нужна одна мысль. Нейросеть может кратко пересказать и то, и другое, и это правда удобно. Объясняем, какой сервис что умеет, где у пересказа слабые места и как просить его так, чтобы потом можно было проверить каждый тезис.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-pereskaza-video-i-teksta.png" alt="Нейросеть для пересказа видео и текста: как получить краткое содержание и не потерять смысл, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#video-youtube">Какая нейросеть перескажет видео</a></li>
+  <li><a href="#yandeks-brauzer">Пересказ видео в Яндекс Браузере</a></li>
+  <li><a href="#tekst-pdf">Пересказ текста, статьи и PDF</a></li>
+  <li><a href="#oshibki">Где пересказ ошибается</a></li>
+  <li><a href="#kak-prosit">Как просить пересказ</a></li>
+  <li><a href="#chto-nelzya">Что нельзя отдавать на пересказ</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Пересказать видео с YouTube, VK Видео, Rutube или Дзена умеет Яндекс Браузер: по его справке, Алиса AI берет ролики от 40 секунд до 4 часов и выдает тезисы с тайм-кодами. Текст, статью или PDF перескажут тот же Браузер, ChatGPT (файл можно загрузить, на бесплатном тарифе до трех в день) и другие чат-боты. Пересказ экономит время, но ошибается: в исследовании 2023 года модели путали факты и хуже справлялись с длинными текстами. Поэтому просите тезисы со ссылкой на место в оригинале и, главное, проверяйте по источнику.</p></div>
+
+        <p>Пересказ нужен, чтобы решить, стоит ли тратить время на оригинал, или быстро найти в нем нужное место. Заменить оригинал он не может, и чем важнее решение, которое вы собираетесь принять по прочитанному, тем внимательнее надо сверить пересказ с источником. Ниже по порядку: где пересказать видео, где текст, где нейросеть ошибается и как с этим жить.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Видео по ссылке пересказывает Яндекс Браузер: YouTube, VK Видео, ВКонтакте, Rutube и Дзен, ролики от 40 секунд до 4 часов.</li>
+          <li>Основные языки видео в справке Браузера: русский и английский.</li>
+          <li>Тексты и файлы пересказывают Браузер (страницы, DOC, DOCX и PDF) и чат-боты вроде ChatGPT, куда документ можно загрузить.</li>
+          <li>Пересказ может исказить факт или пропустить главное; в исследовании 2023 года на длинных текстах ошибок было больше.</li>
+          <li>Хороший запрос просит тезисы с тайм-кодом или цитатой, чтобы каждый можно было найти в оригинале.</li>
+          <li>Чужие личные данные, медицинские документы и рабочие тайны в сервис пересказа не загружайте.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Пересказ (суммаризация)</dt><dd>Сжатое изложение текста или видео: нейросеть выбирает, что главное, и пишет это своими словами.</dd>
+          <dt>Тайм-код</dt><dd>Отметка времени в ролике. В пересказе видео по нему можно перейти к месту, где прозвучал тезис.</dd>
+          <dt>Галлюцинация</dt><dd>Утверждение нейросети, которого нет в источнике или которое ему противоречит, поданное уверенным тоном.</dd>
+          <dt>Токен</dt><dd>Кусочек текста, которым нейросеть считает объем. От длины текста в токенах зависит, поместится ли он в обработку целиком.</dd>
+        </dl>
+
+        <h2 id="video-youtube" data-short="Какая нейросеть перескажет видео">Какая нейросеть перескажет видео с ютуба?</h2>
+        <p>Вариант без отдельных сервисов дает Яндекс Браузер: пересказ встроен прямо в плеер. В справке Браузера перечислены площадки, с которых Алиса AI пересказывает видео: dzen.ru, vkvideo.ru, vk.com, youtube.com, youtu.be и rutube.ru. Ограничения там же: максимальная длительность ролика 4 часа, минимальная 40 секунд, основные языки русский и английский, хотя видео на других языках Алиса AI, по справке, тоже умеет пересказывать.</p>
+        <p>Без Браузера есть сайт Яндекса 300.ya.ru. На его странице сказано, что после входа с Яндекс ID нейросеть YandexGPT кратко перескажет видео на YouTube, статьи и тексты, и там же честная строчка внизу: пересказы основаны на оригинале, в них могут быть ошибки и неточности.</p>
+        <p>Из зарубежных сервисов ролики с YouTube умеет разбирать Gemini от Google. Его справка говорит, что Gemini использует общедоступную информацию YouTube, помогает найти видео и понять их содержание, а в примере прямо просит пересказать первое найденное видео. Условия: нужно войти в аккаунт и включить сохранение активности (Keep Activity), без него функция недоступна. Про доступность в России справка ничего не говорит, и обходные пути мы не советуем.</p>
+        <table>
+          <thead><tr><th>Сервис</th><th>Что пересказывает</th><th>Ограничения из справки</th></tr></thead>
+          <tbody>
+            <tr><td>Яндекс Браузер (Алиса AI)</td><td>Видео с YouTube, VK Видео, ВКонтакте, Rutube, Дзена; страницы; документы DOC, DOCX, PDF</td><td>Видео от 40 секунд до 4 часов, основные языки русский и английский</td></tr>
+            <tr><td>300.ya.ru (YandexGPT)</td><td>Видео на YouTube, статьи, тексты</td><td>Вход с Яндекс ID; предупреждение о возможных ошибках</td></tr>
+            <tr><td>Gemini</td><td>Видео YouTube по общедоступной информации</td><td>Вход в аккаунт и включенное сохранение активности</td></tr>
+            <tr><td>ChatGPT</td><td>Загруженные документы и тексты</td><td>Документ до 512 МБ и до 2 млн токенов; на бесплатном тарифе 3 загрузки в день</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По справкам Яндекс Браузера, Gemini и OpenAI и странице 300.ya.ru на 15 декабря 2026 года. Условия меняются, перед работой сверяйтесь со справкой сервиса.</p>
+
+        <h2 id="yandeks-brauzer" data-short="Пересказ видео в Яндекс Браузере">Как сделать краткий пересказ видео в Яндекс Браузере?</h2>
+        <p>Справка Браузера описывает три способа: кнопка на самом видео, иконка в медиа-панели и просьба в чате с Алисой AI. Первый способ по шагам:</p>
+        <ol class="steps">
+          <li>Откройте ролик на одной из поддерживаемых площадок в Яндекс Браузере.</li>
+          <li>Наведите указатель мыши на видео и в верхнем углу нажмите «Пересказать».</li>
+          <li>В окне «Пересказ видео» выберите вкладку «Кратко» для главных тезисов или «Подробно» для развернутого изложения.</li>
+          <li>Нажмите на тайм-код рядом с тезисом, чтобы перейти к этому месту ролика и услышать, как это сказано на самом деле.</li>
+          <li>Пересказ можно скопировать, поделиться ссылкой на него или прослушать.</li>
+        </ol>
+        <p>Если кнопка «Пересказать» на роликах мешает, ее отключают в настройках Браузера: «Инструменты», раздел «Нейроинструменты», опция «Показывать кнопку «Пересказать» на видео». Для страниц и документов есть отдельная настройка в разделе «Интерфейс»: «Предлагать краткий пересказ страницы». Подробнее о том, что еще умеет помощник Яндекса, в статье <a href="/blog/alisa-ai-chto-umeet.html">про Алису AI</a>.</p>
+        <div class="hl-frame"><p><b>Тайм-код в пересказе нужен для проверки: важный тезис откройте и дослушайте в оригинале.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 2 499 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-pereskaza-video-i-teksta" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-pereskaza-video-i-teksta" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="tekst-pdf" data-short="Пересказ текста, статьи и PDF">Нейросеть для пересказа текста: как пересказать статью или PDF?</h2>
+        <p>Статью в интернете проще всего пересказать там же, где вы ее читаете. Справка Яндекс Браузера описывает кнопку «Пересказать» справа от Умной строки и вкладки «Кратко» и «Подробно». У каждого тезиса стоит цифра: нажмете на нее, и Алиса AI подсветит место в тексте, на которое опиралась. Документы Браузер пересказывает в форматах DOC и PDF онлайн и DOCX и PDF сохраненными, онлайн-документы при этом должны быть открыты в Google Документах, Яндекс Документах или во встроенном просмотрщике PDF (PDFium).</p>
+        <p>Второй путь: загрузить файл в чат-бот и попросить пересказ. В справке OpenAI для ChatGPT указан предел 512 МБ на документ и 2 миллиона токенов на текстовый файл, а бесплатный тариф ограничен тремя загрузками в день. Там же сказано, что ChatGPT разбирает в PDF и текст, и картинки, включая графики и схемы, но если важные данные есть только на графике или схеме, сверьте их с оригиналом. Аудиофайлы на бесплатном тарифе, по той же справке, загружать нельзя, так что для записи лекции понадобится текстовая расшифровка. Доступность ChatGPT в России справка не описывает, и обходные пути мы не советуем.</p>
+        <p>Книгу удобно разбирать по главам: каждый тезис проще сверить с небольшим куском оригинала, а потом собрать все вместе. К тому же в исследовании 2023 года (о нем в следующем разделе) GPT-3.5 и ChatGPT чаще ошибались при пересказе более длинных медицинских текстов. Почему у сервисов вообще есть предел объема и что такое токены, объяснено в статье <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>.</p>
+
+        <h2 id="oshibki" data-short="Где пересказ ошибается">Можно ли доверять пересказу нейросети?</h2>
+        <p>Как черновику да, как окончательной версии нет. Исследователи из США в 2023 году проверили, как GPT-3.5 и ChatGPT пересказывают медицинские обзоры в шести клинических областях, и описали типичные ошибки. В аннотации работы сказано, что модели могут выдавать пересказы, которые не согласуются с фактами источника, делать излишне уверенные или, наоборот, неуверенные утверждения, с трудом выделяют главное и ошибаются чаще на длинных текстах. Модели с тех пор сменились, но сами типы ошибок полезно знать.</p>
+        <p>Второй пример про новости. По сообщению BBC от 22 октября 2025 года, в исследовании, которое координировал Европейский вещательный союз (EBU), а возглавила BBC, участвовали 22 общественных медиа из 18 стран на 14 языках, проверяли четыре ИИ-ассистента. Хотя бы одну серьезную проблему нашли в 45% ответов на вопросы о новостях, серьезные проблемы с указанием источников в 31%, крупные фактические ошибки, включая выдуманные детали и устаревшие сведения, в 20%. Эти доли не показывают, как часто нейросеть ошибается при пересказе загруженного вами текста, но напоминают: уверенный тон ответа еще не гарантия точности.</p>
+        <div class="callout callout-note"><p>В первую очередь сверяйте с оригиналом цифры, имена, даты и отрицания: ошибка в одном слове («не рекомендуется» вместо «рекомендуется») переворачивает смысл, а в гладком пересказе ее легко не заметить.</p></div>
+
+        <h2 id="kak-prosit" data-short="Как просить пересказ">Как попросить пересказ, чтобы ему можно было верить?</h2>
+        <p>Попросите формат, который легко проверить: короткие тезисы, у каждого место в оригинале. Для видео это тайм-код, для текста номер страницы, раздела или дословная фраза. Хороший запрос к чат-боту выглядит примерно так:</p>
+        <div class="callout callout-note"><p>«Перескажи этот документ в 7 тезисах для человека без специальной подготовки. У каждого тезиса укажи страницу и короткую дословную цитату, на которой он стоит. Цифры, даты и имена приводи только из текста. Если чего-то в тексте нет, так и напиши, ничего не додумывай.»</p></div>
+        <ol class="steps">
+          <li>Скажите, для кого пересказ и зачем: для решения «смотреть или нет», для конспекта, для поиска одной темы.</li>
+          <li>Задайте объем: число тезисов или абзацев.</li>
+          <li>Потребуйте ссылку на место в оригинале у каждого тезиса.</li>
+          <li>Запретите додумывать: пусть отвечает «в тексте этого нет».</li>
+          <li>Откройте оригинал по двум-трем ссылкам и проверьте, совпадает ли смысл, особенно в цифрах и выводах.</li>
+        </ol>
+        <p>Если пересказ нужен для учебы, другие сценарии собраны в статье <a href="/blog/neyroset-dlya-ucheby.html">про нейросеть для учебы</a>.</p>
+
+        <h2 id="chto-nelzya" data-short="Что нельзя отдавать на пересказ">Что нельзя загружать в нейросеть для пересказа?</h2>
+        <p>Все, что вы не готовы отдать постороннему сервису. Облачный чат-бот обрабатывает ваш файл не у вас на компьютере, поэтому чужие паспортные данные, личную переписку, закрытые рабочие материалы и медицинские документы других людей в пересказ не отправляйте. Для врачей тут прямая граница: по ч. 1 ст. 13 закона № 323-ФЗ врачебную тайну составляют сведения о факте обращения за медицинской помощью, состоянии здоровья и диагнозе, а также другие сведения, полученные при обследовании и лечении. Часть 2 той же статьи запрещает их разглашать, кроме случаев, указанных в частях 3 и 4.</p>
+        <p>И отдельно о своих медицинских бумагах: если в выписке непонятен термин, спросите о значении самого слова, загружать выписку и указывать личные данные для этого не нужно. Пересказ нейросети не заменяет консультацию врача.</p>
+        <div class="callout callout-warn"><p>Пересказ нейросети не заменяет полного текста договора, инструкции к лекарству или медицинского заключения. Если от документа зависит здоровье, деньги или подпись, читайте оригинал целиком.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: пересказ видео и текста нейросетью</h2>
+        <ul class="checklist">
+          <li>Для видео с YouTube, VK Видео, Rutube и Дзена проверьте длительность: Браузер берет ролики от 40 секунд до 4 часов.</li>
+          <li>Для статьи нажмите «Пересказать» в Браузере или загрузите файл в чат-бот, учитывая лимиты тарифа.</li>
+          <li>Книгу и длинный отчет пересказывайте частями.</li>
+          <li>Просите тезисы с тайм-кодом, страницей или цитатой.</li>
+          <li>Цифры, даты, имена и отрицания сверяйте с оригиналом.</li>
+          <li>Чужие личные данные, медицинские документы и рабочие тайны в сервисы пересказа не загружайте.</li>
+          <li>Важное решение принимайте по оригиналу, а не по пересказу.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает справки Яндекс Браузера, Gemini и OpenAI и страницу 300.ya.ru на 15 декабря 2026 года, функции и лимиты сервисов могут меняться. Мы не сравнивали качество пересказов сервисов между собой. Статья и пересказ нейросети не заменяют консультацию врача: диагноз и лечение определяет врач.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть пересказывает видео с ютуба?</summary><p>Яндекс Браузер с Алисой AI пересказывает ролики с YouTube прямо в плеере, по справке от 40 секунд до 4 часов. Видео на YouTube также пересказывает сайт 300.ya.ru после входа с Яндекс ID. Из зарубежных сервисов ролики YouTube умеет разбирать Gemini от Google.</p></details>
+        <details class="faq"><summary>Как сделать пересказ видео по ссылке?</summary><p>Откройте ролик в Яндекс Браузере, наведите указатель на видео и нажмите «Пересказать» в верхнем углу. Еще вариант: сайт 300.ya.ru, который по описанию на странице пересказывает видео на YouTube после входа с Яндекс ID. Внутри Браузера можно попросить Алису AI в чате пересказать открытое видео.</p></details>
+        <details class="faq"><summary>Есть ли бесплатная нейросеть для пересказа текста?</summary><p>Пересказ страниц и документов встроен в Яндекс Браузер, отдельной платы за эту функцию в справке не указано. У ChatGPT есть бесплатный тариф: по справке OpenAI на нем до трех загрузок файлов в день, а короткий текст можно вставить в чат; доступность сервиса в России справка не описывает. Условия меняются, сверяйтесь со справкой сервиса.</p></details>
+        <details class="faq"><summary>Можно ли пересказать нейросетью книгу?</summary><p>Можно, но удобнее по главам. В исследовании 2023 года GPT-3.5 и ChatGPT чаще ошибались при пересказе длинных медицинских текстов, а короткий кусок проще сверить с оригиналом. Пересказ каждой главы с цитатами потом легко проверить и собрать в общий конспект.</p></details>
+        <details class="faq"><summary>Почему пересказ нейросети бывает неточным?</summary><p>Нейросеть сама решает, что главное, и пишет своими словами: при этом она может пропустить важное, перепутать цифры или добавить то, чего в источнике нет. Сервис 300.ya.ru прямо предупреждает, что в пересказах могут быть ошибки и неточности. Поэтому важные тезисы сверяйте с оригиналом по тайм-коду или цитате.</p></details>
+        <details class="faq"><summary>Можно ли загружать в нейросеть медицинские документы для пересказа?</summary><p>Чужие медицинские документы в сторонний сервис лучше не загружать: это вопрос конфиденциальности, а для врача еще и врачебной тайны (ст. 13 закона № 323-ФЗ). Если непонятен термин из своей выписки, его можно спросить отдельно, без файла и личных данных. Пересказ нейросети не заменяет консультацию врача.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://yandex.ru/support/browser/search-and-browse/summarization" rel="nofollow noopener" target="_blank">Справка Яндекс Браузера. Пересказ страниц, документов и видео</a></li>
+          <li><a href="https://300.ya.ru/" rel="nofollow noopener" target="_blank">Яндекс. 300.ya.ru: краткий пересказ от YandexGPT</a></li>
+          <li><a href="https://support.google.com/gemini/answer/16622858" rel="nofollow noopener" target="_blank">Справка Gemini. Find and ask about YouTube content in Gemini Apps</a></li>
+          <li><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" rel="nofollow noopener" target="_blank">OpenAI Help Center. File Uploads FAQ</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10449915/" rel="nofollow noopener" target="_blank">Tang L. et al. Evaluating large language models on medical evidence summarization. NPJ Digit Med, 2023 (PMID 37620423)</a></li>
+          <li><a href="https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content" rel="nofollow noopener" target="_blank">BBC Media Centre. Исследование EBU и BBC о точности ИИ-ассистентов в новостях, 22.10.2025</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон № 323-ФЗ, ст. 13 «Соблюдение врачебной тайны»</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-pereskaza-video-i-teksta" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-izucheniya-angliyskogo.html"><span class="rel-meta">Нейросети в жизни · 12 мин</span><b>Нейросеть для изучения английского языка: как заниматься бесплатно с нуля</b></a>
+    <a class="rel" href="/blog/neyroseti-na-telefone-kakie-postavit.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросети на телефоне: какие приложения поставить и зачем</b></a>
+    <a class="rel" href="/blog/vtoroy-mozg-zametki-s-neyrosetyu.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Второй мозг: как вести заметки с нейросетью в Obsidian</b></a>
+    <a class="rel" href="/blog/video-iz-foto-neyrosetyu.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Видео из фото нейросетью: как оживить снимок</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-pereskaza-video-i-teksta" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-pereskaza-video-i-teksta" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-pereskaza-video-i-teksta" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#video-youtube" data-toc="video-youtube">2. Какая нейросеть перескажет видео</a></li>
+    <li><a href="#yandeks-brauzer" data-toc="yandeks-brauzer">3. Пересказ видео в Яндекс Браузере</a></li>
+    <li><a href="#tekst-pdf" data-toc="tekst-pdf">4. Пересказ текста, статьи и PDF</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">5. Где пересказ ошибается</a></li>
+    <li><a href="#kak-prosit" data-toc="kak-prosit">6. Как просить пересказ</a></li>
+    <li><a href="#chto-nelzya" data-toc="chto-nelzya">7. Что нельзя отдавать на пересказ</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
