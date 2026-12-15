@@ -1,0 +1,133 @@
+/* /ildar/ "Cinema" (v4, Shef 15.12): hero split by the diagonal from the bottom-left corner
+   to the top-right one. Top-left triangle = dentistry (warm), bottom-right = neural (mint scan).
+   Scoped to .kn so the shared theme.css and kmv.css stay untouched. */
+.kn{--disp:Oswald,Montserrat,sans-serif;--mono:"JetBrains Mono",monospace;--warm:#F1E6D6;--wbg:#15110D;--mbg:#06100D;background:#050708;padding:0}
+.kn-hero{position:relative;height:836px;overflow:hidden;background:#000}
+.kn .lb{position:absolute;left:0;right:0;height:64px;background:#000;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 40px;font:500 12px var(--mono);letter-spacing:2px;text-transform:uppercase;color:#8A9692}
+.kn .lb.top{top:0}.kn .lb.bot{bottom:0}
+.kn .lb .s1l{color:var(--warm)}.kn .lb .s2l{color:var(--acc);margin-left:auto;text-align:right}
+.kn .lb .soc{display:flex;flex-wrap:wrap;gap:6px 22px;letter-spacing:1px;text-transform:none;font-size:13px}
+.kn .lb .soc a:hover{color:var(--acc)}
+.kn .stage{position:absolute;left:0;right:0;top:64px;bottom:64px;--px:60px;--py:56px}
+/* Two halves: each is the full stage clipped to its triangle. */
+.kn .half{position:absolute;inset:0;overflow:hidden}
+.kn .half.a{background:var(--wbg);clip-path:polygon(0 0,100% 0,0 100%)}
+.kn .half.b{background:var(--mbg);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.kn .ph{position:absolute;top:0;height:100%;left:50%;width:min(1000px,100%);transform:translate(calc(-50% + var(--px)),var(--py))}
+.kn .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 4%;border-radius:0;max-width:none}
+.kn .half.a img{filter:sepia(.25) saturate(1.1) brightness(1.02)}
+.kn .half.b img{filter:grayscale(1) contrast(1.25) brightness(.9)}
+.kn .ph::after{content:"";position:absolute;inset:0;pointer-events:none}
+.kn .half.a .ph::after{background:linear-gradient(90deg,var(--wbg) 0,#15110D00 22%,#15110D00 78%,var(--wbg) 100%),linear-gradient(var(--wbg) 0,#15110D00 12%)}
+.kn .half.b .ph::after{background:linear-gradient(90deg,var(--mbg) 0,#06100D00 22%,#06100D00 78%,var(--mbg) 100%),linear-gradient(var(--mbg) 0,#06100D00 12%,#06100D00 60%,#06100DE6 92%)}
+/* Scan lines and mint tone over the neural half only. */
+.kn .half.b::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 3px,#0006 3px 4px),linear-gradient(#2BD4A066,#2BD4A066);mix-blend-mode:multiply;pointer-events:none}
+/* Corner shades: "to bottom right" isolines run parallel to the split, so 50% sits on it. */
+.kn .shade{position:absolute;inset:0;pointer-events:none;z-index:1}
+.kn .half.a .shade{background:linear-gradient(to bottom right,#15110DF2 0,#15110DB0 22%,#15110D00 40%)}
+.kn .half.b .shade{background:linear-gradient(to top left,#06100DF2 0,#06100DB0 20%,#06100D00 38%)}
+.kn .cut{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible;filter:drop-shadow(0 0 6px #2BD4A0)}
+.kn .cut line{stroke:var(--acc);stroke-width:2;vector-effect:non-scaling-stroke}
+/* Text: the name and the labels sit in their own triangle, mirrored around the split. */
+.kn-t{position:static;font-family:var(--disp);font-weight:700;font-size:140px;line-height:.9;letter-spacing:2px;text-transform:uppercase}
+.kn-t span{position:absolute;z-index:3;display:block}
+.kn-t .na{left:56px;top:34px;color:var(--warm)}
+.kn-t .nb{right:56px;bottom:30px;color:var(--acc)}
+.kn .side{position:absolute;z-index:3;width:300px;display:block}
+.kn .side.l{left:60px;top:200px}
+.kn .side.r{right:60px;bottom:192px;text-align:right}
+.kn .side i{display:block;font:500 13px var(--mono);font-style:normal;letter-spacing:2px;color:#8A9692}
+.kn .side b{display:block;font-family:var(--disp);font-weight:500;font-size:40px;text-transform:uppercase;letter-spacing:1px;margin:6px 0 10px}
+.kn .side.l b{color:var(--warm)}.kn .side.r b{color:var(--acc)}
+.kn .side span{color:#C3CCC9;font-size:16px;line-height:1.5;text-shadow:0 1px 8px #000}
+.kn .side:hover b{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.kn .scene{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:900px;border-top:1px solid #151B1E}
+.kn .s2{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.kn .still{position:relative;overflow:hidden;background:#0E0D0C}
+.kn .still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kn .s1 .still img{object-position:78% 86%;transform:scale(1.9);transform-origin:72% 86%;filter:sepia(.3) saturate(1.05)}
+.kn .s2 .still img{object-position:50% 16%;transform:scale(1.6);transform-origin:50% 18%;filter:grayscale(1) contrast(1.3)}
+.kn .s2 .still::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 3px,#0007 3px 4px),#2BD4A055;mix-blend-mode:multiply}
+.kn .tc{position:absolute;left:20px;bottom:18px;z-index:2;font:500 12px var(--mono);letter-spacing:2px;color:#fff;background:#000A;padding:4px 8px}
+.kn .body{padding:90px 70px 90px;min-width:0;max-width:820px}
+.kn .s2 .body{justify-self:end}
+.kn .no{font-family:var(--disp);font-weight:700;font-size:150px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px #3A4A47;margin-bottom:18px}
+.kn .s1 .kick{color:var(--warm)}
+.kn h2{font-family:var(--disp);font-weight:500;font-size:64px;text-transform:uppercase;letter-spacing:1px;line-height:1;margin-bottom:22px}
+.kn .s1 h2{color:var(--warm)}
+.kn .lead2{font-size:20px;line-height:1.55;color:#D6DEDB}
+.kn .q{font-family:var(--disp);font-weight:300;font-size:34px;line-height:1.2;color:var(--acc);margin:30px 0;border-left:3px solid var(--acc);padding-left:22px}
+.kn .fx{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:34px 0 6px;border-top:1px solid #222B2E;padding-top:20px}
+.kn .fx b{display:block;font-family:var(--disp);font-weight:500;font-size:30px;color:var(--warm)}
+.kn .fx span{color:var(--mut);font-size:15px}
+.kn .g{font:500 13px var(--mono);letter-spacing:3px;text-transform:uppercase;color:var(--mut);margin:40px 0 14px}
+.kn .hh{font-family:var(--disp);font-size:24px;font-weight:500;margin-bottom:6px}
+.kn .t{color:var(--mut);font-size:16.5px;line-height:1.6}
+.kn .ln{list-style:none;counter-reset:k}
+.kn .ln li{counter-increment:k;display:grid;grid-template-columns:52px 1fr;padding:11px 0;border-bottom:1px solid #1A2124;font-size:17px}
+.kn .ln li::before{content:counter(k,decimal-leading-zero);font:500 13px var(--mono);color:var(--warm);padding-top:4px}
+.kn .pl{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.kn .pl b{display:block;font-family:var(--disp);font-weight:500;font-size:20px;margin-bottom:4px}
+.kn .pl span{display:block;color:var(--mut);font-size:14.5px;line-height:1.5;margin-bottom:6px}
+.kn .pl em{font-style:normal;font-weight:700;font-size:14px;color:var(--warm)}
+.kn .s1 .btn{background:var(--warm);color:#1A140C;box-shadow:none}
+.kn .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;border-top:1px solid #222B2E;padding-top:22px}
+.kn .nums b{display:block;font-family:var(--disp);font-weight:500;font-size:34px;line-height:1.05;color:var(--acc);margin-bottom:6px}
+.kn .nums span{color:var(--mut);font-size:14.5px}
+.kn .bl{display:grid;gap:18px}
+.kn .bl b{font-family:var(--disp);font-weight:500;font-size:22px}.kn .bl p{color:var(--mut);font-size:16px;line-height:1.55}
+.kn .cta{margin-top:30px}
+.kn .credits{padding:90px 40px 100px;text-align:center;border-top:1px solid #151B1E;background:linear-gradient(#050708,#000)}
+.kn .credits .kick{color:#8A9692}
+.kn .cr{display:grid;grid-template-columns:1fr 1fr;gap:80px;max-width:1100px;margin:20px auto 0}
+.kn .cr h3{font-family:var(--disp);font-weight:500;font-size:28px;text-transform:uppercase;letter-spacing:2px;margin-bottom:22px}
+.kn .cr>div:first-child h3{color:var(--warm)}.kn .cr>div:last-child h3{color:var(--acc)}
+.kn .cr dl{display:grid;grid-template-columns:auto 1fr;gap:14px 20px;text-align:left}
+.kn .cr dt{font:500 13px var(--mono);letter-spacing:1px;color:#8A9692;text-align:right;padding-top:3px;text-transform:uppercase}
+.kn .cr dd{font-size:16px;color:#D6DEDB;line-height:1.5}
+@media (max-width:1180px) and (min-width:821px){.kn-t{font-size:110px}.kn .side{width:240px}.kn .stage{--px:40px}.kn .body{padding:70px 40px}.kn .pl,.kn .nums{grid-template-columns:1fr}}
+@media (max-width:820px){
+  .kn-hero{height:auto;display:flex;flex-direction:column}
+  .kn .lb{position:static;height:auto;padding:12px 16px;font-size:10px;letter-spacing:1px}
+  .kn .lb.bot{flex-direction:column;align-items:stretch;gap:10px}
+  .kn .lb.bot .s2l{order:-1}
+  .kn .lb .soc{gap:6px 16px;font-size:12px}
+  .kn .stage{position:relative;top:auto;bottom:auto;height:700px;--px:0px;--py:190px}
+  .kn .ph{width:100%;height:510px}
+  .kn .ph img{object-position:50% 0}
+  .kn .half.a .ph::after{background:linear-gradient(var(--wbg) 0,#15110D00 10%)}
+  .kn .half.b .ph::after{background:linear-gradient(var(--mbg) 0,#06100D00 10%,#06100D00 55%,#06100DEE 88%)}
+  .kn .half.a .shade{background:linear-gradient(to bottom right,#15110DF5 0,#15110DC0 24%,#15110D00 42%)}
+  .kn .half.b .shade{background:linear-gradient(to top left,#06100DF5 0,#06100DD8 28%,#06100D00 46%)}
+  .kn-t{font-size:56px;letter-spacing:1px}
+  .kn-t .na{left:16px;top:18px}.kn-t .nb{right:16px;bottom:16px}
+  .kn .side{width:250px}
+  .kn .side.l{left:18px;top:78px}
+  .kn .side.r{right:18px;bottom:84px;width:230px}
+  .kn .side i{font-size:11px}
+  .kn .side b{font-size:24px;margin:2px 0 4px}
+  .kn .side span{font-size:13.5px;line-height:1.45}
+  .kn .scene,.kn .s2{grid-template-columns:1fr;min-height:0}
+  .kn .still{height:300px}.kn .s2 .still{order:-1}
+  .kn .body{padding:40px 20px 50px}
+  .kn .no{font-size:90px}.kn h2{font-size:40px}.kn .lead2{font-size:17px}.kn .q{font-size:25px}
+  .kn .fx,.kn .pl,.kn .nums{grid-template-columns:1fr;gap:14px}
+  .kn .credits{padding:50px 20px 60px}.kn .cr{grid-template-columns:1fr;gap:40px}
+  .kn .cr dl{grid-template-columns:1fr;gap:2px}.kn .cr dt{text-align:left;padding-top:10px}
+}
+/* Shef 15.12 (7936): smaller portrait, the split runs below the neck, not across the face.
+   Desktop: line height at x is 708*(1-x/W); head centre at 45.8% of the width puts the line
+   at ~384px there, the neck (42% of the photo height) ends at ~340px. */
+.kn .ph{left:calc(45.8% - 296px);top:20px;width:570px;height:760px;transform:none}
+.kn .ph img{object-position:50% 0}
+@media (max-width:820px){
+  /* Phone: 390x700 stage, head centre at x~290 where the line is at ~180px. */
+  .kn .ph{left:auto;right:-40px;top:0;width:285px;height:380px;transform:none}
+  .kn .side.l{width:200px}
+}
+.kn .ph{border:0;outline:0;box-shadow:none;background:none;border-radius:0}
+.kn .ph img{border:0;border-radius:0}
+/* Shef 15.12 (7941): on the phone the photo edges melt into the page background. */
+@media (max-width:820px){
+  .kn .ph{-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 40%,#000 55%,#0000 100%);mask-image:radial-gradient(ellipse 62% 58% at 50% 40%,#000 55%,#0000 100%)}
+}
