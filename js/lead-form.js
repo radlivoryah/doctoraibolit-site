@@ -49,6 +49,15 @@
     }
   } else {
     from = '';
+    // No block mark: put the link's utm source (and campaign) into the Telegram deep link,
+    // so a request left in the bot also shows which social network brought the person.
+    var src = (form.elements.utm_source || {}).value || '';
+    var camp = (form.elements.utm_campaign || {}).value || '';
+    var tgLink = document.getElementById('tg-alt-link');
+    if (tgLink && /^[A-Za-z0-9]{1,20}$/.test(src)) {
+      var tag = (src + (camp ? '_' + camp.replace(/[^A-Za-z0-9-]/g, '') : '')).slice(0, 40);
+      tgLink.href = tgLink.href.replace(/zayavka-razbor-[A-Za-z0-9_-]+$/, 'zayavka-razbor-' + tag);
+    }
   }
   var code = query.get('r');
   if (code === 'ok') {
