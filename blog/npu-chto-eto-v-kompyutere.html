@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</title>
+<meta name="description" content="NPU, или нейропроцессор, это отдельный блок в процессоре для расчетов нейросетей: экономно и без интернета. Разбираем, что он делает уже сейчас, что значат 40 TOPS, в каких процессорах он есть, как найти его в Диспетчере задач и нужен ли он для ChatGPT и нейросети дома." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-15" />
+<meta name="updated" content="2026-12-15" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html" />
+<meta property="og:title" content="NPU в ноутбуке: платить за него или нет" />
+<meta property="og:description" content="Что нейропроцессор умеет на самом деле, что значат 40 TOPS и почему для ChatGPT и нейросети дома он почти не нужен." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/npu-chto-eto-v-kompyutere.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-15" />
+<meta property="article:modified_time" content="2026-12-15" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/npu-chto-eto-v-kompyutere.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html#article",
+   "headline": "NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей",
+   "description": "NPU, или нейропроцессор, это отдельный блок в процессоре для расчетов нейросетей: экономно и без интернета. Разбираем, что он делает уже сейчас, что значат 40 TOPS, в каких процессорах он есть, как найти его в Диспетчере задач и нужен ли он для ChatGPT и нейросети дома.",
+   "image": "https://khairovmultiverse.com/blog/img/npu-chto-eto-v-kompyutere.png",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей",
+     "item": "https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "NPU что это в компьютере простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это нейропроцессор, отдельный блок внутри процессора для вычислений нейросетей. По словам Microsoft, он делает их экономнее, чем обычный процессор и видеокарта, и освобождает их для другой работы. Пользуются им только программы, специально под него написанные."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое NPU 0 в Диспетчере задач?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это нейропроцессор вашего компьютера: Диспетчер задач Windows показывает его отдельно, рядом с процессором и видеокартой. Цифра 0 в названии сама по себе не означает загрузку 0 %, загрузку показывает процент на графике. Если график почти всегда на нуле, это нормально: NPU работает, когда его вызывает программа, например эффекты камеры Windows Studio Effects."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "В каких процессорах есть NPU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В новых процессорах для ноутбуков у Qualcomm, AMD и Intel. Microsoft среди процессоров для Copilot+ PC называет Snapdragon X Elite, AMD Ryzen AI 300 и Intel Core Ultra 200V. У Apple нейропроцессор называется Neural Engine, он есть, например, в чипе M4. Конкретную модель лучше проверять на сайте производителя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что значит NPU от 40 TOPS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "TOPS это триллионы операций в секунду. Copilot+ PC Microsoft определяет как компьютеры с NPU больше 40 TOPS, и многие новые функции Windows требуют именно такой нейропроцессор. Ниже порога, например, из эффектов камеры остаются только четыре, а творческие фильтры работают только на Copilot+ PC со Snapdragon."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ускоряет ли NPU ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если ответ формируется на сервере компании, нет: ваш компьютер передает вопрос и показывает ответ, нейропроцессор в этом не участвует. Для такого сервиса нужен доступ в интернет, а не NPU."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли NPU, чтобы запустить нейросеть на своем компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В требованиях самих программ он не назван. LM Studio для Windows рекомендует от 16 ГБ оперативной памяти и видеокарту хотя бы с 4 ГБ видеопамяти, Ollama перечисляет поддержку видеокарт NVIDIA, AMD и графики Apple. Требования конкретной модели проверяйте отдельно."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>8</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>8</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 15 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</h1>
+        <p class="lede">В характеристиках ноутбука появилась строчка «NPU 45 TOPS», а в Диспетчере задач новый график. Объясняем, что это за блок, что он делает уже сейчас и стоит ли за него доплачивать.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/npu-chto-eto-v-kompyutere.png" alt="NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что такое NPU</a></li>
+  <li><a href="#zachem">Что он делает сейчас</a></li>
+  <li><a href="#tops">Что значат 40 TOPS</a></li>
+  <li><a href="#v-kakih">В каких процессорах есть</a></li>
+  <li><a href="#kak-uznat">Как найти NPU в Windows</a></li>
+  <li><a href="#dlya-neyrosetey">Нужен ли для нейросетей</a></li>
+  <li><a href="#pokupka">Стоит ли доплачивать</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>NPU (neural processing unit, нейропроцессор) это отдельный блок внутри процессора, сделанный для математики нейросетей. Microsoft описывает его как специализированный чип для задач вроде перевода речи на лету и генерации картинок, который тратит на них меньше энергии, чем обычный процессор и видеокарта. Пользуются им только программы, которые специально под него написаны: эффекты камеры в Windows, распознавание текста и другие встроенные функции. Если чат-бот формирует ответ на сервере компании, NPU вашего компьютера в этом не участвует, а в требованиях LM Studio и Ollama для нейросети на своем компьютере речь идет о памяти и видеокарте, а не о нем.</p></div>
+
+        <p>Рядом с «NPU 45 TOPS» в карточке товара часто стоят «AI PC» и «Copilot+», продавец говорит, что это «для искусственного интеллекта», и ноутбук с такой строчкой почему-то дороже. А график NPU в Диспетчере задач почти всегда на нуле, и непонятно, что он вообще показывает. Ниже по порядку: что это за блок, что он умеет сейчас, что значат цифры TOPS, в каких процессорах он есть и нужен ли он вам. Опираемся на документацию Microsoft и Apple и на требования программ для нейросетей, ссылки в конце; данные на 15 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>NPU это отдельный блок для расчетов нейросетей, рядом с обычными ядрами процессора и встроенной графикой.</li>
+          <li>Сам по себе он ничего не ускоряет: программа должна быть написана так, чтобы им пользоваться.</li>
+          <li>Microsoft называет компьютеры с NPU больше 40 TOPS отдельным классом, Copilot+ PC. Часть функций Windows требует именно его.</li>
+          <li>Если NPU есть, в Диспетчере задач Windows у него свой график загрузки.</li>
+          <li>Если чат-бот формирует ответ на сервере компании, ваш NPU для этого не нужен, нужен интернет.</li>
+          <li>В требованиях LM Studio и Ollama для нейросети дома речь о памяти и видеокарте, NPU там не назван.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>NPU, нейропроцессор</dt><dd>Блок в процессоре, который выполняет много вычислений для нейросетей одновременно и, по данным Microsoft, тратит на это меньше энергии.</dd>
+          <dt>TOPS</dt><dd>Триллионы операций в секунду. Цифра, которой производители описывают скорость NPU.</dd>
+          <dt>Copilot+ PC</dt><dd>Так Microsoft называет компьютеры на Windows 11 с NPU больше 40 TOPS. Часть функций системы работает только на них.</dd>
+          <dt>Neural Engine</dt><dd>Название нейропроцессора в чипах Apple, в том числе в Mac на чипах M.</dd>
+          <dt>Квантование</dt><dd>Перевод нейросети в более простой числовой формат, например INT8, чтобы она могла работать на NPU.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое NPU">NPU что это в компьютере и чем он отличается от процессора и видеокарты?</h2>
+        <p>NPU это третий вычислительный блок в компьютере, рядом с центральным процессором (CPU) и видеокартой (GPU), и сделан он под одну работу: математику нейросетей. Microsoft в документации для разработчиков пишет, что нейропроцессоры спроектированы специально для операций глубокого обучения, из которых состоят модели. На странице поддержки для обычных пользователей компания добавляет, что такой блок обрабатывает большие объемы данных параллельно, тратит на эти задачи меньше энергии, чем CPU или GPU, и освобождает их для остального.</p>
+        <p>Разница в специализации. Центральный процессор выполняет самые разные задачи. Видеокарта и нейропроцессор умеют делать много вычислений параллельно, но NPU заточен именно под операции нейросетей и, по данным Microsoft, справляется с ними с меньшим расходом энергии. Поэтому производители и подают его как способ дольше работать от батареи на задачах с нейросетями.</p>
+        <p>Есть одно «но», о котором в магазине обычно не говорят. Microsoft прямо пишет: NPU, как и любое другое железо, нужна программа, которая специально под него написана. Если программа о нем не знает, она будет работать на процессоре или видеокарте, а нейропроцессор так и останется на нуле в Диспетчере задач. Вторая оговорка оттуда же: многие NPU работают только с упрощенными целыми числами, поэтому нейросеть сначала нужно перевести в такой формат, иначе на NPU она не запустится.</p>
+
+        <h2 id="zachem" data-short="Что он делает сейчас">Зачем нейропроцессор в ноутбуке: что он делает уже сейчас?</h2>
+        <p>В Windows нейропроцессор сейчас нужен прежде всего встроенным функциям системы. Самый заметный пример это эффекты камеры Windows Studio Effects. По справке Microsoft, им нужен NPU: размытие фона, коррекция взгляда, чтобы казалось, что вы смотрите в камеру, автоматическое кадрирование, подавление шума вокруг голоса. Для полного набора, со световым портретным режимом, Microsoft указывает Copilot+ PC с NPU больше 40 TOPS, а творческие фильтры, по справке, работают только на Copilot+ PC с процессором Snapdragon. На ноутбуках с более слабым NPU остаются четыре эффекта: фон, взгляд в стандартном режиме, кадрирование и фокус на голосе.</p>
+        <p>Второе направление это готовые нейросети внутри Windows, которыми пользуются программы. Microsoft перечисляет их в документации Windows AI APIs: небольшая языковая модель Phi Silica, распознавание текста на картинке, описание изображений, выделение объекта, стирание лишнего с фото, повышение четкости. Эти модели, по словам компании, выполняются локально, на самом компьютере. В таблице Microsoft на 15 декабря 2026 года для распознавания текста, описания изображений, выделения и стирания объектов и повышения четкости указан только NPU (колонка так и подписана: NPU Copilot+ PC), а для Phi Silica еще и видеокарты NVIDIA и AMD. Значит, программы, которые строят свои функции на этих интерфейсах, без нейропроцессора их не покажут. Какие данные конкретное приложение все же отправляет в интернет, смотрите в его условиях.</p>
+        <p>У Apple схема похожая, только название другое. В чипах Apple нейропроцессор называется Neural Engine, а сама компания описывает его как блок, выделенный под ускорение задач нейросетей. Функции Apple Intelligence на Mac требуют чип M1 или новее. Русского языка в списке поддерживаемых Apple Intelligence на 15 декабря 2026 года нет.</p>
+        <div class="hl-frame"><p>NPU сегодня нужен встроенным функциям Windows и экономии батареи на них, а не скорости ChatGPT.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=npu-chto-eto-v-kompyutere" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=npu-chto-eto-v-kompyutere" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="tops" data-short="Что значат 40 TOPS">Что значит NPU 40 TOPS и 50 TOPS?</h2>
+        <p>TOPS это триллионы операций в секунду, цифра, которой производитель описывает скорость нейропроцессора. Для покупателя главное число сейчас 40: Copilot+ PC Microsoft определяет как компьютеры с NPU больше 40 TOPS, и многие новые функции Windows требуют именно такой нейропроцессор. Подсказки «NPU от 40 TOPS» и «NPU 50 TOPS» в поиске как раз про это: 45 или 50 TOPS проходят порог, 13 или 16 TOPS нет. Но одно число не гарантирует всех функций: перед покупкой проверьте, что модель продается как Copilot+ PC и поддерживает нужную вам функцию.</p>
+        <p>Для сравнения: Apple в анонсе чипа M4 в мае 2024 года писала, что его Neural Engine выполняет до 38 триллионов операций в секунду. Это цифра самой Apple, и ноутбуки Apple в программу Copilot+ не входят, у них своя система функций.</p>
+        <p>Смотреть на TOPS как на скорость всего компьютера не стоит. Это число описывает только нейропроцессор и только на тех задачах, которые под него переписаны. По цифрам 45 и 50 TOPS нельзя понять, насколько быстрее одна и та же программа выполнит вашу задачу: для этого нужны тесты именно в этой программе. Единого независимого замера, по которому можно сравнить NPU разных производителей между собой, мы не нашли.</p>
+
+        <h2 id="v-kakih" data-short="В каких процессорах есть">В каких процессорах есть NPU?</h2>
+        <p>Отдельный нейропроцессор есть в новых процессорах для ноутбуков у всех крупных производителей. В документации Microsoft среди процессоров для Copilot+ PC названы Qualcomm Snapdragon X Elite, AMD Ryzen AI 300 и Intel Core Ultra 200V. У Apple нейропроцессор называется Neural Engine, он есть, например, в чипе M4.</p>
+        <p>Список моделей быстро меняется, поэтому надежнее проверять конкретный процессор, чем верить наклейке «AI» на коробке. Порядок простой:</p>
+        <ol class="steps">
+          <li>Найдите точное название процессора в характеристиках ноутбука, вместе с буквами и цифрами после серии.</li>
+          <li>Откройте страницу этого процессора на сайте производителя и найдите строку про NPU и его TOPS.</li>
+          <li>Если вам нужны функции Copilot+, проверьте, что NPU больше 40 TOPS и что ноутбук продается именно как Copilot+ PC.</li>
+        </ol>
+        <p>Если хотите понять, почему в 2026 году вообще дорожают ноутбуки и комплектующие, у нас есть отдельный разбор: <a href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html">рынок железа в 2026 году</a>.</p>
+
+        <h2 id="kak-uznat" data-short="Как найти NPU в Windows">NPU 0 в Диспетчере задач: как узнать, есть ли нейропроцессор в компьютере?</h2>
+        <p>Проще всего через Диспетчер задач Windows. Microsoft пишет, что на устройствах с NPU Диспетчер задач показывает его загрузку наравне с процессором, памятью, диском и видеокартой: процент использования, память, версию драйвера. Откройте Диспетчер задач сочетанием Ctrl + Shift + Esc, перейдите на вкладку «Производительность» и посмотрите список слева. Есть пункт NPU, значит, нейропроцессор есть и Windows его видит.</p>
+        <p>Цифра в названии, например «NPU 0», сама по себе не означает загрузку 0 %: загрузку показывает процент на графике. А если сам график почти всегда на нуле, это нормально. Как мы писали выше, NPU работает, только когда его вызывает программа, написанная под него. Включите размытие фона в камере через Windows Studio Effects, если ваш ноутбук его поддерживает, и график, скорее всего, оживет. Если пункта NPU нет совсем, а Studio Effects в настройках камеры не появляются, Microsoft в справке называет вероятную причину: в устройстве может не быть нейропроцессора.</p>
+
+        <h2 id="dlya-neyrosetey" data-short="Нужен ли для нейросетей">Нужен ли NPU, чтобы пользоваться ChatGPT и запускать нейросеть на своем компьютере?</h2>
+        <p>Если чат-бот вроде ChatGPT, Claude, Алисы или ГигаЧата формирует ответ целиком на сервере компании, NPU вашего компьютера для этого не нужен: компьютер отправляет вопрос и показывает ответ, а нужен ему для этого доступ в интернет. Про то, почему такие сервисы иногда «заканчиваются», есть отдельная статья: <a href="/blog/limity-i-tokeny-neyroseti.html">лимиты и токены простыми словами</a>.</p>
+        <p>С нейросетью на своем компьютере, без облака, картина другая, и NPU тут пока тоже не главный. Посмотрите, что пишут сами программы. LM Studio в системных требованиях для Windows рекомендует от 16 ГБ оперативной памяти и видеокарту хотя бы с 4 ГБ собственной видеопамяти, а для Mac чип Apple серии M и тоже от 16 ГБ. Про нейропроцессор в этих требованиях ни слова. Ollama в разделе о поддержке железа перечисляет видеокарты NVIDIA и AMD, графику Apple и видеокарты через Vulkan, а NPU там не упоминается. Это не доказывает, что программы никогда его не используют, но и рассчитывать на него при выборе железа под них оснований нет. Требования конкретной модели проверяйте отдельно.</p>
+        <table>
+          <thead><tr><th>Что вы хотите</th><th>На что смотреть в первую очередь</th><th>Роль NPU</th></tr></thead>
+          <tbody>
+            <tr><td>Чат-бот, который формирует ответ на сервере</td><td>Доступ в интернет</td><td>Для ответа на сервере не нужен</td></tr>
+            <tr><td>Эффекты камеры Windows Studio Effects</td><td>Поддержку нужного эффекта на выбранной модели</td><td>Требуется</td></tr>
+            <tr><td>Функции на Windows AI APIs: распознавание текста, обработка фото</td><td>Совместимость устройства, Copilot+ PC</td><td>Требуется по таблице Microsoft</td></tr>
+            <tr><td>Нейросеть на своем компьютере (LM Studio, Ollama)</td><td>Требования программы и модели: память, поддержка видеокарты</td><td>В приведенных требованиях не указан</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: документация Microsoft, системные требования LM Studio, раздел о железе Ollama на 15.12.2026. Сводка наша.</p>
+        <p>Если вы думаете о своей домашней машине под нейросети, подробный разбор вариантов здесь: <a href="/blog/svoy-ii-server-doma.html">свой ИИ-сервер дома</a>.</p>
+
+        <h2 id="pokupka" data-short="Стоит ли доплачивать">Стоит ли доплачивать за ноутбук с NPU?</h2>
+        <p>Зависит от того, чем вы реально пользуетесь. Если вы часто созваниваетесь по видео, проверьте, какие эффекты камеры поддерживает выбранный ноутбук. По данным Microsoft, модели, которые работают на NPU, расходуют меньше батареи. Для документов, почты и чат-ботов в браузере сам по себе NPU ничего не обещает, и это не причина брать модель на ступень дороже, если в остальном она хуже. Если же вы хотите запускать нейросети у себя, сначала посмотрите требования выбранной программы и модели: LM Studio и Ollama говорят о памяти и видеокарте.</p>
+        <p>Отдельно про Mac. Для Apple Intelligence нужен чип M1 или новее, остальные требования и список языков смотрите на странице Apple, русского там на 15 декабря 2026 года нет. Для нейросетей дома LM Studio и на Mac советует от 16 ГБ памяти, и этот объем стоит решить при покупке.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как разобраться с NPU перед покупкой ноутбука</h2>
+        <ul class="checklist">
+          <li>Решите, зачем вам ноутбук: чат-боты в браузере, видеозвонки или нейросеть у себя на компьютере.</li>
+          <li>Найдите точное название процессора и проверьте строку про NPU на сайте производителя.</li>
+          <li>Нужны функции Copilot+: NPU больше 40 TOPS, ноутбук продается как Copilot+ PC и поддерживает нужную вам функцию.</li>
+          <li>Для нейросети дома сверьтесь с требованиями программы и модели: LM Studio для Windows рекомендует от 16 ГБ памяти и от 4 ГБ видеопамяти.</li>
+          <li>Уже купили: откройте Диспетчер задач, вкладку «Производительность», и найдите пункт NPU.</li>
+          <li>Не ждите, что NPU ускорит чат-бот, который формирует ответ на сервере компании.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает документацию Microsoft, Apple, LM Studio и Ollama на 15 декабря 2026 года. Списки процессоров, функций и требований компании регулярно обновляют, перед покупкой сверяйтесь с их страницами. Цифры TOPS приводятся по данным производителей, сами мы их не замеряли.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>NPU что это в компьютере простыми словами?</summary><p>Это нейропроцессор, отдельный блок внутри процессора для вычислений нейросетей. По словам Microsoft, он делает их экономнее, чем обычный процессор и видеокарта, и освобождает их для другой работы. Пользуются им только программы, специально под него написанные.</p></details>
+        <details class="faq"><summary>Что такое NPU 0 в Диспетчере задач?</summary><p>Это нейропроцессор вашего компьютера: Диспетчер задач Windows показывает его отдельно, рядом с процессором и видеокартой. Цифра 0 в названии сама по себе не означает загрузку 0 %, загрузку показывает процент на графике. Если график почти всегда на нуле, это нормально: NPU работает, когда его вызывает программа, например эффекты камеры Windows Studio Effects.</p></details>
+        <details class="faq"><summary>В каких процессорах есть NPU?</summary><p>В новых процессорах для ноутбуков у Qualcomm, AMD и Intel. Microsoft среди процессоров для Copilot+ PC называет Snapdragon X Elite, AMD Ryzen AI 300 и Intel Core Ultra 200V. У Apple нейропроцессор называется Neural Engine, он есть, например, в чипе M4. Конкретную модель лучше проверять на сайте производителя.</p></details>
+        <details class="faq"><summary>Что значит NPU от 40 TOPS?</summary><p>TOPS это триллионы операций в секунду. Copilot+ PC Microsoft определяет как компьютеры с NPU больше 40 TOPS, и многие новые функции Windows требуют именно такой нейропроцессор. Ниже порога, например, из эффектов камеры остаются только четыре, а творческие фильтры работают только на Copilot+ PC со Snapdragon.</p></details>
+        <details class="faq"><summary>Ускоряет ли NPU ChatGPT?</summary><p>Если ответ формируется на сервере компании, нет: ваш компьютер передает вопрос и показывает ответ, нейропроцессор в этом не участвует. Для такого сервиса нужен доступ в интернет, а не NPU.</p></details>
+        <details class="faq"><summary>Нужен ли NPU, чтобы запустить нейросеть на своем компьютере?</summary><p>В требованиях самих программ он не назван. LM Studio для Windows рекомендует от 16 ГБ оперативной памяти и видеокарту хотя бы с 4 ГБ видеопамяти, Ollama перечисляет поддержку видеокарт NVIDIA, AMD и графики Apple. Требования конкретной модели проверяйте отдельно.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://learn.microsoft.com/en-us/windows/ai/npu-devices/" rel="nofollow noopener" target="_blank">Microsoft Learn. Copilot+ PCs developer guide (NPU, 40+ TOPS, Диспетчер задач, форматы моделей)</a></li>
+          <li><a href="https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-neural-processing-units-npus" rel="nofollow noopener" target="_blank">Microsoft Support. All about neural processing units (NPUs)</a></li>
+          <li><a href="https://support.microsoft.com/en-us/windows/windows-studio-effects-273c1fa8-2b3f-41b1-a587-7cc7a24b62d8" rel="nofollow noopener" target="_blank">Microsoft Support. Windows Studio Effects</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/ai/apis/" rel="nofollow noopener" target="_blank">Microsoft Learn. What are Windows AI APIs? Supported hardware</a></li>
+          <li><a href="https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/" rel="nofollow noopener" target="_blank">Apple Newsroom. Apple introduces M4 chip. 07.05.2024</a></li>
+          <li><a href="https://support.apple.com/en-us/121115" rel="nofollow noopener" target="_blank">Apple Support. Get started with the next generation of Apple Intelligence</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">LM Studio Docs. System Requirements</a></li>
+          <li><a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Ollama Documentation. Hardware support</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="npu-chto-eto-v-kompyutere" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</b></a>
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/kak-otlichit-foto-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как отличить фото нейросети от настоящего: признаки и проверка</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=npu-chto-eto-v-kompyutere" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=npu-chto-eto-v-kompyutere" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=npu-chto-eto-v-kompyutere" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое NPU</a></li>
+    <li><a href="#zachem" data-toc="zachem">3. Что он делает сейчас</a></li>
+    <li><a href="#tops" data-toc="tops">4. Что значат 40 TOPS</a></li>
+    <li><a href="#v-kakih" data-toc="v-kakih">5. В каких процессорах есть</a></li>
+    <li><a href="#kak-uznat" data-toc="kak-uznat">6. Как найти NPU в Windows</a></li>
+    <li><a href="#dlya-neyrosetey" data-toc="dlya-neyrosetey">7. Нужен ли для нейросетей</a></li>
+    <li><a href="#pokupka" data-toc="pokupka">8. Стоит ли доплачивать</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
