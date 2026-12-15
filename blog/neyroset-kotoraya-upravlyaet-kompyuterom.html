@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</title>
+<meta name="description" content="Нейросеть, которая управляет компьютером, видит экран и сама кликает по голосовой просьбе. Разбираем Skydive от OpenAI: как он устроен, чьи цифры скорости, что хранится, кому доступен и почему врачу нельзя пускать его к данным пациентов." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-15" />
+<meta name="updated" content="2026-12-15" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html" />
+<meta property="og:title" content="Skydive: ChatGPT сам двигает вашу мышку" />
+<meta property="og:description" content="Что умеет новый режим OpenAI, что он видит на экране и что хранит, кому доступен и где граница для врача." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-kotoraya-upravlyaet-kompyuterom.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-15" />
+<meta property="article:modified_time" content="2026-12-15" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-kotoraya-upravlyaet-kompyuterom.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html#article",
+   "headline": "Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI",
+   "description": "Нейросеть, которая управляет компьютером, видит экран и сама кликает по голосовой просьбе. Разбираем Skydive от OpenAI: как он устроен, чьи цифры скорости, что хранится, кому доступен и почему врачу нельзя пускать его к данным пациентов.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-kotoraya-upravlyaet-kompyuterom.png",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI",
+     "item": "https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть управляет компьютером?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Одна из самых свежих: 14 декабря 2026 года OpenAI показала режим Skydive в приложении ChatGPT для Mac. Он видит экран, сам кликает и печатает по голосовой или текстовой просьбе. Работает он на модели GPT-6.1 Terra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли управлять компьютером голосом через ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В режиме Skydive да: задачу можно сказать вслух или написать, и, по словам OpenAI, агент часто начинает первый шаг, пока вы еще договариваете. Для этого Mac попросит доступ к микрофону. Голос и текст можно переключать в одной сессии."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Skydive сохраняет то, что видит на экране?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "OpenAI пишет, что снимки и видео экрана и звук с микрофона из Skydive не сохраняются и на данных приложения не обучают модели. Но если проверки безопасности что-то заподозрят, компания может сохранить расшифровку запроса, текстовое описание экрана и запись действий. Срок хранения такой записи не указан."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли Skydive на Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На 15 декабря 2026 года нет, только macOS. OpenAI пишет, что работает над версией для Windows, но дату не называет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Доступен ли Skydive в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В анонсе и справке OpenAI Россия не упомянута, и подтвердить по ним доступ из России нельзя. Официально названы тарифы Pro за пределами Европейской экономической зоны, Великобритании и Швейцарии и Business Premium. Обходные пути мы не советуем."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пускать такого агента к компьютеру с данными пациентов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Сведения о здоровье, диагнозе и самом факте обращения составляют врачебную тайну по статье 13 закона № 323-ФЗ, а агент видит все, что открыто на экране, и в режиме прослушивания слышит разговор рядом. До начала приема или разговора о пациенте завершайте сеанс, а сам допуск сервиса в клинику обсуждайте с юристом и ответственным за защиту информации."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>8</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>7</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 15 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</h1>
+        <p class="lede">14 декабря 2026 года OpenAI показала Skydive: ChatGPT на Mac сам видит экран, кликает и печатает. Как это устроено, чьи цифры скорости, что хранится и где граница для врача.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-kotoraya-upravlyaet-kompyuterom.png" alt="Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое Skydive</a></li>
+  <li><a href="#kak-rabotaet">Как он видит экран</a></li>
+  <li><a href="#naskolko-bystree">Насколько быстрее</a></li>
+  <li><a href="#chto-hranit">Что видит и хранит</a></li>
+  <li><a href="#vrachu">Врачу: можно ли</a></li>
+  <li><a href="#dostup">Кому доступен</a></li>
+  <li><a href="#chego-net">Чего анонс не говорит</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нейросеть, которая управляет компьютером, видит ваш экран, сама двигает мышку, кликает и печатает по просьбе, сказанной голосом или текстом. 14 декабря 2026 года OpenAI показала такой режим в приложении ChatGPT для Mac и назвала его Skydive. По словам компании, на тестовых задачах он работает в несколько раз быстрее прежнего режима управления компьютером в ChatGPT, но это цифры самой OpenAI. Пока он есть только на macOS и только на старших платных тарифах, а про Россию в анонсе сведений нет.</p></div>
+
+        <p>Представьте: вы говорите «сделай из этой таблицы столбчатую диаграмму и перенеси легенду вниз», и курсор сам бежит по экрану, а вы смотрите, как работа делается без вас. Именно так OpenAI описывает Skydive в анонсе и в справке для пользователей. Для того, кто устал от рутины за компьютером, звучит заманчиво, и одновременно это повод напрячься: программа видит все, что открыто у вас на экране. Ниже по порядку: что это за режим, как он устроен, что известно о его скорости, что OpenAI хранит и где проходит граница для тех, у кого на экране чужие данные. Все по первоисточникам, ссылки в конце; сами мы Skydive не запускали, цифры скорости взяты из тестов OpenAI.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Skydive: режим в приложении ChatGPT для Mac, в котором нейросеть видит экран и сама кликает и печатает.</li>
+          <li>Задачу можно сказать голосом или написать, а по ходу поправить.</li>
+          <li>OpenAI пишет, что на тесте OSWorld 2.1 Skydive тратил около 2 минут на задачу вместо 11 при похожей точности. Это измерение самой компании.</li>
+          <li>Снимки и видео экрана и звук с микрофона, по словам OpenAI, не сохраняются, но при срабатывании проверок безопасности компания может сохранить текстовую запись.</li>
+          <li>Доступ: macOS, тарифы Pro (кроме ЕЭЗ, Великобритании и Швейцарии) и Business Premium. Windows обещают позже.</li>
+          <li>Данные пациентов такой программе не показывайте: внешний сервис видит весь экран, а сведения о здоровье составляют врачебную тайну.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Управление компьютером (computer use)</dt><dd>Режим, в котором нейросеть не только отвечает текстом, но и сама нажимает кнопки, печатает и переходит между программами.</dd>
+          <dt>Агент</dt><dd>Нейросеть, которая выполняет задачу по шагам и сама решает, какое действие сделать следующим.</dd>
+          <dt>OSWorld</dt><dd>Набор тестовых задач в настольных программах, на котором исследователи сравнивают таких агентов.</dd>
+          <dt>Системная карта</dt><dd>Документ, в котором разработчик описывает проверки модели на безопасность и ее известные слабые места.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое Skydive">Что такое Skydive и чем он отличается от обычного чат-бота?</h2>
+        <p>Обычный чат-бот отвечает словами, а все действия остаются за вами: скопировать, открыть, нажать. Skydive делает эти действия сам. OpenAI называет его новым интерфейсом для компьютера, который превращает слова в действия: он видит, что на экране, кликает, печатает и переходит между программами, а вы смотрите и вмешиваетесь, когда нужно. Если вы еще путаетесь, чем агент отличается от чат-бота, есть отдельный разбор: <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>.</p>
+        <p>Второе, чего у обычного чата нет, это подсказки поверх экрана. По описанию компании, Skydive может обвести место, куда нажать, нарисовать простую схему или написать пояснение прямо поверх окна программы. В справке OpenAI пример бытовой: спросить, где включается темная тема, получить указатель на нужный переключатель, а потом попросить включить ее за вас.</p>
+
+        <h2 id="kak-rabotaet" data-short="Как он видит экран">Как нейросеть управляет компьютером: видит экран, кликает, печатает?</h2>
+        <p>По описанию OpenAI, прежние версии ее режима управления компьютером работали рывками: сделать снимок экрана, отправить его модели, дождаться команды, сделать действие, снова снимок. В Skydive вместо этого модели идет непрерывное видео всего рабочего стола, а голос попадает в модель напрямую, потоком. Отсюда скорость, и, по словам компании, агент часто начинает первый шаг, пока вы еще договариваете задачу.</p>
+        <p>Чтобы это работало, Mac спрашивает несколько разрешений. По справке OpenAI, это запись экрана (чтобы видеть), отдельное разрешение на управление (чтобы кликать и печатать) и микрофон, если вы хотите говорить голосом. Все они потом выключаются в системных настройках Mac, в разделе конфиденциальности и безопасности.</p>
+        <ol class="steps">
+          <li>Вы открываете Skydive в приложении ChatGPT или сочетанием клавиш.</li>
+          <li>Говорите или пишете задачу, например «переделай этот график в столбчатый».</li>
+          <li>Агент смотрит на экран и сам двигает курсор, кликает и печатает.</li>
+          <li>Вы по ходу добавляете уточнения, и он меняет направление.</li>
+          <li>Остановить можно кнопкой «Стоп» или двойным нажатием Esc в течение секунды.</li>
+        </ol>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=neyroset-kotoraya-upravlyaet-kompyuterom" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=neyroset-kotoraya-upravlyaet-kompyuterom" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="naskolko-bystree" data-short="Насколько быстрее">Насколько Skydive быстрее и чьи это цифры?</h2>
+        <p>Все цифры скорости в анонсе получены самой OpenAI, независимых проверок на 15 декабря 2026 года мы не нашли. Сравнение идет с той же моделью (GPT-6.1 Terra) в прежнем режиме управления компьютером внутри ChatGPT на скорости Fast, а не с человеком и не с чужими агентами.</p>
+        <table>
+          <thead><tr><th>Что измеряли</th><th>Что пишет OpenAI</th></tr></thead>
+          <tbody>
+            <tr><td>Время реакции: увидеть новое на экране и кликнуть</td><td>В 17 раз быстрее на обычной скорости и в 26 раз на самой быстрой, оба раза против прежнего режима на скорости Fast</td></tr>
+            <tr><td>Время на задачу в тесте OSWorld 2.1</td><td>Около 2 минут вместо 11, то есть больше чем в 5 раз быстрее</td></tr>
+            <tr><td>Точность на том же тесте</td><td>Похожа на прежний режим с той же моделью</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: OpenAI, «Meet Skydive», 14.12.2026, раздел «A new era of computing».</p>
+        <p>Обратите внимание на последнюю строку. Быстрее не значит точнее: компания сама пишет, что точность была близкой к прежнему режиму. А у авторов теста OSWorld 2.0, предыдущей версии этого набора, есть вывод, полезный любому, кто отдает агенту работу: даже лучшая проверенная ими модель доводила до конца лишь часть длинных задач, а агенты теряли условия задачи, пропускали информацию, которая приходила по ходу, угадывали вместо того, чтобы спросить человека, и не проверяли результат. Skydive в том исследовании не участвовал, так что о его ошибках оно не говорит, но о том, где агенты вообще спотыкаются, говорит.</p>
+        <div class="hl-frame"><p><b>Скорость агента не заменяет вашей проверки результата.</b></p></div>
+
+        <h2 id="chto-hranit" data-short="Что видит и хранит">Что нейросеть видит на экране и что OpenAI хранит?</h2>
+        <p>Видит она то же, что и вы: любое окно, открытое на экране в момент работы. В справке OpenAI сказано, что программа видит только то, что сейчас на экране, и слышит звук только в режиме прослушивания. Слушать в фоне она при этом может: по той же справке, фоновое прослушивание тоже расходует лимит, даже если вы молчите.</p>
+        <p>Про хранение компания пишет так. Изображения и видео экрана и звук с микрофона из Skydive не сохраняются, и на данных из приложения Skydive OpenAI не обучает модели. Но если проверки безопасности что-то заподозрят, OpenAI может сохранить расшифровку того, что вы сказали или написали, текстовое описание того, что было на экране, и запись действий агента. Сколько такая запись хранится, в анонсе и справке не указано.</p>
+        <p>Что сделано для контроля, по словам компании:</p>
+        <ul>
+          <li>перед некоторыми действиями, например отправкой сообщения или окончательным удалением файлов, агент просит проверить и делает паузу в несколько секунд;</li>
+          <li>движение мыши или ввод с клавиатуры могут приостановить агента, но в справке честно оговорено, что часть действий может продолжиться, а когда вы перестанете двигать мышь, агент может снова взять курсор; надежнее остановить его кнопкой «Стоп»;</li>
+          <li>действия на лету проверяет отдельная система, которая может остановить шаг до того, как он выполнен.</li>
+        </ul>
+        <p>В системной карте модели, на которой работает Skydive, OpenAI называет и слабое место: в режиме Skydive у модели небольшое ухудшение в категории несанкционированных внешних сообщений по сравнению с работой в Codex. Проще говоря, отправка чего-то наружу без вашего разрешения остается риском, который компания сама держит в списке.</p>
+        <div class="callout callout-warn"><p>Перед запуском закройте все, чего агент видеть не должен: почту, мессенджеры, банк, документы с чужими данными. Пауза перед отправкой сообщения длится всего несколько секунд: если отвлечься, ее легко пропустить.</p></div>
+
+        <h2 id="vrachu" data-short="Врачу: можно ли">Можно ли пускать такую нейросеть к рабочему компьютеру врача?</h2>
+        <p>К компьютеру с открытой медицинской картой, расписанием пациентов или снимками нет. По статье 13 закона № 323-ФЗ врачебную тайну составляют сам факт обращения за медицинской помощью, сведения о здоровье и диагнозе и другие сведения, полученные при обследовании и лечении, а лицам, которым они стали известны при обучении или исполнении трудовых, должностных и иных обязанностей, разглашать их запрещено, кроме случаев, установленных частями 3 и 4 той же статьи. Агент, который видит экран, видит и все это. А OpenAI прямо пишет, что в отдельных случаях может сохранить текстовое описание экрана.</p>
+        <p>Значит, для врача граница такая: агент живет на личном компьютере или в отдельной учетной записи, где нет пациентских данных, и делает там то, что к пациентам не относится: презентацию к докладу, таблицу расходов, черновик без сведений о пациентах. Но и отдельная учетная запись не делает сервис допустимым для клиники сама по себе: на экране может всплыть уведомление с именем пациента, а для показа и проб лучше брать вымышленные данные. До того как пользоваться таким сервисом в клинике, обсудите с юристом и ответственным за защиту информации, какие данные могут попасть к его разработчику и допустима ли такая передача. Помните и про микрофон: в режиме прослушивания агент слышит, что говорят рядом, поэтому до начала приема или разговора о пациенте сеанс завершают. Как разделить личные и рабочие файлы и какие доступы нейросети вообще давать, мы разбирали в статье <a href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html">как правильно работать с нейросетью на своем компьютере</a>.</p>
+
+        <h2 id="dostup" data-short="Кому доступен">Кому доступен Skydive и можно ли пользоваться им в России?</h2>
+        <p>На 15 декабря 2026 года Skydive раскатывают постепенно и только в приложении ChatGPT для macOS. По анонсу и справке OpenAI, он доступен пользователям тарифов Pro за пределами Европейской экономической зоны, Великобритании и Швейцарии, а также пользователям ChatGPT Business с местом Premium везде, где доступен ChatGPT. Версию для Windows компания обещает «скоро», без даты.</p>
+        <p>Россия в анонсе и справке не упомянута, и подтвердить по ним доступ из России нельзя. Обходные пути мы не советуем и не разбираем.</p>
+        <p>Работает Skydive не бесконечно: он расходует общий лимит тарифа вместе с ChatGPT и Codex, причем счет идет и тогда, когда агент просто слушает. OpenAI приводит оценку: если тратить весь недельный лимит только на Skydive, на обычной скорости выходит от 5 до 25 часов в неделю в зависимости от тарифа, а на самом старшем тарифе с максимальной скоростью около 2,7 часа. Почему лимит у нейросети вообще заканчивается и как его считают, мы объясняли в статье <a href="/blog/limity-i-tokeny-neyroseti.html">лимиты и токены простыми словами</a>.</p>
+
+        <h2 id="chego-net" data-short="Чего анонс не говорит">Чего анонс OpenAI не говорит?</h2>
+        <p>Анонс написан производителем, поэтому полезно видеть дыры. Вот чего в нем нет:</p>
+        <ul>
+          <li>независимой проверки скорости и точности: все цифры из тестов самой OpenAI;</li>
+          <li>точности на реальной работе, а не на наборе тестовых задач;</li>
+          <li>срока хранения текстовой записи, которую OpenAI может сохранить при срабатывании проверок безопасности;</li>
+          <li>даты выхода на Windows и данных о России;</li>
+          <li>того, как агент поведет себя на медленных сайтах и в программах, которые ограничивают скорость действий: компания лишь пишет, что такие места могут его тормозить.</li>
+        </ul>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как дать нейросети управлять компьютером</h2>
+        <ul class="checklist">
+          <li>Закройте почту, мессенджеры, банк и все окна с чужими данными.</li>
+          <li>Не запускайте агента там, где открыты карты, снимки или расписание пациентов, и во время разговоров о пациентах.</li>
+          <li>Дайте задачу конкретно: что сделать, в какой программе, каким должен быть результат.</li>
+          <li>Смотрите на экран, особенно перед отправкой сообщений и удалением файлов.</li>
+          <li>Запомните, как остановить: кнопка «Стоп» или Esc дважды в течение секунды.</li>
+          <li>Проверьте результат сами: быстрее не значит точнее.</li>
+          <li>Лишние разрешения (экран, управление, микрофон) выключите в настройках Mac, когда закончили.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает материалы OpenAI на 15 декабря 2026 года и не является инструкцией по защите данных или юридической консультацией. Условия доступа и хранения данных компания может изменить, сверяйтесь с ее справкой. Вопросы о допуске любых внешних сервисов к медицинским данным решаются с юристом и ответственным за защиту информации, а не по этой статье.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть управляет компьютером?</summary><p>Одна из самых свежих: 14 декабря 2026 года OpenAI показала режим Skydive в приложении ChatGPT для Mac. Он видит экран, сам кликает и печатает по голосовой или текстовой просьбе. Работает он на модели GPT-6.1 Terra.</p></details>
+        <details class="faq"><summary>Можно ли управлять компьютером голосом через ChatGPT?</summary><p>В режиме Skydive да: задачу можно сказать вслух или написать, и, по словам OpenAI, агент часто начинает первый шаг, пока вы еще договариваете. Для этого Mac попросит доступ к микрофону. Голос и текст можно переключать в одной сессии.</p></details>
+        <details class="faq"><summary>Skydive сохраняет то, что видит на экране?</summary><p>OpenAI пишет, что снимки и видео экрана и звук с микрофона из Skydive не сохраняются и на данных приложения не обучают модели. Но если проверки безопасности что-то заподозрят, компания может сохранить расшифровку запроса, текстовое описание экрана и запись действий. Срок хранения такой записи не указан.</p></details>
+        <details class="faq"><summary>Есть ли Skydive на Windows?</summary><p>На 15 декабря 2026 года нет, только macOS. OpenAI пишет, что работает над версией для Windows, но дату не называет.</p></details>
+        <details class="faq"><summary>Доступен ли Skydive в России?</summary><p>В анонсе и справке OpenAI Россия не упомянута, и подтвердить по ним доступ из России нельзя. Официально названы тарифы Pro за пределами Европейской экономической зоны, Великобритании и Швейцарии и Business Premium. Обходные пути мы не советуем.</p></details>
+        <details class="faq"><summary>Можно ли пускать такого агента к компьютеру с данными пациентов?</summary><p>Нет. Сведения о здоровье, диагнозе и самом факте обращения составляют врачебную тайну по статье 13 закона № 323-ФЗ, а агент видит все, что открыто на экране, и в режиме прослушивания слышит разговор рядом. До начала приема или разговора о пациенте завершайте сеанс, а сам допуск сервиса в клинику обсуждайте с юристом и ответственным за защиту информации.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://openai.com/index/meet-skydive/" rel="nofollow noopener" target="_blank">OpenAI. Meet Skydive. 14.12.2026</a></li>
+          <li><a href="https://help.openai.com/articles/20001745" rel="nofollow noopener" target="_blank">OpenAI Help Center. Using Skydive on your Mac</a></li>
+          <li><a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive" rel="nofollow noopener" target="_blank">OpenAI. GPT-6.1 Terra System Card, раздел 10 «Skydive»</a></li>
+          <li><a href="https://osworld-v2.xlang.ai/" rel="nofollow noopener" target="_blank">OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks. XLANG Lab, University of Hong Kong и соавторы</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон от 21.11.2011 № 323-ФЗ «Об основах охраны здоровья граждан в Российской Федерации», статья 13 «Соблюдение врачебной тайны»</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-kotoraya-upravlyaet-kompyuterom" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/alisa-ai-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Алиса AI: что умеет и как включить режим «Эксперт»</b></a>
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/kak-otlichit-foto-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как отличить фото нейросети от настоящего: признаки и проверка</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-kotoraya-upravlyaet-kompyuterom" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-kotoraya-upravlyaet-kompyuterom" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-kotoraya-upravlyaet-kompyuterom" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое Skydive</a></li>
+    <li><a href="#kak-rabotaet" data-toc="kak-rabotaet">3. Как он видит экран</a></li>
+    <li><a href="#naskolko-bystree" data-toc="naskolko-bystree">4. Насколько быстрее</a></li>
+    <li><a href="#chto-hranit" data-toc="chto-hranit">5. Что видит и хранит</a></li>
+    <li><a href="#vrachu" data-toc="vrachu">6. Врачу: можно ли</a></li>
+    <li><a href="#dostup" data-toc="dostup">7. Кому доступен</a></li>
+    <li><a href="#chego-net" data-toc="chego-net">8. Чего анонс не говорит</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
