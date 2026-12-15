@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</title>
+<meta name="description" content="Свой виджет на телефоне теперь можно описать словами, и нейросеть Claude соберет его сама. Разбираем новинку Anthropic от 14 декабря 2026 года: что умеют такие виджеты, как добавить их на iPhone и Android, что они видят, сколько расходуют лимита и почему врачу не стоит выводить на них данные пациентов." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-15" />
+<meta name="updated" content="2026-12-15" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html" />
+<meta property="og:title" content="Виджет на телефон словами: Claude собирает сам" />
+<meta property="og:description" content="Что умеют виджеты Claude, как поставить их на iPhone и Android, что они видят и где граница для врача." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-sozdat-svoy-vidzhet-na-telefone.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-15" />
+<meta property="article:modified_time" content="2026-12-15" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-sozdat-svoy-vidzhet-na-telefone.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html#article",
+   "headline": "Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android",
+   "description": "Свой виджет на телефоне теперь можно описать словами, и нейросеть Claude соберет его сама. Разбираем новинку Anthropic от 14 декабря 2026 года: что умеют такие виджеты, как добавить их на iPhone и Android, что они видят, сколько расходуют лимита и почему врачу не стоит выводить на них данные пациентов.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-sozdat-svoy-vidzhet-na-telefone.png",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android",
+     "item": "https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как создать свой виджет на айфоне с помощью нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В приложении Claude попросите в чате: «сделай виджет, который...», и опишите, что он показывает. Затем удерживайте главный экран, нажмите «Править», «Добавить виджет», выберите Claude, раздел Widgets и свой виджет. Нужны iOS 26.4 и новее и тариф Pro, Max или Ultra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как создать свой виджет на андроид?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Claude это делается так же, просьбой в чате, а затем кнопкой «Add to home screen» на карточке виджета. Нужны Android 12 и новее и Android System WebView 140 и новее. На Android такой виджет можно прокручивать и печатать прямо в нем."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Виджеты Claude бесплатные?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. По справке Anthropic, функция доступна на тарифах Pro, Max и Ultra. Если на iPhone виджет пишет «This widget isn't available for this account», по справке это значит, что ваш тариф виджеты не включает. Создание виджета и его запросы к нейросети расходуют лимит тарифа."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как часто обновляется виджет?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Обычно раз в 15-60 минут, даже при закрытом приложении, ночью бывает реже. На Android при экономии заряда виджет обновляется только по нажатию кнопки в нем или при открытии Claude. Если примерно неделю не открывать Claude, обновления от нейросети и подключенных приложений встают на паузу до следующего открытия."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли поделиться виджетом с другим человеком?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пока нет. Anthropic пишет, что поделиться виджетом нельзя ни в приложении, ни через веб: ссылка откроется только у вас. Другой человек может попросить Claude сделать такой же виджет для себя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли врачу выводить на виджет расписание пациентов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Мы не советуем. По части 1 статьи 13 закона № 323-ФЗ врачебную тайну составляет уже сам факт обращения за медицинской помощью, а виджет показывает данные на экране, который видят окружающие, и может отправлять запросы на серверы компании. Посторонний может узнать пациента по времени приема и названию процедуры, даже если фамилии в записи нет, поэтому календари с записями пациентов к виджету лучше не подключать."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>9</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>11</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 15 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</h1>
+        <p class="lede">14 декабря 2026 года Anthropic разрешила просить Claude собрать виджет для главного экрана. Что такие виджеты умеют, как их поставить, что они видят и как расходуют лимит тарифа.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-sozdat-svoy-vidzhet-na-telefone.png" alt="Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это за виджеты</a></li>
+  <li><a href="#kak-sdelat">Как сделать виджет</a></li>
+  <li><a href="#dobavit">Как добавить на экран</a></li>
+  <li><a href="#dostup">Что виджет видит</a></li>
+  <li><a href="#limity">Лимиты и обновление</a></li>
+  <li><a href="#rossiya">Россия и врачам</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Свой виджет на телефоне теперь можно не искать в магазине приложений, а описать словами: «сделай виджет, который считает стаканы воды», и нейросеть Claude соберет его в чате, а вы добавите его на главный экран. Anthropic объявила об этом 14 декабря 2026 года. Функция в бета-версии, работает в приложении Claude на iPhone, iPad и Android и только на платных тарифах Pro, Max и Ultra. Нужны iOS или iPadOS 26.4 и новее, на Android версия 12 и новее и Android System WebView 140 и новее. России в списке регионов, где Anthropic официально работает, нет.</p></div>
+
+        <p>Виджет на главном экране обычно чужой: погода от погоды, календарь от календаря, а то, что нужно именно вам, вроде счетчика дней до отпуска или списка «что купить по дороге домой», приходилось искать по отдельным приложениям или собирать в «Командах», если хватало терпения. 14 декабря 2026 года Anthropic, компания, которая делает нейросеть Claude, сделала шаг в другую сторону: вы рассказываете, что хотите видеть и как это должно выглядеть, а виджет собирает нейросеть. Инструкция ниже составлена по анонсу и справкам Anthropic, ссылки в конце. Сами мы такие виджеты пока не собирали.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Виджет описываете словами в чате, Claude собирает его, вы ставите его на главный экран.</li>
+          <li>Бета-версия, только тарифы Pro, Max и Ultra, iOS или iPadOS 26.4 и новее, Android 12 и новее с Android System WebView 140 и новее.</li>
+          <li>Каждый виджет может брать данные из одного подключенного приложения или с сайтов, которые вы разрешили.</li>
+          <li>Обновляется обычно раз в 15-60 минут, даже когда приложение закрыто.</li>
+          <li>Создание виджета и его вопросы к Claude расходуют лимит тарифа.</li>
+          <li>Сведения о пациентах в чат и виджет не вносим и рабочие календари с ними не подключаем.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Виджет</dt><dd>Окошко на главном экране телефона, которое показывает данные или кнопки, не открывая само приложение.</dd>
+          <dt>Коннектор</dt><dd>Подключенное к Claude приложение, например почта, календарь или таблица. Через него нейросеть получает ваши данные.</dd>
+          <dt>Запланированная задача</dt><dd>Поручение, которое Claude выполняет сам по расписанию, например утренняя сводка. Ее результат может показываться на виджете.</dd>
+          <dt>Лимит тарифа</dt><dd>Объем работы с нейросетью, который входит в подписку. Подробнее в статье <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это за виджеты">Что за виджеты делает Claude и чем они отличаются от обычных?</h2>
+        <p>Это виджеты, которых не существует, пока вы их не попросите: вы описываете в чате, какие данные хотите видеть и как виджет должен выглядеть, и Claude собирает его там же. Обычный виджет делает разработчик приложения, и настроить в нем можно только то, что он предусмотрел. Здесь содержание задаете вы, и если что-то не нравится, достаточно сказать, например, «поставь цель 10» или «сделай шрифт крупнее».</p>
+        <p>Примеры из анонса Anthropic: подготовка к следующей встрече с кнопкой входа в звонок, обратный отсчет до запуска проекта со списком того, что осталось, заказы магазина из таблицы, о которых можно спросить нейросеть, и ретро-табло побед и поражений в любительском спорте. В справке названы еще счетчик выпитой воды и отсчет дней до поездки.</p>
+        <div class="callout callout-note"><p>У Claude давно есть и другой, стандартный виджет: кнопки «новый чат», «диктовка» и «фото». Справка Anthropic прямо разделяет их: новые виджеты, которые собирает нейросеть, это отдельная функция.</p></div>
+        <p>Anthropic сама предупреждает, что это бета: с первого раза виджет может получиться не таким, как вы хотели, делиться им с другими пока нельзя, а большинство коннекторов к финансовым и медицинским сервисам не поддерживается.</p>
+
+        <h2 id="kak-sdelat" data-short="Как сделать виджет">Как создать свой виджет с помощью Claude?</h2>
+        <p>Попросить в обычном чате. Справка Anthropic дает пример просьбы: «Make me a water tracker widget», то есть «сделай мне виджет, который считает воду». Можно начать и с готового шаблона: в приложении Claude это раздел «Настройки», затем «Виджеты».</p>
+        <ol class="steps">
+          <li>Обновите приложение Claude до последней версии.</li>
+          <li>Откройте обычный чат. В режиме инкогнито виджет сделать нельзя.</li>
+          <li>Опишите, что виджет показывает, откуда берет данные и как выглядит: «счетчик дней до отпуска 20 июля, крупные цифры, темный фон».</li>
+          <li>Если виджету нужен доступ к приложению, сайту или геолокации, Claude попросит разрешение. Нажмите «Allow» только там, где понимаете, зачем доступ нужен.</li>
+          <li>Не понравилось: скажите в том же чате, что поменять.</li>
+        </ol>
+        <p>Anthropic пишет, что лучше всего виджеты получаются на новейших моделях Opus или Sonnet. Если вы выбираете между нейросетями вообще, сравнение есть в статье <a href="/blog/claude-ili-chatgpt-chto-luchshe.html">Claude или ChatGPT: что лучше</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kak-sozdat-svoy-vidzhet-na-telefone" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kak-sozdat-svoy-vidzhet-na-telefone" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="dobavit" data-short="Как добавить на экран">Как добавить виджет на главный экран iPhone и Android?</h2>
+        <p>На iPhone виджет ставится так же, как любой другой, только в списке нужно выбрать Claude и затем ваш виджет. Порядок по справке Anthropic:</p>
+        <ol class="steps">
+          <li>Один раз откройте приложение Claude, чтобы виджет попал на устройство.</li>
+          <li>Нажмите и удерживайте главный экран, затем «Править» и «Добавить виджет».</li>
+          <li>Выберите Claude, смахните до раздела Widgets в нужном размере и нажмите «Добавить виджет».</li>
+          <li>В открывшемся окне нажмите Choose и выберите свой виджет.</li>
+        </ol>
+        <p>Если Claude нет в списке виджетов, проверьте, не открывается ли приложение по Face ID или Touch ID: по справке Anthropic, iOS прячет виджеты таких приложений. Справка предлагает снять это требование (удерживать иконку Claude, пункт Don't Require Face ID), но тогда приложение будет открываться без проверки лица; если защита для вас важнее, оставьте ее. Если Claude в списке есть, а раздела Widgets нет, нужно обновить iOS до 26.4 и само приложение. Самый большой размер виджета требует iOS 27. Названия пунктов меню переведены с английской справки Anthropic, в русском интерфейсе они могут звучать немного иначе.</p>
+        <p>На Android проще: на карточке виджета в чате нажмите «Allow», если просит, выберите размер, нажмите «Add to home screen» и подтвердите. Второй путь через главный экран: удерживайте пустое место, «Виджеты», затем Claude. Нужны Android 12 и новее и Android System WebView версии 140 или новее. На Android, по словам Anthropic, виджет умеет больше: список в нем можно прокручивать, печатать прямо в виджете и подбирать цвет под обои.</p>
+        <p>Как вообще устроены виджеты на экране «Домой», экране блокировки и в представлении «Сегодня», описано в справке Apple, а для Android в справке Google, ссылки в конце.</p>
+
+        <h2 id="dostup" data-short="Что виджет видит">Что может видеть виджет и где хранятся данные?</h2>
+        <p>То, к чему вы дали доступ: напрямую одно подключенное приложение, а также разрешенные сайты, геолокацию (на iPhone) и саму нейросеть. Если же виджет показывает результат запланированной задачи, в нем могут оказаться данные из нескольких приложений. Пока вы не нажали «Allow» в приложении Claude, виджет с доступом ждет. После разрешения он пользуется доступом и тогда, когда приложение закрыто.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Как устроено по справке Anthropic</th></tr></thead>
+          <tbody>
+            <tr><td>Подключенные приложения</td><td>Одно на виджет; запланированная задача может собрать данные из нескольких</td></tr>
+            <tr><td>Кнопки в виджете (iPhone)</td><td>Если в окне разрешения написано, что виджет может «читать и вносить изменения», кнопка способна что-то поменять в приложении, например убрать письмо в архив</td></tr>
+            <tr><td>Геолокация (iPhone)</td><td>По умолчанию округляется примерно до километра; точную включают отдельно на странице виджета</td></tr>
+            <tr><td>То, что вы вводите в виджет</td><td>Хранится на этом устройстве, не синхронизируется и не попадает в резервную копию</td></tr>
+            <tr><td>Запросы к Claude</td><td>Хранятся по правилам Anthropic о сроках хранения, даже если виджет удален</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: справки Anthropic о виджетах для iOS и Android на 15.12.2026; строки с пометкой iPhone описаны только в справке для iOS.</p>
+        <p>Два места, где легко ошибиться. Первое: заблокированный экран. Claude старается помечать как личное суммы, сообщения и данные о здоровье, но может что-то пропустить, а iOS прячет такие значения, только если в настройках «Face ID и код-пароль» выключен доступ к виджетам на заблокированном экране. Второе: запланированная задача. Если виджет показывает, например, утреннюю сводку, задача продолжает работать, даже когда вы убрали виджет с экрана, вышли из аккаунта или удалили приложение. Остановить ее можно в разделе Scheduled или попросив Claude.</p>
+        <div class="callout callout-warn"><p>Убрать виджет с экрана не значит удалить его. Чтобы удалить совсем, откройте виджет в разделе Artifacts, нажмите «···» и «Delete», затем проверьте, не осталась ли его задача в Scheduled.</p></div>
+
+        <h2 id="limity" data-short="Лимиты и обновление">Сколько это расходует лимита и как часто обновляется виджет?</h2>
+        <p>Создание и правка виджета, а также каждый ответ, который виджет получает от Claude, списываются из лимита вашего тарифа, даже когда приложение закрыто. Отдельно от лимита тарифа действует свой предел: один виджет может спросить нейросеть не больше 30 раз в день на каждом устройстве, после этого он может показать «Daily limit reached». Если лимит тарифа кончился, а платные кредиты включены, виджет может тратить их даже при закрытом приложении, а с включенным автопополнением и докупить. Поэтому еще до первого виджета загляните в «Настройки», раздел Usage.</p>
+        <p>Обновляется виджет обычно раз в 15-60 минут; когда решать, подгружать ли новые данные, на iPhone определяет сама iOS, ночью паузы бывают длиннее. На Android при включенной экономии заряда виджет обновится, только если нажать кнопку в нем или открыть Claude. И общее правило: если примерно неделю не открывать приложение Claude (на Android при подключенном интернете), обновления от нейросети и подключенных приложений встают на паузу до следующего открытия, а виджет может попросить зайти в приложение.</p>
+        <div class="hl-frame"><p><b>Виджет может получать ответы нейросети в фоне, и каждый такой ответ идет из вашего лимита. Делайте его под конкретную задачу, а не «на всякий случай».</b></p></div>
+
+        <h2 id="rossiya" data-short="Россия и врачам">Работает ли это в России и можно ли врачу выводить на виджет рабочее?</h2>
+        <p>В России официально нет: в списке поддерживаемых регионов Anthropic России нет, а для виджетов нужен платный тариф. Обходные пути мы не обсуждаем и не советуем. Если вам интересна сама идея нейросети на телефоне, обзор того, что ставить, есть в статье <a href="/blog/neyroseti-na-telefone-kakie-postavit.html">нейросети на телефоне</a>.</p>
+        <p>Для врача граница простая. Сведения о том, что человек обращался за медицинской помощью, о его здоровье, диагнозе и лечении, составляют врачебную тайну по статье 13 закона № 323-ФЗ. Виджет же по своей природе показывает данные на экране, который видят соседи по креслу, коллеги и пациент напротив, а запросы к нейросети уходят на серверы компании. Поэтому сведения о пациентах в такой чат и виджет не вносим и не подключаем к виджету рабочие календари, таблицы и задачи, где они есть. Убрать фамилию мало: пациента можно узнать и по сочетанию времени приема, процедуры и других деталей. Для работы подойдет, например, отсчет дней до конференции.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как сделать свой виджет в Claude</h2>
+        <ul class="checklist">
+          <li>Проверьте версию: iOS или iPadOS 26.4 и новее; на Android система 12 и новее и Android System WebView 140 и новее.</li>
+          <li>Опишите виджет конкретно: что показывает, откуда данные, как выглядит.</li>
+          <li>Доступ разрешайте только к одному нужному приложению и только с понятной целью.</li>
+          <li>Не выводите на виджет пароли, номера карт и данные о здоровье, не вносите сведения о пациентах и не подключайте календари и таблицы с ними.</li>
+          <li>На iPhone решите, должны ли виджеты быть видны на заблокированном экране.</li>
+          <li>До первого виджета проверьте раздел Usage: включены ли платные кредиты и автопополнение.</li>
+          <li>Удаляя виджет, проверьте, не осталась ли его задача в Scheduled.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает анонс и справки Anthropic на 15 декабря 2026 года. Функция в бета-версии, условия, требования и тарифы могут измениться, проверяйте их в справке компании. Статья не является юридической консультацией по защите персональных данных и врачебной тайны.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Как создать свой виджет на айфоне с помощью нейросети?</summary><p>В приложении Claude попросите в чате: «сделай виджет, который...», и опишите, что он показывает. Затем удерживайте главный экран, нажмите «Править», «Добавить виджет», выберите Claude, раздел Widgets и свой виджет. Нужны iOS 26.4 и новее и тариф Pro, Max или Ultra.</p></details>
+        <details class="faq"><summary>Как создать свой виджет на андроид?</summary><p>В Claude это делается так же, просьбой в чате, а затем кнопкой «Add to home screen» на карточке виджета. Нужны Android 12 и новее и Android System WebView 140 и новее. На Android такой виджет можно прокручивать и печатать прямо в нем.</p></details>
+        <details class="faq"><summary>Виджеты Claude бесплатные?</summary><p>Нет. По справке Anthropic, функция доступна на тарифах Pro, Max и Ultra. Если на iPhone виджет пишет «This widget isn't available for this account», по справке это значит, что ваш тариф виджеты не включает. Создание виджета и его запросы к нейросети расходуют лимит тарифа.</p></details>
+        <details class="faq"><summary>Как часто обновляется виджет?</summary><p>Обычно раз в 15-60 минут, даже при закрытом приложении, ночью бывает реже. На Android при экономии заряда виджет обновляется только по нажатию кнопки в нем или при открытии Claude. Если примерно неделю не открывать Claude, обновления от нейросети и подключенных приложений встают на паузу до следующего открытия.</p></details>
+        <details class="faq"><summary>Можно ли поделиться виджетом с другим человеком?</summary><p>Пока нет. Anthropic пишет, что поделиться виджетом нельзя ни в приложении, ни через веб: ссылка откроется только у вас. Другой человек может попросить Claude сделать такой же виджет для себя.</p></details>
+        <details class="faq"><summary>Можно ли врачу выводить на виджет расписание пациентов?</summary><p>Мы не советуем. По части 1 статьи 13 закона № 323-ФЗ врачебную тайну составляет уже сам факт обращения за медицинской помощью, а виджет показывает данные на экране, который видят окружающие, и может отправлять запросы на серверы компании. Посторонний может узнать пациента по времени приема и названию процедуры, даже если фамилии в записи нет, поэтому календари с записями пациентов к виджету лучше не подключать.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://claude.com/resources/articles/make-widgets" rel="nofollow noopener" target="_blank">Anthropic. Make your own phone widgets with Claude. 14.12.2026</a></li>
+          <li><a href="https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios" rel="nofollow noopener" target="_blank">Claude Help Center. Make your own Home Screen widgets with Claude for iOS</a></li>
+          <li><a href="https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android" rel="nofollow noopener" target="_blank">Claude Help Center. Make your own home screen widgets with Claude for Android</a></li>
+          <li><a href="https://www.anthropic.com/legal/supported-regions" rel="nofollow noopener" target="_blank">Anthropic. Supported Regions Policy</a></li>
+          <li><a href="https://support.apple.com/ru-ru/118610" rel="nofollow noopener" target="_blank">Служба поддержки Apple. Подробнее о добавлении и редактировании виджетов на iPhone</a>; <a href="https://support.google.com/android/answer/9450271?hl=ru" rel="nofollow noopener" target="_blank">Справка Android. Как добавить приложения, ярлыки и виджеты на главный экран</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон от 21.11.2011 № 323-ФЗ «Об основах охраны здоровья граждан в Российской Федерации», статья 13 «Соблюдение врачебной тайны»</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-sozdat-svoy-vidzhet-na-telefone" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-sozdat-svoy-vidzhet-na-telefone" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kak-sozdat-svoy-vidzhet-na-telefone" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kak-sozdat-svoy-vidzhet-na-telefone" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это за виджеты</a></li>
+    <li><a href="#kak-sdelat" data-toc="kak-sdelat">3. Как сделать виджет</a></li>
+    <li><a href="#dobavit" data-toc="dobavit">4. Как добавить на экран</a></li>
+    <li><a href="#dostup" data-toc="dostup">5. Что виджет видит</a></li>
+    <li><a href="#limity" data-toc="limity">6. Лимиты и обновление</a></li>
+    <li><a href="#rossiya" data-toc="rossiya">7. Россия и врачам</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

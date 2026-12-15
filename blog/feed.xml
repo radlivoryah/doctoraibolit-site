@@ -47,6 +47,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-pereskaza-video-i-teksta.png" type="image/png"/>
 </item>
 <item>
+<title>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</title>
+<link>https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html</guid>
+<pubDate>Tue, 15 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Свой виджет на телефоне теперь можно описать словами, и нейросеть Claude соберет его сама. Разбираем новинку Anthropic от 14 декабря 2026 года: что умеют такие виджеты, как добавить их на iPhone и Android, что они видят, сколько расходуют лимита и почему врачу не стоит выводить на них данные пациентов.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-sozdat-svoy-vidzhet-na-telefone.png" type="image/png"/>
+</item>
+<item>
 <title>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</title>
 <link>https://khairovmultiverse.com/blog/gpt-6-3-astra-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/gpt-6-3-astra-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Нейросеть помогает учиться, если она спрашивает и проверяет, а не решает за вас. 10 сценариев с готовыми запросами: объяснение темы, разбор ошибок, план к экзамену, карточки, язык, конспект, доклад, источники, устный ответ, расписание. Плюс честно о выдуманных ссылках, правилах школы и возрасте.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-ucheby.png" type="image/png"/>
-</item>
-<item>
-<title>ИИ-агент простыми словами: чем отличается от чат-бота</title>
-<link>https://khairovmultiverse.com/blog/ii-agent-chto-eto-prostymi-slovami.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-chto-eto-prostymi-slovami.html</guid>
-<pubDate>Thu, 26 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Чат-бот отвечает на сообщение и ждет следующего, а ИИ-агент получает цель и сам делает шаги: планирует, работает с почтой, календарем и файлами, проверяет результат и помнит контекст. Разбираем, из чего он состоит, где ошибается, какие доступы ему давать и с чего начать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-chto-eto-prostymi-slovami.png" type="image/png"/>
 </item>
 </channel>
 </rss>
