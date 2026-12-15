@@ -39,7 +39,7 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
       <label class="field"><span>Кто ты и чем занимаешься</span><textarea name="job" required maxlength="500" placeholder="Например: стоматолог, свой кабинет на два кресла. Или: салон красоты, три мастера"></textarea></label>
       <label class="field"><span>Что съедает твое время</span><textarea name="task" required maxlength="1000" placeholder="Например: ответы клиентам, запись, блог, отчеты. Пиши как есть, разберемся вместе"></textarea></label>
       <label class="field"><span>Твой запрос <small>(необязательно)</small></span><textarea name="request" maxlength="1000" placeholder="Если уже есть идея, что поручить агенту, опиши ее здесь"></textarea></label>
-      <label class="field"><span>Куда тебе написать</span><input name="contact" required maxlength="100" placeholder="Ник в Telegram или телефон"></label>
+      <label class="field"><span>Telegram или телефон</span><input name="contact" required maxlength="100" placeholder="@ник или +7 900 000-00-00"></label>
       <label class="hp" aria-hidden="true">Не заполняй это поле<input name="website" tabindex="-1" autocomplete="off"></label>
       <label class="consent"><input type="checkbox" name="consent" value="yes" required>
         <span>Даю <a href="/docs/soglasie-zayavka.html">согласие на обработку персональных данных</a> из этой формы, чтобы со мной связались, разобрали задачу и прислали предложение. <a href="/docs/privacy.html">Политика конфиденциальности</a>.</span>
@@ -47,6 +47,7 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
       <button class="btn" type="submit" disabled>Отправить заявку</button>
       <p class="note">Не пиши здесь данные пациентов и клиентов. Форма может не работать с включенным VPN: если не отправляется, выключи его и нажми еще раз.</p>
     </form>
+    <div class="tg-alt" id="tg-alt"><p>Удобнее в Telegram? Бот задаст те же вопросы, а контакт возьмет из Telegram.</p><a class="btn ghost" id="tg-alt-link" href="https://t.me/doctorAImetod_bot?start=zayavka-razbor-site">Оставить заявку в Telegram</a></div>
   </div>
 </div></section>
 

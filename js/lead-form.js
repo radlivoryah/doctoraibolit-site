@@ -36,6 +36,20 @@
     input.type = 'hidden'; input.name = n; input.value = value;
     form.appendChild(input);
   });
+  // Block the visitor came from (/razbor/?from=biznes): it goes to the request as utm_content
+  // and to the Telegram button as the deep link tag, so both show where the request came from.
+  var from = query.get('from') || draft.from;
+  if (from && /^[a-z0-9]{1,20}$/.test(from)) {
+    var tg = document.getElementById('tg-alt-link');
+    if (tg) tg.href = tg.href.replace(/zayavka-razbor-[a-z0-9]+$/, 'zayavka-razbor-' + from);
+    if (!form.elements.utm_content) {
+      var mark = document.createElement('input');
+      mark.type = 'hidden'; mark.name = 'utm_content'; mark.value = from;
+      form.appendChild(mark);
+    }
+  } else {
+    from = '';
+  }
   var code = query.get('r');
   if (code === 'ok') {
     document.getElementById('lead-ok').hidden = false;
@@ -51,7 +65,7 @@
     FIELDS.forEach(function (n) { if (draft[n]) form.elements[n].value = draft[n]; });
   }
   form.addEventListener('submit', function () {
-    var next = {};
+    var next = { from: from };
     FIELDS.concat(UTM).forEach(function (n) {
       if (form.elements[n]) next[n] = form.elements[n].value;
     });

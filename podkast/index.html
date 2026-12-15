@@ -100,6 +100,8 @@ h1 em{font-style:normal;color:var(--acc);display:block}
 .formbox .btn{width:100%}
 .formbox .btn[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
 .note{color:var(--mut);font-size:13px;margin-top:12px}
+.tg-alt{margin-top:22px;padding-top:20px;border-top:1px solid #2F3D44}
+.tg-alt p{color:var(--mut);font-size:15px;margin-bottom:12px}
 .msg{border-radius:14px;padding:16px 18px;margin-bottom:18px;font-weight:600}
 .msg.err{background:#FF7A7A14;border:1px solid #FF7A7A55;color:var(--err)}
 .msg.ok{background:#2BD4A014;border:1px solid #2BD4A066;color:var(--txt)}
@@ -221,7 +223,7 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
       <label class="field"><span>Как вас зовут</span><input name="name" required maxlength="100" autocomplete="name"></label>
       <label class="field"><span>Чем занимаетесь</span><textarea name="who" required maxlength="1000" placeholder="Профессия, дело, чем живете"></textarea></label>
       <label class="field"><span>О чем хотите поговорить</span><textarea name="topic" required maxlength="1500" placeholder="Тема, история или спор, который давно хочется вынести на разговор"></textarea></label>
-      <label class="field"><span>Как с вами связаться</span><input name="contact" required maxlength="100" placeholder="Ник в Telegram или телефон"></label>
+      <label class="field"><span>Telegram или телефон</span><input name="contact" required maxlength="100" placeholder="@ник или +7 900 000-00-00"></label>
       <label class="field"><span>Ссылка на соцсети <small>(необязательно)</small></span><input name="social" maxlength="300" inputmode="url" placeholder="Instagram, Telegram-канал, сайт"></label>
       <label class="hp" aria-hidden="true">Не заполняйте это поле<input name="website" tabindex="-1" autocomplete="off"></label>
       <label class="consent"><input type="checkbox" name="consent" value="yes" required>
@@ -231,6 +233,7 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
       <p class="note">Форма может не работать с включенным VPN. Если не отправляется, выключите его и нажмите еще раз.</p>
       <p class="note">Заявки Ильдар и Зоя читают сами. Отвечают, если тема подходит для ближайших выпусков.</p>
     </form>
+    <div class="tg-alt"><p>Удобнее в Telegram? Бот задаст те же вопросы, а контакт возьмет из Telegram.</p><a class="btn ghost" href="https://t.me/doctorAImetod_bot?start=zayavka-podkast-site">Оставить заявку в Telegram</a></div>
   </div>
 </div></section>
 

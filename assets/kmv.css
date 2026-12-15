@@ -147,6 +147,10 @@ a.card:hover .arr,a.person:hover .arr{transform:translateX(4px)}
 .consent a{color:var(--acc);text-decoration:underline}
 .formbox .btn{border:0;cursor:pointer;font:inherit;font-weight:700}
 .formbox .btn[disabled]{opacity:.45;cursor:not-allowed}
+.tg-alt{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.tg-alt p{color:var(--mut);font-size:15px;margin:0 0 12px}
+.tg-alt .btn{width:100%;text-align:center}
+.formbox .tg-alt .btn.ghost{border:1px solid var(--line2)}
 .msg{border-radius:14px;padding:14px 16px;margin-bottom:16px;font-weight:600}
 .msg.err{border:1px solid var(--err);color:var(--err)}
 .msg.ok{border:1px solid var(--acc)}
