@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</title>
+<meta name="description" content="Для нейросети на своем компьютере главное в видеокарте объем видеопамяти: модель должна в нее поместиться. Разбираем, как посчитать память под модель, что дают 8, 12, 16 и 32 ГБ, подойдут ли AMD и Mac и как проверить, что нейросеть работает на видеокарте." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-15" />
+<meta name="updated" content="2026-12-15" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html" />
+<meta property="og:title" content="Видеокарта для нейросетей: считаем гигабайты, а не мегагерцы" />
+<meta property="og:description" content="Почему для нейросети дома важна видеопамять, сколько ее нужно под модели 8B, 14B, 32B и 70B и как проверить, что модель целиком на видеокарте." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/videokarta-dlya-neyrosetey.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-15" />
+<meta property="article:modified_time" content="2026-12-15" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/videokarta-dlya-neyrosetey.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html#article",
+   "headline": "Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать",
+   "description": "Для нейросети на своем компьютере главное в видеокарте объем видеопамяти: модель должна в нее поместиться. Разбираем, как посчитать память под модель, что дают 8, 12, 16 и 32 ГБ, подойдут ли AMD и Mac и как проверить, что нейросеть работает на видеокарте.",
+   "image": "https://khairovmultiverse.com/blog/img/videokarta-dlya-neyrosetey.png",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT15M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать",
+     "item": "https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая видеокарта нужна для нейросетей?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Та, в чью память поместится нужная вам модель вместе с контекстом. Веса модели 8B в 4 битах занимают 4-5 ГБ, 14B в 4 битах около 7-9 ГБ: в первом случае можно рассматривать карту на 8 ГБ, во втором на 12 ГБ. Хватит ли памяти на деле, зависит от версии модели и длины контекста. Свою карту найдите в списке поддержки Ollama, а для LM Studio сверьтесь с системными требованиями."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько видеопамяти нужно для нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Прикидка по документации Hugging Face: 2 байта на параметр в 16-битном виде, 1 байт в 8-битном и около половины байта в 4-битном. Плюс память на контекст: по документации Ollama, чем больше контекст, тем больше нужно памяти. Для Windows LM Studio рекомендует от 4 ГБ выделенной видеопамяти."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Хватит ли 8 ГБ видеопамяти для нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Веса модели 8B в 4-битной версии занимают 4-5 ГБ, так что на карту 8 ГБ они помещаются. С длинным контекстом и моделями крупнее памяти может не хватить, и модель целиком или частично окажется в оперативной памяти. Как легла модель, покажет ollama ps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Подойдет ли видеокарта AMD для нейросетей?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, если она есть в списке поддерживаемых. Ollama работает с Radeon RX серий 9000, 7000 и частью 6000 через ROCm, а на Windows и Linux еще и через Vulkan. Для любой марки сверяйте точное название карты и требования к драйверу в документации Ollama."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужна ли видеокарта, чтобы пользоваться ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если ответ целиком формируется на сервере сервиса, отдельная видеокарта на вашем компьютере для вычислений модели не нужна, нужен интернет. Локально, например через Ollama или LM Studio, модель можно запустить и на процессоре, но для лучшей скорости Ollama советует загружать ее целиком в видеопамять."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что делать, если модель не помещается в видеокарту?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Взять версию модели меньше по числу параметров или с меньшим числом бит, уменьшить контекст в настройках или смириться с тем, что часть модели будет считать процессор. Проверить, как модель загрузилась, можно командой ollama ps."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>7</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>8</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>10</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 15 мин · обновлено 15 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</h1>
+        <p class="lede">Хотите запускать нейросеть у себя на компьютере, без облака и подписки, и не понимаете, за что платить в видеокарте? Объясняем, почему решает объем видеопамяти, как его посчитать под конкретную модель и как проверить, что все работает.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/videokarta-dlya-neyrosetey.png" alt="Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#zachem">Почему главное видеопамять</a></li>
+  <li><a href="#skolko-pamyati">Сколько памяти под модель</a></li>
+  <li><a href="#8-12-16-32">Что дают 8, 12, 16 и 32 ГБ</a></li>
+  <li><a href="#nvidia-amd">NVIDIA, AMD или Intel</a></li>
+  <li><a href="#mac-noutbuk">Mac и ноутбук без видеокарты</a></li>
+  <li><a href="#obuchenie">Для обучения нужно больше</a></li>
+  <li><a href="#proverit">Как проверить работу на видеокарте</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Для нейросети на своем компьютере в видеокарте главное объем видеопамяти (VRAM): чем больше модель, тем больше нужно памяти. Ollama может загрузить модель целиком в видеопамять, целиком в оперативную память или разделить между ними, а для лучшей скорости ее документация советует не выгружать модель на процессор. По документации Hugging Face, модель на 8 миллиардов параметров занимает около 16 ГБ в обычном 16-битном виде, около 8 ГБ в 8-битном и 4-5 ГБ в 4-битном, плюс память на контекст разговора. LM Studio для Windows рекомендует от 4 ГБ выделенной видеопамяти, а свежие RTX 50 выпускаются с памятью от 8 до 32 ГБ. Если ответ целиком формирует сервер, как у облачных чат-ботов, видеокарта вашего компьютера для этого не нужна.</p></div>
+
+        <p>Открываете магазин, а там частоты, ядра, шины, трассировка лучей, «ИИ-производительность» в непонятных единицах, и все это написано для геймеров. Для нейросети почти все эти цифры вторичны, потому что первый вопрос у нее простой: влезет модель в память карты или не влезет. Ниже по порядку: как прикинуть нужный объем, что дают 8, 12, 16 и 32 ГБ, что с AMD и Mac и как убедиться, что модель работает на видеокарте. Опираемся на документацию Hugging Face, Ollama, LM Studio и страницы NVIDIA, ссылки в конце, данные на 15 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Для запуска нейросети дома в видеокарте смотрят в первую очередь на объем видеопамяти, а не на частоты.</li>
+          <li>Прикидка по Hugging Face: 2 байта на параметр в 16-битном виде, 1 байт в 8-битном, около половины байта в 4-битном.</li>
+          <li>Сверху нужна память на контекст: чем длиннее разговор или документ, тем больше.</li>
+          <li>Ollama может разделить модель между видеопамятью и оперативной памятью, а для лучшей скорости советует не выгружать ее на процессор.</li>
+          <li>В списках Ollama есть карты NVIDIA (от старых GTX до RTX 50) и AMD (через ROCm, плюс поддержка через Vulkan); на Mac модели ускоряет встроенная графика чипов Apple.</li>
+          <li>Если ответ целиком формирует сервер облачного сервиса, видеокарта вашего компьютера не нужна.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Видеопамять, VRAM</dt><dd>Собственная память видеокарты. Сюда загружается модель, чтобы видеокарта могла быстро с ней считать.</dd>
+          <dt>Параметры модели</dt><dd>Числа внутри нейросети, которые она выучила. «8B» в названии значит 8 миллиардов параметров.</dd>
+          <dt>Квантование</dt><dd>Хранение параметров меньшим числом бит, например 4 вместо 16. Модель занимает меньше памяти; как меняются точность и скорость, зависит от способа квантования.</dd>
+          <dt>Контекст</dt><dd>Сколько текста модель держит в памяти за один раз: ваш вопрос, историю разговора, вложенный документ. Измеряется в токенах.</dd>
+          <dt>CUDA</dt><dd>Вычислительная платформа NVIDIA, через которую программы для нейросетей работают с видеокартами этой марки.</dd>
+        </dl>
+
+        <h2 id="zachem" data-short="Почему главное видеопамять">Зачем нейросети видеокарта и почему главное видеопамять?</h2>
+        <p>Видеокарта нужна, чтобы считать ответ быстро, а видеопамять решает, сможет ли она считать модель целиком. Языковая модель это огромный набор чисел, и при каждом ответе программа проходит по ним снова и снова. Пока все числа лежат в памяти видеокарты, считает она. Если места не хватает, Ollama может загрузить модель целиком в оперативную память или разделить ее между оперативной и видеопамятью.</p>
+        <p>В документации Ollama это видно прямо: команда <code>ollama ps</code> показывает, где лежит загруженная модель. «100% GPU» значит, что модель целиком в видеокарте, «100% CPU», что целиком в оперативной памяти, а запись вроде «48%/52% CPU/GPU» означает, что модель разделили. Там же совет для лучшей скорости: не выгружать модель на процессор.</p>
+        <div class="hl-frame"><p><b>Для нейросети дома первый вопрос к видеокарте не «насколько она быстрая», а «поместится ли в нее модель».</b></p></div>
+
+        <h2 id="skolko-pamyati" data-short="Сколько памяти под модель">Сколько видеопамяти нужно для нейросети?</h2>
+        <p>Сначала оцените, сколько займут веса модели, а сверху нужна память на контекст, и чем он длиннее, тем ее больше. Веса считаются просто. Hugging Face пишет, что модели обычно загружают в формате bf16, это 2 байта на параметр, и приводит пример: модели на 8 миллиардов параметров нужно около 16 ГБ под веса в bf16, около 8 ГБ в 8 битах и 4-5 ГБ в 4 битах. Меньше бит означает меньше памяти ценой части точности, и у каждого способа квантования свой компромисс между памятью, скоростью и точностью.</p>
+        <p>По тому же правилу можно прикинуть и модели крупнее. Ниже наш расчет, не замер: точный размер файла у каждой модели свой и указан на ее странице.</p>
+        <table>
+          <thead><tr><th>Размер модели</th><th>16 бит (bf16)</th><th>8 бит</th><th>4 бита</th></tr></thead>
+          <tbody>
+            <tr><td>8B</td><td>около 16 ГБ</td><td>около 8 ГБ</td><td>4-5 ГБ</td></tr>
+            <tr><td>14B</td><td>около 28 ГБ</td><td>около 14 ГБ</td><td>около 7-9 ГБ</td></tr>
+            <tr><td>32B</td><td>около 64 ГБ</td><td>около 32 ГБ</td><td>около 16-20 ГБ</td></tr>
+            <tr><td>70B</td><td>около 140 ГБ</td><td>около 70 ГБ</td><td>около 35-44 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Строка 8B по примеру Hugging Face. Остальные строки наш пересчет: значения для 8B умножены на отношение числа параметров к 8 миллиардам и округлены, например для 70B в 4 битах вышло от 35 до 43,75 ГБ. Только веса, без памяти на контекст. Для сравнения: в примере из документации Ollama модель llama3:70b занимает 42 ГБ.</p>
+        <p>Контекст добавляет свое. В документации Ollama сказано, что больший контекст увеличивает потребность в памяти, и перед тем как его поднимать, нужно убедиться, что видеопамяти хватает. По умолчанию Ollama сама выбирает длину контекста по объему видеопамяти: меньше 24 ГиБ это 4 тысячи токенов, начиная с 24 ГиБ 32 тысячи, начиная с 48 ГиБ 256 тысяч. А для агентов, поиска в интернете и задач с кодом там же советуют ставить не меньше 64 тысяч токенов. Если вы хотите не просто болтать с моделью, а давать ей длинные документы или запускать агента, памяти понадобится больше, чем «весит» сама модель.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=videokarta-dlya-neyrosetey" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=videokarta-dlya-neyrosetey" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="8-12-16-32" data-short="Что дают 8, 12, 16 и 32 ГБ">Какая видеокарта нужна для нейросетей: что дают 8, 12, 16 и 32 ГБ?</h2>
+        <p>Ориентир простой: сначала выбираете, какие модели хотите запускать, потом карту с памятью под них и запасом на контекст. Для Windows LM Studio рекомендует от 4 ГБ выделенной видеопамяти и от 16 ГБ оперативной памяти, а требования конкретной модели могут быть выше. Если сопоставить объемы с прикидкой выше, только по весам получается так:</p>
+        <table>
+          <thead><tr><th>Видеопамять</th><th>Что поместится по прикидке</th></tr></thead>
+          <tbody>
+            <tr><td>8 ГБ</td><td>Веса 8B в 4 битах (4-5 ГБ)</td></tr>
+            <tr><td>12 ГБ</td><td>Веса 14B в 4 битах (около 7-9 ГБ)</td></tr>
+            <tr><td>16 ГБ</td><td>Веса 8B в 8 битах (около 8 ГБ) или 14B в 4 битах с большим запасом</td></tr>
+            <tr><td>32 ГБ</td><td>Веса 32B в 4 битах (около 16-20 ГБ)</td></tr>
+            <tr><td>32 ГБ и 70B</td><td>Веса 70B в 4 битах (35-44 ГБ) больше 32 ГБ: целиком в одну такую карту модель не помещается</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Вывод из таблицы выше (Hugging Face, наш пересчет). Хватит ли памяти на запуск, зависит от конкретной версии модели и длины контекста: колонка CONTEXT в ollama ps показывает длину в токенах, а не гигабайты, поэтому смотрите, загрузилась ли модель на «100% GPU».</p>
+        <p>Для понимания, какие объемы бывают у новых карт: по официальным страницам NVIDIA, у GeForce RTX 5090 32 ГБ памяти GDDR7, у RTX 5080 и RTX 5070 Ti по 16 ГБ, у RTX 5070 12 ГБ, RTX 5060 Ti выпускается в версиях на 16 и 8 ГБ, у RTX 5060 8 ГБ. По объему памяти RTX 5060 Ti на 16 ГБ и RTX 5080 попадают в одну строку таблицы, но судить по ней о скорости работы конкретной модели нельзя. Ценам на память и видеокарты посвящен отдельный разбор: <a href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html">рынок железа в 2026 году</a>.</p>
+        <div class="callout callout-note"><p>Обращайте внимание на точную версию карты: у одной и той же модели бывают варианты с разным объемом памяти, как у RTX 5060 Ti на 8 и 16 ГБ. Объем указан в характеристиках, в строке про память.</p></div>
+
+        <h2 id="nvidia-amd" data-short="NVIDIA, AMD или Intel">Какая видеокарта лучше для нейросетей: NVIDIA или AMD?</h2>
+        <p>Работают обе марки, но поддержка у Ollama описана по-разному: для NVIDIA таблица моделей от старых GTX до RTX 50, для AMD список отдельных карт Radeon RX серий 6000, 7000 и 9000 через ROCm и отдельно поддержка через Vulkan. Перед покупкой найдите точное название своей карты в списке и сверьте требования к драйверу. Ollama поддерживает видеокарты NVIDIA с compute capability 5.0 и выше (это поколение чипа, номер для своей карты NVIDIA публикует на отдельной странице) при драйвере версии 550 и новее. В таблице Ollama перечислены GeForce RTX 50, 40, 30 и 20, а также ряд старых GTX, от GTX 750 до GTX 1080 Ti.</p>
+        <p>Видеокарты AMD Ollama поддерживает через библиотеку ROCm, в списке Radeon RX серий 9000, 7000 и часть 6000 (от RX 6800), а также отдельные процессоры Ryzen AI (например, Ryzen AI Max и Ryzen AI 9), точное название сверяйте со списком Ollama. На Linux для этого нужен драйвер AMD ROCm v7, на Windows драйверы с поддержкой ROCm v7 / HIP7. Дополнительно на Windows и Linux работает поддержка через Vulkan: по документации Ollama, на Windows драйверы большинства производителей видеокарт уже идут с ней, а на Linux обычно нужно доустановить компоненты. Через Vulkan Ollama может работать и с видеокартами Intel, для них в документации есть ссылка на драйверы для Linux.</p>
+        <p>Карта в списке означает, что Ollama ее поддерживает. Для запуска конкретной модели нужны еще подходящий драйвер и достаточный объем памяти. Общих замеров скорости «NVIDIA против AMD» на нейросетях в документации нет, и придумывать их мы не будем.</p>
+
+        <h2 id="mac-noutbuk" data-short="Mac и ноутбук без видеокарты">Можно ли без видеокарты: Mac, ноутбук, облако?</h2>
+        <p>Можно, но у каждого варианта свои границы. На Mac с чипами Apple отдельной видеокарты нет: Ollama ускоряет модели на встроенной графике через Metal, а В требованиях LM Studio перечислены чипы Apple M1, M2, M3 и M4, нужна macOS 14 или новее, рекомендуется от 16 ГБ памяти. На Mac с 8 ГБ программа может работать, но разработчики советуют держаться небольших моделей и скромного контекста. Маков на процессорах Intel LM Studio сейчас не поддерживает.</p>
+        <p>На обычном ноутбуке без отдельной видеокарты проверьте, умеет ли программа работать со встроенной графикой (у Ollama для этого есть поддержка через Vulkan). Если нет, модель будет считать процессор. Где она в итоге разместилась, покажет колонка PROCESSOR в <code>ollama ps</code>. Нейропроцессор NPU в требованиях LM Studio и Ollama не назван, подробнее о нем в статье <a href="/blog/npu-chto-eto-v-kompyutere.html">NPU что это в компьютере</a>.</p>
+        <p>И самое частое недоразумение: если ответ целиком формирует сервер компании, как у облачных чат-ботов вроде ChatGPT, Claude, Алисы и ГигаЧата, видеокарта вашего компьютера для вычислений модели не нужна, компьютер только отправляет вопрос и показывает ответ. Локально модель можно запустить и на процессоре, но для лучшей скорости Ollama советует по возможности загружать ее целиком в видеопамять. Если думаете о полноценной домашней машине под нейросети, сравнение Mac mini, DGX Spark и своей сборки здесь: <a href="/blog/svoy-ii-server-doma.html">свой ИИ-сервер дома</a>.</p>
+
+        <h2 id="obuchenie" data-short="Для обучения нужно больше">Видеокарта для обучения нейронных сетей: сколько нужно памяти?</h2>
+        <p>Намного больше, чем для запуска готовой модели. Hugging Face раскладывает память при обучении так: веса в смешанной точности занимают 6 байт на параметр (две копии, 16-битная и 32-битная), состояния оптимизатора Adam еще 8 байт, градиенты еще 4 байта. Это 18 байт на параметр вместо 2 при обычном запуске в bf16, и сверху еще промежуточные расчеты, которые растут с размером пакета данных и длиной текста.</p>
+        <p>Отсюда практический вывод: если вам нужно пользоваться готовыми моделями, считайте память по таблице запуска выше. Обучение и дообучение моделей это отдельная задача со своими приемами экономии памяти, и под нее карту подбирают по документации конкретного метода.</p>
+
+        <h2 id="proverit" data-short="Как проверить работу на видеокарте">Как проверить, что нейросеть работает на видеокарте?</h2>
+        <p>Если пользуетесь Ollama, достаточно одной команды. Порядок такой:</p>
+        <ol class="steps">
+          <li>Запустите модель и задайте ей любой вопрос, чтобы она загрузилась.</li>
+          <li>В терминале выполните <code>ollama ps</code>.</li>
+          <li>Посмотрите колонку PROCESSOR: «100% GPU» значит, что модель целиком в видеокарте.</li>
+          <li>Запись вроде «48%/52% CPU/GPU» значит, что часть модели в оперативной памяти, а часть в видеопамяти. Видеокарта работает и так, но если хотите, чтобы модель была целиком в видеопамяти, возьмите версию меньше или с меньшим числом бит, или уменьшите контекст.</li>
+          <li>В той же таблице есть колонка CONTEXT: она показывает выделенную длину контекста в токенах, а не гигабайты.</li>
+        </ol>
+        <p>Видеокарта не определилась вовсе? В документации Ollama есть таблица поддерживаемых моделей карт и требования к драйверу, начните с них. О том, как вообще безопасно устроить работу с моделью на своем компьютере, какие папки ей открывать и что не давать, есть отдельный разбор: <a href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html">как работать с нейросетью на своем компьютере</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: выбрать видеокарту для нейросетей</h2>
+        <ul class="checklist">
+          <li>Решите, какие модели хотите запускать: размер в миллиардах параметров (8B, 14B, 32B) и число бит.</li>
+          <li>Прикиньте вес: 2 байта на параметр в 16 битах, 1 байт в 8 битах, около половины байта в 4 битах.</li>
+          <li>Добавьте запас на контекст, особенно если нужны длинные документы или агенты.</li>
+          <li>Ищите в характеристиках строку с объемом памяти и точную версию карты.</li>
+          <li>Для Ollama найдите точную модель карты и требования к драйверу в разделе Hardware support, для LM Studio сверьтесь с системными требованиями.</li>
+          <li>После запуска проверьте <code>ollama ps</code>: «100% GPU» значит, что модель целиком в видеопамяти.</li>
+          <li>Если ответ формирует сервер облачного сервиса, видеокарта вашего компьютера для этого не нужна.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает документацию Hugging Face, Ollama, LM Studio и страницы NVIDIA на 15 декабря 2026 года. Таблицы объема памяти это прикидка по правилу из документации, а не замер: точный размер модели смотрите на ее странице, списки поддерживаемых карт и требования компании регулярно обновляют. Сами мы видеокарты не тестировали.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая видеокарта нужна для нейросетей?</summary><p>Та, в чью память поместится нужная вам модель вместе с контекстом. Веса модели 8B в 4 битах занимают 4-5 ГБ, 14B в 4 битах около 7-9 ГБ: в первом случае можно рассматривать карту на 8 ГБ, во втором на 12 ГБ. Хватит ли памяти на деле, зависит от версии модели и длины контекста. Свою карту найдите в списке поддержки Ollama, а для LM Studio сверьтесь с системными требованиями.</p></details>
+        <details class="faq"><summary>Сколько видеопамяти нужно для нейросети?</summary><p>Прикидка по документации Hugging Face: 2 байта на параметр в 16-битном виде, 1 байт в 8-битном и около половины байта в 4-битном. Плюс память на контекст: по документации Ollama, чем больше контекст, тем больше нужно памяти. Для Windows LM Studio рекомендует от 4 ГБ выделенной видеопамяти.</p></details>
+        <details class="faq"><summary>Хватит ли 8 ГБ видеопамяти для нейросети?</summary><p>Веса модели 8B в 4-битной версии занимают 4-5 ГБ, так что на карту 8 ГБ они помещаются. С длинным контекстом и моделями крупнее памяти может не хватить, и модель целиком или частично окажется в оперативной памяти. Как легла модель, покажет ollama ps.</p></details>
+        <details class="faq"><summary>Подойдет ли видеокарта AMD для нейросетей?</summary><p>Да, если она есть в списке поддерживаемых. Ollama работает с Radeon RX серий 9000, 7000 и частью 6000 через ROCm, а на Windows и Linux еще и через Vulkan. Для любой марки сверяйте точное название карты и требования к драйверу в документации Ollama.</p></details>
+        <details class="faq"><summary>Нужна ли видеокарта, чтобы пользоваться ChatGPT?</summary><p>Если ответ целиком формируется на сервере сервиса, отдельная видеокарта на вашем компьютере для вычислений модели не нужна, нужен интернет. Локально, например через Ollama или LM Studio, модель можно запустить и на процессоре, но для лучшей скорости Ollama советует загружать ее целиком в видеопамять.</p></details>
+        <details class="faq"><summary>Что делать, если модель не помещается в видеокарту?</summary><p>Взять версию модели меньше по числу параметров или с меньшим числом бит, уменьшить контекст в настройках или смириться с тем, что часть модели будет считать процессор. Проверить, как модель загрузилась, можно командой ollama ps.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://huggingface.co/docs/transformers/main/en/quantization/overview" rel="nofollow noopener" target="_blank">Hugging Face Transformers. Quantization: overview (2 байта на параметр, пример модели 8B в 16, 8 и 4 битах)</a>; <a href="https://huggingface.co/docs/transformers/main/en/model_memory_anatomy" rel="nofollow noopener" target="_blank">Model training anatomy (память при обучении)</a></li>
+          <li><a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Ollama. Hardware support (NVIDIA, AMD ROCm, Metal, Vulkan)</a></li>
+          <li><a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">Ollama. Context length</a>; <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama FAQ (как узнать, загружена ли модель в видеокарту)</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">LM Studio. System Requirements</a></li>
+          <li>NVIDIA, характеристики GeForce RTX 50: <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/" rel="nofollow noopener" target="_blank">RTX 5090</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/" rel="nofollow noopener" target="_blank">RTX 5080</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/" rel="nofollow noopener" target="_blank">RTX 5070 Family</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/" rel="nofollow noopener" target="_blank">RTX 5060 Family</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="videokarta-dlya-neyrosetey" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+    <a class="rel" href="/blog/npu-chto-eto-v-kompyutere.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</b></a>
+    <a class="rel" href="/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=videokarta-dlya-neyrosetey" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=videokarta-dlya-neyrosetey" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=videokarta-dlya-neyrosetey" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#zachem" data-toc="zachem">2. Почему главное видеопамять</a></li>
+    <li><a href="#skolko-pamyati" data-toc="skolko-pamyati">3. Сколько памяти под модель</a></li>
+    <li><a href="#8-12-16-32" data-toc="8-12-16-32">4. Что дают 8, 12, 16 и 32 ГБ</a></li>
+    <li><a href="#nvidia-amd" data-toc="nvidia-amd">5. NVIDIA, AMD или Intel</a></li>
+    <li><a href="#mac-noutbuk" data-toc="mac-noutbuk">6. Mac и ноутбук без видеокарты</a></li>
+    <li><a href="#obuchenie" data-toc="obuchenie">7. Для обучения нужно больше</a></li>
+    <li><a href="#proverit" data-toc="proverit">8. Как проверить работу на видеокарте</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
