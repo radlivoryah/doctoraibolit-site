@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>ИИ-агент Алиса «Действуй!»: как поручить звонок в ресторан или клинику</title>
+<link>https://khairovmultiverse.com/blog/ii-agent-alisa-zvonit-za-vas.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-alisa-zvonit-za-vas.html</guid>
+<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Да, Алиса AI может позвонить за вас: агент «Действуй!» бронирует столик, записывает к врачу и уточняет детали, работает в России с опцией Алиса Плюс. Разбираем, как поручить звонок, кто отвечает за результат и как клинике говорить с таким звонящим.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-alisa-zvonit-za-vas.png" type="image/png"/>
+</item>
+<item>
 <title>Для чего используют нейросети: что показал отчет Google по 60 млн обращений</title>
 <link>https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Локальная модель не отправляет ваши тексты в интернет, а облачный агент на вашем компьютере отправляет все, что прочитал. Разбираем, какие папки и права давать нейросети, зачем отдельный пользователь, бэкап перед работой агента и шифрование диска BitLocker или FileVault.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" type="image/png"/>
-</item>
-<item>
-<title>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</title>
-<link>https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/limity-i-tokeny-neyroseti.html</guid>
-<pubDate>Mon, 30 Nov 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Лимит кончается не от числа вопросов, а от их веса в токенах: длинный чат заново тянет всю переписку. Разбираем, что такое токен и контекстное окно, какие лимиты у ChatGPT, Claude, Gemini и DeepSeek и 7 способов их беречь.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/limity-i-tokeny-neyroseti.png" type="image/png"/>
 </item>
 </channel>
 </rss>
