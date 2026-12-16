@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>Польза и вред нейросетей: отучают ли они думать</title>
+<link>https://khairovmultiverse.com/blog/polza-i-vred-neyrosetey.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/polza-i-vred-neyrosetey.html</guid>
+<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Нейросеть полезна как черновик, проверка и репетитор, но после готовых ответов самому бывает труднее. Что написала OpenAI, что показали опыты со школьниками, студентами и взрослыми, чего ученые пока не знают, и три запроса, чтобы думать самому.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/polza-i-vred-neyrosetey.png" type="image/png"/>
+</item>
+<item>
 <title>ИИ-агент Алиса «Действуй!»: как поручить звонок в ресторан или клинику</title>
 <link>https://khairovmultiverse.com/blog/ii-agent-alisa-zvonit-za-vas.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-alisa-zvonit-za-vas.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Для домашнего ИИ-сервера решает память, в которую влезет модель. Mac mini дает до 64 ГБ общей памяти и тишину, DGX Spark 128 ГБ под модели до 200 млрд параметров, Jetson подходит для небольших проектов, своя сборка гибче. Сравниваем по официальным данным: память, цены, шум и потребление.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/svoy-ii-server-doma.png" type="image/png"/>
-</item>
-<item>
-<title>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</title>
-<link>https://khairovmultiverse.com/blog/rynok-zheleza-2026-pochemu-podorozhali.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/rynok-zheleza-2026-pochemu-podorozhali.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Память, SSD и видеокарты дорожают, потому что дата-центры под нейросети скупают серверную DRAM, HBM и корпоративные SSD, а производители отдают им мощности. Разбираем контрактные цены 2025-2026, отчеты Micron, SK hynix, NVIDIA и что это значит для обычного железа.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/rynok-zheleza-2026-pochemu-podorozhali.png" type="image/png"/>
 </item>
 </channel>
 </rss>
