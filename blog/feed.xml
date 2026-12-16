@@ -67,6 +67,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/dlya-chego-ispolzuyut-neyroseti.png" type="image/png"/>
 </item>
 <item>
+<title>Deep Research: что это за режим нейросети и как проверять его отчеты</title>
+<link>https://khairovmultiverse.com/blog/deep-research-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/deep-research-chto-eto.html</guid>
+<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Deep Research это режим, в котором нейросеть проводит серию поисков и собирает отчет. Где он есть в ChatGPT, Gemini и Claude, что известно о лимитах, почему отчет со ссылками ошибается и как его проверить.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/deep-research-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</title>
 <link>https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/videokarta-dlya-neyrosetey.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Бесплатно и на русском фото делают Алиса AI, Шедеврум и ГигаЧат с Кандинским, из зарубежных Pixlr и Fotor. Разбираем, что каждый умеет (генерация, фон, реставрация, оживление), лимиты, вход, права на картинки, 4 готовых промпта и какие фото не загружать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-foto-besplatno.png" type="image/png"/>
-</item>
-<item>
-<title>Алиса AI: что умеет и как включить режим «Эксперт»</title>
-<link>https://khairovmultiverse.com/blog/alisa-ai-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/alisa-ai-chto-umeet.html</guid>
-<pubDate>Sat, 05 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Алиса AI: нейросеть Яндекса в чате, приложении, Браузере и на Станции. Бесплатно пишет тексты, читает файлы и фото, ищет со ссылками. Разбираем, что дает Алиса Плюс за 199 ₽, как включить режим «Эксперт» и что не отправлять в чат.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/alisa-ai-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>
