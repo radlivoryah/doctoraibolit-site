@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</title>
+<meta name="description" content="Проверьте видеокарту от простого к нагрузке: состояние в Windows, модель и память, обычная игра, короткий стресс-тест, проверка видеопамяти. Разбираем, где смотреть предел температуры своей карты, чем hotspot отличается от температуры GPU и как выглядят артефакты." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-16" />
+<meta name="updated" content="2026-12-16" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-proverit-videokartu.html" />
+<meta property="og:title" content="Видеокарта живая или нет: проверка за один вечер" />
+<meta property="og:description" content="Что посмотреть в Windows, когда остановить FurMark и почему артефакты бывают не из-за карты." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-proverit-videokartu.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-proverit-videokartu.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-16" />
+<meta property="article:modified_time" content="2026-12-16" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-proverit-videokartu.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-proverit-videokartu.html#article",
+   "headline": "Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты",
+   "description": "Проверьте видеокарту от простого к нагрузке: состояние в Windows, модель и память, обычная игра, короткий стресс-тест, проверка видеопамяти. Разбираем, где смотреть предел температуры своей карты, чем hotspot отличается от температуры GPU и как выглядят артефакты.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-proverit-videokartu.png",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-proverit-videokartu.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты",
+     "item": "https://khairovmultiverse.com/blog/kak-proverit-videokartu.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как проверить видеокарту на ноутбуке с Windows 11?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Начните с Диспетчера задач и Диспетчера устройств: там видны загрузка, видеопамять и коды ошибок. Потом запустите обычную игру на штатной зарядке и следите за температурой. FurMark запускайте, только если игра прошла без сбоев, вы знаете предел температуры и видите ее на экране. Не отходите от ноутбука во время теста."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какая температура hotspot у видеокарты нормальная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от модели. Для серии Radeon RX 5700 AMD называла ожидаемой температуру до 110 °C в играх, но это не норма для всех карт. Hotspot показывает самую горячую точку чипа, поэтому он бывает выше обычной температуры GPU. Предел уточняйте у производителя своей модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли FurMark сломать видеокарту?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Обещать, что риска нет, нельзя. В описании версии 1.9.0 разработчик сам пишет, что тест ведет к максимальной температуре чипа и цепей питания. Поэтому не запускайте его на разогнанной карте и со слабым блоком питания, следите за температурой и останавливайте при первом сбое."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько минут держать стресс-тест?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для FurMark на прочитанных страницах разработчика срока нет. Практично смотреть не на часы, а на температуру: вышла на полку ниже предела, сбоев нет, можно заканчивать. Это не гарантия на долгую нагрузку. Для memtest_vulkan срок назван авторами: не меньше 6 минут."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Артефакты на экране: видеокарте конец?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не обязательно, по виду искажений причину точно не определить. Проверьте по очереди кабель, монитор, драйвер, программу и разгон. Если сбой остался, а тест видеопамяти показывает ошибки, несите карту в сервис или сдавайте по гарантии."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>11</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>14</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 16 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</h1>
+        <p class="lede">Купили карту с рук, по экрану пошли квадраты или просто хочется понять, все ли с ней в порядке? Вот порядок проверки от простого к нагрузке: что смотреть, когда остановиться и чего тест не покажет.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-proverit-videokartu.png" alt="Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#windows">Проверка в Windows</a></li>
+  <li><a href="#model">Модель и память</a></li>
+  <li><a href="#furmark">Стресс-тест FurMark</a></li>
+  <li><a href="#temperatura">Температура и hotspot</a></li>
+  <li><a href="#artefakty">Артефакты и видеопамять</a></li>
+  <li><a href="#s-ruk">Покупка с рук и майнинг</a></li>
+  <li><a href="#neyroseti">Проверка для нейросетей</a></li>
+  <li><a href="#servis">Когда в сервис</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Начните со штатных средств Windows: видит ли система карту, нет ли кода ошибки, какая температура без нагрузки. Потом сверьте модель и объем памяти со страницей производителя и поиграйте в обычную игру. Если все спокойно, вы видите температуру и знаете предел своей модели, запустите стресс-тест под присмотром, а следом проверку видеопамяти. Без этих цифр стресс-тест пропустите. Чистый результат говорит, что за время проверки сбоев не нашлось, но будущего он не обещает.</p></div>
+
+        <p>Порядок здесь важнее программ. Если карта сыпет ошибками уже на рабочем столе, греть ее тестом незачем: сбой вы уже увидели, ищите причину. Где я опираюсь на документацию, стоит ссылка, где это просто удобный прием, так и написано.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Первый шаг бесплатный: Диспетчер задач и Диспетчер устройств.</li>
+          <li>Единой нормы температуры для всех видеокарт нет, предел ищите у производителя своей модели.</li>
+          <li>FurMark сильно нагружает карту. Оставлять его без присмотра не надо.</li>
+          <li>Полосы и квадраты на экране не всегда значат, что умерла карта.</li>
+          <li>Стресс-тест показывает состояние сейчас, а не прошлое карты.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>GPU</dt><dd>Графический процессор, главный чип видеокарты.</dd>
+          <dt>Видеопамять</dt><dd>Память на самой видеокарте. В Диспетчере задач у отдельной карты это выделенная память.</dd>
+          <dt>Hotspot</dt><dd>Самая горячая точка чипа по его датчикам. AMD называет ее еще Junction.</dd>
+          <dt>Артефакты</dt><dd>Лишнее в картинке: квадраты, полосы, рябь, цветные точки, которых там быть не должно.</dd>
+        </dl>
+
+        <h2 id="windows" data-short="Проверка в Windows">Как проверить видеокарту на компьютере с Windows 10 и 11 без программ?</h2>
+        <p>Откройте Диспетчер задач (Ctrl + Shift + Esc), вкладку «Производительность», и выберите слева свой GPU. Если драйвер это поддерживает, там видны загрузка и видеопамять, а у отдельной видеокарты может быть и температура.</p>
+        <p>Общая загрузка, как объясняет <a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/" rel="nofollow noopener" target="_blank">Microsoft</a>, это загрузка самого занятого блока карты, а не среднее по всем. А температура <a href="https://blogs.windows.com/windows-insider/2019/08/16/announcing-windows-10-insider-preview-build-18963/" rel="nofollow noopener" target="_blank">появилась в 2019 году</a> в тестовой сборке Windows 10, тогда только для отдельных видеокарт и с достаточно новым драйвером (WDDM 2.4 и выше). Если цифры нет, это еще не признак поломки.</p>
+        <p>Теперь Диспетчер устройств: раздел «Видеоадаптеры», правой кнопкой по карте, «Свойства», поле «Состояние устройства». Вот какие коды там могут встретиться и что о них пишет <a href="https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows" rel="nofollow noopener" target="_blank">справка Microsoft</a>:</p>
+        <table>
+          <thead><tr><th>Код</th><th>Что значит</th><th>С чего начать</th></tr></thead>
+          <tbody>
+            <tr><td>10</td><td>Устройство не запускается</td><td>Обновить драйвер</td></tr>
+            <tr><td>28</td><td>Драйвер не установлен</td><td>Поставить драйвер</td></tr>
+            <tr><td>43</td><td>Драйвер сообщил системе о сбое устройства, Windows его остановила</td><td>Переустановить драйвер, дальше к документации или производителю</td></tr>
+          </tbody>
+        </table>
+        <p>Код 43 сам по себе не приговор карте, но при покупке с рук это повод не платить, пока причина не понятна.</p>
+
+        <h2 id="model" data-short="Модель и память">Как узнать модель и заметить подмену?</h2>
+        <p>Сравните три вещи: что написано на коробке и наклейке, что показывает система и что указано на странице производителя. Не сходится объем памяти, разъемы питания или видеовыходы? Просите объяснение до оплаты.</p>
+        <p>Это практичный прием, а не экспертиза. Одной строчке с красивым именем в программе я бы не верил, смотрите на все признаки вместе.</p>
+        <p>Подробнее состояние карты показывает GPU-Z, утилита для наблюдения за видеокартой. Качайте ее только с официального сайта разработчика. То же правило для всех утилит ниже.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kak-proverit-videokartu" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kak-proverit-videokartu" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="furmark" data-short="Стресс-тест FurMark">FurMark: как проверить видеокарту под нагрузкой?</h2>
+        <p>FurMark рисует мохнатый бублик и этим сильно нагружает карту. В описании версии 1.9.0 <a href="https://www.geeks3d.com/20110224/furmark-1-9-0-gpu-stress-test-burner-opengl-benchmark/" rel="nofollow noopener" target="_blank">разработчик пишет прямо</a>: тест позволяет «push the GPU to the max», то есть нагрузить чип до максимума, чтобы проверить стабильность видеокарты, «and the PSU too!», и блока питания тоже. И ведет это к максимальной температуре чипа и цепей питания карты (VRM). Поэтому цифры в FurMark могут быть выше, чем в вашей игре.</p>
+        <p>В описании версии 1.9.0 разработчик добавил предупреждение перед каждым таким тестом и просит читать его и осторожнее обращаться с разгоном. Увидите предупреждение в своей версии, прочитайте.</p>
+        <p>Сам порядок ниже это практичный прием, а не инструкция разработчика:</p>
+        <ol class="steps">
+          <li>Снимите разгон и закройте лишние программы. Сохраните открытые документы: компьютер может зависнуть.</li>
+          <li>Найдите предел температуры своей модели (где, есть ниже) и убедитесь, что видите этот же показатель. Не нашли? FurMark пропустите.</li>
+          <li>Запустите привычную игру и следите за картинкой и температурой. Уже есть сбои? Стресс-тест не нужен.</li>
+          <li>Скачайте FurMark <a href="https://www.geeks3d.com/furmark/" rel="nofollow noopener" target="_blank">с сайта Geeks3D</a> и запустите стресс-тест в окне, чтобы видеть температуру. Названия кнопок зависят от версии.</li>
+          <li>Первые минуты смотрите на цифры не отрываясь. Температура обычно растет, потом выходит на полку, то есть при той же нагрузке почти перестает меняться.</li>
+          <li>Температура вышла на полку, сбоев нет? Можно заканчивать. Нужного числа минут на прочитанных страницах разработчика нет, а короткий тест не гарантирует, что карта выдержит долгую нагрузку.</li>
+        </ol>
+        <div class="callout callout-warn"><p>Останавливайте тест сразу, если температура дошла до предела вашей модели или продолжает расти рядом с ним, появились артефакты, экран погас, вентилятор встал или скрежещет. Пахнет гарью от компьютера или розетки: прекратите проверку, вилку и розетку не трогайте. Подозреваете пожар, видите дым или огонь: предупредите людей, выйдите в безопасное место и сразу звоните 101 или 112. За техникой не возвращайтесь.</p></div>
+        <p>С ноутбуком осторожнее: карта и процессор там живут в одном тесном корпусе. Ставьте его на твердый стол, подключайте штатную зарядку и начинайте с игры. Зависла, выключился ноутбук, пошли искажения? Нагрузку прекращайте. FurMark имеет смысл только после игры без сбоев и если вы видите температуру и знаете предел. В настольном компьютере сначала посмотрите на блок питания. Его мощность ниже той, что производитель карты требует для системы? Стресс-тест отложите. Выключается под нагрузкой? Виноват может быть и блок.</p>
+
+        <h2 id="temperatura" data-short="Температура и hotspot">Какая нормальная температура видеокарты в играх и в простое?</h2>
+        <p>Одной цифры на всех нет, ориентир это предел вашей модели. Вот насколько разными бывают официальные значения:</p>
+        <table>
+          <thead><tr><th>Видеокарта</th><th>Что указал производитель</th><th>Значение</th></tr></thead>
+          <tbody>
+            <tr><td>GeForce RTX 5060 Ti, эталонная карта</td><td>Максимальная температура GPU</td><td>87 °C</td></tr>
+            <tr><td>GeForce RTX 5060, эталонная карта</td><td>Максимальная температура GPU</td><td>89 °C</td></tr>
+            <tr><td>Radeon RX 5700 (серия)</td><td>Junction, самая горячая точка</td><td>до 110 °C</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: страница NVIDIA о семействе RTX 5060 (для эталонных карт, у других производителей параметры могут отличаться); публикация AMD от 12 августа 2019 года о серии RX 5700.</p>
+        <p>Сравнивать строки между собой нельзя: у NVIDIA это предел температуры GPU, у AMD горячая точка. Переносить 110 °C на другие Radeon тоже не стоит, AMD писала об одной серии. И предел это не цель: если карта в играх держится вплотную к нему, начните с пыли в фильтрах и продува корпуса.</p>
+        <p>Где искать свою цифру? В полных характеристиках модели: у NVIDIA строка <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/" rel="nofollow noopener" target="_blank">Maximum GPU Temperature</a>. Если там пусто, спросите поддержку производителя карты или ноутбука. Для простоя официальной нормы в этих источниках нет, поэтому полезнее запомнить, сколько показывает ваша исправная карта, и заметить, когда стало иначе.</p>
+        <div class="hl-frame"><p><b>Предел температуры берут у производителя своей модели, а не из общей таблицы.</b></p></div>
+        <h3>Температура hotspot видеокарты: что это?</h3>
+        <p>Датчиков на современном чипе много. AMD <a href="https://web.archive.org/web/20190825055006/https://community.amd.com/community/gaming/blog/2019/08/12/amd-radeon-community-update-more-control-over-gpu-power-and-performance-enhanced-thermal-monitoring-maximized-performance" rel="nofollow noopener" target="_blank">на примере RX 5700</a> объясняет так: температура GPU это средняя, а Junction, она же hotspot, показывает самое горячее место. Junction до 110 °C в обычных играх AMD для этой серии называет ожидаемой и допустимой. Это верхняя граница, а не цель проверки. Так что hotspot выше обычной температуры сам по себе не дефект. С какого разрыва между ними пора беспокоиться, AMD там не пишет.</p>
+
+        <h2 id="artefakty" data-short="Артефакты и видеопамять">Как выглядят артефакты видеокарты и точно ли виновата она?</h2>
+        <p>Обычно это квадраты, полосы, россыпь цветных точек, мерцание или рваные фигуры в игре. По одному виду причину не назвать: проверить стоит и кабель, монитор, драйвер, саму игру, разгон. Для мерцающего экрана <a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-screen-flickering-in-windows" rel="nofollow noopener" target="_blank">Microsoft</a> вообще называет обычной причиной драйвер или несовместимую программу.</p>
+        <p>Отсекайте по одному, меняя за раз что-то одно (порядок практичный, кроме третьего шага, он из справки Microsoft):</p>
+        <ol class="steps">
+          <li>Сделайте снимок экрана и откройте его на телефоне. Артефакт попал в снимок? Кабель и монитор становятся менее вероятны.</li>
+          <li>Поменяйте кабель, разъем, а если есть, и монитор.</li>
+          <li>Мерцает? Откройте Диспетчер задач. Он мерцает вместе со всем экраном: вероятнее драйвер. Если Windows недавно обновилась, Microsoft советует драйвер откатить, иначе обновить или переустановить. Диспетчер стоит ровно, а остальное мерцает: вероятнее несовместимая программа.</li>
+          <li>Верните заводские частоты, если карту разгоняли.</li>
+          <li>Проверьте другую игру. Сбой только в одной скорее указывает на нее.</li>
+          <li>Если есть возможность, поставьте карту в другой компьютер. Переехал сбой вместе с ней, подозрение на карту сильнее.</li>
+        </ol>
+        <p>Видеопамять проверяют отдельно. Открытая программа <a href="https://github.com/GpuZelenograd/memtest_vulkan" rel="nofollow noopener" target="_blank">memtest_vulkan</a> работает без установки: запустить, подождать не меньше 6 минут, остановить по Ctrl + C. Ошибки она показывает сразу. Авторы толкуют их осторожно: есть ошибки, значит, у компьютера аппаратная проблема, чаще всего связанная с видеокартой, но память это или сам чип, сказать трудно.</p>
+
+        <h2 id="s-ruk" data-short="Покупка с рук и майнинг">Как проверить видеокарту при покупке с рук и на майнинг?</h2>
+        <p>Просите показать карту в работающем компьютере и пройдите короткую версию того же пути: модель и память, состояние в Диспетчере устройств, игра, тест, видеопамять.</p>
+        <p>Глазами, ничего не разбирая: ровно ли крутятся вентиляторы, нет ли трещин, следов нагрева и влаги, целы ли разъемы, есть ли картинка на каждом видеовыходе. Спросите про чек, гарантию и ремонт.</p>
+        <p>Теперь про майнинг. Наверняка по тесту это не узнать: он видит, как карта работает сейчас, а не чем она занималась три года назад. Пыль и шумный вентилятор тоже ничего не доказывают. Надежного признака в источниках ниже нет, поэтому спрашивайте историю, но решайте по состоянию.</p>
+
+        <h2 id="neyroseti" data-short="Проверка для нейросетей">Чем отличается проверка карты для нейросетей?</h2>
+        <p>Добавляется один шаг: после обычной проверки запустите ту модель, ради которой карта куплена, и дайте ей обычную для вас задачу. В Диспетчере задач смотрите выделенную память и температуру. Если загрузка кажется нулевой, нажмите на название графика и выберите другой блок карты: по умолчанию Windows показывает только четыре. Карта так и не загрузилась? Возможно, модель считает процессор, и о видеокарте такой запуск ничего не говорит.</p>
+        <p>По одной скорости ответа судить об исправности карты нельзя. Сколько видеопамяти нужно модели, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>. Про отдельный блок в новых ноутбуках: <a href="/blog/npu-chto-eto-v-kompyutere.html">что такое NPU</a>.</p>
+        <h3>Два запроса к нейросети под копирование</h3>
+        <div class="hl-frame"><p>Вот модель моей видеокарты и показания датчиков в простое, в игре и в тесте: [вставить]. Объясни каждую строку простыми словами. Отдели факты от предположений. Предел температуры не называй по памяти: скажи, на какой странице производителя его проверить.</p></div>
+        <div class="hl-frame"><p>Составь план проверки видеокарты [модель] в [настольный компьютер или ноутбук], блок питания [мощность], проблема: [описание]. Иди от простого к нагрузке, меняй за шаг что-то одно, для каждого шага напиши, когда остановиться. Не предлагай разбирать карту, менять BIOS и отключать защиту.</p></div>
+        <p>Нейросеть может ошибиться и уверенно назвать не тот предел, так что цифры сверяйте со страницей производителя. Серийный номер и личные данные ей не нужны.</p>
+
+        <h2 id="servis" data-short="Когда в сервис">Когда нести видеокарту в сервис или сдавать по гарантии?</h2>
+        <p>Когда сбой повторяется и простые причины вы уже отсекли: артефакты остались с другим кабелем и чистым драйвером, тест памяти выдает ошибки, код 43 возвращается. Сама по себе температура у предела поломку еще не доказывает, но если она стала выше прежней, скажите об этом мастеру. На гарантии сначала пишите продавцу или производителю, а не вскрывайте карту. Приложите снимки экрана и показания датчиков.</p>
+        <p>Разбирать карту, прошивать BIOS, «прогревать» чип и отключать температурную защиту ради проверки не надо.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: проверка видеокарты за вечер</h2>
+        <ul class="checklist">
+          <li>Диспетчер устройств: кода ошибки нет.</li>
+          <li>Модель, память и разъемы совпали со страницей производителя.</li>
+          <li>Предел температуры своей модели найден и записан.</li>
+          <li>Обычная игра прошла без сбоев.</li>
+          <li>Стресс-тест прошел под присмотром, температура вышла на полку ниже предела.</li>
+          <li>Проверка видеопамяти не нашла ошибок.</li>
+          <li>Для нейросетей: своя модель отработала без сбоев.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на страницы Microsoft, Geeks3D, NVIDIA, AMD и memtest_vulkan, открытые 16 декабря 2026 года. Сами мы эти тесты для статьи не проводили. Стресс-тест дает высокую нагрузку, и запускаете вы его на свой риск. Точную неисправность определяет сервис, а не домашняя проверка.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Как проверить видеокарту на ноутбуке с Windows 11?</summary><p>Начните с Диспетчера задач и Диспетчера устройств: там видны загрузка, видеопамять и коды ошибок. Потом запустите обычную игру на штатной зарядке и следите за температурой. FurMark запускайте, только если игра прошла без сбоев, вы знаете предел температуры и видите ее на экране. Не отходите от ноутбука во время теста.</p></details>
+        <details class="faq"><summary>Какая температура hotspot у видеокарты нормальная?</summary><p>Зависит от модели. Для серии Radeon RX 5700 AMD называла ожидаемой температуру до 110 °C в играх, но это не норма для всех карт. Hotspot показывает самую горячую точку чипа, поэтому он бывает выше обычной температуры GPU. Предел уточняйте у производителя своей модели.</p></details>
+        <details class="faq"><summary>Может ли FurMark сломать видеокарту?</summary><p>Обещать, что риска нет, нельзя. В описании версии 1.9.0 разработчик сам пишет, что тест ведет к максимальной температуре чипа и цепей питания. Поэтому не запускайте его на разогнанной карте и со слабым блоком питания, следите за температурой и останавливайте при первом сбое.</p></details>
+        <details class="faq"><summary>Сколько минут держать стресс-тест?</summary><p>Для FurMark на прочитанных страницах разработчика срока нет. Практично смотреть не на часы, а на температуру: вышла на полку ниже предела, сбоев нет, можно заканчивать. Это не гарантия на долгую нагрузку. Для memtest_vulkan срок назван авторами: не меньше 6 минут.</p></details>
+        <details class="faq"><summary>Артефакты на экране: видеокарте конец?</summary><p>Не обязательно, по виду искажений причину точно не определить. Проверьте по очереди кабель, монитор, драйвер, программу и разгон. Если сбой остался, а тест видеопамяти показывает ошибки, несите карту в сервис или сдавайте по гарантии.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/" rel="nofollow noopener" target="_blank">Microsoft, DirectX Developer Blog. GPUs in the task manager, 21 июля 2017</a></li>
+          <li><a href="https://blogs.windows.com/windows-insider/2019/08/16/announcing-windows-10-insider-preview-build-18963/" rel="nofollow noopener" target="_blank">Microsoft, Windows Insider Blog. Build 18963: температура GPU в Диспетчере задач, 16 августа 2019</a></li>
+          <li><a href="https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows" rel="nofollow noopener" target="_blank">Справка Microsoft. Коды ошибок в Диспетчере устройств</a> и <a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-screen-flickering-in-windows" rel="nofollow noopener" target="_blank">мерцание экрана в Windows</a></li>
+          <li><a href="https://www.geeks3d.com/20110224/furmark-1-9-0-gpu-stress-test-burner-opengl-benchmark/" rel="nofollow noopener" target="_blank">Geeks3D, разработчик FurMark. Описание теста и версии 1.9.0, 24 февраля 2011</a>; <a href="https://www.geeks3d.com/furmark/" rel="nofollow noopener" target="_blank">страница программы</a></li>
+          <li><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/" rel="nofollow noopener" target="_blank">NVIDIA. GeForce RTX 5060 Family, полные характеристики</a></li>
+          <li><a href="https://web.archive.org/web/20190825055006/https://community.amd.com/community/gaming/blog/2019/08/12/amd-radeon-community-update-more-control-over-gpu-power-and-performance-enhanced-thermal-monitoring-maximized-performance" rel="nofollow noopener" target="_blank">AMD. Radeon Community Update о температуре Junction в серии RX 5700, 12 августа 2019 (копия в веб-архиве)</a></li>
+          <li><a href="https://github.com/GpuZelenograd/memtest_vulkan" rel="nofollow noopener" target="_blank">memtest_vulkan, проверка видеопамяти. Описание от авторов на GitHub</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-proverit-videokartu" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/ufs-pamyat-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Память UFS что это: как она влияет на нейросети в смартфоне</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-proverit-videokartu" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kak-proverit-videokartu" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kak-proverit-videokartu" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#windows" data-toc="windows">2. Проверка в Windows</a></li>
+    <li><a href="#model" data-toc="model">3. Модель и память</a></li>
+    <li><a href="#furmark" data-toc="furmark">4. Стресс-тест FurMark</a></li>
+    <li><a href="#temperatura" data-toc="temperatura">5. Температура и hotspot</a></li>
+    <li><a href="#artefakty" data-toc="artefakty">6. Артефакты и видеопамять</a></li>
+    <li><a href="#s-ruk" data-toc="s-ruk">7. Покупка с рук и майнинг</a></li>
+    <li><a href="#neyroseti" data-toc="neyroseti">8. Проверка для нейросетей</a></li>
+    <li><a href="#servis" data-toc="servis">9. Когда в сервис</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
