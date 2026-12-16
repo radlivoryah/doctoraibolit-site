@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Память UFS что это: как она влияет на нейросети в смартфоне</title>
+<meta name="description" content="UFS это встроенное хранилище телефона, а не оперативная память. Разбираем, чем отличаются UFS 2.2, 3.1, 4.0 и 5.0, что Samsung заявила о UFS 5.0 15.12.2026 и как скорость памяти влияет на нейросети на телефоне." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-16" />
+<meta name="updated" content="2026-12-16" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html" />
+<meta property="og:title" content="UFS в телефоне: шкаф, из которого нейросеть достает модель" />
+<meta property="og:description" content="Чем UFS отличается от оперативной памяти, что значат 2.2, 3.1, 4.0 и 5.0 и при чем тут нейросети на телефоне." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-16" />
+<meta property="article:modified_time" content="2026-12-16" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html#article",
+   "headline": "Память UFS что это: как она влияет на нейросети в смартфоне",
+   "description": "UFS это встроенное хранилище телефона, а не оперативная память. Разбираем, чем отличаются UFS 2.2, 3.1, 4.0 и 5.0, что Samsung заявила о UFS 5.0 15.12.2026 и как скорость памяти влияет на нейросети на телефоне.",
+   "image": "https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Память UFS что это: как она влияет на нейросети в смартфоне",
+     "item": "https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "UFS память что это такое в телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это встроенное хранилище телефона, где лежат система, приложения, фото и файлы нейросетей. Его объем пишут в характеристиках как 128, 256 или 512 ГБ. Это не оперативная память: данные в UFS сохраняются и после выключения."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что лучше, UFS или eMMC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По позиционированию Samsung, UFS это класс памяти для смартфонов: даже младшую UFS 2.2 компания называет памятью для смартфонов среднего и начального уровня со скоростью чтения до 1 100 МБ/с. eMMC 5.1 она описывает как решение для компактных устройств с упором на низкую стоимость, а ее скорость на странице не указана."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "В чем разница UFS 3.1 и 4.0?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это разные версии стандарта, и Samsung указывает для UFS 3.1 чтение до 2 100 МБ/с. Официальных цифр мобильной UFS 4.0 в наших источниках нет, поэтому точную разницу стоит смотреть в характеристиках конкретной микросхемы или в тестах выбранной модели телефона."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Когда выйдут телефоны с UFS 5.0?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В новости Samsung от 15 декабря 2026 года модели телефонов и даты не названы. Компания пишет, что память получила отметку CES Innovation Awards 2027. Про продажи в России сведений нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Влияет ли память UFS на скорость нейросети в телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, на загрузку модели. Нейросеть на телефоне сначала читает модель из хранилища в оперативную память, и Samsung пишет, что более быстрая передача сокращает время загрузки. Но насколько ускорится конкретный ассистент, зависит еще от оперативной памяти и процессора, и такого замера в новости нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли поменять память UFS в телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Встроенная память распаяна на плате телефона, это не карта памяти, которую вынимают. Поэтому тип UFS выбирают вместе с телефоном, и смотреть его стоит до покупки."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>10</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>13</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 16 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Память UFS что это: как она влияет на нейросети в смартфоне</h1>
+        <p class="lede">Что такое UFS в смартфоне, чем она отличается от оперативной памяти и eMMC, что нового в UFS 5.0 по словам Samsung и почему скорость хранилища важна для нейросетей, которые работают прямо на телефоне.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/ufs-pamyat-chto-eto.png" alt="Память UFS что это: как она влияет на нейросети в смартфоне, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое UFS</a></li>
+  <li><a href="#ot-ozu">UFS и оперативная память</a></li>
+  <li><a href="#raznica">UFS 2.2, 3.1, 4.1 и 5.0</a></li>
+  <li><a href="#ufs-5">Что нового в UFS 5.0</a></li>
+  <li><a href="#zachem">Зачем нейросети быстрая память</a></li>
+  <li><a href="#chego-net">Чего новость не говорит</a></li>
+  <li><a href="#kak-uznat">Как узнать тип памяти</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>UFS это стандарт встроенной памяти телефона, того самого хранилища, где лежат приложения, фото и файлы нейросетей. Это не оперативная память: UFS хранит данные, а работает модель в оперативной. Чем быстрее UFS, тем быстрее модель и данные попадают из хранилища в работу. 15 декабря 2026 года Samsung рассказала о UFS 5.0 и прямо называет ее памятью под нейросети на самом устройстве.</p></div>
+
+        <p>15 декабря 2026 года Samsung опубликовала интервью инженеров о новой памяти UFS 5.0, которая получила отметку CES Innovation Awards 2027. Цифры там громкие, и вокруг них сразу всплывает вопрос, который и так часто задают в поиске: что вообще такое UFS в смартфоне, чем 2.2 отличается от 4.0 и правда ли это влияет на то, как телефон работает с нейросетями. Отвечаем по порядку, а все цифры по UFS 5.0 даем по данным Samsung: независимых тестов UFS 5.0 в смартфонах на 16 декабря 2026 года мы не нашли.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>UFS это встроенное хранилище телефона, а не оперативная память.</li>
+          <li>Цифра после UFS это версия стандарта. У Samsung новые версии быстрее, но скорость памяти в конкретном телефоне по одному номеру не определить.</li>
+          <li>Нейросеть на телефоне сначала читает модель из хранилища в оперативную память, поэтому скорость UFS влияет на то, как быстро модель загружается.</li>
+          <li>Samsung заявляет у UFS 5.0 чтение до 10,8 ГБ/с и примерно на 40% лучшую энергоэффективность, чем у прошлого поколения.</li>
+          <li>Какие телефоны получат UFS 5.0, когда и почем, в новости не сказано. Про Россию сведений нет.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>UFS (Universal Flash Storage)</dt><dd>Стандарт встроенной флеш-памяти для телефонов, планшетов и машин. Его развивает организация JEDEC.</dd>
+          <dt>eMMC</dt><dd>Другой стандарт встроенной памяти. Samsung предлагает его для компактных и недорогих устройств.</dd>
+          <dt>Оперативная память (ОЗУ)</dt><dd>Быстрая память, в которой программа и нейросеть работают прямо сейчас. Выключили телефон, и ее содержимое пропало.</dd>
+          <dt>Нейросеть на устройстве</dt><dd>Модель, которая выполняется на самом телефоне, а не на сервере.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое UFS">Что такое UFS в смартфоне?</h2>
+        <p>UFS это та память, объем которой пишут в характеристиках телефона как 128, 256 или 512 ГБ. В ней хранится система, приложения, фото, видео и файлы моделей, если вы ставите нейросеть, которая работает без интернета. Данные в ней не пропадают после выключения, в отличие от оперативной памяти.</p>
+        <p>Стандарт UFS принимает организация JEDEC, а за то, как данные бегут по проводникам между памятью и процессором, отвечают две спецификации альянса MIPI: M-PHY и UniPro. MIPI на своей странице пишет об этом прямо: M-PHY вместе с UniPro вошли в несколько версий стандарта UFS. Для вас из этого следует простая вещь: UFS не марка Samsung, это общий стандарт, и память UFS выпускают разные компании.</p>
+        <p>Кроме UFS, в устройства ставят память eMMC. Samsung выпускает eMMC 5.1 и описывает ее как выбор для компактных устройств с упором на низкую стоимость. Скорость eMMC 5.1 на странице компании не указана, поэтому прямого сравнения скорости с UFS в наших источниках нет, есть только разница в назначении.</p>
+
+        <h2 id="ot-ozu" data-short="UFS и оперативная память">Чем UFS отличается от оперативной памяти?</h2>
+        <p>Оперативная память это рабочий стол, UFS это шкаф. На столе лежит то, с чем телефон работает в эту секунду, в шкафу все остальное. Когда вы открываете приложение или запускаете нейросеть, нужное достают из шкафа и кладут на стол.</p>
+        <p>Samsung в интервью объясняет это на примере с ассистентом. Вы просите телефон: «Перескажи, что я делал прошлой осенью». Чтобы ответить, устройство должно загрузить модель и нужные данные из хранилища в память. По словам компании, чем быстрее идет эта передача, тем меньше время загрузки модели и тем быстрее ассистент отвечает.</p>
+        <div class="hl-frame"><p><b>Объем оперативной памяти решает, поместится ли модель. Скорость UFS решает, как быстро она туда приедет.</b></p></div>
+        <p>Отсюда вывод для выбора телефона: объем хранилища говорит, сколько в него поместится, а не как быстро оно читается. При прочих равных нейросеть с более медленного хранилища загружается дольше: по словам Samsung, скорость передачи данных напрямую сокращает время загрузки модели. Про нейропроцессор, еще одну деталь, которая отвечает за нейросети, у нас есть отдельный разбор на примере компьютеров и ноутбуков: <a href="/blog/npu-chto-eto-v-kompyutere.html">NPU, что это и нужен ли он</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=ufs-pamyat-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=ufs-pamyat-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="raznica" data-short="UFS 2.2, 3.1, 4.1 и 5.0">Память UFS 2.2, 3.1, 4.1 и 5.0: в чем разница?</h2>
+        <p>Главная разница в скорости чтения и записи и в том, сколько энергии память тратит на эту скорость. У Samsung заявленные максимумы растут от версии к версии, но номер UFS сам по себе не скажет, как быстро работает накопитель в конкретном телефоне. Ниже цифры Samsung со страницы ее линейки памяти и из интервью про UFS 5.0. У других производителей цифры могут отличаться.</p>
+        <table>
+          <thead><tr><th>Поколение</th><th>Скорость чтения, до</th><th>Как его описывает Samsung</th></tr></thead>
+          <tbody>
+            <tr><td>eMMC 5.1</td><td>на странице не указано</td><td>компактные устройства, упор на низкую стоимость</td></tr>
+            <tr><td>UFS 2.2</td><td>1 100 МБ/с</td><td>смартфоны среднего и начального уровня</td></tr>
+            <tr><td>UFS 3.1</td><td>2 100 МБ/с</td><td>память эпохи 5G, до 1 ТБ</td></tr>
+            <tr><td>UFS 4.1</td><td>на странице не указано для телефонов</td><td>до 1 ТБ, для телефонов с нейросетями и складных моделей</td></tr>
+            <tr><td>UFS 5.0</td><td>10,8 ГБ/с</td><td>под нейросети на самом устройстве</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: страница линейки UFS и страница eMMC на сайте Samsung Semiconductor, интервью Samsung о UFS 5.0 от 15.12.2026. Это заявленные производителем максимумы, а не замеры. Для UFS 3.1 и 5.0 Samsung пишет о последовательном чтении, для UFS 2.2 режим чтения не уточнен.</p>
+        <p>В поиске часто спрашивают про разницу UFS 3.1 и 4.0. Официальных цифр мобильной UFS 4.0 в наших источниках нет, а данные об UFS 4.1 относятся к другой версии стандарта. Поэтому точный ответ про 3.1 и 4.0 зависит от конкретной микросхемы, и его стоит искать в характеристиках производителя памяти или в тестах той модели телефона, которую выбираете.</p>
+
+        <h2 id="ufs-5" data-short="Что нового в UFS 5.0">Что нового в UFS 5.0 и при чем тут нейросети?</h2>
+        <p>Samsung называет UFS 5.0 памятью, которую строили под нейросети, работающие прямо на телефоне. Вот что компания заявляет в интервью:</p>
+        <ul>
+          <li>последовательное чтение до 10,8 ГБ/с, запись до 9,5 ГБ/с, это больше чем вдвое быстрее UFS 4.1;</li>
+          <li>случайное чтение по большому объему данных быстрее до 3,4 раза, чем у UFS 4.1;</li>
+          <li>энергоэффективность лучше примерно на 40%, чем у прошлого поколения;</li>
+          <li>корпус меньше на 16,7%, объем до 1 ТБ.</li>
+        </ul>
+        <p>Почему для нейросетей важно именно случайное чтение? Samsung объясняет так: веса большой модели разбросаны по огромному адресному пространству, и при загрузке модели память много раз читает данные из разных мест вразброс. Прошлые поколения на таких запросах упирались в ограниченные внутренние ресурсы контроллера, и компания говорит, что решила это программной оптимизацией.</p>
+        <p>Откуда взялась скорость? Из нового способа передавать сигнал. Старая схема несет 1 бит за один электрический сигнал, новая схема PAM4 несет 2 бита, и пропускная способность удваивается без добавления проводников. Это видно и в спецификации MIPI M-PHY 6.0: в ней появился новый скоростной режим на PAM4, который удваивает полосу интерфейса.</p>
+        <div class="callout callout-note"><p>Все цифры в этом разделе дает сама Samsung, это результаты производителя. Независимых тестов UFS 5.0 в телефонах на 16 декабря 2026 года мы не нашли. По словам компании, на этапе разработки процессоров с поддержкой UFS 5.0 еще не было, и проверку строили вместе с производителями процессоров.</p></div>
+
+        <h2 id="zachem" data-short="Зачем нейросети быстрая память">Зачем нейросети в телефоне быстрая память?</h2>
+        <p>Потому что все больше нейросетей работает прямо на телефоне, а не на сервере. Google в документации Android пишет, что ее модель Gemini Nano дает генеративные функции без подключения к сети и без отправки данных в облако. Работает она внутри системной службы AICore и использует железо устройства, чтобы отвечать с меньшей задержкой.</p>
+        <p>По словам Google, работа на устройстве подходит для задач, где важны низкие затраты и конфиденциальность. Но модель надо где-то хранить и, если она еще не загружена, сначала прочитать из хранилища. На время до первого ответа здесь влияют три детали телефона:</p>
+        <ol class="steps">
+          <li>Хранилище UFS держит файл модели и ваши данные.</li>
+          <li>Оперативная память принимает модель, пока она работает.</li>
+          <li>Процессор и нейропроцессор считают ответ.</li>
+        </ol>
+        <p>Медленное звено тормозит всю цепочку. Если вам интересно, какие нейросети вообще стоит держать в телефоне, это отдельная статья: <a href="/blog/neyroseti-na-telefone-kakie-postavit.html">нейросети на телефоне, какие поставить и зачем</a>.</p>
+
+        <h2 id="chego-net" data-short="Чего новость не говорит">Чего новость про UFS 5.0 не говорит?</h2>
+        <p>Новость рассказывает о микросхеме, а не о телефоне, поэтому многое в ней не сказано:</p>
+        <ul>
+          <li>в каких моделях телефонов появится UFS 5.0 и когда, компания не называет;</li>
+          <li>цены нет: ни у самой памяти, ни у телефонов с ней;</li>
+          <li>про продажи в России сведений нет;</li>
+          <li>насколько быстрее станет конкретная нейросеть в конкретном телефоне, не измерено: заявленная скорость памяти это потолок, а не время ответа ассистента.</li>
+        </ul>
+        <p>Сколько будет стоить телефон с UFS 5.0, по скорости и объему микросхемы не понять. Как в 2026 году менялись цены на память и SSD, мы разбирали в статье <a href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html">про рынок железа</a>.</p>
+
+        <h2 id="kak-uznat" data-short="Как узнать тип памяти">Как узнать, какая память UFS стоит в телефоне?</h2>
+        <p>Сначала проверьте полные характеристики модели на сайте производителя телефона. Если тип памяти там не указан, поищите его в документации производителя. В обзорах смотрите, цитирует ли автор производителя или приводит результаты своего теста: это разные вещи.</p>
+        <p>Смотрите характеристики именно той версии по объему, которую покупаете, а не общую страницу линейки.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: память телефона для нейросетей</h2>
+        <ul class="checklist">
+          <li>Различаю хранилище (UFS или eMMC) и оперативную память, это разные строки в характеристиках.</li>
+          <li>Смотрю тип хранилища в официальных характеристиках именно моей версии телефона.</li>
+          <li>eMMC и UFS 2.2 Samsung описывает как память недорогих устройств и смартфонов начального уровня.</li>
+          <li>Для нейросетей на телефоне важны вместе объем оперативной памяти и скорость хранилища.</li>
+          <li>Цифры UFS 5.0 пока заявления Samsung, жду независимых тестов телефонов.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает интервью Samsung о UFS 5.0 от 15 декабря 2026 года, страницы линейки памяти Samsung Semiconductor, спецификацию MIPI M-PHY и документацию Android на 16 декабря 2026 года. Скорости и проценты это данные производителя, а не наш замер: сами мы память UFS 5.0 не тестировали. Статья не реклама конкретных телефонов или производителей.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>UFS память что это такое в телефоне?</summary><p>Это встроенное хранилище телефона, где лежат система, приложения, фото и файлы нейросетей. Его объем пишут в характеристиках как 128, 256 или 512 ГБ. Это не оперативная память: данные в UFS сохраняются и после выключения.</p></details>
+        <details class="faq"><summary>Что лучше, UFS или eMMC?</summary><p>По позиционированию Samsung, UFS это класс памяти для смартфонов: даже младшую UFS 2.2 компания называет памятью для смартфонов среднего и начального уровня со скоростью чтения до 1 100 МБ/с. eMMC 5.1 она описывает как решение для компактных устройств с упором на низкую стоимость, а ее скорость на странице не указана.</p></details>
+        <details class="faq"><summary>В чем разница UFS 3.1 и 4.0?</summary><p>Это разные версии стандарта, и Samsung указывает для UFS 3.1 чтение до 2 100 МБ/с. Официальных цифр мобильной UFS 4.0 в наших источниках нет, поэтому точную разницу стоит смотреть в характеристиках конкретной микросхемы или в тестах выбранной модели телефона.</p></details>
+        <details class="faq"><summary>Когда выйдут телефоны с UFS 5.0?</summary><p>В новости Samsung от 15 декабря 2026 года модели телефонов и даты не названы. Компания пишет, что память получила отметку CES Innovation Awards 2027. Про продажи в России сведений нет.</p></details>
+        <details class="faq"><summary>Влияет ли память UFS на скорость нейросети в телефоне?</summary><p>Да, на загрузку модели. Нейросеть на телефоне сначала читает модель из хранилища в оперативную память, и Samsung пишет, что более быстрая передача сокращает время загрузки. Но насколько ускорится конкретный ассистент, зависит еще от оперативной памяти и процессора, и такого замера в новости нет.</p></details>
+        <details class="faq"><summary>Можно ли поменять память UFS в телефоне?</summary><p>Встроенная память распаяна на плате телефона, это не карта памяти, которую вынимают. Поэтому тип UFS выбирают вместе с телефоном, и смотреть его стоит до покупки.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai" rel="nofollow noopener" target="_blank">Samsung Global Newsroom. [CES Innovation Awards 2027 Honoree] UFS 5.0: The Industry's First Next-Generation Storage Solution Optimized for On-Device AI, 15.12.2026</a></li>
+          <li><a href="https://semiconductor.samsung.com/estorage/ufs/" rel="nofollow noopener" target="_blank">Samsung Semiconductor. Линейка памяти UFS (UFS 5.0, 4.1, 3.1, 2.2)</a></li>
+          <li><a href="https://semiconductor.samsung.com/estorage/emmc/" rel="nofollow noopener" target="_blank">Samsung Semiconductor. Линейка памяти eMMC</a></li>
+          <li><a href="https://www.mipi.org/specifications/m-phy" rel="nofollow noopener" target="_blank">MIPI Alliance. Спецификация M-PHY (в том числе v6.0 и связь с JEDEC UFS)</a></li>
+          <li><a href="https://developer.android.com/ai/gemini-nano" rel="nofollow noopener" target="_blank">Android Developers. Gemini Nano: нейросеть на устройстве через AICore</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="ufs-pamyat-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-sozdat-svoy-vidzhet-na-telefone.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</b></a>
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=ufs-pamyat-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=ufs-pamyat-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=ufs-pamyat-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое UFS</a></li>
+    <li><a href="#ot-ozu" data-toc="ot-ozu">3. UFS и оперативная память</a></li>
+    <li><a href="#raznica" data-toc="raznica">4. UFS 2.2, 3.1, 4.1 и 5.0</a></li>
+    <li><a href="#ufs-5" data-toc="ufs-5">5. Что нового в UFS 5.0</a></li>
+    <li><a href="#zachem" data-toc="zachem">6. Зачем нейросети быстрая память</a></li>
+    <li><a href="#chego-net" data-toc="chego-net">7. Чего новость не говорит</a></li>
+    <li><a href="#kak-uznat" data-toc="kak-uznat">8. Как узнать тип памяти</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

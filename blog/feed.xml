@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Память UFS что это: как она влияет на нейросети в смартфоне</title>
+<link>https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</guid>
+<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>UFS это встроенное хранилище телефона, а не оперативная память. Разбираем, чем отличаются UFS 2.2, 3.1, 4.0 и 5.0, что Samsung заявила о UFS 5.0 15.12.2026 и как скорость памяти влияет на нейросети на телефоне.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>ИИ-агент Алиса «Действуй!»: как поручить звонок в ресторан или клинику</title>
 <link>https://khairovmultiverse.com/blog/ii-agent-alisa-zvonit-za-vas.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-alisa-zvonit-za-vas.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Память, SSD и видеокарты дорожают, потому что дата-центры под нейросети скупают серверную DRAM, HBM и корпоративные SSD, а производители отдают им мощности. Разбираем контрактные цены 2025-2026, отчеты Micron, SK hynix, NVIDIA и что это значит для обычного железа.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/rynok-zheleza-2026-pochemu-podorozhali.png" type="image/png"/>
-</item>
-<item>
-<title>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</title>
-<link>https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html</guid>
-<pubDate>Wed, 02 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Локальная модель не отправляет ваши тексты в интернет, а облачный агент на вашем компьютере отправляет все, что прочитал. Разбираем, какие папки и права давать нейросети, зачем отдельный пользователь, бэкап перед работой агента и шифрование диска BitLocker или FileVault.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.png" type="image/png"/>
 </item>
 </channel>
 </rss>
