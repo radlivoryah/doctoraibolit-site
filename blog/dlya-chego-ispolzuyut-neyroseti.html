@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Для чего используют нейросети: что показал отчет Google по 60 млн обращений</title>
+<meta name="description" content="Для чего используют нейросети на самом деле? По отчету Google ATLAS 2.0 (60 млн обращений, 151 страна) около 90% диалогов не про работу: досуг, учеба, дом и покупки. Разбираем цифры, что в работе, кто пользуется и чего отчет не показывает." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="v-zhizni" />
+<meta name="published" content="2026-12-16" />
+<meta name="updated" content="2026-12-16" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html" />
+<meta property="og:title" content="9 из 10 разговоров с нейросетью не про работу" />
+<meta property="og:description" content="Google разобрал 60 млн обращений к Gemini: досуг, учеба, ремонт, покупки. Что это значит для вас и чего в отчете нет." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/dlya-chego-ispolzuyut-neyroseti.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-16" />
+<meta property="article:modified_time" content="2026-12-16" />
+<meta property="article:section" content="Нейросети в жизни" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/dlya-chego-ispolzuyut-neyroseti.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html#article",
+   "headline": "Для чего используют нейросети: что показал отчет Google по 60 млн обращений",
+   "description": "Для чего используют нейросети на самом деле? По отчету Google ATLAS 2.0 (60 млн обращений, 151 страна) около 90% диалогов не про работу: досуг, учеба, дом и покупки. Разбираем цифры, что в работе, кто пользуется и чего отчет не показывает.",
+   "image": "https://khairovmultiverse.com/blog/img/dlya-chego-ispolzuyut-neyroseti.png",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html",
+   "articleSection": "Нейросети в жизни",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети в жизни",
+     "item": "https://khairovmultiverse.com/blog/v-zhizni/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Для чего используют нейросети: что показал отчет Google по 60 млн обращений",
+     "item": "https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Для чего используют нейросети чаще всего?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По отчету Google ATLAS 2.0, больше всего разговоров пришлось на общение, отдых и досуг (26,2%), дальше учеба (16,9%), домашние дела (14,5%), забота о себе (10,6%), работа (9,7%) и покупки (7,8%). Это данные приложения Gemini и режима ИИ в Поиске с 29 августа по 25 сентября 2026 года."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Для чего нужны нейросети простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чтобы быстро получить объяснение, черновик или подсказку на обычном языке. По данным Google, люди просят нейросеть помочь с отдыхом, учебой, ремонтом, готовкой, покупками, а в работе с текстами, наглядными материалами и анализом данных. Решение и проверка остаются за человеком."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Для чего можно использовать нейросети в работе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чаще всего для документов, наглядных материалов и анализа данных: по отчету Google, 12% рабочих действий дают почти три четверти рабочих обращений. Нейросетями пользуются и в рабочих специальностях, например чтобы найти неисправность, перепроверить решение или составить отчет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какая статистика использования нейросетей в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В отчете Google ATLAS 2.0 отдельных данных по России мы не нашли. Отчет описывает только сервисы Google и 151 страну в целом. Для России нужны исследования, которые учитывают российские сервисы, например Алису и GigaChat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Читает ли кто-то мои разговоры с Gemini?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для исследования ATLAS разговоры обезличивали и анализировали автоматически. Отдельно в справке Gemini сказано, что часть данных просматривают проверяющие люди, и Google просит не вводить конфиденциальные сведения. Поэтому личные и медицинские данные в чат-бот лучше не отправлять."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли спрашивать у нейросети про здоровье?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Люди это делают, и в отчете Google медицинские вопросы выделены отдельной темой. Но отчет не проверял, насколько ответы были верны и помогли ли они. Ответ чат-бота не заменяет консультацию врача: диагноз и лечение определяет врач."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item on" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>10</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>11</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/v-zhizni/">Нейросети в жизни</a></p>
+<p class="meta"><a href="/blog/v-zhizni/">Нейросети в жизни</a> · 12 мин · обновлено 16 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Для чего используют нейросети: что показал отчет Google по 60 млн обращений</h1>
+        <p class="lede">Принято думать, что нейросеть нужна программистам и офису. Google посчитал иначе: девять разговоров из десяти не про работу. Разбираем, о чем люди на самом деле говорят с чат-ботами, какие рабочие задачи повторяются почти во всех профессиях и где у этих цифр слабые места.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/dlya-chego-ispolzuyut-neyroseti.png" alt="Для чего используют нейросети: что показал отчет Google по 60 млн обращений, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#dlya-chego">Для чего используют нейросети</a></li>
+  <li><a href="#doma">Дом, ремонт, покупки</a></li>
+  <li><a href="#ucheba">Учеба и самообразование</a></li>
+  <li><a href="#rabota">Что делают в работе</a></li>
+  <li><a href="#kto">Кто пользуется</a></li>
+  <li><a href="#ogranicheniya">Чего отчет не показывает</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Чаще всего нейросети используют не для работы. В отчете Google ATLAS 2.0 (разговоры в приложении Gemini и режиме ИИ в Поиске с 29 августа по 25 сентября 2026 года) к работе отнесли 9,7% разговоров. Среди остальных 90,3% больше всего общения, отдыха и досуга, затем идут учеба, домашние дела, забота о себе и покупки. В работе нейросеть делает в основном одно и то же: пишет тексты, готовит наглядные материалы и разбирает данные. Учтите, что это данные одной компании и только ее сервисов, на все нейросети их переносить нельзя.</p></div>
+
+        <p>15 декабря 2026 года Google опубликовал второй выпуск исследования AI &amp; Economy ATLAS. Компания взяла 60 311 896 обращений из 151 страны: 46 274 504 разговора в приложении Gemini и режиме ИИ в Поиске (с 29 августа по 25 сентября 2026 года) и 14 037 392 вызова Gemini API от разработчиков (с 12 сентября по 9 октября 2026 года). Разговоры перед анализом обезличили, темы автоматически определяла система по кратким описаниям разговоров, а не люди. По словам компании, это самая большая выборка обращений к нейросети из известных ей на момент публикации. Доли занятий ниже посчитаны по разговорам в приложении и Поиске. Мы не пересказываем отчет целиком, а берем из него то, что пригодится обычному пользователю.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>90,3% разговоров с нейросетью не связаны с работой, рабочих 9,7%.</li>
+          <li>Самая большая доля у общения, отдыха и досуга: 26,2%. Учеба на втором месте: 16,9%.</li>
+          <li>Хозяйство, ремонт, готовка и выбор покупок: в среднем по странам 19,2% нерабочих разговоров в апреле и 24,2% в сентябре 2026 года.</li>
+          <li>Среди людей 18-34 лет доля пользователей нейросетей вдвое выше, чем среди людей 45-64 лет.</li>
+          <li>В работе почти три четверти обращений приходится на 12% задач: тексты, наглядные материалы, анализ данных.</li>
+          <li>По отчету нельзя оценить пользу ответов, отдельных показателей по России мы в нем не нашли.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>ATLAS</dt><dd>Исследование Google о том, как нейросети используют в экономике и в быту. Первый выпуск вышел в июле 2026 года, второй в декабре.</dd>
+          <dt>Обезличенные данные</dt><dd>Разговоры, из которых перед анализом убрали сведения, по которым можно узнать человека.</dd>
+          <dt>Gemini API</dt><dd>Доступ к нейросети Google для программ и сервисов, а не для человека в чате.</dd>
+          <dt>Раннее большинство</dt><dd>Стадия распространения новинки, когда ей пользуются уже не одни энтузиасты. Google считает страну перешедшей в «раннее большинство», когда нейросетью пользуются хотя бы 16% взрослых.</dd>
+        </dl>
+
+        <h2 id="dlya-chego" data-short="Для чего используют нейросети">Для чего используют нейросети в обычной жизни?</h2>
+        <p>Для отдыха, учебы и бытовых дел. Система Google определяла вероятный вид занятия по краткому содержанию разговора, а категории взяла из американского опроса о том, как люди тратят время (ATUS). Вот как распределились разговоры в приложении Gemini и режиме ИИ в Поиске:</p>
+        <table>
+          <thead><tr><th>Занятие</th><th>Доля разговоров</th></tr></thead>
+          <tbody>
+            <tr><td>Общение, отдых и досуг: игры, фильмы, чтение, хобби</td><td>26,2%</td></tr>
+            <tr><td>Учеба: занятия, домашние задания, самообразование</td><td>16,9%</td></tr>
+            <tr><td>Домашние дела</td><td>14,5%</td></tr>
+            <tr><td>Забота о себе</td><td>10,6%</td></tr>
+            <tr><td>Работа и все, что с ней связано</td><td>9,7%</td></tr>
+            <tr><td>Покупки</td><td>7,8%</td></tr>
+            <tr><td>Профессиональные услуги и услуги по уходу</td><td>4,4%</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: Google, «Useful, ubiquitous, uneven: Findings from Google's AI &amp; Economy ATLAS 2.0», рисунок 2.7. Показанные категории вместе дают 90,1% разговоров, категории меньше 2% в отчете собраны в «прочее» и здесь не показаны.</p>
+        <p>Получается, что разговоров о жизни вне работы в чат-боте намного больше, чем рабочих: обсудить выбор сериала, правила настольной игры или задачу из учебника ребенка. Если вы пользуетесь нейросетью так же, это обычный сценарий, а не баловство. С чего начать без оплаты, мы собрали в статье про <a href="/blog/besplatnye-neyroseti.html">бесплатные нейросети</a>.</p>
+
+        <h2 id="doma" data-short="Дом, ремонт, покупки">Зачем нейросеть дома: ремонт, готовка, покупки?</h2>
+        <p>Google отдельно рассмотрел «полезные домашние дела», то есть то, за что можно было бы заплатить мастеру или помощнику: хозяйство, ремонт своими руками, в том числе машины, готовку и выбор покупок. Эта группа шире строки «Домашние дела» в таблице. В среднем по странам ее доля в нерабочих разговорах составила 19,2% в апреле и 24,2% в сентябре 2026 года, похожую картину Google видит в странах с разным уровнем дохода. Выборка между замерами менялась, так что сравнение приблизительное.</p>
+        <p>Есть и наблюдение про США за сентябрь 2026 года: по четырем темам вместе (медицина, юридические, финансовые и государственные вопросы) около 60% разговоров пришлось на выходные или на будни до 9 утра и после 17 часов. Авторы предполагают, что так люди разбираются со сложными вопросами в удобное время. Среди медицинских вопросов доля разговоров вне рабочего времени ниже, чем среди юридических или финансовых.</p>
+        <div class="callout callout-note"><p>Для чего злоумышленники используют нейросети, в отчете не разбирается. Об этом у нас отдельная статья: <a href="/blog/cifrovaya-gigiena-moshenniki-i-neyroseti.html">как мошенники используют нейросети и как защитить свои данные</a>.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 2 499 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=dlya-chego-ispolzuyut-neyroseti" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=dlya-chego-ispolzuyut-neyroseti" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="ucheba" data-short="Учеба и самообразование">Как нейросети используют для учебы?</h2>
+        <p>Во всей выборке на учебу пришлось 16,9% разговоров, и это больше, чем на работу. Отдельная деталь из США: среди учебных разговоров взрослых Google отнес 70% к занятиям из личного интереса. Впереди там иностранные языки (17%), английский как второй язык и история. Формальная учеба по программе, наоборот, держится вокруг точных и естественных наук.</p>
+        <p>Данные о личном интересе американские, но сам сценарий понятен любому: объяснить тему проще, проверить себя, разобрать текст на чужом языке. Как устроить такие занятия, мы писали в статьях <a href="/blog/neyroset-dlya-izucheniya-angliyskogo.html">про английский с нейросетью</a> и <a href="/blog/neyroset-dlya-ucheby.html">про учебу</a>.</p>
+
+        <h2 id="rabota" data-short="Что делают в работе">Для чего нейросети используют в работе?</h2>
+        <p>Для узкого набора одинаковых задач. По оценке Google, нейросетями пользуются в профессиях, где занято больше 90% работников мира. При этом всего 12% из более чем 2 000 рабочих действий дают почти три четверти рабочих обращений. Это написание документов, подготовка наглядных материалов и анализ данных, и такие задачи встречаются в четырех профессиях из пяти.</p>
+        <ul>
+          <li>Пользуются не только первопроходцы. На профессии с самым высоким числом обращений на работника, вроде разработчиков, приходится 10% занятых в мире. В апрельском замере на них пришлось 69% рабочих обращений в выборке Google, в сентябрьском 63%. Выборка между замерами менялась, так что сравнение приблизительное.</li>
+          <li>Пользуются и люди физического труда. Электрики, механики и другие рабочие специальности дают почти 10% рабочих обращений. Нейросеть у них подсказывает при поиске неисправности, перепроверяет технические решения и помогает с планами и отчетами.</li>
+          <li>Узкий набор не вся работа. Авторы пишут, что большинство профессий состоит в основном из задач за пределами этого набора, и делают вывод, что без навыков человека не обойтись.</li>
+        </ul>
+        <div class="hl-frame"><p><b>Чаще всего нейросеть в работе просят о текстах, наглядных материалах и разборе данных.</b></p></div>
+
+        <h2 id="kto" data-short="Кто пользуется">Кто чаще пользуется нейросетями?</h2>
+        <p>Молодые и те, у кого есть интернет. По оценке Google, среди людей 18-34 лет доля пользователей нейросетей вдвое выше, чем среди людей 45-64 лет, а в странах с самой низкой долей пользователей разница доходит до трех раз. Почти 100 стран перешли в стадию «раннего большинства»: нейросетью пользуются хотя бы 16% взрослых. В странах ОЭСР медиана 43%.</p>
+        <p>Главный барьер, по выводу авторов, не желание людей, а доступ к интернету. Если сравнивать все взрослое население, использование в пятой части стран-лидеров в 26 раз выше, чем в пятой части отстающих. Среди активных пользователей интернета разрыв сжимается до 7 раз. А у тех, кто уже пользуется нейросетью, недельная глубина использования (так Google называет показатель числа разговоров) в этих двух группах стран отличается всего в 1,3 раза.</p>
+
+        <h2 id="ogranicheniya" data-short="Чего отчет не показывает">Чего отчет Google не показывает?</h2>
+        <p>Пользы. Авторы сами перечисляют ограничения, и их стоит знать, прежде чем пересказывать цифры как истину:</p>
+        <ul>
+          <li>Это журналы обращений, а не опрос. Они показывают, о чем спрашивали, но не показывают, помог ли ответ, сэкономил ли время и что человек хотел на самом деле.</li>
+          <li>В выборке нет корпоративного Google Workspace, Gemini Enterprise, NotebookLM, платного API и работы агентов. Поэтому рабочее использование, по признанию авторов, может быть занижено.</li>
+          <li>Темы определяла автоматическая классификация, у нее есть ошибка. Чем мельче категория, тем меньше ей можно доверять.</li>
+          <li>Апрельские и сентябрьские данные сравнивать один к одному нельзя: изменились выборка, сервисы и сама классификация.</li>
+          <li>Данных отдельно по России мы в отчете не нашли. И это только сервисы Google: как пользуются Алисой, GigaChat или ChatGPT, отчет не говорит.</li>
+        </ul>
+        <p>Пользу меряют опросами, и у Google есть соседнее исследование такого рода. В нем опросили больше 1 600 ученых: почти четверо из пяти тех, кто пользуется нейросетями, говорят, что экономят время, в среднем 8 часов в неделю. Но это собственная оценка участников, а не замер, и касается она только ученых.</p>
+        <p>Еще одна деталь для тех, кто переживает за свои переписки. Google пишет, что для исследования использовали обезличенные данные. Но в справке о конфиденциальности Gemini отдельно сказано, что часть данных читают проверяющие люди, и компания просит не вводить конфиденциальные сведения, которые вы не хотели бы им показывать. Отсюда простое правило: свои анализы, документы и данные близких в общий чат-бот не отправлять.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как читать такие отчеты и что взять себе</h2>
+        <ul class="checklist">
+          <li>Цифры из отчета компании называйте цифрами компании: это ее данные и ее методика.</li>
+          <li>Журналы обращений показывают, о чем спрашивают, а не пользу ответа.</li>
+          <li>Сравнивая проценты, проверяйте, какие разговоры вошли в расчет.</li>
+          <li>Самые частые рабочие запросы: черновик текста, наглядные материалы, разбор данных.</li>
+          <li>Ответ нейросети по медицине, праву и деньгам не заменяет специалиста.</li>
+          <li>Личные и медицинские данные в общий чат-бот не вводите.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает отчет Google ATLAS 2.0 и справку Gemini на 16 декабря 2026 года, методика и сервисы могут меняться. Данные отчета относятся только к сервисам Google, отдельных показателей по России мы в нем не нашли. Ответы нейросети на медицинские вопросы не заменяют консультацию врача: диагноз и лечение определяет врач.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Для чего используют нейросети чаще всего?</summary><p>По отчету Google ATLAS 2.0, больше всего разговоров пришлось на общение, отдых и досуг (26,2%), дальше учеба (16,9%), домашние дела (14,5%), забота о себе (10,6%), работа (9,7%) и покупки (7,8%). Это данные приложения Gemini и режима ИИ в Поиске с 29 августа по 25 сентября 2026 года.</p></details>
+        <details class="faq"><summary>Для чего нужны нейросети простыми словами?</summary><p>Чтобы быстро получить объяснение, черновик или подсказку на обычном языке. По данным Google, люди просят нейросеть помочь с отдыхом, учебой, ремонтом, готовкой, покупками, а в работе с текстами, наглядными материалами и анализом данных. Решение и проверка остаются за человеком.</p></details>
+        <details class="faq"><summary>Для чего можно использовать нейросети в работе?</summary><p>Чаще всего для документов, наглядных материалов и анализа данных: по отчету Google, 12% рабочих действий дают почти три четверти рабочих обращений. Нейросетями пользуются и в рабочих специальностях, например чтобы найти неисправность, перепроверить решение или составить отчет.</p></details>
+        <details class="faq"><summary>Какая статистика использования нейросетей в России?</summary><p>В отчете Google ATLAS 2.0 отдельных данных по России мы не нашли. Отчет описывает только сервисы Google и 151 страну в целом. Для России нужны исследования, которые учитывают российские сервисы, например Алису и GigaChat.</p></details>
+        <details class="faq"><summary>Читает ли кто-то мои разговоры с Gemini?</summary><p>Для исследования ATLAS разговоры обезличивали и анализировали автоматически. Отдельно в справке Gemini сказано, что часть данных просматривают проверяющие люди, и Google просит не вводить конфиденциальные сведения. Поэтому личные и медицинские данные в чат-бот лучше не отправлять.</p></details>
+        <details class="faq"><summary>Можно ли спрашивать у нейросети про здоровье?</summary><p>Люди это делают, и в отчете Google медицинские вопросы выделены отдельной темой. Но отчет не проверял, насколько ответы были верны и помогли ли они. Ответ чат-бота не заменяет консультацию врача: диагноз и лечение определяет врач.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/" rel="nofollow noopener" target="_blank">Google. 3 things we learned from 60 million AI interactions. Блог Google, 15.12.2026</a></li>
+          <li><a href="https://ai.google/static/documents/GoogleATLAS2.0.pdf" rel="nofollow noopener" target="_blank">Google. Useful, ubiquitous, uneven: Findings from Google's AI &amp; Economy ATLAS 2.0. Отчет, PDF, декабрь 2026</a></li>
+          <li><a href="https://support.google.com/gemini/answer/13594961?hl=en" rel="nofollow noopener" target="_blank">Google. Gemini Apps Privacy Hub. Справка Gemini о конфиденциальности</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/" rel="nofollow noopener" target="_blank">Google. How scientists really use AI, according to new data. Блог Google, 15.12.2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="dlya-chego-ispolzuyut-neyroseti" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/video-iz-foto-neyrosetyu.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Видео из фото нейросетью: как оживить снимок</b></a>
+    <a class="rel" href="/blog/neyroseti-na-telefone-kakie-postavit.html"><span class="rel-meta">Нейросети в жизни · 14 мин</span><b>Нейросети на телефоне: какие приложения поставить и зачем</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-pereskaza-video-i-teksta.html"><span class="rel-meta">Нейросети в жизни · 13 мин</span><b>Нейросеть для пересказа видео и текста: как получить краткое содержание и не потерять смысл</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-izucheniya-angliyskogo.html"><span class="rel-meta">Нейросети в жизни · 12 мин</span><b>Нейросеть для изучения английского языка: как заниматься бесплатно с нуля</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=dlya-chego-ispolzuyut-neyroseti" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=dlya-chego-ispolzuyut-neyroseti" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=dlya-chego-ispolzuyut-neyroseti" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#dlya-chego" data-toc="dlya-chego">2. Для чего используют нейросети</a></li>
+    <li><a href="#doma" data-toc="doma">3. Дом, ремонт, покупки</a></li>
+    <li><a href="#ucheba" data-toc="ucheba">4. Учеба и самообразование</a></li>
+    <li><a href="#rabota" data-toc="rabota">5. Что делают в работе</a></li>
+    <li><a href="#kto" data-toc="kto">6. Кто пользуется</a></li>
+    <li><a href="#ogranicheniya" data-toc="ogranicheniya">7. Чего отчет не показывает</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
