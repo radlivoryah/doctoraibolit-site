@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/yazykovaya-model-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>ИИ в бизнесе: примеры и с чего начать внедрение</title>
+<link>https://khairovmultiverse.com/blog/ii-v-biznese-primery.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-v-biznese-primery.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Начинать проще с одной частой задачи, результат которой легко проверить. Где нейросети уже работают в компаниях, что на самом деле измерила OpenAI, что видят независимые исследователи и какие данные не отдавать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ii-v-biznese-primery.png" type="image/png"/>
+</item>
+<item>
 <title>HBM память: что это и почему от нее зависит скорость нейросетей</title>
 <link>https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Второй мозг это папка заметок, которые сами находятся и связываются, а нейросеть помогает их разбирать. Разобрано: почему Obsidian, чем он отличается от Notion и Яндекс Заметок, три способа подключить нейросеть, шесть сценариев с промптами и что нельзя ей отдавать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Claude или ChatGPT: что лучше и когда выбрать DeepSeek</title>
-<link>https://khairovmultiverse.com/blog/claude-ili-chatgpt-chto-luchshe.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/claude-ili-chatgpt-chto-luchshe.html</guid>
-<pubDate>Thu, 10 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Универсального победителя нет: Claude сильнее в длинных документах и работе с кодом в терминале, ChatGPT шире по картинкам, голосу и бесплатным функциям, DeepSeek бесплатен и открыт, но хранит данные в Китае. Разбор по задачам, тарифам и приватности.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/claude-ili-chatgpt-chto-luchshe.png" type="image/png"/>
 </item>
 </channel>
 </rss>
