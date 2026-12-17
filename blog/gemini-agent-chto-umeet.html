@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gemini Agent: что умеет ИИ-агент Google и как им пользоваться</title>
+<meta name="description" content="Gemini Agent ведет один общий чат, присылает сводку по почте и календарю и выполняет поручения в фоне. Где он доступен, сколько стоит, на что спрашивает разрешение, какие данные видит и как его отключить." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-17" />
+<meta name="updated" content="2026-12-17" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html" />
+<meta property="og:title" content="Агент Google просится в вашу почту: что он умеет и о чем спросит" />
+<meta property="og:description" content="Что новый агент Gemini делает сам, где нужно ваше «да» и какие подтверждения легко выключить по невнимательности." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-17" />
+<meta property="article:modified_time" content="2026-12-17" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html#article",
+   "headline": "Gemini Agent: что умеет ИИ-агент Google и как им пользоваться",
+   "description": "Gemini Agent ведет один общий чат, присылает сводку по почте и календарю и выполняет поручения в фоне. Где он доступен, сколько стоит, на что спрашивает разрешение, какие данные видит и как его отключить.",
+   "image": "https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Gemini Agent: что умеет ИИ-агент Google и как им пользоваться",
+     "item": "https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Gemini Agent бесплатный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, Google пишет, что агент доступен без оплаты. Действуют лимиты, общие с задачами в Gemini, а платные планы Google AI дают больше использования и более частые подсказки. Отдельные функции могут требовать подписки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли агент Gemini в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На 17 декабря 2026 года России нет среди стран, где Google запускает агента: это США, Канада, Австралия и Южная Корея. Нет ее и в официальном списке стран веб-приложения Gemini. О планах для России в этих материалах не сказано."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Говорит ли агент Gemini по-русски?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В заметке о запуске названы английский, французский для Канады и корейский для Южной Кореи. Русский есть в списке языков веб-приложения Gemini, но для вкладки Agent Google его отдельно не называет. «70 с лишним языков» в анонсе сказано про голосовой режим Gemini Live."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли Gemini Agent сам отправить письмо или купить товар?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По справке, перед отправкой письма он должен спросить разрешение, даже если вы раньше выбрали «разрешать всегда». Покупки доступны только в США, подтверждение для них включено по умолчанию. Если его выключить, Gemini завершит покупку сам, когда совпадут заданные условия."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое agent mode в Gemini?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В справке о новом агенте есть два близких названия. Agent это вкладка с одним непрерывным разговором, а task mode это режим задач, без которого она не работает. Выключите режим задач, и старые сообщения агента останутся видны, но новые отправить не получится."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пропадут ли обычные чаты Gemini?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Google пишет, что отдельные чаты и блокноты остаются, агент добавлен рядом с ними. Позже компания собирается свести чат и задачи вместе, чтобы не переключаться вручную, но даты не называет."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>11</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>17</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 13 мин · обновлено 17 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Gemini Agent: что умеет ИИ-агент Google и как им пользоваться</h1>
+        <p class="lede">В Gemini появился помощник, который проверяет почту и календарь и выполняет поручения в фоне, пока вы заняты другим. Разбираем по справке Google, что он делает без спроса, что видит и где это выключается.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/gemini-agent-chto-umeet.png" alt="Gemini Agent: что умеет ИИ-агент Google и как им пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Чем агент отличается от чата</a></li>
+  <li><a href="#chto-umeet">Что умеет</a></li>
+  <li><a href="#gde-dostupen">Где доступен и сколько стоит</a></li>
+  <li><a href="#kak-sozdat">Как включить и настроить</a></li>
+  <li><a href="#podtverzhdenie">Что делает без спроса</a></li>
+  <li><a href="#dannye">Что видит и как ограничить</a></li>
+  <li><a href="#drugie-agenty">Чем отличается от других</a></li>
+  <li><a href="#chto-ne-govorit">Что новость не говорит</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Gemini Agent это отдельная вкладка в приложении Gemini, где нейросеть не только отвечает, но и выполняет поручения. По словам Google, она присылает утреннюю сводку, готовит черновики писем, переносит даты из почты в календарь и сравнивает цены на сайтах. Включается агент кнопкой Agent в левом меню, после настройки и подключения почты, календаря и диска. Он бесплатный, но пока открывается постепенно и только в четырех странах: США, Канаде, Австралии и Южной Корее. Отправку письма, по справке, нужно подтверждать каждый раз. А вот подтверждение покупок, доступных пока в США, можно отключить, и тогда агент оплатит сам, когда совпадут заданные условия.</p></div>
+
+        <p>14 декабря 2026 года Google представила нового агента Gemini в своем блоге. Обещание звучит заманчиво: вы говорите, что нужно, а он возится с почтой, вкладками и датами, пока вы заняты своим. Но чтобы такой помощник был полезен, его надо пустить в личную почту. Поэтому ниже и возможности, и то, что написано в справке мелким шрифтом. Все по официальным страницам Google на 17 декабря 2026 года, сами мы агента не запускали.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Агент живет в одном непрерывном чате. Обычные отдельные чаты Gemini остаются.</li>
+          <li>Нужны возраст от 18 лет, личный аккаунт Google, включенная история и подключенные сервисы Google Workspace.</li>
+          <li>Языки запуска: английский в США, Канаде и Австралии, французский в Канаде и корейский в Южной Корее. Русского в этом списке нет.</li>
+          <li>Перед отправкой письма или правкой календаря агент, по справке, спрашивает разрешение. Вариант «Always allow» убирает часть таких вопросов.</li>
+          <li>Google сама пишет, что Gemini может ошибаться и делать неожиданные вещи, а ее защита не гарантирует безопасность от всех рисков.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Агент</dt><dd>Нейросеть, которая получает цель и сама делает шаги к ней: ищет, открывает сайты, готовит файлы.</dd>
+          <dt>Подключенные приложения (Connected Apps)</dt><dd>Сервисы, к которым вы дали Gemini доступ: например, почта Gmail, Календарь и Диск.</dd>
+          <dt>Удаленный браузер</dt><dd>Браузер на компьютере Google, в котором агент ходит по сайтам, даже когда вы закрыли свое устройство.</dd>
+          <dt>Внедрение команд (prompt injection)</dt><dd>Скрытая инструкция в письме, документе или на сайте, которая пытается сбить агента и заставить его сделать лишнее.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Чем агент отличается от чата">Что такое агент Gemini и чем он отличается от обычного чата?</h2>
+        <p>В обычном чате вы спрашиваете и получаете ответ, под каждую тему заводится свой разговор. У агента разговор один, он продолжается с того места, где вы остановились, и виден на всех устройствах, где вы вошли в аккаунт. Пока агент ищет билеты или собирает таблицу, в том же чате можно спросить его о другом. Общую разницу между собеседником и исполнителем мы разбирали в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>.</p>
+        <p>Есть и мелочь, которую легко пропустить: модель в этом чате не выбирается. По справке, он автоматически работает на Gemini 4 Hydrogen и сам решает, сколько думать над запросом.</p>
+
+        <h2 id="chto-umeet" data-short="Что умеет">Что умеет Gemini Agent?</h2>
+        <p>По описанию Google, он следит за важным в почте и календаре и выполняет поручения в ваших сервисах и на сайтах. Вот что компания называет сама:</p>
+        <ul>
+          <li><b>Утренняя сводка.</b> Погода, ближайшие дела, накладки в расписании и важное из Gmail и Календаря.</li>
+          <li><b>Подсказки днем.</b> Например, неоплаченный счет, срочное письмо или задержка рейса. Темы можно заглушить обычной фразой.</li>
+          <li><b>Почта, календарь и файлы.</b> Черновики ответов, даты из писем в календарь, документы и таблицы.</li>
+          <li><b>Сайты.</b> Сравнить товары и цены, найти варианты, положить выбранное в корзину.</li>
+          <li><b>Дела по расписанию.</b> Пример из справки: каждый понедельник в 8 утра пересказывать непрочитанные письма из школы ребенка.</li>
+        </ul>
+        <p>Звонки в местные компании и покупки через Google Pay тоже есть, но не везде. Покупки работают только в США. О звонках Google пишет по-разному: в заметке о выпуске названы США, на странице агента еще Канада и Австралия, в блоге также Новая Зеландия.</p>
+        <p>Одновременно может идти до 15 задач. За ходом работы можно смотреть в разделе Activity: там видны шаги и есть кнопка Stop.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 2 499 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=gemini-agent-chto-umeet" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=gemini-agent-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="gde-dostupen" data-short="Где доступен и сколько стоит">Где доступен ИИ-агент от Google и сколько он стоит?</h2>
+        <p>Сам агент бесплатный, но пока только для совершеннолетних с личным аккаунтом Google в четырех странах. С рабочим, учебным или детским аккаунтом под родительским контролем он не работает.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Что пишет Google</th></tr></thead>
+          <tbody>
+            <tr><td>Страны</td><td>США, Канада, Австралия, Южная Корея. Другие обещают в начале 2027 года, без списка</td></tr>
+            <tr><td>Языки</td><td>Английский (США, Канада, Австралия), французский (Канада), корейский (Южная Корея)</td></tr>
+            <tr><td>Устройства</td><td>Android, iOS, сайт gemini.google.com, приложения для Mac и Windows</td></tr>
+            <tr><td>Цена</td><td>Бесплатно, с лимитами</td></tr>
+            <tr><td>Что дает подписка</td><td>Лимиты выше и подсказки чаще. В США Google AI Plus стоит 4,99 доллара в месяц, Pro 19,99</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: заметка о выпуске от 14.12.2026, блог Google, справка об агенте и страница подписок для США, дата доступа 17.12.2026.</p>
+        <p>Не перепутайте с другой новостью того же дня. Фраза «70 с лишним языков» относится к голосовому режиму Gemini Live на телефонах, который тоже научился выполнять поручения и запускается шире. К вкладке Agent она не относится.</p>
+        <p>Теперь про Россию. Среди четырех стран запуска агента ее нет. Нет ее и в общем списке стран, где Google открывает веб-приложение Gemini, хотя русский язык в перечне поддерживаемых есть. Планов по России в этих материалах мы не нашли.</p>
+
+        <h2 id="kak-sozdat" data-short="Как включить и настроить">Как создать агента в Gemini и начать им пользоваться?</h2>
+        <p>Собирать его с нуля не нужно: агент уже готов, его включают и подстраивают под себя. По справке, если доступ у вас открыт, порядок на компьютере такой:</p>
+        <ol class="steps">
+          <li>Откройте gemini.google.com или приложение Gemini для Mac или Windows.</li>
+          <li>В боковом меню нажмите Agent.</li>
+          <li>Проверьте, что история Gemini включена, затем включите задачи и подключите Google Workspace, то есть Gmail, Календарь и Диск. Пока настройка не закончена, чат можно только читать.</li>
+          <li>Скажите обычными словами, о чем сообщать, а о чем нет.</li>
+          <li>Дайте первое поручение и откройте Activity, чтобы видеть шаги.</li>
+        </ol>
+        <p>Если хочется своего помощника с собственной инструкцией и файлами, это другая задача, она разобрана в статье <a href="/blog/kak-sozdat-svoego-ii-agenta.html">как создать своего ИИ-агента</a>.</p>
+        <p>Для начала мы бы взяли то, где ошибку легко заметить и ничего не потерять:</p>
+        <ul>
+          <li>пересказать непрочитанные рассылки, ничего не удаляя;</li>
+          <li>найти накладки в календаре на неделю, не перенося встречи;</li>
+          <li>сравнить три товара и дать ссылки, без покупки;</li>
+          <li>подготовить черновик письма, который отправите вы.</li>
+        </ul>
+
+        <h2 id="podtverzhdenie" data-short="Что делает без спроса">Что агент делает сам, а на что спрашивает разрешение?</h2>
+        <p>Проверить почту и подготовить черновик он может сам, а перед чувствительными действиями должен спросить. На странице агента сказано совсем твердо: Gemini всегда просит подтверждения перед отправкой сообщений, правкой календаря, бронированием и оплатой. Справка подробнее, и картина в ней сложнее.</p>
+        <table>
+          <thead><tr><th>Действие</th><th>Как описано в справке</th></tr></thead>
+          <tbody>
+            <tr><td>Фоновые проверки почты и календаря</td><td>Только чтение: отправлять письма, менять календарь и ходить по сайтам при такой проверке агент не может</td></tr>
+            <tr><td>Часть действий в сервисах Google</td><td>По умолчанию стоит Allow: выполняются без вопроса, кроме чувствительных</td></tr>
+            <tr><td>Событие в календаре, действие на сайте</td><td>Спрашивает. Варианты: не разрешать, разрешить один раз, разрешать всегда</td></tr>
+            <tr><td>Отправка писем, удаление данных навсегда</td><td>Должен спросить каждый раз, даже если стоит «разрешать всегда»</td></tr>
+            <tr><td>Подстановка логина и пароля из менеджера паролей Google</td><td>Спрашивает разрешение</td></tr>
+            <tr><td>Покупка через Google Pay (США)</td><td>Подтверждение включено по умолчанию, но его можно выключить</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: справка Google об агенте, о разрешениях, о задачах и о покупках, дата доступа 17.12.2026.</p>
+        <p>Две строки стоит перечитать. «Always allow» действует не на один раз, а на все следующие задачи, хотя отозвать его можно в настройках. А в покупках, если снять Purchase confirmation, Gemini, по справке, завершит сделку сам, когда совпадут ваши условия. Предел бюджета там 1000 долларов.</p>
+        <div class="hl-frame"><p><b>Выбирайте «разрешить один раз». Вариант «разрешать всегда» действует и на все будущие задачи, в том числе те, о которых вы еще не думали.</b></p></div>
+
+        <h2 id="dannye" data-short="Что видит и как ограничить">Какие данные видит агент и как ограничить доступ?</h2>
+        <p>Он может использовать ваши чаты и задачи, подключенные приложения, сохраненную память о вас и сайты, с которыми работает. Если задача идет в Chrome на вашем компьютере, ему доступны те же сайты, куда вы уже вошли. И обратная сторона: чтобы выполнить поручение, Gemini может передавать нужные сведения сайтам и сторонним сервисам, например имя и адрес.</p>
+        <p>Сама Google предупреждает и о внедрении команд: письмо или сайт могут содержать скрытую инструкцию, и агент рискует ее послушаться. Защита от этого есть, но полной гарантии компания не дает и просит следить за важными задачами.</p>
+        <p>Где что выключается:</p>
+        <ul>
+          <li><b>Одно приложение.</b> В веб-версии откройте Customize, затем Connectors: там отдельным действиям ставят «Always ask», а ненужное приложение отключают.</li>
+          <li><b>Подсказки без запроса.</b> Settings, Task settings, переключатель Get proactive help.</li>
+          <li><b>Весь режим задач.</b> Там же, Use task mode to hand off work. Новые сообщения агенту отправить будет нельзя, расписания встанут на паузу, данные удаленного браузера удалятся.</li>
+          <li><b>Переписка с агентом.</b> Task settings, Delete your agent chat history. Созданные файлы и данные удаленного браузера при этом останутся, их удаляют отдельно.</li>
+        </ul>
+        <p>Теперь про хранение. Без включенной истории агент не работает, а история по умолчанию удаляется через 18 месяцев, срок можно сменить. Часть чатов просматривают люди, такие чаты отделяют от аккаунта и хранят до трех лет, даже если историю вы стерли. Использование чатов для обучения моделей настраивается в Gemini History. Google прямо просит не вводить конфиденциальное, что вы не хотели бы показать проверяющему.</p>
+        <div class="callout callout-warn"><p>Пароли и данные карты в чат не пишите. Справка просит вводить их самому, прямо на странице сайта, взяв управление браузером на себя. Рабочие документы с чужими личными данными такому помощнику тоже лучше не открывать.</p></div>
+
+        <h2 id="drugie-agenty" data-short="Чем отличается от других">Чем агент Google отличается от других?</h2>
+        <p>Прежде всего местом жизни: он опирается на ваши же сервисы Google, и сторонних подключений для них, по словам компании, не нужно. Skydive от OpenAI идет с другой стороны, он видит экран Mac и сам кликает в программах, подробности в статье <a href="/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html">о нейросети, которая управляет компьютером</a>. Агент Алисы, наоборот, работает только в России с опцией «Алиса Плюс» и умеет <a href="/blog/ii-agent-alisa-zvonit-za-vas.html">звонить за вас</a>. Первоисточники по обоим собраны в этих статьях. Кто из них справляется лучше, по этим описаниям сказать нельзя.</p>
+
+        <h2 id="chto-ne-govorit" data-short="Что новость не говорит">Что новость не говорит?</h2>
+        <p>Самого нужного: как часто агент ошибается. В анонсе и на странице агента нет ни доли выполненных задач, ни сравнения с другими помощниками. Еще несколько пробелов:</p>
+        <ul>
+          <li><b>Сколько хватает бесплатного лимита.</b> Он общий для агента и задач и обновляется каждые пять часов, пока не исчерпан недельный. На сколько поручений его хватит, не сказано.</li>
+          <li><b>Какие страны следующие.</b> Есть только «начало следующего года».</li>
+          <li><b>Насколько тверды подтверждения.</b> Страница обещает спрашивать всегда, а справка о покупках разрешает это выключить.</li>
+          <li><b>Где работают звонки.</b> Три официальные страницы называют три разных списка стран.</li>
+        </ul>
+        <p>И мелкая сноска внизу страницы агента: «Supervise closely, interrupt when needed». По-русски: внимательно следите и при необходимости останавливайте.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как пустить агента в почту</h2>
+        <ul class="checklist">
+          <li>Агент открыт в вашей стране официально, аккаунт личный.</li>
+          <li>Подключены только те приложения, которые нужны для задачи.</li>
+          <li>На вопросы отвечаете «разрешить один раз», а не «разрешать всегда».</li>
+          <li>Подтверждение покупок включено.</li>
+          <li>Первые поручения такие, где ошибка ничего не сломает.</li>
+          <li>Результат проверен в самой почте или календаре, а не по слову «готово».</li>
+          <li>Вы знаете, где кнопка Stop и где отключается режим задач.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Разбор составлен по открытым страницам Google на 17 декабря 2026 года, без испытания агента. Возможности описаны со слов компании, страны, лимиты, цены и названия кнопок могут измениться.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Gemini Agent бесплатный?</summary><p>Да, Google пишет, что агент доступен без оплаты. Действуют лимиты, общие с задачами в Gemini, а платные планы Google AI дают больше использования и более частые подсказки. Отдельные функции могут требовать подписки.</p></details>
+        <details class="faq"><summary>Работает ли агент Gemini в России?</summary><p>На 17 декабря 2026 года России нет среди стран, где Google запускает агента: это США, Канада, Австралия и Южная Корея. Нет ее и в официальном списке стран веб-приложения Gemini. О планах для России в этих материалах не сказано.</p></details>
+        <details class="faq"><summary>Говорит ли агент Gemini по-русски?</summary><p>В заметке о запуске названы английский, французский для Канады и корейский для Южной Кореи. Русский есть в списке языков веб-приложения Gemini, но для вкладки Agent Google его отдельно не называет. «70 с лишним языков» в анонсе сказано про голосовой режим Gemini Live.</p></details>
+        <details class="faq"><summary>Может ли Gemini Agent сам отправить письмо или купить товар?</summary><p>По справке, перед отправкой письма он должен спросить разрешение, даже если вы раньше выбрали «разрешать всегда». Покупки доступны только в США, подтверждение для них включено по умолчанию. Если его выключить, Gemini завершит покупку сам, когда совпадут заданные условия.</p></details>
+        <details class="faq"><summary>Что такое agent mode в Gemini?</summary><p>В справке о новом агенте есть два близких названия. Agent это вкладка с одним непрерывным разговором, а task mode это режим задач, без которого она не работает. Выключите режим задач, и старые сообщения агента останутся видны, но новые отправить не получится.</p></details>
+        <details class="faq"><summary>Пропадут ли обычные чаты Gemini?</summary><p>Нет. Google пишет, что отдельные чаты и блокноты остаются, агент добавлен рядом с ними. Позже компания собирается свести чат и задачи вместе, чтобы не переключаться вручную, но даты не называет.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://gemini.google/overview/agent/" rel="nofollow noopener" target="_blank">Google. Страница нового агента Gemini, с частыми вопросами</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" rel="nofollow noopener" target="_blank">Google. Meet the new Gemini agent, built to stay steps ahead, 14.12.2026</a></li>
+          <li><a href="https://gemini.google/release-notes/" rel="nofollow noopener" target="_blank">Google. Список обновлений Gemini, запись от 14.12.2026</a></li>
+          <li><a href="https://support.google.com/gemini/answer/19051148?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini: как пользоваться агентом и управлять им</a></li>
+          <li><a href="https://support.google.com/gemini/answer/18766567?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini: разрешения для браузера и приложений</a></li>
+          <li><a href="https://support.google.com/gemini/answer/17094507?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini: задачи, риски и отключение режима задач</a></li>
+          <li><a href="https://support.google.com/gemini/answer/18891937?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini: покупки и платежи</a></li>
+          <li><a href="https://support.google.com/gemini/answer/13594961?hl=en" rel="nofollow noopener" target="_blank">Gemini Apps Privacy Hub: какие данные собирает и хранит Google, обновлено 14.12.2026</a></li>
+          <li><a href="https://support.google.com/gemini/answer/13575153?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini: страны и языки веб-приложения</a></li>
+          <li><a href="https://support.google.com/gemini/answer/16275805?hl=en" rel="nofollow noopener" target="_blank">Справка Gemini: лимиты</a></li>
+          <li><a href="https://gemini.google/subscriptions/" rel="nofollow noopener" target="_blank">Google. Подписки Google AI, цены для США</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="gemini-agent-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ii-agent-chto-eto-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>ИИ-агент простыми словами: чем отличается от чат-бота</b></a>
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+    <a class="rel" href="/blog/vayb-koding-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Вайб-кодинг что это такое простыми словами: с чего начать и какие минусы</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=gemini-agent-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Индивидуально">
+  <div><span class="when">Индивидуально</span>
+    <h2>Твой персональный агент</h2>
+    <p>Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</p></div>
+  <div><a class="btn" href="/razbor/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=gemini-agent-chto-umeet" data-goal="lead_block">Оставить заявку</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/razbor/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=gemini-agent-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Индивидуально</span><b>Твой персональный агент</b><span class="txt">Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</span></span>
+  <span class="btn">Оставить заявку</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Чем агент отличается от чата</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">3. Что умеет</a></li>
+    <li><a href="#gde-dostupen" data-toc="gde-dostupen">4. Где доступен и сколько стоит</a></li>
+    <li><a href="#kak-sozdat" data-toc="kak-sozdat">5. Как включить и настроить</a></li>
+    <li><a href="#podtverzhdenie" data-toc="podtverzhdenie">6. Что делает без спроса</a></li>
+    <li><a href="#dannye" data-toc="dannye">7. Что видит и как ограничить</a></li>
+    <li><a href="#drugie-agenty" data-toc="drugie-agenty">8. Чем отличается от других</a></li>
+    <li><a href="#chto-ne-govorit" data-toc="chto-ne-govorit">9. Что новость не говорит</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

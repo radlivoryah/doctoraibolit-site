@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>Gemini Agent: что умеет ИИ-агент Google и как им пользоваться</title>
+<link>https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Gemini Agent ведет один общий чат, присылает сводку по почте и календарю и выполняет поручения в фоне. Где он доступен, сколько стоит, на что спрашивает разрешение, какие данные видит и как его отключить.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>Память UFS что это: как она влияет на нейросети в смартфоне</title>
 <link>https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Оживить фото бесплатно на русском можно в Алисе AI (до 4 секунд) и ГигаЧате (до 6 секунд), в Шедевруме по подписке Про. Разбираем пошагово, какое фото подойдет, откуда артефакты и можно ли оживлять чужие лица и фото умерших.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/video-iz-foto-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Бесплатные нейросети 2026: что дают без подписки</title>
-<link>https://khairovmultiverse.com/blog/besplatnye-neyroseti.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/besplatnye-neyroseti.html</guid>
-<pubDate>Wed, 09 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Для повседневных задач бесплатных нейросетей хватает, платят за лимиты, сильные модели, файлы и картинки. Разбираем Алису AI, ГигаЧат, DeepSeek, Qwen, Kimi и Mistral: что дают бесплатно, где хранят данные, что им не отдавать и как выбрать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/besplatnye-neyroseti.png" type="image/png"/>
 </item>
 </channel>
 </rss>
