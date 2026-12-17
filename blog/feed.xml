@@ -57,6 +57,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" type="image/png"/>
 </item>
 <item>
+<title>DeepSeek V4.1 Flash: что это и как пользоваться новой моделью</title>
+<link>https://khairovmultiverse.com/blog/deepseek-flash-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/deepseek-flash-chto-eto.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>DeepSeek V4.1 Flash это модель, на новую версию которой 14 декабря 2026 года перевели сайт, приложение и API DeepSeek. Чем Flash отличается от Pro, что показали тесты, как войти и включить поиск, куда уходят ваши данные.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/deepseek-flash-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>Что такое GPU в компьютере и чем видеокарта отличается от процессора</title>
 <link>https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Обучать модель почти никогда не нужно: хватает постоянной инструкции, 3-5 примеров, файлов и памяти. Разбираем настройку ChatGPT, Claude, Gemini и Алисы по шагам, даем шаблон инструкции, список файлов, которые загружать нельзя, и проверку на пяти задачах.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-obuchit-neyroset-pod-sebya.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для изучения английского языка: как заниматься бесплатно с нуля</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-izucheniya-angliyskogo.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-izucheniya-angliyskogo.html</guid>
-<pubDate>Sat, 12 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Нейросеть годится в бесплатные собеседники и проверяльщики для английского, но учебник и регулярность она не заменяет. Разбираем, какие задачи ей давать с нуля, готовые запросы, разговорную практику и где она ошибается.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-izucheniya-angliyskogo.png" type="image/png"/>
 </item>
 </channel>
 </rss>
