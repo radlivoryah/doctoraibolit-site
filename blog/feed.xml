@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/yazykovaya-model-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть для перевода текста, документов и видео: как получить точный перевод</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-perevoda.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-perevoda.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Текст переводят онлайн-переводчик или чат-бот, файлы Яндекс, Google и DeepL, видео Яндекс Браузер. Пределы сервисов по справкам, исследования точности, типичные ошибки, готовые запросы и порядок проверки.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-perevoda.png" type="image/png"/>
+</item>
+<item>
 <title>ИИ в бизнесе: примеры и с чего начать внедрение</title>
 <link>https://khairovmultiverse.com/blog/ii-v-biznese-primery.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-v-biznese-primery.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Нейросеть годится в бесплатные собеседники и проверяльщики для английского, но учебник и регулярность она не заменяет. Разбираем, какие задачи ей давать с нуля, готовые запросы, разговорную практику и где она ошибается.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-izucheniya-angliyskogo.png" type="image/png"/>
-</item>
-<item>
-<title>Как создать своего ИИ-агента бесплатно: пошагово без программирования</title>
-<link>https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-sozdat-svoego-ii-agenta.html</guid>
-<pubDate>Sat, 12 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Своего ИИ-агента можно собрать бесплатно за вечер: проект с инструкцией и файлами в ChatGPT или Claude, а агента с инструментами в n8n. Разбираем, с какой задачи начать, как написать инструкцию, что изменилось с GPTs и где границы безопасности.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png" type="image/png"/>
 </item>
 </channel>
 </rss>
