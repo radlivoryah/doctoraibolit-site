@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Языковая модель: что это простыми словами и как она отвечает на вопросы</title>
+<link>https://khairovmultiverse.com/blog/yazykovaya-model-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/yazykovaya-model-chto-eto.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Языковая модель это программа, которая продолжает текст по кусочкам. Как ее учат, откуда берется следующее слово, почему нейросеть уверенно ошибается и чем модель отличается от чат-бота и ИИ-агента.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/yazykovaya-model-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>HBM память: что это и почему от нее зависит скорость нейросетей</title>
 <link>https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Универсального победителя нет: Claude сильнее в длинных документах и работе с кодом в терминале, ChatGPT шире по картинкам, голосу и бесплатным функциям, DeepSeek бесплатен и открыт, но хранит данные в Китае. Разбор по задачам, тарифам и приватности.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/claude-ili-chatgpt-chto-luchshe.png" type="image/png"/>
-</item>
-<item>
-<title>Видео из фото нейросетью: как оживить снимок</title>
-<link>https://khairovmultiverse.com/blog/video-iz-foto-neyrosetyu.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/video-iz-foto-neyrosetyu.html</guid>
-<pubDate>Wed, 09 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Оживить фото бесплатно на русском можно в Алисе AI (до 4 секунд) и ГигаЧате (до 6 секунд), в Шедевруме по подписке Про. Разбираем пошагово, какое фото подойдет, откуда артефакты и можно ли оживлять чужие лица и фото умерших.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/video-iz-foto-neyrosetyu.png" type="image/png"/>
 </item>
 </channel>
 </rss>
