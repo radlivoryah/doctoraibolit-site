@@ -47,6 +47,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" type="image/png"/>
 </item>
 <item>
+<title>Что такое GPU в компьютере и чем видеокарта отличается от процессора</title>
+<link>https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>GPU это графический процессор, CPU центральный, а видеокарта это плата с GPU. Как они делят работу, зачем GPU нейросетям, что такое CUDA-ядра и hotspot, как узнать свою видеокарту в Windows и на Mac.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/chto-takoe-gpu-i-cpu.png" type="image/png"/>
+</item>
+<item>
 <title>Память UFS что это: как она влияет на нейросети в смартфоне</title>
 <link>https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Своего ИИ-агента можно собрать бесплатно за вечер: проект с инструкцией и файлами в ChatGPT или Claude, а агента с инструментами в n8n. Разбираем, с какой задачи начать, как написать инструкцию, что изменилось с GPTs и где границы безопасности.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-sozdat-svoego-ii-agenta.png" type="image/png"/>
-</item>
-<item>
-<title>Второй мозг: как вести заметки с нейросетью в Obsidian</title>
-<link>https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/vtoroy-mozg-zametki-s-neyrosetyu.html</guid>
-<pubDate>Thu, 10 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Второй мозг это папка заметок, которые сами находятся и связываются, а нейросеть помогает их разбирать. Разобрано: почему Obsidian, чем он отличается от Notion и Яндекс Заметок, три способа подключить нейросеть, шесть сценариев с промптами и что нельзя ей отдавать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/vtoroy-mozg-zametki-s-neyrosetyu.png" type="image/png"/>
 </item>
 </channel>
 </rss>

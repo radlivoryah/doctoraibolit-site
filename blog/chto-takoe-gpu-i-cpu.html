@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Что такое GPU в компьютере и чем видеокарта отличается от процессора</title>
+<meta name="description" content="GPU это графический процессор, CPU центральный, а видеокарта это плата с GPU. Как они делят работу, зачем GPU нейросетям, что такое CUDA-ядра и hotspot, как узнать свою видеокарту в Windows и на Mac." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-17" />
+<meta name="updated" content="2026-12-17" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html" />
+<meta property="og:title" content="GPU и CPU: кто в компьютере за что отвечает" />
+<meta property="og:description" content="Почему у ноутбука два комплекта ядер, зачем нейросетям видеокарта и почему ядра разных марок нельзя сравнивать." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/chto-takoe-gpu-i-cpu.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-17" />
+<meta property="article:modified_time" content="2026-12-17" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/chto-takoe-gpu-i-cpu.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html#article",
+   "headline": "Что такое GPU в компьютере и чем видеокарта отличается от процессора",
+   "description": "GPU это графический процессор, CPU центральный, а видеокарта это плата с GPU. Как они делят работу, зачем GPU нейросетям, что такое CUDA-ядра и hotspot, как узнать свою видеокарту в Windows и на Mac.",
+   "image": "https://khairovmultiverse.com/blog/img/chto-takoe-gpu-i-cpu.png",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Что такое GPU в компьютере и чем видеокарта отличается от процессора",
+     "item": "https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "GPU и видеокарта это одно и то же?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В разговоре часто да, технически нет. GPU это чип, который считает. Видеокарта это плата с этим чипом, памятью и другими деталями, которые нужны ему для работы. Встроенный GPU обходится без отдельной платы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что значит GPU 100% в Диспетчере задач?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Хотя бы один блок GPU загружен полностью. Так считал Диспетчер задач, когда Microsoft представляла эту функцию в 2017 году: общий процент берется по самому занятому блоку, а не в среднем по всем. Исправна ли видеокарта, по одной этой цифре не определить."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли CUDA-ядра у видеокарт AMD?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, так называет свои ядра NVIDIA. У AMD в характеристиках указаны Stream Processors и Compute Units. Программы, написанные под CUDA, разработчики могут перенести на GPU AMD с помощью инструментов HIP, но AMD предупреждает, что часть кода придется править вручную."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли компьютер работать без отдельной видеокарты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, если графика встроена. Intel пишет, что процессору с GPU на том же чипе дополнительная дискретная графика не требуется. Но встроенный GPU есть не у каждого процессора, поэтому проверьте характеристики своей модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое GPU в телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это графическая часть общего чипа. Например, у iPhone 16 в чипе A18 пять ядер GPU. Сравнивать это число с тысячами CUDA-ядер настольной видеокарты нет смысла: производители называют ядрами разные блоки."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>11</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>20</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 17 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Что такое GPU в компьютере и чем видеокарта отличается от процессора</h1>
+        <p class="lede">Почему в описании ноутбука два комплекта ядер, чем встроенная графика отличается от дискретной, что такое CUDA-ядра и где посмотреть, какая видеокарта стоит у вас.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/chto-takoe-gpu-i-cpu.png" alt="Что такое GPU в компьютере и чем видеокарта отличается от процессора, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#raznitsa">Чем видеокарта отличается от процессора</a></li>
+  <li><a href="#vstroennaya">Встроенная и дискретная графика</a></li>
+  <li><a href="#neyroseti">Зачем GPU нейросетям</a></li>
+  <li><a href="#cuda">CUDA-ядра и тензорные ядра</a></li>
+  <li><a href="#kak-uznat">Как узнать свой GPU</a></li>
+  <li><a href="#hotspot">Что такое GPU hotspot</a></li>
+  <li><a href="#chto-vybrat">Когда хватит встроенной графики</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>CPU это центральный процессор: он ведет систему и программы, где задачи разные и часто зависят друг от друга. GPU это графический процессор: его строят так, чтобы выполнять тысячи однотипных вычислений одновременно. Сначала это понадобилось для картинки на экране, потом пригодилось и нейросетям. GPU и видеокарта не совсем одно и то же: GPU это чип, а видеокарта это плата, на которой он стоит вместе с памятью и охлаждением. Отдельная плата есть не везде: GPU бывает и встроенным, например на одном чипе с процессором.</p></div>
+
+        <p>Открываете Диспетчер задач, а там два графика, CPU и GPU, и оба куда-то ползут. Или читаете описание ноутбука: «10-ядерный CPU, 10-ядерный GPU», и непонятно, какой из них важнее. Названия тоже путаются: Microsoft в справке пишет, что GPU называют еще и видеокартой, а Intel эти слова различает. В быту разница редко мешает, а при выборе компьютера она уже полезна. Сведения ниже собраны 17 декабря 2026 года на страницах производителей, а материалы Intel и описание датчиков AMD прочитаны в архивных копиях. Ссылки в конце.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>CPU силен в последовательной работе, GPU в параллельной. Обычному компьютеру нужны оба.</li>
+          <li>GPU бывает встроенным, рядом с процессором, и дискретным, отдельным чипом.</li>
+          <li>Расчеты нейросети во многом состоят из умножения матриц, а такая работа хорошо делится на части.</li>
+          <li>CUDA-ядра есть у NVIDIA. У AMD и Intel свои блоки, поэтому число ядер у разных марок напрямую не сравнивают.</li>
+          <li>Свой GPU можно посмотреть и в Windows, и на Mac без сторонних программ.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>CPU</dt><dd>Central processing unit, центральный процессор.</dd>
+          <dt>GPU</dt><dd>Graphics processing unit, графический процессор.</dd>
+          <dt>Видеокарта</dt><dd>Плата расширения с GPU и всем, что нужно ему для работы и связи с компьютером.</dd>
+          <dt>Видеопамять, VRAM</dt><dd>У дискретной видеокарты это память на самой плате, рядом с GPU.</dd>
+          <dt>Поток</dt><dd>Цепочка операций, которые выполняются друг за другом.</dd>
+        </dl>
+
+        <h2 id="raznitsa" data-short="Чем видеокарта отличается от процессора">Чем отличается видеокарта от процессора?</h2>
+        <p>Тем, под какую работу сделан главный чип. В руководстве по CUDA компания NVIDIA объясняет так: CPU создан, чтобы как можно быстрее проходить одну цепочку операций, и параллельно ведет несколько десятков таких цепочек. GPU рассчитан на тысячи потоков сразу. В одном потоке он обычно уступает CPU, зато когда задачу можно разделить на много независимых частей, за то же время успевает больше.</p>
+        <p>Представьте фотографию 4000 на 3000 точек, которую нужно сделать светлее. Это 12 миллионов точек, и с каждой делают одно и то же: взяли число, прибавили, записали. Соседние точки при этом ждать не надо, поэтому работу можно раздать множеству исполнителей. Подходящая задача для GPU.</p>
+        <p>А теперь расчет, где каждый шаг берет результат предыдущего: посчитали скидку, от новой суммы доставку, от итога решили, хватает ли денег. Тысяча помощников здесь не ускорит, второй шаг все равно ждет первого. Тут нужен тот, кто быстро идет по цепочке, то есть CPU. Оба примера условные, замеров за ними нет.</p>
+        <table>
+          <thead><tr><th>Что сравниваем</th><th>CPU</th><th>GPU</th></tr></thead>
+          <tbody>
+            <tr><td>Ядра</td><td>Меньше, универсальные</td><td>Много небольших, более специализированных</td></tr>
+            <tr><td>Сильная сторона</td><td>Быстро выполнить отдельную задачу</td><td>Сделать большой объем однотипной работы</td></tr>
+            <tr><td>Куда уходят транзисторы</td><td>Больше на кэш и управление</td><td>Больше на сами вычисления</td></tr>
+            <tr><td>Примеры работы</td><td>Система, веб-страницы, таблицы</td><td>Игры, видео, расчеты нейросетей</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: руководство NVIDIA по CUDA и страница Intel о CPU и GPU. Сводка наша, это общая картина, а не правило для каждого чипа.</p>
+        <p>Граница при этом не глухая. Нейросеть можно запустить и на CPU, а GPU давно считает не одну графику. Работают они в паре: программа на CUDA, например, начинает работу на CPU, и уже он отдает видеокарте ее часть расчетов.</p>
+
+        <h2 id="vstroennaya" data-short="Встроенная и дискретная графика">Встроенная и дискретная видеокарта: в чем разница?</h2>
+        <p>Встроенный GPU расположен рядом с CPU и отдельной платы не требует. Дискретный это самостоятельный чип, в настольном компьютере он обычно стоит на съемной плате. По словам Intel, большинство GPU на рынке как раз встроенные. Так что фраза «в компьютере нет видеокарты» часто значит «нет отдельной», а картинку на экран выводит встроенная графика.</p>
+        <p>Вторая разница в памяти. У дискретной карты она своя, на самой плате. Встроенная графика пользуется обычной оперативной памятью: иногда за ней закреплен постоянный кусок, а многие встроенные GPU, как пишет Microsoft, просто делят память с процессором.</p>
+        <p><b>GPU в ноутбуке.</b> Может быть только встроенный, а может быть два сразу. Во втором случае, по описанию Microsoft, легкую графику ведет встроенный, тяжелую дискретный, и переключение между ними помогает держать баланс скорости и расхода энергии. Дискретный чип при этом может стоять прямо на материнской плате.</p>
+        <p><b>GPU в телефоне.</b> Тоже есть, внутри общего чипа. У iPhone 16, например, Apple указывает в чипе A18 шесть ядер CPU, пять ядер GPU и отдельный блок Neural Engine.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=chto-takoe-gpu-i-cpu" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=chto-takoe-gpu-i-cpu" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="neyroseti" data-short="Зачем GPU нейросетям">Почему нейросети считают на видеокарте?</h2>
+        <p>Потому что их расчеты хорошо раскладываются на множество одинаковых действий. Hugging Face в разборе того, куда уходит память GPU при обучении, называет умножение матриц основным типом операций. Матрица это таблица чисел. Допустим, слой нейросети превращает тысячу чисел на входе в тысячу на выходе: если каждый вход связан с каждым выходом, это таблица тысяча на тысячу и миллион умножений за один проход. Числа на выходе можно считать независимо друг от друга, как точки на фотографии.</p>
+        <p>Насколько это быстрее? Google в документации к своим ускорителям TPU пишет, что на типичном обучении глубокой нейросети пропускная способность GPU может быть на порядок выше, чем у CPU, то есть примерно в десять раз. Речь об объеме работы за единицу времени, конкретные чипы и условия замера на странице не названы. Переносить эту цифру на свой ноутбук или на ответы чат-бота не стоит.</p>
+        <p>Второе преимущество в обмене с памятью. NVIDIA пишет, что при близких цене и энергопотреблении GPU дает намного большую пропускную способность памяти, чем CPU. Нейросети это кстати: числа модели приходится снова и снова подавать на вычислительные блоки. Сколько видеопамяти надо под конкретную модель, читайте отдельно: <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>.</p>
+        <div class="callout callout-note"><p>В некоторых компьютерах есть еще и NPU, блок именно под задачи нейросетей. Microsoft пишет, что он потребляет меньше энергии и справляется с такими задачами экономнее, чем CPU и GPU. Подробности в статье <a href="/blog/npu-chto-eto-v-kompyutere.html">про NPU в компьютере</a>.</p></div>
+
+        <h2 id="cuda" data-short="CUDA-ядра и тензорные ядра">CUDA-ядра и тензорные ядра: что это?</h2>
+        <p>CUDA это платформа NVIDIA, представленная в 2006 году, чтобы считать на GPU не только графику. CUDA-ядрами (CUDA Cores) компания называет вычислительные ядра своих GPU, их число стоит в характеристиках карты. Тензорные ядра (Tensor Cores) это отдельные блоки рядом с ними, сделанные специально под операции с матрицами, на которых держится глубокое обучение.</p>
+        <p>У других производителей названия свои:</p>
+        <table>
+          <thead><tr><th>Марка и пример карты</th><th>Вычислительные блоки</th><th>Блоки для матриц и нейросетей</th></tr></thead>
+          <tbody>
+            <tr><td>NVIDIA, GeForce RTX 5090</td><td>21 760 CUDA Cores</td><td>Tensor Cores пятого поколения, число на странице не указано</td></tr>
+            <tr><td>AMD, Radeon RX 9070 XT</td><td>4096 Stream Processors, 64 Compute Units</td><td>128 AI Accelerators</td></tr>
+            <tr><td>Intel, Arc B580</td><td>20 Xe-cores, 160 Xe Vector Engines</td><td>160 XMX Engines</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: страницы характеристик NVIDIA, AMD и Intel (страница Intel прочитана в копии веб-архива от 13.12.2026). Карты взяты как пример названий, это не рекомендация.</p>
+        <p>Посмотрите на строку AMD. У одной карты можно назвать 4096, а можно 64, и оба числа верные: посчитаны блоки разного размера. Поэтому 21 760 против 4096 или 20 само по себе не говорит, какая карта быстрее. Даже у одной марки ядра разных поколений не равны. Представляя архитектуру Turing, NVIDIA заявляла, что на шейдерах, программах для обработки графики, одно CUDA-ядро дает на 50% больше, чем в поколении Pascal. Это ее собственная оценка и только для этой части работы.</p>
+        <div class="hl-frame"><p><b>Число ядер это строчка из описания чипа, а не оценка скорости. Полезнее тесты в той программе, которая нужна вам.</b></p></div>
+
+        <h2 id="kak-uznat" data-short="Как узнать свой GPU">Как узнать, какая видеокарта стоит на компьютере?</h2>
+        <p>В Windows помогут Диспетчер задач и Диспетчер устройств, на Mac меню Apple. В Windows 10 и 11 порядок такой:</p>
+        <ol class="steps">
+          <li>Нажмите Ctrl + Shift + Esc, откроется Диспетчер задач.</li>
+          <li>Перейдите в раздел «Производительность» и найдите в списке слева GPU. Если GPU несколько, у каждого свой номер: GPU 0, GPU 1.</li>
+          <li>Для проверки щелкните правой кнопкой по «Пуску», откройте «Диспетчер устройств» и разверните строку «Видеоадаптеры».</li>
+        </ol>
+        <p>На Mac:</p>
+        <ol class="steps">
+          <li>Откройте меню Apple и выберите «Об этом Mac».</li>
+          <li>Строка «Чип» значит, что это Mac на чипе Apple, и GPU находится в нем. Если там строка «Процессор» с названием Intel, перед вами Mac на Intel.</li>
+          <li>Чтобы увидеть сведения о графике, удерживайте клавишу Option, снова откройте меню Apple и выберите «Информация о системе». В боковой панели нажмите «Графика/Мониторы».</li>
+        </ol>
+        <p>Если видеокарта определилась, но ведет себя странно, пригодится другой разбор: <a href="/blog/kak-proverit-videokartu.html">как проверить видеокарту на работоспособность</a>.</p>
+
+        <h2 id="hotspot" data-short="Что такое GPU hotspot">Что такое GPU hotspot?</h2>
+        <p>Это самая горячая точка чипа. AMD объясняла это на примере серии Radeon RX 5700: по кристаллу распределено много датчиков, температура GPU показывает среднее, а hotspot, он же Junction, самое горячее место. Поэтому в программе мониторинга эти две температуры могут различаться. Допустимые значения ищите у производителя своей модели.</p>
+
+        <h2 id="chto-vybrat" data-short="Когда хватит встроенной графики">Когда хватит встроенной графики, а когда нужна отдельная видеокарта?</h2>
+        <p>Отталкивайтесь от самой тяжелой программы, которой пользуетесь. Встроенную графику Microsoft называет подходящей для работы с фотографиями, легкого монтажа и части игр, Intel добавляет потоковое видео. Дискретный GPU, по справке Microsoft, лучше для тяжелой обработки фото и видео, проектирования и игр. Плата за это в расходе энергии, а Intel напоминает еще и о нагреве.</p>
+        <p>С нейросетями два разных случая. Если чат-бот считает ответ на сервере компании, отдельная видеокарта в вашем компьютере для этого не нужна. Если хотите запускать модель у себя, откройте требования программы и самой модели: там смотрят на память и поддержку вашего GPU, а не на слово «игровой» на коробке.</p>
+        <p>А что важнее, процессор или видеокарта? Общего ответа нет. Разработчик нужной вам программы обычно указывает требования и к тому, и к другому, и слабым местом окажется то, чего не хватает именно ей.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: разобраться с GPU в своем компьютере</h2>
+        <ul class="checklist">
+          <li>Посмотрите в Диспетчере задач или в меню Apple, какой у вас GPU и один ли он.</li>
+          <li>По названию на сайте производителя проверьте, встроенный он или дискретный.</li>
+          <li>Выпишите самую тяжелую программу, которой реально пользуетесь.</li>
+          <li>Найдите у разработчика ее требования к процессору, GPU и памяти.</li>
+          <li>Не сравнивайте карты разных марок по числу ядер.</li>
+          <li>Для нейросети на своем компьютере проверьте объем памяти и поддержку вашего GPU.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена 17 декабря 2026 года по открытым страницам производителей и разработчиков, часть из них в архивных копиях. Саму технику мы для нее не испытывали и не сравнивали. Характеристики, меню и требования программ меняются, перед покупкой сверяйте их на официальном сайте.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>GPU и видеокарта это одно и то же?</summary><p>В разговоре часто да, технически нет. GPU это чип, который считает. Видеокарта это плата с этим чипом, памятью и другими деталями, которые нужны ему для работы. Встроенный GPU обходится без отдельной платы.</p></details>
+        <details class="faq"><summary>Что значит GPU 100% в Диспетчере задач?</summary><p>Хотя бы один блок GPU загружен полностью. Так считал Диспетчер задач, когда Microsoft представляла эту функцию в 2017 году: общий процент берется по самому занятому блоку, а не в среднем по всем. Исправна ли видеокарта, по одной этой цифре не определить.</p></details>
+        <details class="faq"><summary>Есть ли CUDA-ядра у видеокарт AMD?</summary><p>Нет, так называет свои ядра NVIDIA. У AMD в характеристиках указаны Stream Processors и Compute Units. Программы, написанные под CUDA, разработчики могут перенести на GPU AMD с помощью инструментов HIP, но AMD предупреждает, что часть кода придется править вручную.</p></details>
+        <details class="faq"><summary>Может ли компьютер работать без отдельной видеокарты?</summary><p>Да, если графика встроена. Intel пишет, что процессору с GPU на том же чипе дополнительная дискретная графика не требуется. Но встроенный GPU есть не у каждого процессора, поэтому проверьте характеристики своей модели.</p></details>
+        <details class="faq"><summary>Что такое GPU в телефоне?</summary><p>Это графическая часть общего чипа. Например, у iPhone 16 в чипе A18 пять ядер GPU. Сравнивать это число с тысячами CUDA-ядер настольной видеокарты нет смысла: производители называют ядрами разные блоки.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>NVIDIA. <a href="https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html" rel="nofollow noopener" target="_blank">Руководство по CUDA: введение</a>, <a href="https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html" rel="nofollow noopener" target="_blank">модель программирования</a>; <a href="https://developer.nvidia.com/blog/nvidia-turing-architecture-in-depth/" rel="nofollow noopener" target="_blank">разбор архитектуры Turing</a>; <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/" rel="nofollow noopener" target="_blank">характеристики GeForce RTX 5090</a></li>
+          <li>Intel, копии страниц в веб-архиве. <a href="https://web.archive.org/web/20261215102100/https://www.intel.com/content/www/us/en/products/docs/processors/what-is-a-gpu.html" rel="nofollow noopener" target="_blank">Что такое GPU</a>, <a href="https://web.archive.org/web/20261116134728/https://www.intel.com/content/www/us/en/products/docs/processors/cpu-vs-gpu.html" rel="nofollow noopener" target="_blank">CPU и GPU</a>, <a href="https://web.archive.org/web/20261213165426/https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html" rel="nofollow noopener" target="_blank">характеристики Arc B580</a></li>
+          <li>AMD. <a href="https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html" rel="nofollow noopener" target="_blank">Характеристики Radeon RX 9070 XT</a>; <a href="https://rocm.docs.amd.com/projects/HIP/en/latest/what_is_hip.html" rel="nofollow noopener" target="_blank">что такое HIP</a>; <a href="https://web.archive.org/web/20190825055006/https://community.amd.com/community/gaming/blog/2019/08/12/amd-radeon-community-update-more-control-over-gpu-power-and-performance-enhanced-thermal-monitoring-maximized-performance" rel="nofollow noopener" target="_blank">о датчиках и hotspot у Radeon RX 5700 (2019, копия в веб-архиве)</a></li>
+          <li>Microsoft. Справка: <a href="https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-graphics-processing-units-gpus" rel="nofollow noopener" target="_blank">о GPU</a>, <a href="https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-neural-processing-units-npus" rel="nofollow noopener" target="_blank">о NPU</a>, <a href="https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows" rel="nofollow noopener" target="_blank">о Диспетчере устройств</a>, <a href="https://support.microsoft.com/en-us/windows/experience/compatibility/find-out-how-many-cores-a-processor-on-a-windows-device-has" rel="nofollow noopener" target="_blank">о Диспетчере задач и ядрах процессора</a>; блог DirectX: <a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/" rel="nofollow noopener" target="_blank">GPU в Диспетчере задач</a></li>
+          <li>Apple. <a href="https://support.apple.com/en-us/116943" rel="nofollow noopener" target="_blank">Mac на чипах Apple</a>, <a href="https://support.apple.com/ru-ru/102894" rel="nofollow noopener" target="_blank">сведения о системе на Mac</a>, <a href="https://support.apple.com/en-us/121029" rel="nofollow noopener" target="_blank">характеристики iPhone 16</a>, <a href="https://www.apple.com/macbook-air/specs/" rel="nofollow noopener" target="_blank">характеристики MacBook Air</a></li>
+          <li>Google Cloud. <a href="https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm" rel="nofollow noopener" target="_blank">Как устроены CPU, GPU и TPU</a>. Hugging Face. <a href="https://huggingface.co/docs/transformers/model_memory_anatomy" rel="nofollow noopener" target="_blank">Расход памяти GPU при обучении</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="chto-takoe-gpu-i-cpu" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-proverit-videokartu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</b></a>
+    <a class="rel" href="/blog/hbm-pamyat-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>HBM память: что это и почему от нее зависит скорость нейросетей</b></a>
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/npu-chto-eto-v-kompyutere.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=chto-takoe-gpu-i-cpu" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=chto-takoe-gpu-i-cpu" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=chto-takoe-gpu-i-cpu" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#raznitsa" data-toc="raznitsa">2. Чем видеокарта отличается от процессора</a></li>
+    <li><a href="#vstroennaya" data-toc="vstroennaya">3. Встроенная и дискретная графика</a></li>
+    <li><a href="#neyroseti" data-toc="neyroseti">4. Зачем GPU нейросетям</a></li>
+    <li><a href="#cuda" data-toc="cuda">5. CUDA-ядра и тензорные ядра</a></li>
+    <li><a href="#kak-uznat" data-toc="kak-uznat">6. Как узнать свой GPU</a></li>
+    <li><a href="#hotspot" data-toc="hotspot">7. Что такое GPU hotspot</a></li>
+    <li><a href="#chto-vybrat" data-toc="chto-vybrat">8. Когда хватит встроенной графики</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
