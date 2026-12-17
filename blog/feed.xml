@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>HBM память: что это и почему от нее зависит скорость нейросетей</title>
+<link>https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>HBM это оперативная память, собранная стопкой и поставленная рядом с чипом ускорителя. Чем она отличается от GDDR и DDR, зачем она нейросетям, в каких видеокартах стоит и нужна ли дома.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png" type="image/png"/>
+</item>
 <item>
 <title>Память UFS что это: как она влияет на нейросети в смартфоне</title>
 <link>https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Для повседневных задач бесплатных нейросетей хватает, платят за лимиты, сильные модели, файлы и картинки. Разбираем Алису AI, ГигаЧат, DeepSeek, Qwen, Kimi и Mistral: что дают бесплатно, где хранят данные, что им не отдавать и как выбрать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/besplatnye-neyroseti.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для фото бесплатно на русском: 5 сервисов и что они умеют</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-foto-besplatno.html</guid>
-<pubDate>Sun, 06 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Бесплатно и на русском фото делают Алиса AI, Шедеврум и ГигаЧат с Кандинским, из зарубежных Pixlr и Fotor. Разбираем, что каждый умеет (генерация, фон, реставрация, оживление), лимиты, вход, права на картинки, 4 готовых промпта и какие фото не загружать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-foto-besplatno.png" type="image/png"/>
 </item>
 </channel>
 </rss>

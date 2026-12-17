@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HBM память: что это и почему от нее зависит скорость нейросетей</title>
+<meta name="description" content="HBM это оперативная память, собранная стопкой и поставленная рядом с чипом ускорителя. Чем она отличается от GDDR и DDR, зачем она нейросетям, в каких видеокартах стоит и нужна ли дома." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-17" />
+<meta name="updated" content="2026-12-17" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html" />
+<meta property="og:title" content="HBM: почему нейросети ждут память, а не процессор" />
+<meta property="og:description" content="Как устроена память стопкой, чем она отличается от GDDR и на что смотреть в домашней видеокарте вместо надписи HBM." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-17" />
+<meta property="article:modified_time" content="2026-12-17" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html#article",
+   "headline": "HBM память: что это и почему от нее зависит скорость нейросетей",
+   "description": "HBM это оперативная память, собранная стопкой и поставленная рядом с чипом ускорителя. Чем она отличается от GDDR и DDR, зачем она нейросетям, в каких видеокартах стоит и нужна ли дома.",
+   "image": "https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "HBM память: что это и почему от нее зависит скорость нейросетей",
+     "item": "https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "HBM память: что это простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это оперативная память, микросхемы которой сложены стопкой и стоят рядом с процессором. Связь между ними идет по 1024 линиям, а в HBM4 по 2048, поэтому данные передаются очень быстро. Нужна она в первую очередь серверным ускорителям для нейросетей."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что лучше, HBM или GDDR7?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "У серверного ускорителя NVIDIA H200 с HBM3E пиковая пропускная способность памяти 4,8 ТБ/с, у домашней RTX 5090 с GDDR7 1,792 ТБ/с. Но по одной этой цифре нельзя предсказать, насколько быстрее ответит модель. Выбирайте готовую карту под свою задачу, а не название памяти."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какие видеокарты с HBM памятью есть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Из серверных это, например, NVIDIA H200 и Rubin, AMD Instinct MI355X и MI350P. Из домашних была AMD Radeon VII 2019 года с 16 ГБ HBM2. В таблице GeForce RTX 50 на сайте NVIDIA карт с HBM нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли купить HBM память отдельно и поставить в компьютер?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как обычную планку нет. HBM соединяют с процессором на производстве, внутри одного корпуса, и слота под нее на материнской плате нет. Получить ее можно только вместе с готовой картой или ускорителем."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем HBM4 отличается от HBM3E?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Прежде всего шириной шины: 2048 линий вместо 1024. У Samsung стопка HBM3E передает до 1180 ГБ/с, а HBM4 до 3300 ГБ/с. Это заявленные максимумы одного производителя, у других они отличаются."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Станет ли нейросеть умнее от быстрой памяти?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По скорости памяти о качестве ответов судить нельзя. В объяснении NVIDIA речь о времени: чем быстрее процессор получает данные из памяти, тем меньше ждать следующего токена."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>8</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>11</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>17</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 17 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>HBM память: что это и почему от нее зависит скорость нейросетей</h1>
+        <p class="lede">HBM это оперативная память, собранная стопкой и поставленная рядом с чипом ускорителя. Объясняем, чем она отличается от GDDR и DDR, зачем она нейросетям, в каких видеокартах стоит и на что смотреть, если собираете компьютер домой.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/hbm-pamyat-chto-eto.png" alt="HBM память: что это и почему от нее зависит скорость нейросетей, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое HBM память</a></li>
+  <li><a href="#hbm-gddr-ddr">Чем HBM отличается от GDDR и DDR</a></li>
+  <li><a href="#zachem-neyrosetyam">Зачем HBM нейросетям</a></li>
+  <li><a href="#videokarty-s-hbm">В каких видеокартах есть HBM</a></li>
+  <li><a href="#nuzhna-li-doma">Нужна ли HBM дома</a></li>
+  <li><a href="#ceny">HBM и цены обычной памяти</a></li>
+  <li><a href="#chego-ne-govorit">Чего новость не говорит</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>HBM (High Bandwidth Memory) это оперативная память, в которой несколько микросхем сложены стопкой и связаны с процессором очень широкой шиной. За счет ширины одна стопка поколения HBM3E на пике передает больше терабайта данных в секунду. Нейросети это нужно потому, что при ответе ускоритель часто упирается не в вычисления, а в подачу данных из памяти. Стоит HBM в основном в серверных ускорителях. Для дома обычно смотрят на видеокарты с GDDR: сначала на объем памяти, потом на ее скорость.</p></div>
+
+        <p>15 декабря 2026 года SK hynix, один из трех крупных производителей HBM, опубликовала рассказ о своем докладе на конференции IEDM 2026 под заголовком «Производительность памяти это производительность нейросетей». Фраза удобная для того, кто эту память продает, поэтому дальше мы отделяем слова компании от того, что видно по характеристикам. Видеокарты и память для статьи мы не испытывали: все цифры взяты с официальных страниц, а наши расчеты так и подписаны.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>HBM берет шириной: у стопки HBM4 2048 линий данных, у всей видеокарты RTX 5090 с памятью GDDR7 их 512.</li>
+          <li>Когда языковая модель пишет ответ по одному токену, время ожидания следующего, по объяснению NVIDIA, зависит прежде всего от того, как быстро процессор получает данные из памяти.</li>
+          <li>HBM ставят в серверные ускорители, например NVIDIA H200 и AMD Instinct MI355X. В линейке GeForce RTX 50 ее нет.</li>
+          <li>Для домашней нейросети первым делом важен объем видеопамяти, вторым ее пропускная способность.</li>
+          <li>По оценке TrendForce, выпуск HBM вытесняет обычную память с заводов.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Пропускная способность</dt><dd>Сколько данных память может передать за секунду. Пишут в ГБ/с или ТБ/с, в характеристиках карт это строка Memory Bandwidth.</dd>
+          <dt>Ширина шины</dt><dd>Сколько линий передают данные одновременно. Измеряется в битах.</dd>
+          <dt>TSV</dt><dd>Вертикальные соединения, которые проходят сквозь кристалл и связывают этажи стопки.</dd>
+          <dt>Ускоритель</dt><dd>Процессор для нейросетей и научных расчетов, обычно серверный. В поиске его часто тоже называют видеокартой.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое HBM память">Что такое HBM память простыми словами?</h2>
+        <p>Это та же оперативная память DRAM, только построенная вверх, как многоэтажный дом. Кристаллы кладут друг на друга и соединяют через тысячи микроскопических отверстий. У Samsung, например, выпускаются стопки HBM3E в 8 и 12 слоев объемом 24 и 36 ГБ. SK hynix пишет, что создала первую в отрасли HBM в 2013 году.</p>
+        <p>Высота нужна не только ради экономии места. SK hynix объясняет это на примере вокзала, где людям, то есть данным, не хватает входов и выходов. У обычного модуля памяти, по ее описанию, 64 пути для данных, у HBM 1024, а в новом поколении HBM4 уже 2048. Провести столько линий через всю плату трудно, поэтому память ставят вплотную к процессору, и сигнал идет очень короткой дорогой.</p>
+        <p>При этом каждая отдельная линия у HBM не рекордная. У Samsung HBM4 это до 13 Гбит/с на линию, а у GDDR7 в RTX 5090 выходит 28 Гбит/с (наш расчет: 1792 ГБ/с на 512 линий). HBM побеждает числом.</p>
+        <p>И не путайте ее с накопителем: файлы после выключения HBM не хранит. Чем рабочая память отличается от хранилища, разобрано на примере телефонов в статье <a href="/blog/ufs-pamyat-chto-eto.html">что такое память UFS</a>.</p>
+
+        <h2 id="hbm-gddr-ddr" data-short="Чем HBM отличается от GDDR и DDR">Чем HBM отличается от GDDR и обычной DDR?</h2>
+        <p>Шириной шины, местом и назначением. DDR стоит планками на материнской плате и работает с процессором компьютера. GDDR стоит на плате видеокарты рядом с графическим чипом. HBM стоит стопками рядом с чипом, обычно серверным.</p>
+        <table>
+          <thead><tr><th>Память и что считаем</th><th>Ширина шины</th><th>Скорость одной линии</th><th>Пропускная способность</th></tr></thead>
+          <tbody>
+            <tr><td>DDR5-5600, один модуль</td><td>64 бита</td><td>5,6 Гбит/с</td><td>44,8 ГБ/с</td></tr>
+            <tr><td>GDDR7, вся карта RTX 5090</td><td>512 бит</td><td>28 Гбит/с (расчет)</td><td>1792 ГБ/с</td></tr>
+            <tr><td>HBM3E Samsung, одна стопка</td><td>1024 бита</td><td>до 9,2 Гбит/с</td><td>до 1180 ГБ/с</td></tr>
+            <tr><td>HBM4 Samsung, одна стопка</td><td>2048 бит</td><td>до 13 Гбит/с</td><td>до 3300 ГБ/с</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Страницы Crucial (марка Micron), NVIDIA, Samsung и SK hynix, дата доступа 17.12.2026. Это пиковые значения производителей, не замеры. У других изготовителей HBM цифры свои.</p>
+        <p>Строки таблицы считают разное: модуль, целую карту и одну стопку. Карта с GDDR7 быстрее одной стопки HBM3E, только на ускоритель ставят несколько стопок сразу. Поэтому честнее сравнивать готовые устройства, и такая таблица есть ниже.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=hbm-pamyat-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=hbm-pamyat-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="zachem-neyrosetyam" data-short="Зачем HBM нейросетям">Зачем нейросетям такая быстрая память?</h2>
+        <p>Потому что, когда модель пишет текст, она часто упирается в подачу данных. Языковая модель пишет по кусочку, по одному токену, и для каждого нового нужны веса модели и память о предыдущих. NVIDIA в техническом блоге объясняет: на этом этапе задержка зависит прежде всего от того, как быстро данные попадают из памяти в графический процессор, и меньше от того, как быстро он считает. Вычислительные блоки при этом загружены не полностью.</p>
+        <div class="hl-frame"><p><b>Быстрый чип с медленной памятью похож на повара, которому продукты приносят по одному. Руки свободны, а готовить не из чего.</b></p></div>
+        <p>Прикинем на цифрах. Возьмем 8 ГБ данных, столько занимают веса модели на 8 миллиардов параметров в 8-битном виде. Один модуль DDR5-5600 на пике прочтет их примерно за 180 миллисекунд, RTX 5090 за 4,5, ускоритель H200 с HBM3E за 1,7. Это наше деление объема на паспортную скорость, а не прогноз скорости ответа: на нее влияют еще модель, программа, длина разговора и число одновременных запросов.</p>
+        <p>И память решает не все. Когда модель читает ваш вопрос, токены обрабатываются параллельно, и вычислительная часть там загружена лучше. SK hynix тоже пишет осторожнее, чем в заголовке: скорость подачи данных стала одним из главных факторов, а не единственным.</p>
+
+        <h2 id="videokarty-s-hbm" data-short="В каких видеокартах есть HBM">В каких видеокартах и ускорителях стоит HBM память?</h2>
+        <p>Сейчас это прежде всего серверные ускорители. Среди игровых карт HBM тоже встречалась: в 2019 году AMD выпустила Radeon VII с 16 ГБ HBM2. В нынешних GeForce RTX 50 стоит GDDR7, а в младшей RTX 5050 GDDR6. В Radeon RX 9070 XT тоже GDDR6.</p>
+        <table>
+          <thead><tr><th>Устройство</th><th>Для чего</th><th>Память</th><th>Пропускная способность</th></tr></thead>
+          <tbody>
+            <tr><td>NVIDIA Rubin</td><td>Дата-центр</td><td>288 ГБ HBM4</td><td>19,2 ТБ/с</td></tr>
+            <tr><td>AMD Instinct MI355X</td><td>Дата-центр</td><td>288 ГБ HBM3E</td><td>8 ТБ/с</td></tr>
+            <tr><td>NVIDIA H200</td><td>Дата-центр</td><td>141 ГБ HBM3E</td><td>4,8 ТБ/с</td></tr>
+            <tr><td>AMD Instinct MI350P</td><td>Сервер, карта PCIe</td><td>144 ГБ HBM3E</td><td>4 ТБ/с</td></tr>
+            <tr><td>NVIDIA RTX PRO 6000 Blackwell</td><td>Рабочая станция</td><td>96 ГБ GDDR7</td><td>1,792 ТБ/с</td></tr>
+            <tr><td>NVIDIA GeForce RTX 5090</td><td>Домашний ПК</td><td>32 ГБ GDDR7</td><td>1,792 ТБ/с</td></tr>
+            <tr><td>AMD Radeon VII (2019)</td><td>Домашний ПК</td><td>16 ГБ HBM2</td><td>1,024 ТБ/с</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Страницы характеристик NVIDIA и AMD, дата доступа 17.12.2026. NVIDIA помечает данные H200 как предварительные.</p>
+        <p>Посмотрите на последние две строки. У старой карты с HBM2 память медленнее, чем у новой с GDDR7. Само слово HBM в названии скорости не гарантирует, смотреть надо на поколение и на итоговую цифру.</p>
+
+        <h2 id="nuzhna-li-doma" data-short="Нужна ли HBM дома">Нужна ли HBM дома и можно ли купить такую видеокарту?</h2>
+        <p>Для домашней нейросети гнаться за ней незачем. Отдельно, как планку в слот, HBM в компьютер не добавить: ее соединяют с процессором еще при производстве, в одном корпусе. Значит, речь только о целой карте, и тут есть две ловушки.</p>
+        <ul>
+          <li><b>Серверная карта.</b> MI350P вставляется в обычный по виду разъем PCIe, но охлаждение у нее пассивное, а мощность до 600 Вт. Своих вентиляторов нет, поток воздуха должен дать корпус. Такие карты рассчитаны на серверы.</li>
+          <li><b>Старая игровая.</b> У Radeon VII 16 ГБ памяти, но в списке карт AMD, которые программа Ollama поддерживает через ROCm, ее на 17 декабря 2026 года нет. До покупки любой карты с рук найдите ее точное название в списке своей программы.</li>
+        </ul>
+        <p>Что смотреть вместо надписи HBM? Сначала объем: если модель не поместилась в видеопамять, программа может переложить часть в обычную оперативную (Ollama так умеет), а у той пропускная способность ниже. Потом строку Memory Bandwidth. Вот три карты NVIDIA, на которых видно, что эти два числа не растут вместе:</p>
+        <ul>
+          <li>RTX 5060 Ti в старшей версии: 16 ГБ и 448 ГБ/с.</li>
+          <li>RTX 5070: 12 ГБ и 672 ГБ/с.</li>
+          <li>RTX 5070 Ti: 16 ГБ и 896 ГБ/с.</li>
+        </ul>
+        <p>Пиковая пропускная способность памяти у RTX 5070 в полтора раза выше, чем у RTX 5060 Ti. Но памяти у RTX 5070 всего 12 ГБ, и модель, которой нужно 14, целиком на этой карте не поместится. Как посчитать объем под свою задачу, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>. А если вы пользуетесь облачным чат-ботом, модель работает на его серверах, и вашему компьютеру HBM для этого не нужна.</p>
+
+        <h2 id="ceny" data-short="HBM и цены обычной памяти">Как HBM связана с ценами обычной памяти?</h2>
+        <p>Через общие заводы: HBM и обычная DRAM конкурируют за одни и те же производственные мощности. Аналитики TrendForce в июне 2026 года оценили, что к концу года HBM займет около 22% пластин DRAM у трех крупнейших производителей, но даст лишь около 9% объема памяти в битах. То есть на гигабайт HBM уходит заметно больше производства, чем на гигабайт обычной. На конец 2027 года прогноз уже 30% и 13%, и вытеснение обычной памяти, по мнению TrendForce, усилится.</p>
+        <p>Но сваливать все подорожание на HBM неверно. По данным той же компании, в первом квартале 2026 года выручка в расчете на одну пластину была выше у серверной памяти DDR5 RDIMM на 64 ГБ, чем у HBM. Полная картина по кварталам собрана в разборе <a href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html">почему подорожало железо</a>.</p>
+
+        <h2 id="chego-ne-govorit" data-short="Чего новость не говорит">Чего новость SK hynix не говорит?</h2>
+        <p>Она не обещает конкретного товара. В публикации нет ни цены, ни даты выхода, ни названия карты, которая станет быстрее. Вот что в ней есть и как это читать:</p>
+        <ul>
+          <li><b>«До 15%» к скорости обмена данными.</b> Компания сравнивает совместную настройку схемы и техпроцесса с улучшением одних транзисторов. С памятью, которая уже продается, она не сравнивает.</li>
+          <li><b>Около 35% экономии времени.</b> Это про работу инженеров над этой настройкой с помощью нейросетей, а не про скорость вашего чат-бота.</li>
+          <li><b>Чье измерение.</b> Обе цифры дает сама SK hynix, условия проверки в публикации не раскрыты.</li>
+          <li><b>О какой памяти речь.</b> Примеры в докладе относятся к DRAM и NAND в целом. Что эти 15% получены именно на HBM, не сказано.</li>
+        </ul>
+        <p>Суть доклада другая: компания хочет подстраивать память под конкретного заказчика и систему, а не предлагать всем одинаковую. Это план, а не готовый результат.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как читать характеристики памяти</h2>
+        <ul class="checklist">
+          <li>Объем видеопамяти подходит под вашу модель, и есть запас на длину разговора.</li>
+          <li>Найдена строка Memory Bandwidth: сравниваете ее, а не тип памяти.</li>
+          <li>Понятно, к чему относится цифра: к одной линии, одной стопке или всей карте.</li>
+          <li>Единицы совпадают: 8 Гбит/с это 1 ГБ/с.</li>
+          <li>Карта есть в списке поддержки вашей программы.</li>
+          <li>У карты свое охлаждение, а блок питания рассчитан на ее мощность.</li>
+          <li>В новости отмечено, кто измерял и с чем сравнивал.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Разбор составлен по открытым страницам на 17 декабря 2026 года, без испытания оборудования. Характеристики приведены по данным производителей, прогнозы принадлежат TrendForce и могут не сбыться. Статья не советует, какую технику или акции покупать.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>HBM память: что это простыми словами?</summary><p>Это оперативная память, микросхемы которой сложены стопкой и стоят рядом с процессором. Связь между ними идет по 1024 линиям, а в HBM4 по 2048, поэтому данные передаются очень быстро. Нужна она в первую очередь серверным ускорителям для нейросетей.</p></details>
+        <details class="faq"><summary>Что лучше, HBM или GDDR7?</summary><p>У серверного ускорителя NVIDIA H200 с HBM3E пиковая пропускная способность памяти 4,8 ТБ/с, у домашней RTX 5090 с GDDR7 1,792 ТБ/с. Но по одной этой цифре нельзя предсказать, насколько быстрее ответит модель. Выбирайте готовую карту под свою задачу, а не название памяти.</p></details>
+        <details class="faq"><summary>Какие видеокарты с HBM памятью есть?</summary><p>Из серверных это, например, NVIDIA H200 и Rubin, AMD Instinct MI355X и MI350P. Из домашних была AMD Radeon VII 2019 года с 16 ГБ HBM2. В таблице GeForce RTX 50 на сайте NVIDIA карт с HBM нет.</p></details>
+        <details class="faq"><summary>Можно ли купить HBM память отдельно и поставить в компьютер?</summary><p>Как обычную планку нет. HBM соединяют с процессором на производстве, внутри одного корпуса, и слота под нее на материнской плате нет. Получить ее можно только вместе с готовой картой или ускорителем.</p></details>
+        <details class="faq"><summary>Чем HBM4 отличается от HBM3E?</summary><p>Прежде всего шириной шины: 2048 линий вместо 1024. У Samsung стопка HBM3E передает до 1180 ГБ/с, а HBM4 до 3300 ГБ/с. Это заявленные максимумы одного производителя, у других они отличаются.</p></details>
+        <details class="faq"><summary>Станет ли нейросеть умнее от быстрой памяти?</summary><p>По скорости памяти о качестве ответов судить нельзя. В объяснении NVIDIA речь о времени: чем быстрее процессор получает данные из памяти, тем меньше ждать следующего токена.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://news.skhynix.com/en/keynote-speech-in-iedm-2026/" rel="nofollow noopener" target="_blank">SK hynix. «Memory performance is AI performance», сообщение о докладе на IEDM 2026, опубликовано 15.12.2026</a></li>
+          <li><a href="https://news.skhynix.com/en/become-a-semiconductor-expert-with-sk-hynix-hbm/" rel="nofollow noopener" target="_blank">SK hynix. Что такое HBM, 02.05.2023</a></li>
+          <li><a href="https://semiconductor.samsung.com/dram/hbm/" rel="nofollow noopener" target="_blank">Samsung Semiconductor. Линейка HBM: HBM3E, HBM4</a></li>
+          <li><a href="https://www.crucial.com/support/memory-speeds-compatability" rel="nofollow noopener" target="_blank">Crucial (Micron). Скорости модулей DDR5</a></li>
+          <li><a href="https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/" rel="nofollow noopener" target="_blank">NVIDIA. Mastering LLM Techniques: Inference Optimization</a></li>
+          <li><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/compare/" rel="nofollow noopener" target="_blank">NVIDIA. Сравнение видеокарт GeForce</a></li>
+          <li><a href="https://www.nvidia.com/en-us/data-center/h200/" rel="nofollow noopener" target="_blank">NVIDIA. Характеристики H200</a></li>
+          <li><a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" rel="nofollow noopener" target="_blank">NVIDIA. Характеристики Vera Rubin NVL72 и Rubin GPU</a></li>
+          <li><a href="https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/" rel="nofollow noopener" target="_blank">NVIDIA. Характеристики RTX PRO 6000 Blackwell</a></li>
+          <li><a href="https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html" rel="nofollow noopener" target="_blank">AMD. Характеристики Instinct MI355X</a></li>
+          <li><a href="https://www.amd.com/en/products/accelerators/instinct/mi350/mi350p.html" rel="nofollow noopener" target="_blank">AMD. Характеристики Instinct MI350P</a></li>
+          <li><a href="https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-vega-series/amd-radeon-vii.html" rel="nofollow noopener" target="_blank">AMD. Radeon VII, характеристики и драйверы</a></li>
+          <li><a href="https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html" rel="nofollow noopener" target="_blank">AMD. Характеристики Radeon RX 9070 XT</a></li>
+          <li><a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Ollama. Список поддерживаемых видеокарт</a></li>
+          <li><a href="https://www.trendforce.com/presscenter/news/20260602-13074.html" rel="nofollow noopener" target="_blank">TrendForce. Оценка доли HBM в выпуске DRAM, 02.06.2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="hbm-pamyat-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ufs-pamyat-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Память UFS что это: как она влияет на нейросети в смартфоне</b></a>
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+    <a class="rel" href="/blog/kak-proverit-videokartu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=hbm-pamyat-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=hbm-pamyat-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=hbm-pamyat-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое HBM память</a></li>
+    <li><a href="#hbm-gddr-ddr" data-toc="hbm-gddr-ddr">3. Чем HBM отличается от GDDR и DDR</a></li>
+    <li><a href="#zachem-neyrosetyam" data-toc="zachem-neyrosetyam">4. Зачем HBM нейросетям</a></li>
+    <li><a href="#videokarty-s-hbm" data-toc="videokarty-s-hbm">5. В каких видеокартах есть HBM</a></li>
+    <li><a href="#nuzhna-li-doma" data-toc="nuzhna-li-doma">6. Нужна ли HBM дома</a></li>
+    <li><a href="#ceny" data-toc="ceny">7. HBM и цены обычной памяти</a></li>
+    <li><a href="#chego-ne-govorit" data-toc="chego-ne-govorit">8. Чего новость не говорит</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
