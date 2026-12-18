@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для создания песен по тексту: что умеет ACE Music в Runway</title>
+<meta name="description" content="Нейросеть для создания песен по тексту делает трек с вокалом по описанию и вашим стихам. Разбираем ACE Music v1, которая 16 декабря 2026 года вышла в Runway: как разметить текст, длина до шести минут, MIDI и ноты, русский язык и что сказано в условиях Runway о правах на результат." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html" />
+<meta property="og:title" content="Песня по вашим стихам за один запрос: что умеет ACE Music в Runway" />
+<meta property="og:description" content="Вокал, теги [Verse] и [Chorus], треки до шести минут, MIDI и ноты одним кликом. И что в условиях Runway про права на песню." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html#article",
+   "headline": "Нейросеть для создания песен по тексту: что умеет ACE Music в Runway",
+   "description": "Нейросеть для создания песен по тексту делает трек с вокалом по описанию и вашим стихам. Разбираем ACE Music v1, которая 16 декабря 2026 года вышла в Runway: как разметить текст, длина до шести минут, MIDI и ноты, русский язык и что сказано в условиях Runway о правах на результат.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT9M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для создания песен по тексту: что умеет ACE Music в Runway",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть делает песни по тексту?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Таких моделей несколько. Одна из свежих: ACE Music v1, которая вышла в Runway 16 декабря 2026 года. Она поет стихи, размеченные тегами [Verse] и [Chorus], или делает инструментал по описанию. В каталоге Runway Dev рядом с ней есть и другие музыкальные модели, например Eleven Music v2.5."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое ACE Music v1?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Модель компании ACE Music для генерации песен, доступная в Runway. По описанию и необязательным стихам она делает трек с вокалом или без него длиной от 30 секунд до шести минут. Готовую песню можно перевести в аккорды, ноты и MIDI."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как написать текст песни для нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Разбейте стихи на разделы и перед каждым поставьте тег: [Verse] для куплета, [Chorus] для припева. Отдельно опишите жанр, эпоху, голос и до трех инструментов. Так модель понимает и структуру, и звучание."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли получить из песни MIDI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. По странице Runway функция Transcribe переводит сгенерированную песню в аккордовую схему, нотную запись и MIDI-файл. MIDI открывается в музыкальных редакторах, где можно поменять инструменты и ноты."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли использовать песню из Runway в коммерческих целях?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По пункту 4.4 условий Runway компания не заявляет прав собственности на результаты и не ограничивает их коммерческое использование при соблюдении соглашения. При этом Runway может использовать запросы и результаты для обучения своих моделей, а результаты могут быть не уникальными. Условия меняются, их стоит перечитать на дату использования."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Поет ли ACE Music на русском?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На странице Runway список языков не приведен. Проверить можно на коротком куплете: послушать ударения и разборчивость, прежде чем делать длинную песню."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>25</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 9 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для создания песен по тексту: что умеет ACE Music в Runway</h1>
+        <p class="lede">Как из описания и своих стихов получить песню с вокалом, зачем ей MIDI и что Runway пишет в условиях про права на трек.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png" alt="Нейросеть для создания песен по тексту: что умеет ACE Music в Runway, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-umeet">Что умеет ACE Music v1</a></li>
+  <li><a href="#kak-sozdat">Как создать песню по тексту</a></li>
+  <li><a href="#midi">Зачем MIDI и ноты</a></li>
+  <li><a href="#russkiy">Песни на русском</a></li>
+  <li><a href="#prava">Права и условия Runway</a></li>
+  <li><a href="#mcp">MCP и API</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нейросеть для создания песен по тексту берет ваше описание (жанр, эпоха, голос, инструменты) и, если хотите, ваши стихи, и выдает готовый трек с вокалом или без него. Свежий пример: ACE Music v1, модель компании ACE Music, которая 16 декабря 2026 года вышла в Runway. По данным Runway, она поет текст, размеченный тегами [Verse] и [Chorus], делает трек длиной от 30 секунд до шести минут и умеет переводить готовую песню в аккорды, ноты и MIDI. Как сервис разрешает использовать трек, сказано в условиях Runway. Кому принадлежат авторские права на конкретную песню, из этих условий не следует.</p></div>
+
+        <p>Runway <a href="https://x.com/runwayml/status/2133282170085220567" rel="nofollow noopener" target="_blank">объявила</a> о запуске 16 декабря и назвала вокал модели одним из самых естественных среди музыкальных нейросетей. Так качество вокала оценивает сама Runway, независимых сравнений в источниках статьи нет. Ниже по шагам: что модель умеет по официальной странице, как из текста получить песню, что делать с MIDI и что написано в условиях Runway про результат.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>ACE Music v1 делает песню с вокалом или инструментал по описанию и вашим стихам.</li>
+          <li>Длина трека от 30 секунд до шести минут, можно оставить режим Auto.</li>
+          <li>Стихи размечают тегами [Verse] и [Chorus], модель поет их поверх аранжировки.</li>
+          <li>Готовую песню можно перевести в аккорды, ноты и MIDI-файл.</li>
+          <li>По FAQ Runway модель доступна в приложении, через API Runway Dev, а по анонсу и через MCP.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Промпт</dt><dd>Текстовое описание того, что вы хотите получить: жанр, настроение, голос, инструменты.</dd>
+          <dt>Теги разделов</dt><dd>Пометки в квадратных скобках вроде [Verse] (куплет) и [Chorus] (припев), по которым модель понимает структуру песни.</dd>
+          <dt>Инструментал</dt><dd>Трек без голоса. В ACE Music v1 включается переключателем Instrumental only.</dd>
+          <dt>MIDI</dt><dd>Файл, в котором записаны не звуки, а ноты: какая нота, когда и сколько звучит. Его открывают в музыкальных редакторах и меняют инструменты и мелодию.</dd>
+        </dl>
+
+        <h2 id="chto-umeet" data-short="Что умеет ACE Music v1">Что умеет ACE Music v1 в Runway?</h2>
+        <p>ACE Music v1 по описанию и необязательным стихам делает целую песню с вокалом или инструментальный трек. Так модель описана в FAQ на <a href="https://runway.com/product/ace-music" rel="nofollow noopener" target="_blank">странице Runway</a>, и там же перечислены остальные возможности.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Как написано у Runway</th></tr></thead>
+          <tbody>
+            <tr><td>Вход</td><td>текстовое описание песни и, по желанию, ваши стихи с тегами разделов</td></tr>
+            <tr><td>Стиль</td><td>жанр и эпоха, тип вокала и до трех характерных инструментов</td></tr>
+            <tr><td>Длина</td><td>от 30 секунд до шести минут или режим Auto</td></tr>
+            <tr><td>Без голоса</td><td>переключатель Instrumental only</td></tr>
+            <tr><td>Текст песни</td><td>на выходе стихи, синхронизированные с песней</td></tr>
+            <tr><td>Transcribe</td><td>аккорды, нотная запись и MIDI-файл в один клик</td></tr>
+            <tr><td>Экспорт</td><td>MP3, WAV и FLAC</td></tr>
+            <tr><td>Где работает</td><td>режим Tool в разделе Audio, режим Create, Workflows, Runway Agent, API Runway Dev</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: страница ACE Music v1 на сайте Runway и ее раздел FAQ, проверено 18.12.2026.</p>
+        <p>Одна деталь из того же FAQ: модель вышла 16 декабря 2026 года как эксклюзив Runway до 22 декабря. Что будет с доступом после этой даты, на странице не сказано.</p>
+
+        <h2 id="kak-sozdat" data-short="Как создать песню по тексту">Как создать песню по тексту в ACE Music?</h2>
+        <p>Runway описывает путь в три шага, и он одинаков для любой песни: описание, текст, генерация. Ниже те же шаги чуть подробнее.</p>
+        <ol class="steps">
+          <li><b>Опишите песню.</b> Назовите жанр и эпоху, голос и инструменты. Например: «поп-рок восьмидесятых, мужской вокал, электрогитара, синтезатор, живые барабаны». Runway советует указывать до трех характерных инструментов.</li>
+          <li><b>Добавьте стихи или выберите инструментал.</b> Для песни с вокалом можно дать свои стихи или поручить текст модели. В своем тексте поставьте [Verse] перед куплетом и [Chorus] перед припевом. Для трека без вокала включите Instrumental only.</li>
+          <li><b>Выберите длину.</b> От 30 секунд до шести минут или Auto, тогда длину выберет сама модель.</li>
+          <li><b>Сгенерируйте и послушайте.</b> Runway предлагает прослушать дубли и оставить тот, что подходит.</li>
+          <li><b>Скачайте или разложите на ноты.</b> Экспорт в MP3, WAV или FLAC, либо Transcribe для аккордов, нот и MIDI.</li>
+        </ol>
+        <div class="callout callout-note"><p>Пример разметки, где стихи ваши, а теги нужны модели:<br />[Verse]<br />Щетка в руке, часы на стене,<br />две минуты песни, и вся она мне.<br />[Chorus]<br />Чистим, чистим, слева и справа...</p></div>
+        <p>В примере выше «поп-рок восьмидесятых» задает жанр и эпоху. Для другой версии песни можно поменять одну деталь, например заменить электрогитару на акустическую, и сравнить дубли.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-sozdaniya-pesen-ace-music" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-sozdaniya-pesen-ace-music" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="midi" data-short="Зачем MIDI и ноты">Зачем песне из нейросети MIDI, аккорды и ноты?</h2>
+        <p>MIDI превращает готовый трек в материал, который можно править руками. В обычном аудиофайле звук запечатан: поменять мелодию или инструмент в нем трудно. В MIDI записаны сами ноты, поэтому их открывают в музыкальном редакторе, меняют инструмент, тональность, отдельные ноты и собирают свою аранжировку.</p>
+        <p>Аккорды и нотная запись нужны тем, кто хочет сыграть песню вживую: на гитаре, на пианино, с группой. По странице Runway функция Transcribe делает аккордовую схему, нотную запись и MIDI из любой сгенерированной песни одним нажатием. Насколько точно получается расшифровка на сложных аранжировках, Runway не пишет, это стоит проверить на своих треках.</p>
+
+        <h2 id="russkiy" data-short="Песни на русском">Поет ли ACE Music на русском языке?</h2>
+        <p>На официальной странице Runway список языков не приведен, поэтому честный ответ: не знаем. Примеры на странице английские. Если вам нужна песня на русском, проверьте на коротком куплете: как модель ставит ударения, не глотает ли окончания, разборчив ли текст. Длинную песню имеет смысл генерировать, когда короткий пробный куплет звучит как надо.</p>
+
+        <h2 id="prava" data-short="Права и условия Runway">Кому принадлежит песня из Runway: что сказано в условиях?</h2>
+        <p>В <a href="https://runway.com/terms-of-use" rel="nofollow noopener" target="_blank">условиях использования Runway</a> (редакция от 23 октября 2026 года) есть четыре пункта, которые касаются любой сгенерированной песни. Пересказываем их близко к тексту и без юридических выводов от себя.</p>
+        <ul>
+          <li><b>Пункт 4.4.</b> Runway не заявляет прав собственности на запросы и результаты (Inputs и Outputs). Если пользователь соблюдает соглашение, Runway не ограничивает коммерческое использование результатов.</li>
+          <li><b>Тот же пункт 4.4.</b> Запросы и результаты компания может использовать для обучения и улучшения своих моделей, и пользователь дает на это бессрочную безвозмездную лицензию.</li>
+          <li><b>Пункт 3.1.</b> Пользователь отвечает за загруженные материалы и полученные результаты. Для передачи материалов в Runway, в том числе текста песни, у него должны быть необходимые права, лицензии и разрешения.</li>
+          <li><b>Отказ от гарантий.</b> Результаты могут быть не уникальными: похожий трек может получить и другой пользователь.</li>
+        </ul>
+        <p>Это условия Runway на дату статьи. Они меняются, а в разных странах права на произведения, созданные с помощью нейросетей, регулируются по-разному. Для коммерческого проекта условия стоит перечитать на дату использования и при сомнениях обсудить с юристом.</p>
+
+        <h2 id="mcp" data-short="MCP и API">Можно ли делать песни через агента или API?</h2>
+        <p>Да, по словам Runway. В анонсе сказано, что модель доступна в приложении и через MCP, то есть ее может вызывать агент в другом сервисе. На <a href="https://runway.com/mcp" rel="nofollow noopener" target="_blank">странице Runway MCP</a> среди совместимых агентов названы ChatGPT, Claude, Cursor и другие. Для разработчиков модель есть в Runway Dev: в <a href="https://dev.runwayml.com/models" rel="nofollow noopener" target="_blank">каталоге моделей</a> она стоит в разделе Text to Music с описанием «полные песни длиной до 6 минут по текстовому описанию, с вашими стихами или стихами модели». Там же рядом другие музыкальные модели, например Eleven Music v2.5.</p>
+        <p>Если музыка нужна сразу под видео, посмотрите статью про <a href="/blog/google-flow-neyroset-dlya-video.html">Google Flow</a>: там нейросети делают ролики с озвучкой и музыкой. Тарифы и стоимость генераций Runway публикует на своей странице цен, они меняются, поэтому здесь мы их не приводим.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: песня по тексту без сюрпризов</h2>
+        <ul class="checklist">
+          <li>Описание: жанр, эпоха, голос и до трех инструментов.</li>
+          <li>Для своих стихов нужны права на текст, разделы размечены тегами [Verse] и [Chorus].</li>
+          <li>Для песни на русском сначала проверить ударения и разборчивость на коротком куплете.</li>
+          <li>Для правки мелодии в музыкальном редакторе пригодится MIDI-файл из Transcribe.</li>
+          <li>Для монтажа трек можно скачать в WAV или FLAC.</li>
+          <li>Перед публикацией перечитать действующие условия Runway.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по открытым страницам Runway и публикации Runway в X на 18 декабря 2026 года. Модель для нее не запускалась, возможности описаны так, как их публикует Runway. Статья не является юридической консультацией.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть делает песни по тексту?</summary><p>Таких моделей несколько. Одна из свежих: ACE Music v1, которая вышла в Runway 16 декабря 2026 года. Она поет стихи, размеченные тегами [Verse] и [Chorus], или делает инструментал по описанию. В каталоге Runway Dev рядом с ней есть и другие музыкальные модели, например Eleven Music v2.5.</p></details>
+        <details class="faq"><summary>Что такое ACE Music v1?</summary><p>Модель компании ACE Music для генерации песен, доступная в Runway. По описанию и необязательным стихам она делает трек с вокалом или без него длиной от 30 секунд до шести минут. Готовую песню можно перевести в аккорды, ноты и MIDI.</p></details>
+        <details class="faq"><summary>Как написать текст песни для нейросети?</summary><p>Разбейте стихи на разделы и перед каждым поставьте тег: [Verse] для куплета, [Chorus] для припева. Отдельно опишите жанр, эпоху, голос и до трех инструментов. Так модель понимает и структуру, и звучание.</p></details>
+        <details class="faq"><summary>Можно ли получить из песни MIDI?</summary><p>Да. По странице Runway функция Transcribe переводит сгенерированную песню в аккордовую схему, нотную запись и MIDI-файл. MIDI открывается в музыкальных редакторах, где можно поменять инструменты и ноты.</p></details>
+        <details class="faq"><summary>Можно ли использовать песню из Runway в коммерческих целях?</summary><p>По пункту 4.4 условий Runway компания не заявляет прав собственности на результаты и не ограничивает их коммерческое использование при соблюдении соглашения. При этом Runway может использовать запросы и результаты для обучения своих моделей, а результаты могут быть не уникальными. Условия меняются, их стоит перечитать на дату использования.</p></details>
+        <details class="faq"><summary>Поет ли ACE Music на русском?</summary><p>На странице Runway список языков не приведен. Проверить можно на коротком куплете: послушать ударения и разборчивость, прежде чем делать длинную песню.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Runway: <a href="https://runway.com/product/ace-music" rel="nofollow noopener" target="_blank">ACE Music v1: AI Songs With Vocals and Lyrics</a> (описание и FAQ)</li>
+          <li>Runway в X, 16.12.2026: <a href="https://x.com/runwayml/status/2133282170085220567" rel="nofollow noopener" target="_blank">ACE Music V1 is now live</a></li>
+          <li>Runway: <a href="https://runway.com/terms-of-use" rel="nofollow noopener" target="_blank">Terms of Use</a>, редакция от 23.10.2026, пункты 3.1 и 4.4</li>
+          <li>Runway Dev: <a href="https://dev.runwayml.com/models" rel="nofollow noopener" target="_blank">каталог моделей</a>; <a href="https://runway.com/mcp" rel="nofollow noopener" target="_blank">Runway MCP</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-sozdaniya-pesen-ace-music" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kling-neyroset-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kling нейросеть: что умеет Kling 4.5 и как создать видео</b></a>
+    <a class="rel" href="/blog/google-flow-neyroset-dlya-video.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Google Flow: что это и как нейросети делают в нем видео с озвучкой и музыкой</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/kak-sozdat-svoy-vidzhet-na-telefone.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-sozdaniya-pesen-ace-music" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-sozdaniya-pesen-ace-music" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-sozdaniya-pesen-ace-music" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">2. Что умеет ACE Music v1</a></li>
+    <li><a href="#kak-sozdat" data-toc="kak-sozdat">3. Как создать песню по тексту</a></li>
+    <li><a href="#midi" data-toc="midi">4. Зачем MIDI и ноты</a></li>
+    <li><a href="#russkiy" data-toc="russkiy">5. Песни на русском</a></li>
+    <li><a href="#prava" data-toc="prava">6. Права и условия Runway</a></li>
+    <li><a href="#mcp" data-toc="mcp">7. MCP и API</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

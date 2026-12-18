@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Fri, 18 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Нейросеть для создания песен по тексту: что умеет ACE Music в Runway</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html</guid>
+<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Нейросеть для создания песен по тексту делает трек с вокалом по описанию и вашим стихам. Разбираем ACE Music v1, которая 16 декабря 2026 года вышла в Runway: как разметить текст, длина до шести минут, MIDI и ноты, русский язык и что сказано в условиях Runway о правах на результат.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png" type="image/png"/>
+</item>
+<item>
 <title>Квантование модели нейросети: что это простыми словами</title>
 <link>https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Шесть запросов для копирования: разбор кучи дел, вопросы при нехватке данных, план дня по реальным часам, план недели, большое дело по шагам и вечерний перенос. Плюс что умеют напоминания и календари в ChatGPT, Алисе AI, Claude и Gemini.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-planirovaniya-zadach.png" type="image/png"/>
-</item>
-<item>
-<title>Как хранить зубную щетку и как часто ее менять</title>
-<link>https://khairovmultiverse.com/blog/kak-hranit-zubnuyu-shchetku.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-hranit-zubnuyu-shchetku.html</guid>
-<pubDate>Mon, 14 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Щетку меняют из-за износа щетины, а не из-за микробов на ней. Разбираем, где держать щетку в ванной, нужен ли колпачок, что известно о соседстве с унитазом, когда менять насадку электрической щетки и нужен ли стерилизатор.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-hranit-zubnuyu-shchetku.png" type="image/png"/>
 </item>
 </channel>
 </rss>
