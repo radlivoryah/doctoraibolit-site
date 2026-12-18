@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ollama: как пользоваться и какие команды нужны новичку</title>
+<meta name="description" content="Ollama запускает открытые нейросети на вашем компьютере: ollama run скачивает модель и открывает чат. Разбираем установку на Windows, Mac и Linux, восемь основных команд, проверку видеокарты через ollama ps, где лежат модели и как отключить облако, на примере Nemotron 3.5 Bolt E2B." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html" />
+<meta property="og:title" content="Своя нейросеть одной командой: шпаргалка по Ollama" />
+<meta property="og:description" content="Установка, ollama run, ps, stop и rm, проверка видеокарты и отключение облака. Только по официальной документации." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/ollama-kak-polzovatsya-komandy.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/ollama-kak-polzovatsya-komandy.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html#article",
+   "headline": "Ollama: как пользоваться и какие команды нужны новичку",
+   "description": "Ollama запускает открытые нейросети на вашем компьютере: ollama run скачивает модель и открывает чат. Разбираем установку на Windows, Mac и Linux, восемь основных команд, проверку видеокарты через ollama ps, где лежат модели и как отключить облако, на примере Nemotron 3.5 Bolt E2B.",
+   "image": "https://khairovmultiverse.com/blog/img/ollama-kak-polzovatsya-komandy.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT8M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Ollama: как пользоваться и какие команды нужны новичку",
+     "item": "https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Ollama: как пользоваться новичку?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Установите программу с ollama.com, откройте терминал и выполните ollama run с именем модели, например ollama run nemotron-3.5-bolt:e2b . Ollama скачает модель и откроет чат прямо в терминале. Чтобы выйти, наберите /bye ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как посмотреть модели в Ollama?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Команда ollama ls показывает все скачанные модели. Команда ollama ps показывает только те, что сейчас загружены в память, и где они: в видеокарте или в обычной памяти."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как скачать или добавить модель в Ollama?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Командой ollama pull с именем модели из каталога ollama.com. Если сразу запустить ollama run , модель скачается сама. Свою модель можно собрать из файла Modelfile командой ollama create ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как Ollama использует GPU?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Выполните ollama ps и посмотрите колонку PROCESSOR. При 100% GPU модель целиком в видеопамяти, при 100% CPU целиком в оперативной памяти, если указаны обе доли, модель распределена между ними. Требования к драйверу зависят от системы и модели видеокарты, их сверяют с разделом Hardware support и страницей своей системы в документации."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как удалить модель из Ollama?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Командой ollama rm с именем модели. Если нужно только освободить память, не удаляя файл, используйте ollama stop ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как обновить Ollama?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На macOS и Windows программа скачивает обновления сама, применить их можно пунктом Restart to update в меню значка. На Linux документация советует снова запустить установочный скрипт."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>26</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 8 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Ollama: как пользоваться и какие команды нужны новичку</h1>
+        <p class="lede">Установка, восемь команд, проверка видеокарты и уборка диска: весь путь новичка на примере новой маленькой модели NVIDIA.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/ollama-kak-polzovatsya-komandy.png" alt="Ollama: как пользоваться и какие команды нужны новичку, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#ustanovka">Как установить Ollama</a></li>
+  <li><a href="#komandy">Основные команды</a></li>
+  <li><a href="#nemotron">Nemotron 3.5 Bolt E2B</a></li>
+  <li><a href="#videokarta">Работает ли видеокарта</a></li>
+  <li><a href="#pamyat">Память, диск, контекст</a></li>
+  <li><a href="#privatnost">Уходят ли данные в сеть</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Ollama это программа, которая скачивает модели нейросетей из своего каталога и запускает их на вашем компьютере. Пользоваться ей можно из окна приложения или из терминала: команда <code>ollama run</code> с названием модели скачивает ее и сразу открывает чат, <code>/bye</code> закрывает его. Еще пять команд закрывают почти все остальное: <code>pull</code> скачивает, <code>ls</code> показывает скачанное, <code>ps</code> показывает, что сейчас в памяти, <code>stop</code> выгружает, <code>rm</code> удаляет. Все команды ниже взяты из официальной справки Ollama.</p></div>
+
+        <p>15 декабря Ollama <a href="https://x.com/ollama/status/2132657230143180860" rel="nofollow noopener" target="_blank">сообщила</a>, что в ее каталоге появилась маленькая версия модели NVIDIA Nemotron 3.5 Bolt, E2B, и запускается она одной строкой: <code>ollama run nemotron-3.5-bolt:e2b</code>. На этом примере удобно пройти весь путь новичка: установить программу, скачать модель, поговорить с ней, проверить, работает ли видеокарта, и убрать лишнее с диска.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Ollama ставится на Windows, macOS и Linux, установщик и команды есть на сайте и в README на GitHub.</li>
+          <li>Модель запускают командой <code>ollama run имя:тег</code>, тег выбирает версию и размер.</li>
+          <li><code>ollama ps</code> показывает, где лежит модель: в видеокарте, в обычной памяти или частично там и там.</li>
+          <li>По умолчанию модель остается в памяти 5 минут после последнего запроса, <code>ollama stop</code> выгружает сразу.</li>
+          <li>По словам Ollama, при локальном запуске компания не видит ваши запросы и данные.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Модель</dt><dd>Файл нейросети, который Ollama скачивает из своего каталога и запускает у вас.</dd>
+          <dt>Тег</dt><dd>Часть имени после двоеточия, например <code>:e2b</code>. Указывает версию модели: размер, формат, степень сжатия.</dd>
+          <dt>Терминал</dt><dd>Окно для текстовых команд: PowerShell или cmd в Windows, Terminal в macOS.</dd>
+          <dt>Контекст</dt><dd>Сколько текста модель держит в голове за раз, считается в токенах.</dd>
+        </dl>
+
+        <h2 id="ustanovka" data-short="Как установить Ollama">Как установить Ollama на Windows, Mac и Linux?</h2>
+        <p>Скачайте установщик со <a href="https://ollama.com/download" rel="nofollow noopener" target="_blank">страницы загрузки</a> или выполните одну команду из <a href="https://github.com/ollama/ollama" rel="nofollow noopener" target="_blank">README на GitHub</a>. Для macOS и Linux это <code>curl -fsSL https://ollama.com/install.sh | sh</code>, для Windows в PowerShell <code>irm https://ollama.com/install.ps1 | iex</code>.</p>
+        <table>
+          <thead><tr><th>Система</th><th>Что требует документация Ollama</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Windows 10 22H2 или новее, Home или Pro; для видеокарты NVIDIA драйвер 551.61 или новее; права администратора не нужны; не меньше 4 ГБ на диске под саму программу</td></tr>
+            <tr><td>macOS</td><td>Sonoma (14) или новее; на Apple M работают и процессор, и графика, на Intel только процессор</td></tr>
+            <tr><td>Linux</td><td>установка скриптом или вручную из архива; для видеокарт AMD отдельный пакет ROCm</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: docs.ollama.com, разделы Windows, macOS, Linux, проверено 18.12.2026.</p>
+        <p>Место под модели считайте отдельно: в разделе Windows документация предупреждает, что модели могут занимать от десятков до сотен гигабайт.</p>
+
+        <h2 id="komandy" data-short="Основные команды">Какие команды Ollama нужны новичку?</h2>
+        <p>Хватит восьми: семь вводят в терминале, а <code>/bye</code> в самом чате. Они описаны в <a href="https://docs.ollama.com/cli" rel="nofollow noopener" target="_blank">справке по командам</a> и <a href="https://docs.ollama.com/quickstart" rel="nofollow noopener" target="_blank">руководстве по первому запуску</a>.</p>
+        <table>
+          <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+          <tbody>
+            <tr><td><code>ollama run nemotron-3.5-bolt:e2b</code></td><td>скачивает модель, если ее нет, и открывает чат</td></tr>
+            <tr><td><code>/bye</code></td><td>выход из чата</td></tr>
+            <tr><td><code>ollama pull имя</code></td><td>скачать модель без запуска чата</td></tr>
+            <tr><td><code>ollama ls</code></td><td>список скачанных моделей</td></tr>
+            <tr><td><code>ollama ps</code></td><td>какие модели сейчас загружены в память и где</td></tr>
+            <tr><td><code>ollama stop имя</code></td><td>выгрузить модель из памяти</td></tr>
+            <tr><td><code>ollama rm имя</code></td><td>удалить модель с диска</td></tr>
+            <tr><td><code>ollama serve</code></td><td>запустить сервер Ollama вручную, если он не работает в фоне</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: docs.ollama.com/cli и Quickstart, проверено 18.12.2026.</p>
+        <p>Длинный вопрос в несколько строк заключают в тройные кавычки <code>"""</code>. Чтобы скачать модель без запуска чата, используйте <code>ollama pull</code> с именем модели. Отдельной команды для обновления модели в справке CLI на 18.12.2026 нет.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=ollama-kak-polzovatsya-komandy" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=ollama-kak-polzovatsya-komandy" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="nemotron" data-short="Nemotron 3.5 Bolt E2B">Что за модель Nemotron 3.5 Bolt E2B?</h2>
+        <p>Это младшая версия модели NVIDIA: E2B занимает на диске меньше места, чем E4B, и принимает на вход только текст. По <a href="https://ollama.com/library/nemotron-3.5-bolt" rel="nofollow noopener" target="_blank">странице модели</a> в каталоге Ollama, E2B и старшую E4B NVIDIA дообучила на основе Gemma 4 E2B и E4B.</p>
+        <table>
+          <thead><tr><th></th><th>E2B</th><th>E4B</th></tr></thead>
+          <tbody>
+            <tr><td>Параметры</td><td>5 млрд, из них 2 млрд эффективных</td><td>8 млрд, из них 4 млрд эффективных</td></tr>
+            <tr><td>Что принимает</td><td>текст</td><td>текст, изображения и звук</td></tr>
+            <tr><td>Рассуждения и инструменты</td><td>да</td><td>да</td></tr>
+            <tr><td>Размер файла (основной тег)</td><td>4,0-4,1 ГБ</td><td>7,2-7,9 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: ollama.com/library/nemotron-3.5-bolt и вкладка Tags, проверено 18.12.2026.</p>
+        <p>Ollama пишет, что E2B подходит для голосовых помощников, ассистентов в устройствах и встроенных интерфейсов, а обе версии поддерживаются на Windows, Linux и Apple Silicon. Размер файла это место на диске, а не точное требование к памяти: сколько оперативной памяти нужно, на странице не сказано. Почему одна и та же модель бывает в файлах разного размера, разобрано в статье про <a href="/blog/kvantovanie-modeli-chto-eto.html">квантование</a>.</p>
+
+        <h2 id="videokarta" data-short="Работает ли видеокарта">Как проверить, что Ollama использует видеокарту?</h2>
+        <p>Запустите модель и в другом окне выполните <code>ollama ps</code>. В колонке PROCESSOR <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">документация</a> различает три случая:</p>
+        <ul>
+          <li><b>100% GPU</b>: модель целиком в видеокарте;</li>
+          <li><b>100% CPU</b>: модель целиком в обычной оперативной памяти;</li>
+          <li><b>например, 48%/52% CPU/GPU</b>: модель разделена между ними.</li>
+        </ul>
+        <p>Видеокарты NVIDIA Ollama поддерживает с вычислительной способностью (compute capability) 5.0 и выше и драйвером 550 или новее, для карт с compute capability 5.0-6.2 нужен драйвер 570 или новее. Поддержку своей видеокарты проверьте в разделе <a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Hardware support</a>. Какая видеокарта и сколько видеопамяти нужно под нейросети, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">про видеокарты для нейросетей</a>.</p>
+
+        <h2 id="pamyat" data-short="Память, диск, контекст">Где Ollama хранит модели и как освободить память?</h2>
+        <p>По умолчанию Ollama хранит модели в <code>~/.ollama/models</code> на macOS, в <code>C:\Users\%username%\.ollama\models</code> на Windows и в <code>/usr/share/ollama/.ollama/models</code> при стандартной установке на Linux. Чтобы указать другую папку хранения, задайте ее путь в переменной окружения <code>OLLAMA_MODELS</code> и перезапустите Ollama.</p>
+        <p>После последнего запроса модель по умолчанию держится в памяти 5 минут, чтобы следующий ответ пришел быстрее. Освободить память сразу помогает <code>ollama stop имя</code>, а удалить файл с диска <code>ollama rm имя</code>. Контекст по умолчанию 4096 токенов, внутри чата его меняют командой <code>/set parameter num_ctx</code> с нужным числом.</p>
+
+        <h2 id="privatnost" data-short="Уходят ли данные в сеть">Отправляет ли Ollama ваши запросы в интернет?</h2>
+        <p>По <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">FAQ Ollama</a>, при локальном запуске компания не видит ваши запросы и данные. Облачные модели Ollama работают иначе: запросы обрабатываются на серверах компании. Облачные функции можно отключить совсем: параметр <code>"disable_ollama_cloud": true</code> в файле <code>~/.ollama/server.json</code> или переменная <code>OLLAMA_NO_CLOUD=1</code>, затем перезапуск. Как настроить доступы, папки и сеть для нейросети на своем компьютере, подробно в статье про <a href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html">работу с локальной нейросетью</a>. Данные пациентов не загружайте ни в какие нейросети.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первый запуск Ollama</h2>
+        <ul class="checklist">
+          <li>Система подходит под требования, на диске есть место под модели.</li>
+          <li>Ollama скачана с ollama.com или поставлена командой из README.</li>
+          <li>Первая модель запущена через <code>ollama run</code>, выход из чата через <code>/bye</code>.</li>
+          <li><code>ollama ps</code> показывает, сколько модели в GPU и сколько в CPU.</li>
+          <li>Ненужные модели выгружены <code>ollama stop</code> или удалены <code>ollama rm</code>.</li>
+          <li>Если нужен только локальный режим, облачные функции отключены.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по официальной документации Ollama, README на GitHub и странице модели на 18 декабря 2026 года. Команды и требования могут меняться с новыми версиями, сверяйтесь с docs.ollama.com.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Ollama: как пользоваться новичку?</summary><p>Установите программу с ollama.com, откройте терминал и выполните <code>ollama run</code> с именем модели, например <code>ollama run nemotron-3.5-bolt:e2b</code>. Ollama скачает модель и откроет чат прямо в терминале. Чтобы выйти, наберите <code>/bye</code>.</p></details>
+        <details class="faq"><summary>Как посмотреть модели в Ollama?</summary><p>Команда <code>ollama ls</code> показывает все скачанные модели. Команда <code>ollama ps</code> показывает только те, что сейчас загружены в память, и где они: в видеокарте или в обычной памяти.</p></details>
+        <details class="faq"><summary>Как скачать или добавить модель в Ollama?</summary><p>Командой <code>ollama pull</code> с именем модели из каталога ollama.com. Если сразу запустить <code>ollama run</code>, модель скачается сама. Свою модель можно собрать из файла Modelfile командой <code>ollama create</code>.</p></details>
+        <details class="faq"><summary>Как Ollama использует GPU?</summary><p>Выполните <code>ollama ps</code> и посмотрите колонку PROCESSOR. При 100% GPU модель целиком в видеопамяти, при 100% CPU целиком в оперативной памяти, если указаны обе доли, модель распределена между ними. Требования к драйверу зависят от системы и модели видеокарты, их сверяют с разделом Hardware support и страницей своей системы в документации.</p></details>
+        <details class="faq"><summary>Как удалить модель из Ollama?</summary><p>Командой <code>ollama rm</code> с именем модели. Если нужно только освободить память, не удаляя файл, используйте <code>ollama stop</code>.</p></details>
+        <details class="faq"><summary>Как обновить Ollama?</summary><p>На macOS и Windows программа скачивает обновления сама, применить их можно пунктом Restart to update в меню значка. На Linux документация советует снова запустить установочный скрипт.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Ollama в X, 15.12.2026: <a href="https://x.com/ollama/status/2132657230143180860" rel="nofollow noopener" target="_blank">Nemotron 3.5 Bolt E2B on Ollama</a></li>
+          <li>Ollama: <a href="https://ollama.com/library/nemotron-3.5-bolt" rel="nofollow noopener" target="_blank">страница модели Nemotron 3.5 Bolt</a></li>
+          <li>Ollama Docs: <a href="https://docs.ollama.com/cli" rel="nofollow noopener" target="_blank">CLI Reference</a>, <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">FAQ</a>, <a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Hardware support</a>, <a href="https://docs.ollama.com/windows" rel="nofollow noopener" target="_blank">Windows</a>, <a href="https://docs.ollama.com/macos" rel="nofollow noopener" target="_blank">macOS</a></li>
+          <li>GitHub: <a href="https://github.com/ollama/ollama" rel="nofollow noopener" target="_blank">ollama/ollama, README</a>; <a href="https://ollama.com/download" rel="nofollow noopener" target="_blank">страница загрузки</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="ollama-kak-polzovatsya-komandy" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/kak-proverit-videokartu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</b></a>
+    <a class="rel" href="/blog/ii-v-biznese-primery.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>ИИ в бизнесе: примеры и с чего начать внедрение</b></a>
+    <a class="rel" href="/blog/chto-takoe-gpu-i-cpu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое GPU в компьютере и чем видеокарта отличается от процессора</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=ollama-kak-polzovatsya-komandy" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=ollama-kak-polzovatsya-komandy" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=ollama-kak-polzovatsya-komandy" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">2. Как установить Ollama</a></li>
+    <li><a href="#komandy" data-toc="komandy">3. Основные команды</a></li>
+    <li><a href="#nemotron" data-toc="nemotron">4. Nemotron 3.5 Bolt E2B</a></li>
+    <li><a href="#videokarta" data-toc="videokarta">5. Работает ли видеокарта</a></li>
+    <li><a href="#pamyat" data-toc="pamyat">6. Память, диск, контекст</a></li>
+    <li><a href="#privatnost" data-toc="privatnost">7. Уходят ли данные в сеть</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
