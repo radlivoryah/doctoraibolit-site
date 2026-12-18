@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Kling нейросеть: что умеет Kling 4.5 и как создать видео</title>
+<link>https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html</guid>
+<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Kling это нейросеть для создания видео по тексту и картинке. В декабре 2026 года вышла версия 4.5 Preview: до 45 секунд за одну генерацию, черновики в 480p, диалоги на русском. Разбираем, как сделать видео по шагам, что известно про бесплатный доступ и что сервис делает с вашими файлами.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kling-neyroset-chto-umeet.png" type="image/png"/>
+</item>
 <item>
 <title>Языковая модель: что это простыми словами и как она отвечает на вопросы</title>
 <link>https://khairovmultiverse.com/blog/yazykovaya-model-chto-eto.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>На глаз надежно отличить уже нельзя: в исследовании 2026 года люди узнавали снимки новых нейросетей в 54% случаев. На что все же смотреть, как проверить фото по шагам, что дают SynthID и детекторы.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-otlichit-foto-neyroseti.png" type="image/png"/>
-</item>
-<item>
-<title>Как обучить нейросеть под себя и свои задачи без программирования</title>
-<link>https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-obuchit-neyroset-pod-sebya.html</guid>
-<pubDate>Sun, 13 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Обучать модель почти никогда не нужно: хватает постоянной инструкции, 3-5 примеров, файлов и памяти. Разбираем настройку ChatGPT, Claude, Gemini и Алисы по шагам, даем шаблон инструкции, список файлов, которые загружать нельзя, и проверку на пяти задачах.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-obuchit-neyroset-pod-sebya.png" type="image/png"/>
 </item>
 </channel>
 </rss>

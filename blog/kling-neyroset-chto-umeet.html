@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kling нейросеть: что умеет Kling 4.5 и как создать видео</title>
+<meta name="description" content="Kling это нейросеть для создания видео по тексту и картинке. В декабре 2026 года вышла версия 4.5 Preview: до 45 секунд за одну генерацию, черновики в 480p, диалоги на русском. Разбираем, как сделать видео по шагам, что известно про бесплатный доступ и что сервис делает с вашими файлами." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html" />
+<meta property="og:title" content="Kling 4.5: 45 секунд видео за один раз" />
+<meta property="og:description" content="Что умеет новая версия, как не сжечь лимит на первом же ролике и почему фото пациентов туда загружать нельзя." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kling-neyroset-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kling-neyroset-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html#article",
+   "headline": "Kling нейросеть: что умеет Kling 4.5 и как создать видео",
+   "description": "Kling это нейросеть для создания видео по тексту и картинке. В декабре 2026 года вышла версия 4.5 Preview: до 45 секунд за одну генерацию, черновики в 480p, диалоги на русском. Разбираем, как сделать видео по шагам, что известно про бесплатный доступ и что сервис делает с вашими файлами.",
+   "image": "https://khairovmultiverse.com/blog/img/kling-neyroset-chto-umeet.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Kling нейросеть: что умеет Kling 4.5 и как создать видео",
+     "item": "https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какой у Kling официальный сайт?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "kling.ai. При проверке 18 декабря 2026 года адрес klingai.com перенаправлял туда же. Программу для компьютера и мобильное приложение берите по ссылкам с этого сайта, а не из рекламы с похожим названием."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kling нейросеть есть на русском языке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В версии 4.5 Preview русский добавлен в список языков, на которых говорят персонажи ролика. Совпадение губ с речью компания обещает точнее, но проверять его все равно стоит. На каком языке работает интерфейс сайта и на каких языках модель принимает описания, в анонсе отдельно не перечислено."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться Kling бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Условия Kling говорят, что услуги бывают бесплатными и платными, а подробности показываются в самом сервисе. Бесплатные лимиты для версии 4.5 в анонсе не названы. В тарифах API расход считают по секундам видео, и черновик в 480p там дешевле. Стоимость в обычном кабинете проверьте в аккаунте перед запуском."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько секунд видео делает Kling 4.5?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По словам компании, до 45 секунд за одну генерацию, без склейки из кусков. В прошлой версии предел был 30 секунд. Это предварительная версия, и цифры могут поменяться к полному выпуску."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kling 4.5 есть в мобильном приложении?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "16 декабря 2026 года компания написала, что версия доступна на сайте и в программе для компьютера, а в мобильном приложении появится скоро. Точной даты нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли загрузить в Kling фото пациента?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не стоит, даже если лица не видно: это мера осторожности. Сам факт обращения за медицинской помощью относится к врачебной тайне, а общие условия Kling допускают использование загруженного, в том числе для продвижения сервиса. Для блога берите сюжеты без пациентов и реальных снимков."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>22</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Kling нейросеть: что умеет Kling 4.5 и как создать видео</h1>
+        <p class="lede">Разбор декабрьского выпуска по официальным страницам Kling: что изменилось в версии 4.5 Preview, как сделать первое видео без лишних трат, есть ли русский язык и что сервис вправе делать с тем, что вы загрузили.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kling-neyroset-chto-umeet.png" alt="Kling нейросеть: что умеет Kling 4.5 и как создать видео, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что такое Kling</a></li>
+  <li><a href="#chto-novogo">Что нового в 4.5</a></li>
+  <li><a href="#kak-sozdat">Как создать видео</a></li>
+  <li><a href="#russkiy-besplatno">На русском и бесплатно</a></li>
+  <li><a href="#dannye">Что с вашими файлами</a></li>
+  <li><a href="#o-chem-molchat">Чего анонс не говорит</a></li>
+  <li><a href="#komu">Кому пригодится</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Kling: нейросеть, которая делает видео по текстовому описанию или по картинке, со звуком, музыкой и речью персонажей. Версия 4.5 Preview, по словам компании, снимает до 45 секунд за одну генерацию, понимает описание длиной до 16 000 токенов и умеет черновой режим: сначала дешевый вариант в 480p, потом чистовой в 1080p. С 16 декабря 2026 года она открыта всем на сайте и в программе для компьютера, в мобильное приложение придет позже. Русский язык появился в списке языков для диалогов.</p></div>
+
+        <p>14 декабря 2026 года Kling <a href="https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access" rel="nofollow noopener" target="_blank">открыла</a> предварительную версию 4.5 подписчикам, а 16 декабря <a href="https://x.com/Kling_ai/status/2133128956073120079" rel="nofollow noopener" target="_blank">написала</a>, что она доступна всем авторам по всему миру. В посте от 15 декабря компания сама сравнивает: раньше одна непрерывная генерация давала до 30 секунд, теперь до 45. Для тех, кто собирает ролики из кусков, это меньше склеек, на которых персонаж может поменять лицо, а свет прыгнуть. Ниже разбор по официальным страницам: что именно обещано, как этим пользоваться и о чем в анонсе молчат. Сервис для статьи не испытывался.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Kling 4.5 Preview делает до 45 секунд видео за одну генерацию. В прошлой версии был предел 30 секунд.</li>
+          <li>Описание сцены может быть длиной до 16 000 токенов: порядок кадров, действия, темп, звук.</li>
+          <li>Новый черновой режим: идея проверяется в 480p дешевле, чистовик делается в 1080p.</li>
+          <li>Русский язык добавили в список языков для речи персонажей, к восьми прежним прибавилось 18 новых.</li>
+          <li>Это предварительная версия. Все примеры и оценки в анонсе дала сама компания.</li>
+          <li>По общим условиям Kling может использовать загруженные файлы и готовые ролики, в том числе для продвижения и разработки.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Генерация</dt><dd>Один запуск нейросети: вы отправили описание, она вернула ролик. Сколько стоит запуск и какие лимиты доступны, показывает ваш аккаунт.</dd>
+          <dt>Промпт</dt><dd>Текстовое описание того, что должно быть в видео: кто в кадре, где, что делает, как движется камера, что звучит.</dd>
+          <dt>Токен</dt><dd>Кусочек текста, которым нейросеть меряет длину запроса. Подробнее в статье <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>.</dd>
+          <dt>Черновой режим (Draft Mode)</dt><dd>Генерация в низком разрешении 480p, чтобы дешевле перебрать варианты, а затем довести выбранный до 1080p.</dd>
+          <dt>Липсинк</dt><dd>Совпадение движения губ персонажа с тем, что он произносит.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое Kling">Kling нейросеть: что это и где официальный сайт?</h2>
+        <p>Это сервис для создания видео и картинок нейросетью. Вы описываете сцену словами или загружаете изображение, а Kling возвращает ролик. Сайт Kling расположен по адресу kling.ai. При проверке 18 декабря 2026 года адрес klingai.com перенаправлял туда же. Работает он в браузере и в программе для компьютера, есть и мобильное приложение, но версию 4.5 туда, по словам компании, добавят позже.</p>
+        <p>Договор пользователь заключает с Kling AI Pte. Ltd., споры по условиям разбираются по праву Сингапура. Регистрация идет через аккаунт, первый вход возможен по коду на почту. По общему правилу пользоваться сервисом можно с 13 лет, до совершеннолетия только с участием родителей. Подделок под нейросети для видео много, поэтому вводите почту и платежные данные только на официальном адресе, а не на сайте из рекламы с похожим названием.</p>
+        <p>Для тех, кто подключает нейросети к своим программам, компания назвала еще три способа доступа: MCP, командную строку и плагины. Если слово MCP вам ничего не говорит, оно и не нужно для обычной работы в браузере, а если интересно, есть отдельная статья <a href="/blog/mcp-prostymi-slovami.html">MCP простыми словами</a>.</p>
+
+        <h2 id="chto-novogo" data-short="Что нового в 4.5">Что нового в Kling 4.5 Preview?</h2>
+        <p>Главное по анонсу: длиннее, точнее по описанию и лучше со звуком. Все формулировки ниже принадлежат компании, независимых сравнений с другими нейросетями для видео в анонсе нет.</p>
+        <table>
+          <thead><tr><th>Что изменилось</th><th>Что пишет Kling</th></tr></thead>
+          <tbody>
+            <tr><td>Длина ролика</td><td>До 45 секунд за одну генерацию, раньше было до 30</td></tr>
+            <tr><td>Описание сцены</td><td>До 16 000 токенов: порядок кадров, детали, действия персонажей, темп рассказа</td></tr>
+            <tr><td>Движение и камера</td><td>Слежение, облет и пролет сквозь сцену держатся ровно даже на быстрой съемке</td></tr>
+            <tr><td>Звук</td><td>Музыка, шумы и эффекты, стерео на два канала, точнее совпадение губ с речью</td></tr>
+            <tr><td>Языки речи</td><td>К восьми прежним добавлено 18 новых, среди них русский</td></tr>
+            <tr><td>Черновики</td><td>Режим 480p дешевле, после выбора варианта чистовик в 1080p</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: анонс Kling от 14.12.2026 и пост компании в X от 15.12.2026.</p>
+        <p>Отдельно компания пишет про логику действий: модель показывает последствия того, что происходит в кадре, и проводит зрителя через промежуточные шаги, если задача из нескольких этапов. И про диалог: персонажи могут переходить с языка на язык посреди разговора, а реплики при этом продолжают друг друга. Проверить это можно только на своих роликах: в анонсе приведены примеры, которые показала сама компания.</p>
+        <div class="hl-frame"><p><b>Preview значит, что модель еще дорабатывают. То, что работает сегодня, через месяц может работать иначе.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kling-neyroset-chto-umeet" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kling-neyroset-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kak-sozdat" data-short="Как создать видео">Как создать видео в Kling по шагам?</h2>
+        <p>Ниже примерный порядок по описанию самой Kling: вход, описание сцены, черновик, чистовик. Интерфейс сайта и программы для статьи не проверялся, названия разделов у вас могут быть другими.</p>
+        <ol class="steps">
+          <li><b>Откройте официальный адрес.</b> kling.ai в браузере или программу для компьютера с этого сайта.</li>
+          <li><b>Войдите в аккаунт.</b> Почта, код подтверждения, пароль. Аккаунт по условиям нельзя передавать другим людям.</li>
+          <li><b>Выберите модель Kling 4.5 Preview.</b> Анонс описывает работу с текстовым описанием. Если хотите оживить снимок, проверьте, принимает ли выбранная модель картинку; про сам прием есть отдельная статья <a href="/blog/video-iz-foto-neyrosetyu.html">видео из фото нейросетью</a>.</li>
+          <li><b>Опишите сцену по порядку.</b> Кто в кадре и как выглядит, где это происходит, что он делает от начала к концу, как ведет себя камера, что звучит и что говорят персонажи. Чем точнее порядок событий, тем меньше нейросети приходится додумывать.</li>
+          <li><b>Сначала черновик.</b> Если черновой режим доступен в вашем аккаунте, включите 480p и переберите два-три варианта: другой ракурс, другой темп, другая реплика.</li>
+          <li><b>Чистовик из лучшего черновика.</b> Выбранный вариант доводится до 1080p. Компания описывает это именно как два шага: черновик, затем видео из черновика.</li>
+          <li><b>Проверьте до публикации.</b> Лица, руки, текст в кадре, совпадение губ с речью. В условиях Kling прямо сказано, что результат бывает неточным и проверять его должен сам пользователь.</li>
+        </ol>
+        <div class="callout callout-note"><p>Длинное описание не обязательно лучше. Компания пишет, что там, где вы оставили свободу, модель сама дополнит кадры и действия. Начните с короткого описания на 4-6 предложений, а подробности добавляйте, когда увидите, что нейросеть делает не то.</p></div>
+
+        <h2 id="russkiy-besplatno" data-short="На русском и бесплатно">Kling на русском и бесплатно: что известно?</h2>
+        <p>С русским языком для речи персонажей ответ есть: в таблице языков из анонса русский стоит среди новых. Это про то, на каком языке говорят герои ролика. На каком языке открывается сам сайт, в анонсе не сказано. Компания пишет, что модель понимает инструкции на разных языках, но перечня языков для описаний не приводит.</p>
+        <p>С бесплатным доступом точного ответа нет. Условия Kling говорят общими словами: услуги бывают бесплатными и платными, подробности показываются в самом сервисе, а бесплатное компания вправе сделать платным. Сначала версия 4.5 была открыта подписчикам, 16 декабря ее открыли всем, а подписчикам до 21 декабря дали скидку. Сколько роликов можно сделать без оплаты и можно ли вообще, ни в анонсе, ни в посте не сказано. В тарифах для разработчиков (API) на 18 декабря 2026 года расход считают по секундам видео, и секунда черновика в 480p там дешевле секунды в 1080p. Сколько стоит проба и итоговый ролик в обычном кабинете, проверьте перед запуском.</p>
+        <p>Доступность сервиса в России в анонсе не обсуждается, сведений нет. Сравнить с другими нейросетями для видео поможет статья <a href="/blog/google-flow-neyroset-dlya-video.html">про Google Flow</a>.</p>
+
+        <h2 id="dannye" data-short="Что с вашими файлами">Что Kling делает с вашими фото и видео?</h2>
+        <p>В общих условиях Kling (редакция от 21 апреля 2026 года) компания заявляет, что не претендует на право собственности на материалы. Но вы даете ей бесплатную неисключительную лицензию на то, что загрузили, и на то, что получилось: хранить, публично показывать, изменять, распространять. Использовать или развивать эти материалы компания может сама или передав лицензию третьим лицам, в том числе для продвижения, улучшения функций и разработки новых.</p>
+        <p>Еще два пункта, которые стоит знать до первого ролика:</p>
+        <ul>
+          <li>без письменного разрешения Kling готовые ролики нельзя использовать в коммерческих целях;</li>
+          <li>в пункте 4.5 сказано, что при распространении созданного нужно маркировать результат брендом и логотипом Kling; как именно, уточните для своего случая.</li>
+        </ul>
+        <p>Условия вашего тарифа могут отличаться от общих, поэтому перед работой на заказ прочитайте именно их.</p>
+        <div class="callout callout-warn"><p>Фотографии и видео пациентов, даже без лица, в нейросеть для видео не загружайте: это мера осторожности. Сведения о том, что человек обращался за медицинской помощью, составляют врачебную тайну (статья 13 закона 323-ФЗ). Чужое лицо в ролике, который вы публикуете, тоже требует согласия: по статье 152.1 Гражданского кодекса обнародование и дальнейшее использование изображения гражданина допускаются только с его согласия, исключения перечислены в той же статье.</p></div>
+
+        <h2 id="o-chem-molchat" data-short="Чего анонс не говорит">Чего не сказано в анонсе Kling 4.5?</h2>
+        <p>Анонс написан для авторов, которые уже работают в Kling, и многое в нем пропущено:</p>
+        <ul>
+          <li>нет результатов независимых испытаний, только примеры роликов, которые показала сама компания;</li>
+          <li>нет срока полной версии, только обещание, что она выйдет;</li>
+          <li>нет даты появления 4.5 в мобильном приложении;</li>
+          <li>нет перечня языков, на которых модель понимает описание;</li>
+          <li>нет бесплатных лимитов для обычного пользователя;</li>
+          <li>нет ничего про доступ из России.</li>
+        </ul>
+        <p>По сообщению Kling, корпоративные пользователи с готовым сценарием или раскадровкой могут выбрать точный режим Precision Mode через API. Есть ли он в обычном кабинете, в анонсе не сказано.</p>
+
+        <h2 id="komu" data-short="Кому пригодится">Кому пригодится Kling 4.5, а кому новость можно пропустить?</h2>
+        <p>Пригодится тем, кто делает короткие ролики для соцсетей и раньше клеил их из кусков: по заявлению Kling, до 45 секунд теперь получается за один запуск, а русский есть среди языков речи персонажей. Произношение и совпадение губ с речью все равно проверяйте перед публикацией. Врачу, который ведет блог, это повод сделать заставку, объясняющую сцену или иллюстрацию к посту без съемки. Но только сюжеты без пациентов и без реальных клинических снимков.</p>
+        <p>Будет ли заметна разница между версиями, если нужно один раз оживить семейное фото, по анонсу понять нельзя. А если вы пишете тексты и видео не делаете, новость можно спокойно пропустить. Как распознать картинку нейросети, разобрано в статье <a href="/blog/kak-otlichit-foto-neyroseti.html">как отличить фото нейросети от настоящего</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первый ролик в Kling 4.5</h2>
+        <ul class="checklist">
+          <li>Адрес в строке браузера: kling.ai.</li>
+          <li>В кадре нет пациентов, чужих лиц без согласия и документов.</li>
+          <li>Описание по порядку: кто, где, что делает, камера, звук, реплики.</li>
+          <li>Перед запуском видна стоимость пробы; если есть черновой режим, сначала черновик в 480p.</li>
+          <li>Перед публикацией проверены лица, руки, текст в кадре и губы.</li>
+          <li>Для работы на заказ прочитаны условия своего тарифа.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по открытым страницам Kling и тексту российских законов на 18 декабря 2026 года. Сервис для нее не испытывался, его возможности, условия и цены могут измениться. Это не юридическая консультация.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какой у Kling официальный сайт?</summary><p>kling.ai. При проверке 18 декабря 2026 года адрес klingai.com перенаправлял туда же. Программу для компьютера и мобильное приложение берите по ссылкам с этого сайта, а не из рекламы с похожим названием.</p></details>
+        <details class="faq"><summary>Kling нейросеть есть на русском языке?</summary><p>В версии 4.5 Preview русский добавлен в список языков, на которых говорят персонажи ролика. Совпадение губ с речью компания обещает точнее, но проверять его все равно стоит. На каком языке работает интерфейс сайта и на каких языках модель принимает описания, в анонсе отдельно не перечислено.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться Kling бесплатно?</summary><p>Условия Kling говорят, что услуги бывают бесплатными и платными, а подробности показываются в самом сервисе. Бесплатные лимиты для версии 4.5 в анонсе не названы. В тарифах API расход считают по секундам видео, и черновик в 480p там дешевле. Стоимость в обычном кабинете проверьте в аккаунте перед запуском.</p></details>
+        <details class="faq"><summary>Сколько секунд видео делает Kling 4.5?</summary><p>По словам компании, до 45 секунд за одну генерацию, без склейки из кусков. В прошлой версии предел был 30 секунд. Это предварительная версия, и цифры могут поменяться к полному выпуску.</p></details>
+        <details class="faq"><summary>Kling 4.5 есть в мобильном приложении?</summary><p>16 декабря 2026 года компания написала, что версия доступна на сайте и в программе для компьютера, а в мобильном приложении появится скоро. Точной даты нет.</p></details>
+        <details class="faq"><summary>Можно ли загрузить в Kling фото пациента?</summary><p>Не стоит, даже если лица не видно: это мера осторожности. Сам факт обращения за медицинской помощью относится к врачебной тайне, а общие условия Kling допускают использование загруженного, в том числе для продвижения сервиса. Для блога берите сюжеты без пациентов и реальных снимков.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Kling AI, 14.12.2026: <a href="https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access" rel="nofollow noopener" target="_blank">Kling 4.5 Preview is Now Live! Subscribers Get Early Access</a></li>
+          <li>Kling AI в X: <a href="https://x.com/Kling_ai/status/2133128956073120079" rel="nofollow noopener" target="_blank">открытие 4.5 Preview всем, 16.12.2026</a>, <a href="https://x.com/Kling_ai/status/2132853199413412102" rel="nofollow noopener" target="_blank">ролики до 45 секунд, 15.12.2026</a>, <a href="https://x.com/Kling_ai/status/2133040713600557369" rel="nofollow noopener" target="_blank">черновой режим, 16.12.2026</a></li>
+          <li>Kling AI: <a href="https://kling.ai/docs/user-policy" rel="nofollow noopener" target="_blank">Terms of Service, редакция от 21.04.2026</a>, <a href="https://kling.ai/dev/pricing" rel="nofollow noopener" target="_blank">тарифы API, расчет по секундам и черновой режим</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_5142/14c6c3902cffa17ab26d330b2fd4fae28e5cd059/" rel="nofollow noopener" target="_blank">Гражданский кодекс РФ, часть первая, статья 152.1 «Охрана изображения гражданина»</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон от 21.11.2011 N 323-ФЗ, статья 13 «Соблюдение врачебной тайны»</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kling-neyroset-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/google-flow-neyroset-dlya-video.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Google Flow: что это и как нейросети делают в нем видео с озвучкой и музыкой</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/kak-sozdat-svoy-vidzhet-na-telefone.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</b></a>
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kling-neyroset-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kling-neyroset-chto-umeet" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kling-neyroset-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое Kling</a></li>
+    <li><a href="#chto-novogo" data-toc="chto-novogo">3. Что нового в 4.5</a></li>
+    <li><a href="#kak-sozdat" data-toc="kak-sozdat">4. Как создать видео</a></li>
+    <li><a href="#russkiy-besplatno" data-toc="russkiy-besplatno">5. На русском и бесплатно</a></li>
+    <li><a href="#dannye" data-toc="dannye">6. Что с вашими файлами</a></li>
+    <li><a href="#o-chem-molchat" data-toc="o-chem-molchat">7. Чего анонс не говорит</a></li>
+    <li><a href="#komu" data-toc="komu">8. Кому пригодится</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
