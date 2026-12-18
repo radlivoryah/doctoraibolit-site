@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать</title>
+<meta name="description" content="Mistral 5 это открытые модели Nano (95 млрд параметров) и Flash (422 млрд), представленные 17 декабря 2026 года: текст и изображения, контекст 1 млн токенов. Разбираем, что они умеют, какие замеры публикует Mistral, какое железо нужно для запуска и что разрешает лицензия." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html" />
+<meta property="og:title" content="Mistral 5: открытые веса, миллион токенов и серверное железо" />
+<meta property="og:description" content="Nano и Flash по данным самой Mistral: что умеют, на чем запускаются и что разрешает лицензия." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/mistral-5-nano-flash-chto-umeyut.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/mistral-5-nano-flash-chto-umeyut.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html#article",
+   "headline": "Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать",
+   "description": "Mistral 5 это открытые модели Nano (95 млрд параметров) и Flash (422 млрд), представленные 17 декабря 2026 года: текст и изображения, контекст 1 млн токенов. Разбираем, что они умеют, какие замеры публикует Mistral, какое железо нужно для запуска и что разрешает лицензия.",
+   "image": "https://khairovmultiverse.com/blog/img/mistral-5-nano-flash-chto-umeyut.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT10M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать",
+     "item": "https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Mistral 5: что это за нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Семейство открытых моделей Mistral AI, представленное 17 декабря 2026 года в статусе preview. В него входят Nano (95,2 млрд параметров) и Flash (422,1 млрд). Обе принимают текст и изображения и держат контекст до 1 млн токенов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем Mistral 5 Nano отличается от Flash?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Размером и требованиями к железу. У Nano 6,7 млрд активных параметров и в карточке указана одна H100 или одна H200 (FP8). У Flash 24,1 млрд активных параметров, в карточке указаны 8 H100, 4 H200, 2 B200 или 2 B300. Mistral в анонсе называет Flash «еще умнее», а на своем тесте из 301 задачи пишет, что Nano «близка к Flash»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли скачать Mistral 5?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, файлы весов Nano и Flash выложены на Hugging Face. В карточках описан запуск на серверных ускорителях NVIDIA: для Nano одна H100 или H200. На домашнем компьютере мы модели не проверяли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mistral 5 бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Веса можно использовать бесплатно при соблюдении условий лицензии, включая сохранение уведомления об авторских правах. Отдельная коммерческая лицензия нужна тем, кто предоставляет модель как сервис, и компаниям с совокупной выручкой больше 1 млрд долларов США за любые 12 месяцев подряд, с исключениями из раздела о лицензии. Для доступа через API Mistral действуют тарифы компании."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Понимает ли Mistral 5 русский язык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Русский указан в списке языков в карточках Nano и Flash на Hugging Face, по карточке Nano поддерживаемых языков около 50. По списку языков нельзя судить о качестве ответов, отдельных результатов тестов на русском мы в анонсе и карточках не нашли, поэтому качество стоит проверить на своих задачах."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где попробовать Mistral 5?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По анонсу: через API на платформе Mistral, на OpenRouter и в Mistral Vibe для платных пользователей. Доступность этих сервисов из России в анонсе не уточняется. Веса для своего сервера можно скачать с Hugging Face."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>27</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 10 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать</h1>
+        <p class="lede">Что умеют Nano и Flash по данным Mistral, где скачать их веса, какое оборудование указано в карточках моделей и что разрешает лицензия.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/mistral-5-nano-flash-chto-umeyut.png" alt="Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое Mistral 5</a></li>
+  <li><a href="#umeyut">Что умеют модели</a></li>
+  <li><a href="#benchmarki">Тесты и замеры</a></li>
+  <li><a href="#zapusk">Можно ли запустить дома</a></li>
+  <li><a href="#licenziya">Лицензия</a></li>
+  <li><a href="#ogranicheniya">Ограничения</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Mistral 5 это новое семейство открытых моделей компании Mistral AI, представленное 17 декабря 2026 года в статусе preview. В нем две модели: Nano на 95 млрд параметров и Flash на 422 млрд. Обе принимают текст и изображения, держат контекст до 1 млн токенов, их веса можно скачать с Hugging Face. Но «скачать» не значит «запустить дома»: даже для младшей Nano карточка указывает один серверный ускоритель NVIDIA H100 или H200 (FP8). Цифры качества ниже приведены так, как их публикует сама Mistral.</p></div>
+
+        <p>Mistral <a href="https://mistral.ai/news/mistral-5/" rel="nofollow noopener" target="_blank">называет</a> обе модели лучшими открытыми моделями в пересчете на размер и пишет, что предобучала их вместе с NVIDIA в рамках Nemotron Coalition. Разберем, что умеют Nano и Flash, на какие замеры опирается компания, что значат «активные параметры» и что разрешает лицензия.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Nano: 95,2 млрд параметров, из них 6,7 млрд активных; Flash: 422,1 млрд, из них 24,1 млрд активных.</li>
+          <li>Обе модели принимают текст и изображения, отвечают текстом, контекст до 1 млн токенов.</li>
+          <li>Это preview: Mistral обещает доработки.</li>
+          <li>Веса открыты по лицензии Mistral 5 Ecosystem Open-Weight, это измененная лицензия MIT с ограничениями для крупных компаний и API-сервисов.</li>
+          <li>Оборудование по карточкам: для Nano одна H100 или одна H200 (FP8), для Flash 8 H100, 4 H200, 2 B200 или 2 B300.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Открытые веса</dt><dd>Файлы модели можно скачать и запустить на своем оборудовании, а не только обращаться к ней через сайт компании.</dd>
+          <dt>Смесь экспертов (MoE)</dt><dd>Устройство модели, при котором на каждый шаг ответа работает только часть параметров.</dd>
+          <dt>Активные параметры</dt><dd>Та часть параметров, которая участвует в обработке одного токена. У Nano их 6,7 млрд из 95,2 млрд, у Flash 24,1 млрд из 422,1 млрд.</dd>
+          <dt>Контекст</dt><dd>Сколько текста модель учитывает за раз, считается в токенах.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое Mistral 5">Что такое Mistral 5 и чем отличаются Nano и Flash?</h2>
+        <p>Это две открытые модели одного семейства, младшая и старшая. В карточках обеих моделей указана архитектура смеси экспертов (mixture-of-experts): параметров много, а при обработке одного токена работает их часть. Характеристики ниже из карточек моделей на Hugging Face и страниц документации Mistral.</p>
+        <table>
+          <thead><tr><th></th><th>Mistral 5 Nano</th><th>Mistral 5 Flash</th></tr></thead>
+          <tbody>
+            <tr><td>Всего параметров</td><td>95,2 млрд</td><td>422,1 млрд</td></tr>
+            <tr><td>Активных параметров</td><td>6,7 млрд</td><td>24,1 млрд</td></tr>
+            <tr><td>Вход и выход</td><td>текст и изображения на входе, текст на выходе</td><td>текст и изображения на входе, текст на выходе</td></tr>
+            <tr><td>Контекст</td><td>1 млн токенов</td><td>1 млн токенов</td></tr>
+            <tr><td>Оборудование по карточке</td><td>1 H100 или 1 H200 (FP8)</td><td>8 H100, 4 H200, 2 B200 или 2 B300</td></tr>
+            <tr><td>Уровни рассуждения</td><td>low, high, max (по умолчанию high)</td><td>low, high, max (по умолчанию high)</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: карточки NemoChonk-Nano-95B-A7B-Preview и NemoChonk-Flash-422B-A24B-Preview на Hugging Face, docs.mistral.ai, проверено 18.12.2026.</p>
+        <p>NemoChonk, которое встречается в названиях файлов, это шутливое прозвище семейства в анонсе Mistral. В самом анонсе Nano округлена до «95B (7B active)».</p>
+
+        <h2 id="umeyut" data-short="Что умеют модели">Что умеют Mistral 5 Nano и Flash?</h2>
+        <p>По карточке Nano, модель рассчитана на чат-ассистентов и помощников в работе, генерацию кода, пересказ текстов, перевод примерно на 50 поддерживаемых языков и работу с длинными документами и агентами. В анонсе Mistral отдельно выделяет программирование, офисную работу с таблицами и документами, физику и инженерные задачи, а также киберзащиту: для Nano отдельно упомянуты тесты на исправление уязвимостей.</p>
+        <p>Русский язык указан в списке языков в карточках Nano и Flash на Hugging Face. По списку поддерживаемых языков нельзя судить о качестве ответов, отдельных результатов тестов на русском мы в анонсе и карточках не нашли, поэтому качество на своих задачах стоит проверить самостоятельно.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=mistral-5-nano-flash-chto-umeyut" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=mistral-5-nano-flash-chto-umeyut" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="benchmarki" data-short="Тесты и замеры">Насколько хороши Mistral 5 по тестам?</h2>
+        <p>Все цифры в этом разделе опубликованы самой Mistral в анонсе, независимой перепроверки мы не делали.</p>
+        <ul>
+          <li><b>Общий индекс.</b> По данным Mistral, Flash набирает 40,4 в Artificial Analysis Intelligence Index, и обе модели входят в пятерку лучших открытых моделей этого индекса.</li>
+          <li><b>Код на реальных задачах.</b> Mistral превратила 200 своих принятых изменений кода, не попавших в обучение, во внутренний тест. На нем Flash решает 77% задач, а предыдущая Mistral Large 4 решала 60%.</li>
+          <li><b>Сравнение рецензентами.</b> По сообщению Mistral, в оценке агентного программирования, которую провела компания Surge AI, рецензенты поставили Flash выше Kimi K3.1 в 68% итоговых рейтингов и выше DeepSeek-Flash-4.1-1214 в 64%.</li>
+          <li><b>Агентные задачи.</b> На внутреннем тесте из 301 многошаговой задачи Flash, по данным Mistral, набирает на 45 процентных пунктов больше, чем Mistral Large 4.</li>
+        </ul>
+        <p>Для двух тестов Mistral использовала собственные наборы заданий, независимых результатов на тех же заданиях в анонсе нет. Сама Mistral в анонсе пишет, что публичные тесты для агентов быстро перестают различать модели. Об одной из моделей, с которой Mistral сравнивает Flash, есть отдельная статья про <a href="/blog/deepseek-flash-chto-eto.html">DeepSeek V4.1 Flash</a>.</p>
+
+        <h2 id="zapusk" data-short="Можно ли запустить дома">Можно ли запустить Mistral 5 на своем компьютере?</h2>
+        <p>Скачать веса можно, но карточки описывают запуск только на серверных ускорителях NVIDIA, варианта для домашнего компьютера в них нет. Для Nano в карточке указано оборудование: одна H100 или одна H200 (FP8). Для Flash: 8 H100, 4 H200, 2 B200 или 2 B300. Рекомендованный способ запуска в карточке Nano: собственная ветка vLLM от Mistral, серверного движка для нейросетей.</p>
+        <p>Без своего оборудования модели доступны через API Mistral, на платформе OpenRouter и платным пользователям Mistral Vibe, так сказано в анонсе. Доступность этих сервисов из России в анонсе не уточняется. Цены за токены Mistral публикует на своем сайте, они меняются, поэтому здесь мы их не приводим. Почему одна модель занимает разный объем памяти в разных форматах, разобрано в статье про <a href="/blog/kvantovanie-modeli-chto-eto.html">квантование</a>, а что реально тянет домашнее железо, в статье про <a href="/blog/svoy-ii-server-doma.html">свой ИИ-сервер дома</a>.</p>
+
+        <h2 id="licenziya" data-short="Лицензия">Что разрешает лицензия Mistral 5?</h2>
+        <p>Модели выпущены по лицензии <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" rel="nofollow noopener" target="_blank">Mistral 5 Ecosystem Open-Weight License</a>, это измененная лицензия MIT. Файл LICENSE.md в репозиториях Nano и Flash на Hugging Face одинаковый. Пересказываем близко к тексту:</p>
+        <ul>
+          <li>модель можно бесплатно использовать, копировать, изменять, дообучать и распространять при сохранении уведомления об авторских правах;</li>
+          <li>отдельная коммерческая лицензия нужна, если компания (вместе с аффилированными) предоставляет модель как сервис, то есть дает третьим лицам доступ к ней через API или хостинг, либо если ее совокупная выручка больше 1 млрд долларов за 12 месяцев подряд;</li>
+          <li>это требование не применяется при временном внутреннем использовании модели исключительно для тестирования, оценки или сравнения, а также при использовании модели через официальные продукты Mistral;</li>
+          <li>модель и ее ответы предоставляются «как есть», без гарантий.</li>
+        </ul>
+        <p>Это пересказ, а не юридическая консультация: для коммерческого проекта читайте полный текст лицензии.</p>
+
+        <h2 id="ogranicheniya" data-short="Ограничения">Какие у Mistral 5 ограничения?</h2>
+        <p>Первое: это preview, Mistral прямо пишет, что улучшения впереди. Второе, из карточки Nano: модель может выдавать неточную или выдуманную информацию, хуже работать на языках вне списка поддерживаемых и зависеть от оформления запроса. Для агентных сценариев карточка советует, чтобы действия с серьезными последствиями проверял человек. Медицинские данные пациентов в нейросети не загружайте, ни в облачные, ни в демонстрационные.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что знать о Mistral 5</h2>
+        <ul class="checklist">
+          <li>Это preview двух открытых моделей: Nano и Flash.</li>
+          <li>Цифры качества взяты из анонса Mistral, часть тестов на собственных заданиях компании.</li>
+          <li>Для своего запуска нужны серверные видеокарты: одна H100 или H200 для Nano, несколько для Flash.</li>
+          <li>Без своего железа модели доступны через API Mistral, OpenRouter и платным пользователям Mistral Vibe.</li>
+          <li>Тем, кто дает модель как сервис, и компаниям с выручкой больше 1 млрд долларов США за 12 месяцев подряд нужна отдельная коммерческая лицензия, кроме исключений.</li>
+          <li>Качество на русском стоит проверить на своих задачах.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по анонсу Mistral, документации docs.mistral.ai и карточкам моделей на Hugging Face на 18 декабря 2026 года. Модели для нее не запускались. Пересказ лицензии не является юридической консультацией.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Mistral 5: что это за нейросеть?</summary><p>Семейство открытых моделей Mistral AI, представленное 17 декабря 2026 года в статусе preview. В него входят Nano (95,2 млрд параметров) и Flash (422,1 млрд). Обе принимают текст и изображения и держат контекст до 1 млн токенов.</p></details>
+        <details class="faq"><summary>Чем Mistral 5 Nano отличается от Flash?</summary><p>Размером и требованиями к железу. У Nano 6,7 млрд активных параметров и в карточке указана одна H100 или одна H200 (FP8). У Flash 24,1 млрд активных параметров, в карточке указаны 8 H100, 4 H200, 2 B200 или 2 B300. Mistral в анонсе называет Flash «еще умнее», а на своем тесте из 301 задачи пишет, что Nano «близка к Flash».</p></details>
+        <details class="faq"><summary>Можно ли скачать Mistral 5?</summary><p>Да, файлы весов Nano и Flash выложены на Hugging Face. В карточках описан запуск на серверных ускорителях NVIDIA: для Nano одна H100 или H200. На домашнем компьютере мы модели не проверяли.</p></details>
+        <details class="faq"><summary>Mistral 5 бесплатная?</summary><p>Веса можно использовать бесплатно при соблюдении условий лицензии, включая сохранение уведомления об авторских правах. Отдельная коммерческая лицензия нужна тем, кто предоставляет модель как сервис, и компаниям с совокупной выручкой больше 1 млрд долларов США за любые 12 месяцев подряд, с исключениями из раздела о лицензии. Для доступа через API Mistral действуют тарифы компании.</p></details>
+        <details class="faq"><summary>Понимает ли Mistral 5 русский язык?</summary><p>Русский указан в списке языков в карточках Nano и Flash на Hugging Face, по карточке Nano поддерживаемых языков около 50. По списку языков нельзя судить о качестве ответов, отдельных результатов тестов на русском мы в анонсе и карточках не нашли, поэтому качество стоит проверить на своих задачах.</p></details>
+        <details class="faq"><summary>Где попробовать Mistral 5?</summary><p>По анонсу: через API на платформе Mistral, на OpenRouter и в Mistral Vibe для платных пользователей. Доступность этих сервисов из России в анонсе не уточняется. Веса для своего сервера можно скачать с Hugging Face.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Mistral AI, 17.12.2026: <a href="https://mistral.ai/news/mistral-5/" rel="nofollow noopener" target="_blank">Introducing the NemoChonks (Mistral 5)</a></li>
+          <li>Mistral Docs: <a href="https://docs.mistral.ai/models/mistral-5-nano" rel="nofollow noopener" target="_blank">Mistral 5 Nano</a>, <a href="https://docs.mistral.ai/models/mistral-5-flash" rel="nofollow noopener" target="_blank">Mistral 5 Flash</a></li>
+          <li>Hugging Face: <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" rel="nofollow noopener" target="_blank">карточка Mistral 5 Nano и LICENSE.md</a>, <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" rel="nofollow noopener" target="_blank">карточка Mistral 5 Flash</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="mistral-5-nano-flash-chto-umeyut" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-sozdat-svoy-vidzhet-na-telefone.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 9 мин</span><b>Нейросеть для создания песен по тексту: что умеет ACE Music в Runway</b></a>
+    <a class="rel" href="/blog/kling-neyroset-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kling нейросеть: что умеет Kling 4.5 и как создать видео</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=mistral-5-nano-flash-chto-umeyut" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=mistral-5-nano-flash-chto-umeyut" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=mistral-5-nano-flash-chto-umeyut" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое Mistral 5</a></li>
+    <li><a href="#umeyut" data-toc="umeyut">3. Что умеют модели</a></li>
+    <li><a href="#benchmarki" data-toc="benchmarki">4. Тесты и замеры</a></li>
+    <li><a href="#zapusk" data-toc="zapusk">5. Можно ли запустить дома</a></li>
+    <li><a href="#licenziya" data-toc="licenziya">6. Лицензия</a></li>
+    <li><a href="#ogranicheniya" data-toc="ogranicheniya">7. Ограничения</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
