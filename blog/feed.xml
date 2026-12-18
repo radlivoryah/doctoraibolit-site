@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Fri, 18 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Квантование модели нейросети: что это простыми словами</title>
+<link>https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html</guid>
+<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Квантование модели это хранение весов нейросети в меньшем числе бит, чтобы она поместилась в память обычного компьютера. Разбираем, что значат 4 бита, 1 бит и буквы Q4_K в названии файла, сколько теряется в точности и как DeepSeek V4.1 Flash ужали с 515 до 250 ГБ.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kvantovanie-modeli-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>Kling нейросеть: что умеет Kling 4.5 и как создать видео</title>
 <link>https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Врачу</category>
 <description>Что из рутины врача отдать ассистенту, а что оставить себе: нормы 323-ФЗ и 152-ФЗ, исследования о выдуманных ссылках, начало за один вечер и три готовых запроса без данных пациентов.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/ii-assistent-dlya-vracha.png" type="image/png"/>
-</item>
-<item>
-<title>Как отличить фото нейросети от настоящего: признаки и проверка</title>
-<link>https://khairovmultiverse.com/blog/kak-otlichit-foto-neyroseti.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-otlichit-foto-neyroseti.html</guid>
-<pubDate>Sun, 13 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>На глаз надежно отличить уже нельзя: в исследовании 2026 года люди узнавали снимки новых нейросетей в 54% случаев. На что все же смотреть, как проверить фото по шагам, что дают SynthID и детекторы.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-otlichit-foto-neyroseti.png" type="image/png"/>
 </item>
 </channel>
 </rss>

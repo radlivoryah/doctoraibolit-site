@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Квантование модели нейросети: что это простыми словами</title>
+<meta name="description" content="Квантование модели это хранение весов нейросети в меньшем числе бит, чтобы она поместилась в память обычного компьютера. Разбираем, что значат 4 бита, 1 бит и буквы Q4_K в названии файла, сколько теряется в точности и как DeepSeek V4.1 Flash ужали с 515 до 250 ГБ." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html" />
+<meta property="og:title" content="Как огромная нейросеть влезает в домашний компьютер" />
+<meta property="og:description" content="Что такое квантование, чем платят за 1 бит вместо 16 и как прочитать буквы Q4_K и IQ1_M в названии файла." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kvantovanie-modeli-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kvantovanie-modeli-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html#article",
+   "headline": "Квантование модели нейросети: что это простыми словами",
+   "description": "Квантование модели это хранение весов нейросети в меньшем числе бит, чтобы она поместилась в память обычного компьютера. Разбираем, что значат 4 бита, 1 бит и буквы Q4_K в названии файла, сколько теряется в точности и как DeepSeek V4.1 Flash ужали с 515 до 250 ГБ.",
+   "image": "https://khairovmultiverse.com/blog/img/kvantovanie-modeli-chto-eto.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Квантование модели нейросети: что это простыми словами",
+     "item": "https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое квантование LLM простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это хранение весов большой языковой модели меньшим числом бит, например 4 вместо 16. Это экономит место под веса и иногда позволяет запустить большую модель на домашнем компьютере. Требования к памяти зависят от конкретной версии, а качество ответов стоит проверять на своих задачах."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сильно ли квантование портит модель?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от числа бит, метода и задачи. По замерам Unsloth для DeepSeek V4.1 Flash 1214, самый вероятный следующий токен совпадает с оригиналом в среднем на 97,6% у версии UD-Q3_K_XL и на 88,5% у самой маленькой 1-битной. Это измерения самой компании на ее наборах текстов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что лучше: Q4 или Q8?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Как правило, 8 бит на вес точнее сохраняют исходные веса, а 4 бита занимают меньше места. Но насколько меньше, зависит от того, какие части модели сжаты: у DeepSeek V4.1 Flash, по данным Unsloth, в версиях Q4 и Q8 часть весов хранится одинаково. Сравните размеры файлов, требования к памяти и ответы обеих версий на своих задачах."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить DeepSeek V4.1 Flash на домашнем компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По руководству Unsloth, самая маленькая версия работает при 64 ГБ оперативной и видеопамяти вместе и около 233 ГБ места на SSD. Это мощный компьютер, а не обычный ноутбук."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое GGUF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Формат файла для запуска моделей на своем компьютере. В нем хранятся веса, настройки и данные для разбиения текста на токены, большие модели делят на несколько частей. Его открывают llama.cpp, LM Studio, Ollama и другие программы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему 1-битная модель весит больше 200 ГБ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Потому что «1 бит» в названии не описывает все веса модели. По данным Unsloth, у самой компактной версии DeepSeek V4.1 Flash 1214 (UD-IQ1_S) основные веса занимают 122,4 ГБ, а таблица Engram хранится в 4-битном формате IQ4_NL и занимает еще 110,6 ГБ, вместе 233 ГБ."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>23</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Квантование модели нейросети: что это простыми словами</h1>
+        <p class="lede">Почему одна и та же DeepSeek V4.1 Flash выложена файлами примерно на 250 и на 500 гигабайт, что означают буквы Q4_K и IQ1_M в названии и чем вы платите за маленький файл.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kvantovanie-modeli-chto-eto.png" alt="Квантование модели нейросети: что это простыми словами, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что такое квантование</a></li>
+  <li><a href="#skolko-pamyati">Сколько памяти экономит</a></li>
+  <li><a href="#nazvaniya">Q4_K и IQ1_M в названиях</a></li>
+  <li><a href="#deepseek">Пример DeepSeek 1 бит</a></li>
+  <li><a href="#chem-platim">Чем платим за маленький файл</a></li>
+  <li><a href="#kak-vybrat">Как выбрать версию</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Квантование модели: способ хранить числа внутри нейросети, ее веса, меньшим количеством бит. Обычно модель загружают в 16-битном виде, по 2 байта на каждый параметр. В 8 битах сами веса занимают примерно вдвое меньше места, в 4 битах примерно вчетверо; память нужна еще программе и контексту разговора. Платой служит часть точности, и насколько большая, зависит от метода и задачи. Квантование помогает запускать большие открытые модели на своем компьютере, а не только в облаке.</p></div>
+
+        <p>15 декабря 2026 года команда Unsloth <a href="https://x.com/UnslothAI/status/2132648900880445531" rel="nofollow noopener" target="_blank">написала</a>, что DeepSeek V4.1 Flash версии 1214 теперь можно запустить локально на компьютере с 64 ГБ памяти и больше. По ее словам, 1-битная версия сохранила около 91,2% точности, а размер уменьшился с 515 до 250 ГБ; какой именно показатель назван точностью, в посте не раскрыто. В руководстве Unsloth уточняется, что 1-битных версий две: UD-IQ1_M на 250,4 ГБ и UD-IQ1_S на 233 ГБ, и запуск при 64 ГБ описан для второй. Для этого программа читает таблицу Engram прямо с SSD, а в памяти держит небольшой кэш. Но основа всего этого одна: квантование. Ниже о том, как он устроен, что значат цифры в названиях файлов и где у него предел.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Квантование уменьшает среднее число бит на вес, поэтому файл и память под веса становятся меньше. Разные части одной модели могут храниться с разной точностью.</li>
+          <li>По прикидке Hugging Face модель на 8 млрд параметров занимает около 16 ГБ в 16 битах, около 8 ГБ в 8 битах и 4-5 ГБ в 4 битах.</li>
+          <li>Меньше бит значит меньше точности. Насколько меньше, зависит от метода и модели.</li>
+          <li>Цифра в названии файла приблизительная: «1-битный» IQ1_M на деле тратит 1,75 бита на вес.</li>
+          <li>В замерах Unsloth 1-битные версии DeepSeek 1214 расходились с оригиналом на многоязычных текстах сильнее, чем на коде, а ужатые версии прошлого выпуска тратили больше токенов на рассуждение.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Веса (параметры)</dt><dd>Миллиарды чисел внутри модели, в которых хранится все, чему она научилась. Подробнее в статье <a href="/blog/yazykovaya-model-chto-eto.html">что такое языковая модель</a>.</dd>
+          <dt>Бит</dt><dd>Наименьшая единица информации. Чем больше бит на число, тем точнее его можно записать.</dd>
+          <dt>GGUF</dt><dd>Формат файла для запуска моделей на своем компьютере. В нем хранятся веса, настройки и данные для разбиения текста на токены. Большую модель делят на несколько таких файлов.</dd>
+          <dt>Квант</dt><dd>Жаргонное название ужатой версии модели: «4-битный квант», «квант Q4_K».</dd>
+          <dt>Оперативная и видеопамять</dt><dd>Память компьютера и видеокарты, куда модель загружается для работы. Разница объяснена в статье <a href="/blog/chto-takoe-gpu-i-cpu.html">про GPU и CPU</a>.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое квантование">Что такое квантование модели простыми словами?</h2>
+        <p>Это округление чисел внутри нейросети. Модель состоит из весов, и каждый вес записан числом. В документации Hugging Face сказано, что обычно модели загружают в формате bf16, это 2 байта, то есть 16 бит, на каждый параметр. Квантование записывает те же веса меньшим числом бит. Иногда так же записывают и промежуточные значения, которые возникают при работе модели, их называют активациями.</p>
+        <p>Представьте цену в магазине. «1 237 рублей 46 копеек» точнее, чем «около 1 200», но второе быстрее запомнить и проще носить в голове. Квантование делает с весами модели примерно то же: оставляет главное и выбрасывает мелкие знаки. Модель с округленными весами продолжает работать, просто отвечает немного иначе, чем оригинал.</p>
+        <div class="hl-frame"><p><b>Квантование не делает модель умнее. Оно уменьшает память под веса, чтобы модель вообще поместилась в ваш компьютер, а что станет со скоростью и качеством, зависит от метода.</b></p></div>
+
+        <h2 id="skolko-pamyati" data-short="Сколько памяти экономит">Сколько памяти экономит квантование?</h2>
+        <p>Грубо: каждое уменьшение бит вдвое уменьшает вдвое и размер весов. Hugging Face приводит пример для модели на 8 млрд параметров:</p>
+        <table>
+          <thead><tr><th>Формат весов</th><th>Байт на параметр</th><th>Модель на 8 млрд параметров</th></tr></thead>
+          <tbody>
+            <tr><td>16 бит (bf16)</td><td>2</td><td>около 16 ГБ</td></tr>
+            <tr><td>8 бит</td><td>1</td><td>около 8 ГБ</td></tr>
+            <tr><td>4 бита</td><td>около 0,5</td><td>4-5 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: документация Hugging Face Transformers, раздел Quantization overview.</p>
+        <p>Это только веса. Сверху нужна память на сам разговор: в справке Ollama сказано, что кэш контекста тоже можно квантовать, и в 8 битах он занимает примерно половину памяти от 16-битного, в 4 битах примерно четверть. Про 8 бит там сказано, что качество обычно заметно не страдает, про 4 бита, что потеря точности может быть заметнее на длинном контексте. Сколько видеопамяти нужно под конкретную модель, подробно разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kvantovanie-modeli-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kvantovanie-modeli-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="nazvaniya" data-short="Q4_K и IQ1_M в названиях">Что значат Q6_K, Q4_K, Q2_K и IQ1_M в названии файла?</h2>
+        <p>Это тип квантования в формате GGUF. Цифра после буквы Q показывает примерное число бит на вес, а остальное в названии описывает способ округления. В документации Hugging Face по GGUF у каждого типа указано, сколько бит на вес выходит на самом деле:</p>
+        <table>
+          <thead><tr><th>Тип</th><th>Как называют</th><th>Бит на вес по описанию</th></tr></thead>
+          <tbody>
+            <tr><td>Q6_K</td><td>6-битный</td><td>6,5625</td></tr>
+            <tr><td>Q4_K</td><td>4-битный</td><td>4,5</td></tr>
+            <tr><td>Q2_K</td><td>2-битный</td><td>2,625</td></tr>
+            <tr><td>IQ1_M</td><td>1-битный</td><td>1,75</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: документация Hugging Face Hub, раздел GGUF, таблица Quantization Types.</p>
+        <p>У типов с буквой I в начале (IQ2_XXS, IQ1_S) в той же таблице указано, что веса восстанавливаются с помощью матрицы важности (importance matrix). Отсюда практический вывод: «1-битная модель» звучит как маркетинг, а внутри это все равно больше одного бита на вес, и разные части модели могут храниться с разной точностью.</p>
+        <p>Файлы GGUF открывают llama.cpp, LM Studio, GPT4All и Ollama, этот список приводит Hugging Face. Как поставить такую программу и не навредить своим файлам, описано в статье <a href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html">как работать с нейросетью на своем компьютере</a>.</p>
+
+        <h2 id="deepseek" data-short="Пример DeepSeek 1 бит">Как DeepSeek V4.1 Flash ужали до 1 бита?</h2>
+        <p>DeepSeek выложила веса модели в открытый доступ под лицензией MIT, это указано на карточке модели. Команда Unsloth выпустила набор GGUF-файлов этой модели разного размера, от 1-битных до версий без потерь. По их руководству, обновленному 14 декабря 2026 года, оригинальная модель состоит из основной части на 552 млрд параметров и таблицы Engram на 196 млрд. Вот что получилось с размерами:</p>
+        <table>
+          <thead><tr><th>Версия Unsloth</th><th>Размер файлов</th><th>Что пишет Unsloth</th></tr></thead>
+          <tbody>
+            <tr><td>UD-Q8_K_XL</td><td>508,4 ГБ</td><td>Веса совпадают с официальными без потерь</td></tr>
+            <tr><td>UD-IQ1_M</td><td>250,4 ГБ</td><td>1-битная версия</td></tr>
+            <tr><td>UD-IQ1_S</td><td>233,0 ГБ</td><td>Самая маленькая, запуск от 64 ГБ памяти</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: руководство Unsloth по DeepSeek V4.1 Flash 1214 и карточка файлов на Hugging Face.</p>
+        <p>Как 233 ГБ работают на 64 ГБ памяти? По объяснению Unsloth, таблица Engram на 110 ГБ читается прямо с SSD и в память не грузится, а из остальной части в памяти держится только небольшой кэш. Поэтому для самой маленькой версии нужны 64 ГБ оперативной и видеопамяти вместе (или общей памяти, как у Mac) и около 233 ГБ места на быстром SSD. На карточке файлов Unsloth пишет и про другие версии: 3-битной нужно 128 ГБ, полной точности 192 ГБ.</p>
+        <div class="callout callout-note"><p>91,2% из поста в X посчитала сама Unsloth. В таблице руководства у 1-битной версии IQ1_M на 250,4 ГБ стоит близкая, но не та же цифра: 91,03% совпадения top-1. Как именно получено число из поста, из него не видно. Независимой проверки в источниках нет.</p></div>
+
+        <h2 id="chem-platim" data-short="Чем платим за маленький файл">Чем платят за квантование?</h2>
+        <p>Точностью, а иногда и временем. В документации Hugging Face сказано прямо: меньше бит стоит части точности, и каждый метод по-своему балансирует память, скорость и точность.</p>
+        <p>Как эту потерю меряют? Unsloth описывает два показателя. Токен здесь это слово, часть слова или знак. Первый показатель (KLD) отражает, насколько по-разному ужатая модель и оригинал оценивают вероятности всех возможных следующих токенов на одном и том же тексте; при нулевом KLD эти вероятности совпадают. Второй (top-1) показывает, как часто самый вероятный следующий токен у ужатой модели тот же, что у оригинала. Это совпадение прогнозов, а не доля правильных ответов. Для DeepSeek V4.1 Flash 1214 компания сравнила свои файлы с версией без потерь примерно на 418 тысячах токенов из 12 областей задач:</p>
+        <table>
+          <thead><tr><th>Версия</th><th>Размер</th><th>Совпадение top-1 в среднем</th></tr></thead>
+          <tbody>
+            <tr><td>UD-IQ1_S, 1 бит</td><td>233,0 ГБ</td><td>88,51%</td></tr>
+            <tr><td>UD-IQ1_M, 1 бит</td><td>250,4 ГБ</td><td>91,03%</td></tr>
+            <tr><td>UD-Q2_K_XL, 2 бита</td><td>334,8 ГБ</td><td>94,52%</td></tr>
+            <tr><td>UD-Q3_K_XL, 3 бита</td><td>491,2 ГБ</td><td>97,60%</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: руководство Unsloth, таблица 1214 KLD. Измеряла сама Unsloth на текстах из 12 направлений; в среднее вошли 10 направлений с ее графиков, каждое с одинаковым весом.</p>
+        <p>В той же таблице есть KLD по областям. У версии UD-IQ1_M он составил 0,2572 на многоязычных текстах и 0,0689 на коде, то есть потеря распределяется неравномерно. Отдельных данных по русскому языку там нет, поэтому качество на русских текстах по этим цифрам оценить нельзя.</p>
+        <p>Еще одно наблюдение из того же руководства, по тестам прошлой версии модели (1017): после квантования модель тратила больше токенов на рассуждение, и Unsloth советует закладывать для ужатых версий больший запас на рассуждения. Как это сказывается на времени ответа, по этим данным оценить нельзя.</p>
+        <div class="callout callout-warn"><p>Цифры top-1 показывают, как часто совпадали прогнозы на текстах из теста Unsloth, а не долю верных ответов. На вашей задаче, например с текстами на русском, разница может быть другой. Проверяйте ответы на своих примерах, особенно там, где важна точность цифр и фактов.</p></div>
+
+        <h2 id="kak-vybrat" data-short="Как выбрать версию">Какую версию модели скачать для своего компьютера?</h2>
+        <p>Самую точную из тех, что помещаются в вашу память с запасом под контекст. Порядок такой:</p>
+        <ol class="steps">
+          <li><b>Узнайте свою память.</b> Объем видеопамяти видеокарты и оперативной памяти, у Mac объем общей памяти.</li>
+          <li><b>Посмотрите размер версии.</b> В карточке выбранной версии найдите суммарный размер файлов и требования к памяти. Умножение числа параметров на байты из таблицы выше дает лишь грубую оценку для весов одной точности; у версий со смешанной точностью, как у DeepSeek, файлы заметно больше такой прикидки.</li>
+          <li><b>Оставьте запас.</b> Память нужна еще на контекст разговора и на саму программу.</li>
+          <li><b>Начните с большего числа бит.</b> Если по требованиям помещается версия с большим числом бит, начните с нее, не помещается, спускайтесь ниже.</li>
+          <li><b>Проверьте на своих задачах.</b> Дайте одни и те же 3-5 вопросов двум версиям и сравните ответы.</li>
+        </ol>
+        <p>Если выбираете между небольшой моделью в 4 битах и крупной в 1 бите, сравните их на одинаковых заданиях с учетом расхода памяти и времени ответа. Если хочется собрать отдельный компьютер под такие модели, варианты разобраны в статье <a href="/blog/svoy-ii-server-doma.html">свой ИИ-сервер дома</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: выбор и проверка квантованной модели</h2>
+        <ul class="checklist">
+          <li>Знаю объем своей видео- и оперативной памяти.</li>
+          <li>Сверил размер файлов и требования к памяти в карточке версии, оставил запас под контекст.</li>
+          <li>Понимаю, что цифра в названии файла приблизительная.</li>
+          <li>Скачиваю с официальной страницы автора квантов, а не из случайного зеркала.</li>
+          <li>Проверил ответы ужатой версии на своих примерах.</li>
+          <li>Для огромных моделей проверил свободное место на SSD.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по открытой документации Hugging Face, Ollama и Unsloth на 18 декабря 2026 года. Модели для нее не запускались, цифры размеров и качества приведены так, как их публикуют авторы. Программы и файлы обновляются, перед скачиванием сверяйтесь с актуальной страницей.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое квантование LLM простыми словами?</summary><p>Это хранение весов большой языковой модели меньшим числом бит, например 4 вместо 16. Это экономит место под веса и иногда позволяет запустить большую модель на домашнем компьютере. Требования к памяти зависят от конкретной версии, а качество ответов стоит проверять на своих задачах.</p></details>
+        <details class="faq"><summary>Сильно ли квантование портит модель?</summary><p>Зависит от числа бит, метода и задачи. По замерам Unsloth для DeepSeek V4.1 Flash 1214, самый вероятный следующий токен совпадает с оригиналом в среднем на 97,6% у версии UD-Q3_K_XL и на 88,5% у самой маленькой 1-битной. Это измерения самой компании на ее наборах текстов.</p></details>
+        <details class="faq"><summary>Что лучше: Q4 или Q8?</summary><p>Как правило, 8 бит на вес точнее сохраняют исходные веса, а 4 бита занимают меньше места. Но насколько меньше, зависит от того, какие части модели сжаты: у DeepSeek V4.1 Flash, по данным Unsloth, в версиях Q4 и Q8 часть весов хранится одинаково. Сравните размеры файлов, требования к памяти и ответы обеих версий на своих задачах.</p></details>
+        <details class="faq"><summary>Можно ли запустить DeepSeek V4.1 Flash на домашнем компьютере?</summary><p>По руководству Unsloth, самая маленькая версия работает при 64 ГБ оперативной и видеопамяти вместе и около 233 ГБ места на SSD. Это мощный компьютер, а не обычный ноутбук.</p></details>
+        <details class="faq"><summary>Что такое GGUF?</summary><p>Формат файла для запуска моделей на своем компьютере. В нем хранятся веса, настройки и данные для разбиения текста на токены, большие модели делят на несколько частей. Его открывают llama.cpp, LM Studio, Ollama и другие программы.</p></details>
+        <details class="faq"><summary>Почему 1-битная модель весит больше 200 ГБ?</summary><p>Потому что «1 бит» в названии не описывает все веса модели. По данным Unsloth, у самой компактной версии DeepSeek V4.1 Flash 1214 (UD-IQ1_S) основные веса занимают 122,4 ГБ, а таблица Engram хранится в 4-битном формате IQ4_NL и занимает еще 110,6 ГБ, вместе 233 ГБ.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://huggingface.co/docs/transformers/main/en/quantization/overview" rel="nofollow noopener" target="_blank">Hugging Face Transformers: Quantization overview</a></li>
+          <li><a href="https://huggingface.co/docs/hub/gguf" rel="nofollow noopener" target="_blank">Hugging Face Hub: GGUF, таблица Quantization Types</a></li>
+          <li>Unsloth: <a href="https://unsloth.ai/docs/models/deepseek-v4.1-flash" rel="nofollow noopener" target="_blank">DeepSeek-V4.1-Flash-1214: How to Run Locally</a> (обновлено 14.12.2026), <a href="https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF" rel="nofollow noopener" target="_blank">карточка GGUF-файлов на Hugging Face</a>, <a href="https://x.com/UnslothAI/status/2132648900880445531" rel="nofollow noopener" target="_blank">пост в X от 15.12.2026</a></li>
+          <li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" rel="nofollow noopener" target="_blank">DeepSeek: карточка модели V4.1-Flash-1214</a></li>
+          <li><a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama FAQ: квантование кэша контекста (K/V cache)</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kvantovanie-modeli-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/yazykovaya-model-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Языковая модель: что это простыми словами и как она отвечает на вопросы</b></a>
+    <a class="rel" href="/blog/ufs-pamyat-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Память UFS что это: как она влияет на нейросети в смартфоне</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kvantovanie-modeli-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kvantovanie-modeli-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kvantovanie-modeli-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое квантование</a></li>
+    <li><a href="#skolko-pamyati" data-toc="skolko-pamyati">3. Сколько памяти экономит</a></li>
+    <li><a href="#nazvaniya" data-toc="nazvaniya">4. Q4_K и IQ1_M в названиях</a></li>
+    <li><a href="#deepseek" data-toc="deepseek">5. Пример DeepSeek 1 бит</a></li>
+    <li><a href="#chem-platim" data-toc="chem-platim">6. Чем платим за маленький файл</a></li>
+    <li><a href="#kak-vybrat" data-toc="kak-vybrat">7. Как выбрать версию</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
