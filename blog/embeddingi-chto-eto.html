@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Эмбеддинги: что это простыми словами и зачем они нейросетям</title>
+<meta name="description" content="Эмбеддинг это набор чисел, которым нейросеть описывает смысл текста или картинки: похожее по смыслу оказывается рядом. Разбираем, как на эмбеддингах работает поиск по смыслу и RAG, и что умеет открытая модель Google EmbeddingGemma for Biomedicine для медицинских текстов и снимков." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/embeddingi-chto-eto.html" />
+<meta property="og:title" content="Как нейросеть понимает, что шаурма ближе к хот-догу, чем к салату" />
+<meta property="og:description" content="Эмбеддинги простыми словами: поиск по смыслу, RAG и новая медицинская модель Google, которая работает без интернета." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/embeddingi-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/embeddingi-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/embeddingi-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/embeddingi-chto-eto.html#article",
+   "headline": "Эмбеддинги: что это простыми словами и зачем они нейросетям",
+   "description": "Эмбеддинг это набор чисел, которым нейросеть описывает смысл текста или картинки: похожее по смыслу оказывается рядом. Разбираем, как на эмбеддингах работает поиск по смыслу и RAG, и что умеет открытая модель Google EmbeddingGemma for Biomedicine для медицинских текстов и снимков.",
+   "image": "https://khairovmultiverse.com/blog/img/embeddingi-chto-eto.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/embeddingi-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT10M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Эмбеддинги: что это простыми словами и зачем они нейросетям",
+     "item": "https://khairovmultiverse.com/blog/embeddingi-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Эмбеддинг: что это простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это список чисел, которым нейросеть описывает смысл текста, картинки или другого объекта. Похожие по смыслу вещи получают похожие списки. По ним можно искать, сравнивать и группировать данные."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем эмбеддинг отличается от языковой модели?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Модель эмбеддингов только переводит данные в числа для сравнения и ничего не пишет. Языковая модель составляет текст ответа. В схеме RAG они работают вместе: эмбеддинги помогают найти куски, языковая модель отвечает по ним."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое векторный поиск?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это поиск по эмбеддингам. Документы и запрос переводят в векторы, то есть списки чисел, и система выдает документы с самыми близкими векторами. Поэтому находится текст, где нужная мысль сказана другими словами."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое EmbeddingGemma for Biomedicine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Открытая модель эмбеддингов Google, представленная 17 декабря 2026 года. Она переводит в общее пространство медицинские снимки, клинические тексты и данные отдельных клеток и может работать без интернета. По карточке модели это инструмент для разработчиков и исследователей."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли EmbeddingGemma for Biomedicine заменить врача?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Модель выдает только числа и не пишет заключений. В карточке сказано, что ее результаты не предназначены для того, чтобы напрямую влиять на диагноз и лечение, а медицинские приложения на ее основе требуют независимой проверки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли загрузить снимки пациентов в демонстрацию модели?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Не загружайте данные пациентов ни в демонстрации, ни в онлайн-сервисы. Сама Google называет демонстрации иллюстрациями, а не готовыми продуктами."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>24</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 10 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Эмбеддинги: что это простыми словами и зачем они нейросетям</h1>
+        <p class="lede">Как нейросеть находит документ по смыслу, а не по совпадению слов, при чем тут длинные списки чисел и что умеет новая открытая модель Google для медицинских текстов и снимков.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/embeddingi-chto-eto.png" alt="Эмбеддинги: что это простыми словами и зачем они нейросетям, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что такое эмбеддинг</a></li>
+  <li><a href="#poisk">Как работает поиск по смыслу</a></li>
+  <li><a href="#embeddinggemma">Модель Google для медицины</a></li>
+  <li><a href="#diagnoz">Ставит ли диагноз</a></li>
+  <li><a href="#dannye">Данные пациентов</a></li>
+  <li><a href="#russkiy">Русский язык</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Эмбеддинг: набор чисел, которым нейросеть описывает смысл текста, картинки или другого объекта. Похожие по смыслу вещи получают похожие наборы чисел и оказываются рядом, непохожие оказываются далеко. На этом держится поиск по смыслу: вы спрашиваете своими словами, а система находит фрагмент, где те же мысли сказаны другими словами. Сам по себе эмбеддинг ничего не отвечает и не пишет, он только помогает найти нужное.</p></div>
+
+        <p>17 декабря 2026 года Google <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="nofollow noopener" target="_blank">представила</a> EmbeddingGemma for Biomedicine: открытую модель, которая переводит в такие наборы чисел медицинские снимки, клинические тексты и данные об экспрессии генов отдельных клеток. По данным Google, эту модель можно запускать без интернета, прямо внутри сети клиники. Разберем по порядку: что это такое, как на этом устроен поиск и что именно выпустила Google, без обещаний, которых сама Google не дает.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Модель превращает текст или картинку в список чисел, этот список и называют эмбеддингом.</li>
+          <li>Поиск сравнивает эмбеддинги: чем они ближе, тем более похожими модель считает объекты. Поиск может ошибаться.</li>
+          <li>RAG это ответ с опорой на найденные материалы. Искать их часто помогают эмбеддинги, как в примере Google.</li>
+          <li>EmbeddingGemma for Biomedicine от Google работает с медицинскими снимками и текстами и запускается на своем компьютере.</li>
+          <li>По карточке модели это инструмент для разработчиков, а не средство диагностики.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Эмбеддинг</dt><dd>Список чисел (вектор), который описывает смысл объекта. Похожее по смыслу дает похожие списки.</dd>
+          <dt>Размерность</dt><dd>Сколько чисел в одном эмбеддинге. У модели Google их 768.</dd>
+          <dt>Поиск по смыслу</dt><dd>Поиск, который сравнивает эмбеддинги запроса и документов, а не совпадение слов.</dd>
+          <dt>RAG</dt><dd>Схема, в которой языковая модель составляет ответ с опорой на найденные куски документов. Подробнее в статье <a href="/blog/kak-obuchit-neyroset-pod-sebya.html">как обучить нейросеть под себя</a>.</dd>
+          <dt>Токен</dt><dd>Кусочек текста, которым модель меряет его длину: слово, часть слова или знак.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое эмбеддинг">Эмбеддинг: что это такое простыми словами?</h2>
+        <p>Это способ записать смысл числами. Компьютер не понимает слов «борщ» или «шаурма», он умеет только считать. Поэтому каждому объекту нейросеть дает свой список чисел, и устроен он так, чтобы похожие вещи получали похожие списки.</p>
+        <p>В учебном курсе Google по машинному обучению это объясняют на еде. В примере 5 000 блюд, и каждое сначала записывают строкой из 5 000 нулей с одной единицей на своем месте. Строка хот-дога отличается от строки шаурмы ровно так же, как от строки салата, поэтому по такой записи не видно, какие блюда похожи. Эмбеддинг заменяет эту длинную строку коротким списком чисел, в котором модель хранит смысловые связи, и хот-дог с шаурмой оказываются ближе друг к другу, чем к салату.</p>
+        <p>Удобно представить карту. У каждого города две координаты, и по ним сразу видно, какие города рядом. У эмбеддинга координат не две, а сотни, но идея та же: близко на этой карте значит похоже по смыслу.</p>
+        <div class="hl-frame"><p><b>Эмбеддинг ничего не знает о правде и не дает советов. Это адрес на карте смыслов, по которому удобно искать соседей.</b></p></div>
+
+        <h2 id="poisk" data-short="Как работает поиск по смыслу">Как работает поиск по смыслу?</h2>
+        <p>Документы заранее переводят в эмбеддинги и складывают в базу. Когда вы задаете вопрос, его тоже переводят в эмбеддинг, и система ищет в базе самые близкие по числам куски. Совпадение слов при этом не обязательно.</p>
+        <ol class="steps">
+          <li><b>Нарезать.</b> Документы делят на куски: абзацы, разделы, отдельные страницы.</li>
+          <li><b>Перевести в числа.</b> Каждый кусок прогоняют через модель эмбеддингов и сохраняют результат.</li>
+          <li><b>Принять вопрос.</b> Ваш вопрос переводят в эмбеддинг той же моделью.</li>
+          <li><b>Найти соседей.</b> Система выбирает куски с самыми близкими эмбеддингами.</li>
+          <li><b>Показать или ответить.</b> Поиск может закончиться списком фрагментов для человека. Если языковая модель использует их, чтобы составить ответ, такую схему называют RAG.</li>
+        </ol>
+        <p>Важная деталь: в такой схеме одна модель создает эмбеддинги, поисковая система сравнивает их и отбирает куски, а другая модель, языковая, пишет ответ. Как устроена первая, разобрано в статье <a href="/blog/yazykovaya-model-chto-eto.html">что такое языковая модель</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=embeddingi-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=embeddingi-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="embeddinggemma" data-short="Модель Google для медицины">Что умеет EmbeddingGemma for Biomedicine?</h2>
+        <p>По анонсу Google, это легкая открытая модель, которая переводит в общее пространство эмбеддингов три вида данных: медицинские изображения, клинические тексты и профили экспрессии генов отдельных клеток. Значит, текстовый запрос можно сравнивать со снимками, а снимки друг с другом.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Что пишет Google</th></tr></thead>
+          <tbody>
+            <tr><td>Размер</td><td>270 млн параметров для текста, 440 млн для текста и изображений</td></tr>
+            <tr><td>Эмбеддинг</td><td>768 чисел, можно укоротить до 512 или 256</td></tr>
+            <tr><td>Длина входа</td><td>до 8 192 токенов; по словам Google, этого хватает на целое заключение по снимку или раздел клинических рекомендаций</td></tr>
+            <tr><td>Память под веса</td><td>около 550 МБ для текста, 880 МБ для текста и изображений; сжатые версии для устройств начинаются от размера меньше 200 МБ</td></tr>
+            <tr><td>Где работает</td><td>на рабочей станции, на сервере больницы, на смартфоне или в облаке; возможна работа без интернета</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: анонс Google от 17.12.2026 и карточка модели на сайте Health AI Developer Foundations.</p>
+        <p>Области, которые перечислены в анонсе: рентгенология, дерматология, офтальмология, гистопатология, клинические записи и транскриптомика. Стоматологии в этом перечне нет. По оценке самой Google, модель обошла базовые модели в 32 из 33 основных биомедицинских тестов из карточки. Независимой проверки в анонсе нет.</p>
+        <p>Отдельно Google описывает связку с языковой моделью MedGemma 2. В синтетическом тесте с вопросами по истории болезни MedGemma 2 ответила верно в 95,0% случаев, получив только пять записей, найденных EmbeddingGemma for Biomedicine; когда ей отдавали все нужные записи сразу, было 97,4%. Тест синтетический, то есть собран на искусственных данных.</p>
+        <p>По анонсу модель доступна на Hugging Face, платформе Gemini и Kaggle, среди поддерживаемых инструментов назван Ollama. Для нее действуют отдельные условия: Health AI Developer Foundations Terms of Use. Как вообще запускать такие модели на своем компьютере, рассказано в статье <a href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html">как работать с нейросетью на своем компьютере</a>.</p>
+
+        <h2 id="diagnoz" data-short="Ставит ли диагноз">Может ли эта модель поставить диагноз?</h2>
+        <p>Нет, и это прямо написано в карточке модели. EmbeddingGemma for Biomedicine выдает только числа и не умеет писать текст: ни советов, ни заключений. В разделе о назначении Google называет ее инструментом для разработчиков и исследователей, который сам не выполняет медицинских функций и не предназначен для обработки или интерпретации медицинских данных с медицинской целью.</p>
+        <div class="callout callout-warn"><p>По карточке модели ее результаты «из коробки» не предназначены для того, чтобы напрямую влиять на диагноз, ведение пациента и выбор лечения. Любое медицинское приложение на ее основе должно пройти независимую проверку и отвечать своим регуляторным требованиям.</p></div>
+        <p>В той же карточке перечислены ограничения. Трехмерные исследования КТ и МРТ целиком модель не обрабатывает, для них нужны отдельные двумерные срезы. Непрерывные сигналы вроде исходной записи ЭКГ, медицинские аудио- и видеозаписи выходят за рамки ее заявленного применения. Качество может различаться между клиниками, аппаратами и группами пациентов, поэтому разработчикам предлагают проверять систему на своих данных. И отдельно названа опасность автоматизма: если врач начнет слепо доверять похожим случаям из выдачи без экспертной оценки.</p>
+        <p>У модели есть четыре демонстрации на Hugging Face, от поиска похожих рентгеновских снимков до поиска по клиническим рекомендациям. Google поясняет, что демонстрации только иллюстрируют возможности и не являются готовыми или одобренными продуктами.</p>
+
+        <h2 id="dannye" data-short="Данные пациентов">Можно ли искать так по данным пациентов?</h2>
+        <p>Google делает упор на то, что модель можно держать внутри своей сети и не отправлять данные на чужие серверы. Но по карточке разработчики отвечают за защиту и исходных данных пациентов, и полученных из них эмбеддингов, а среди мер Google называет шифрование, ограничение доступа и правила хранения. Это требования из карточки Google; российские правила о врачебной тайне и персональных данных проект должен выполнять отдельно.</p>
+        <p>Если вы врач и не разработчик, правило простое: не загружайте данные пациентов ни в демонстрации, ни в онлайн-сервисы, ни в чат-боты. Даже если модель работает локально, проектом с медицинскими данными должна заниматься команда, которая отвечает за защиту и проверку системы.</p>
+
+        <h2 id="russkiy" data-short="Русский язык">Работают ли эмбеддинги на русском языке?</h2>
+        <p>Общие модели эмбеддингов бывают многоязычными. В карточке EmbeddingGemma for Biomedicine есть проверка на многоязычном наборе общих задач MTEB (131 задача), и Google пишет, что модель сохраняет качество на обычных текстах. Но отдельных данных о качестве на русских медицинских текстах в карточке нет. Поэтому перед любым использованием на русском языке систему нужно проверять на своих примерах.</p>
+        <p>Для обычного пользователя эмбеддинги чаще всего прячутся внутри сервисов: в поиске по документам, заметкам, базе знаний. Как построить такую базу для себя, без медицинских данных, описано в статье <a href="/blog/vtoroy-mozg-zametki-s-neyrosetyu.html">второй мозг: заметки с нейросетью</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: эмбеддинги без лишних ожиданий</h2>
+        <ul class="checklist">
+          <li>Поиск по эмбеддингам находит похожее, но не проверяет правдивость и может ошибаться.</li>
+          <li>В схеме RAG ищет одна модель, а ответ пишет другая.</li>
+          <li>Ответ в схеме RAG проверяю по найденному источнику.</li>
+          <li>EmbeddingGemma for Biomedicine это инструмент разработчика, а не диагноз.</li>
+          <li>Данные пациентов не загружаю ни в демонстрации, ни в онлайн-сервисы.</li>
+          <li>На русских текстах проверяю качество поиска на своих примерах.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по открытым страницам Google на 18 декабря 2026 года. Модель для нее не запускалась, цифры приведены так, как их публикует Google. Статья не заменяет консультацию врача, юриста или специалиста по защите данных.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Эмбеддинг: что это простыми словами?</summary><p>Это список чисел, которым нейросеть описывает смысл текста, картинки или другого объекта. Похожие по смыслу вещи получают похожие списки. По ним можно искать, сравнивать и группировать данные.</p></details>
+        <details class="faq"><summary>Чем эмбеддинг отличается от языковой модели?</summary><p>Модель эмбеддингов только переводит данные в числа для сравнения и ничего не пишет. Языковая модель составляет текст ответа. В схеме RAG они работают вместе: эмбеддинги помогают найти куски, языковая модель отвечает по ним.</p></details>
+        <details class="faq"><summary>Что такое векторный поиск?</summary><p>Это поиск по эмбеддингам. Документы и запрос переводят в векторы, то есть списки чисел, и система выдает документы с самыми близкими векторами. Поэтому находится текст, где нужная мысль сказана другими словами.</p></details>
+        <details class="faq"><summary>Что такое EmbeddingGemma for Biomedicine?</summary><p>Открытая модель эмбеддингов Google, представленная 17 декабря 2026 года. Она переводит в общее пространство медицинские снимки, клинические тексты и данные отдельных клеток и может работать без интернета. По карточке модели это инструмент для разработчиков и исследователей.</p></details>
+        <details class="faq"><summary>Может ли EmbeddingGemma for Biomedicine заменить врача?</summary><p>Нет. Модель выдает только числа и не пишет заключений. В карточке сказано, что ее результаты не предназначены для того, чтобы напрямую влиять на диагноз и лечение, а медицинские приложения на ее основе требуют независимой проверки.</p></details>
+        <details class="faq"><summary>Можно ли загрузить снимки пациентов в демонстрацию модели?</summary><p>Нет. Не загружайте данные пациентов ни в демонстрации, ни в онлайн-сервисы. Сама Google называет демонстрации иллюстрациями, а не готовыми продуктами.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Google, 17.12.2026: <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="nofollow noopener" target="_blank">Introducing EmbeddingGemma for Biomedicine</a></li>
+          <li>Google Health AI Developer Foundations: <a href="https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card" rel="nofollow noopener" target="_blank">карточка модели EmbeddingGemma for Biomedicine</a>, <a href="https://developers.google.com/health-ai-developer-foundations/terms" rel="nofollow noopener" target="_blank">Terms of Use</a></li>
+          <li><a href="https://developers.google.com/machine-learning/crash-course/embeddings" rel="nofollow noopener" target="_blank">Google Machine Learning Crash Course: Embeddings</a></li>
+          <li><a href="https://ollama.com/library/embeddinggemma-biomed" rel="nofollow noopener" target="_blank">Ollama: embeddinggemma-biomed</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="embeddingi-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kvantovanie-modeli-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Квантование модели нейросети: что это простыми словами</b></a>
+    <a class="rel" href="/blog/kling-neyroset-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kling нейросеть: что умеет Kling 4.5 и как создать видео</b></a>
+    <a class="rel" href="/blog/yazykovaya-model-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Языковая модель: что это простыми словами и как она отвечает на вопросы</b></a>
+    <a class="rel" href="/blog/google-flow-neyroset-dlya-video.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Google Flow: что это и как нейросети делают в нем видео с озвучкой и музыкой</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=embeddingi-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=embeddingi-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=embeddingi-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое эмбеддинг</a></li>
+    <li><a href="#poisk" data-toc="poisk">3. Как работает поиск по смыслу</a></li>
+    <li><a href="#embeddinggemma" data-toc="embeddinggemma">4. Модель Google для медицины</a></li>
+    <li><a href="#diagnoz" data-toc="diagnoz">5. Ставит ли диагноз</a></li>
+    <li><a href="#dannye" data-toc="dannye">6. Данные пациентов</a></li>
+    <li><a href="#russkiy" data-toc="russkiy">7. Русский язык</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
