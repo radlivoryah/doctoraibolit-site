@@ -1,0 +1,141 @@
+/* /zoya/ and /zoya/chekap/ (Zoya's TZ 18.12, mockup Maket_stranica_Zoi.png): black + mint,
+   "cinema" like /ildar/. Oswald for the name, scene titles and numbers, Great Vibes for the
+   handwritten line, Montserrat/Inter from kmv.css for the rest. Scoped to body.zy so the
+   shared theme.css and kmv.css stay untouched. */
+.zy{--disp:Oswald,Montserrat,sans-serif;--glow2:#2BD4A066}
+
+/* Decor: dot grid in the top-right corner of every section, thin half circle at the bottom-left
+   edge, mint dot in the top-right corner of every card. */
+.zy section{position:relative;overflow:hidden}
+.zy section::before{content:"";position:absolute;right:44px;top:44px;width:172px;height:118px;
+  background-image:radial-gradient(circle,var(--acc) 1.3px,transparent 1.7px);
+  background-size:18px 18px;opacity:.45;pointer-events:none}
+.zy section::after{content:"";position:absolute;left:-150px;bottom:-130px;width:290px;height:290px;
+  border:1px solid #2BD4A055;border-radius:50%;pointer-events:none}
+.zy section>.wrap{position:relative;z-index:1}
+.zy .card,.zy .soclist a{position:relative}
+.zy .card::after,.zy .soclist a::after{content:"";position:absolute;top:18px;right:18px;width:8px;
+  height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc)}
+.zy .card h3{padding-right:18px}
+
+/* Section titles: Oswald caps; five of them are neon mint (TZ 1). */
+.zy h2{font-family:var(--disp);font-weight:700;font-size:58px;line-height:1.12;letter-spacing:.5px;
+  text-transform:uppercase;margin-bottom:30px}
+.zy h2.neon{color:var(--acc);text-shadow:0 0 4px #2BD4A0AA,0 0 18px #2BD4A077,0 0 42px #2BD4A044}
+.zy .zlab{font:500 14px var(--disp);letter-spacing:3px;text-transform:uppercase;color:#8A9692;
+  margin-bottom:12px}
+.zy .zlab b{color:var(--acc);font-weight:500}
+.zy .zhead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.zy .zhead h2{margin-bottom:34px}
+.zy .bignum{flex:none;font:700 150px/.86 var(--disp);color:transparent;
+  -webkit-text-stroke:2px var(--acc);opacity:.9;margin-bottom:22px;user-select:none}
+
+/* Neon frame around the cards (as "Твой персональный агент" on /ildar/, brighter). */
+.zy .zframe{border:1.5px solid var(--acc);border-radius:24px;padding:34px;
+  box-shadow:0 0 16px var(--glow2),0 0 44px #2BD4A022,inset 0 0 18px #2BD4A01F}
+.zy .zframe .grid3,.zy .zframe .grid2{gap:20px}
+.zy #produkty .zframe{max-width:1000px}
+.zy #produkty h2{font-size:42px;letter-spacing:0}
+.zy .card .kick,.zy .zprod .ztext .kick{color:var(--acc)}
+
+/* First screen: photo on the left, text on the right. */
+.zy .zh{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);min-height:840px;
+  padding:0;border-bottom:1px solid var(--line)}
+.zy .zh::before,.zy .zh::after{display:none}
+.zy .zph{position:relative;overflow:hidden;background:#000}
+.zy .zph picture,.zy .zph img{position:absolute;inset:0;width:100%;height:100%}
+.zy .zph img{object-fit:cover;object-position:50% 12%}
+.zy .zph::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,#0A0F1200 62%,var(--bg) 100%),
+             linear-gradient(#0A0F1200 80%,#0A0F12AA 100%)}
+.zy .ztxt{padding:34px 40px 56px 40px;max-width:720px;align-self:center}
+.zy .zname{font:700 116px/1.16 var(--disp);letter-spacing:1px;text-transform:uppercase;
+  color:var(--txt);margin:6px 0 0;padding-top:.06em}
+.zy .zname span{display:block}
+.zy .zscript{font-family:"Great Vibes",cursive;font-weight:400;font-size:58px;line-height:1.25;
+  color:var(--acc);margin:0 0 26px}
+.zy .zreg{border:1.5px solid var(--acc);border-radius:12px;padding:13px 20px;font-weight:700;
+  font-size:16px;line-height:1.45;max-width:640px;margin-bottom:24px}
+.zy .ztxt .lead{max-width:640px;font-size:17px;line-height:1.6;margin:0 0 28px}
+.zy .zbtns{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:22px}
+.zy .zsoc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--mut)}
+.zy .zsoc a:hover{color:var(--acc)}
+.zy .zstats{display:flex;flex-wrap:wrap;gap:18px 40px;margin-top:56px}
+.zy .zstats b{display:block;font:500 42px/1.05 var(--disp);color:var(--acc);white-space:nowrap}
+.zy .zstats span{display:block;font-size:13px;color:var(--mut);margin-top:4px}
+
+/* Cards with a link inside (card 7 of scene 01, prices). */
+.zy a.card .go,.zy .card .more{margin-top:auto;padding-top:8px}
+.zy .card p{margin-bottom:10px}
+
+/* "Основы моего приема": numbered list as on /ildar/, mint Oswald numbers. */
+.zy .zsub{font-family:Montserrat,sans-serif;font-weight:800;font-size:22px;margin:56px 0 16px}
+.zy .zln{list-style:none;counter-reset:k;max-width:780px}
+.zy .zln li{counter-increment:k;display:grid;grid-template-columns:66px 1fr;align-items:baseline;
+  padding:16px 0;border-top:1px solid #1F2B31;font-size:18px}
+.zy .zln li::before{content:counter(k,decimal-leading-zero);font:700 30px/1 var(--disp);
+  color:var(--acc)}
+
+/* "Во что я верю": number in the card. */
+.zy .zno{font:700 40px/1 var(--disp);color:var(--acc);margin-bottom:14px}
+
+/* Products: price and arrow on one row. */
+.zy .zcard .zfoot{display:flex;align-items:center;justify-content:space-between;gap:16px;
+  margin-top:auto;padding-top:14px}
+.zy .zcard .price{font:500 34px/1 var(--disp);margin:0}
+.zy .zcard .go{margin:0;padding:0}
+
+/* Credits: education and experience as a timeline (TZ 8). */
+.zy .ztl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.zy .ztl h3{font-size:22px;margin-bottom:14px;min-height:2.2em}
+.zy .ztl h3.zsci{margin-top:40px;min-height:0}
+.zy .ztl dl{display:grid;grid-template-columns:112px 1fr}
+.zy .ztl dt,.zy .ztl dd{border-top:1px solid var(--line);padding:14px 0}
+.zy .ztl dt{font:500 21px/1.2 var(--disp);color:var(--acc)}
+.zy .ztl dd{font-size:15px;line-height:1.5;color:#D6DEDB}
+
+/* Checkup product page. */
+.zy .zprod{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:start}
+.zy .zback{display:inline-block;color:var(--acc);font-weight:700;font-size:15px;margin-bottom:26px}
+.zy .zprod h1{font:700 60px/1.12 var(--disp);text-transform:uppercase;letter-spacing:.5px;
+  margin:0 0 26px}
+.zy .zprod .ztext p{color:#D6DEDB;font-size:17px;line-height:1.65;margin-bottom:16px;max-width:720px}
+.zy .zprod .checks li{font-size:17px;color:#D6DEDB}
+.zy .zbuy{position:sticky;top:96px;text-align:left}
+.zy .zbuy .price{font:500 46px/1 var(--disp);margin:6px 0 18px}
+.zy .zbuy .btn{display:block;text-align:center}
+.zy .zbuy .small{margin-top:14px}
+
+@media (max-width:1180px) and (min-width:821px){
+  .zy .zh{grid-template-columns:minmax(0,420px) minmax(0,1fr)}
+  .zy .zname{font-size:92px}.zy .zstats{gap:16px 28px}.zy .zstats b{font-size:34px}
+}
+@media (max-width:820px){
+  .zy section::before{right:12px;top:18px;width:110px;height:76px;background-size:14px 14px}
+  .zy section::after{left:-120px;bottom:-110px;width:220px;height:220px}
+  .zy h2{font-size:36px;margin-bottom:22px}
+  .zy .zhead{align-items:flex-start}
+  .zy .zhead h2{margin-bottom:22px}
+  .zy .bignum{font-size:76px;-webkit-text-stroke:1.5px var(--acc);margin:0}
+  .zy .zframe{padding:14px;border-radius:18px}
+  .zy .zh{grid-template-columns:1fr;min-height:0}
+  .zy #produkty h2{font-size:30px}
+  .zy .zph{height:460px}
+  .zy .zph::after{background:linear-gradient(#0A0F1200 60%,var(--bg) 100%)}
+  .zy .ztxt{padding:0 20px 40px;margin-top:-40px;position:relative;z-index:1}
+  .zy .zname{font-size:66px}
+  .zy .zscript{font-size:36px;margin-bottom:20px;white-space:nowrap}
+  .zy .zbtns .btn{width:100%;text-align:center}
+  .zy .zstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px;margin-top:34px}
+  .zy .zstats b{font-size:30px}
+  .zy .zln li{grid-template-columns:52px 1fr;font-size:16px}
+  .zy .zln li::before{font-size:24px}
+  .zy .ztl{grid-template-columns:1fr;gap:26px}
+  .zy .ztl h3{min-height:0}
+  .zy .ztl h3.zsci{margin-top:26px}
+  .zy .ztl dl{grid-template-columns:104px 1fr}
+  .zy .ztl dt{font-size:18px;white-space:nowrap}
+  .zy .zprod{grid-template-columns:1fr;gap:30px}
+  .zy .zprod h1{font-size:38px}
+  .zy .zbuy{position:static}
+}
