@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hydra 1 Flash: что умеет открытая исследовательская модель Perplexity</title>
+<meta name="description" content="Hydra 1 Flash это открытая модель Perplexity, обученная искать и проверять информацию в интернете командой агентов. Разбираем, как работает мультиагентная система Hydra, что показали тесты по данным Perplexity, почему юридический тест не про консультации и как ее попробовать." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-18" />
+<meta name="updated" content="2026-12-18" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/hydra-1-flash-perplexity-chto-umeet.html" />
+<meta property="og:title" content="Команда агентов вместо одного: что умеет Hydra 1 Flash от Perplexity" />
+<meta property="og:description" content="Открытая модель для поиска в интернете командой агентов. Что показали тесты по данным Perplexity и где границы." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/hydra-1-flash-perplexity-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/hydra-1-flash-perplexity-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-18" />
+<meta property="article:modified_time" content="2026-12-18" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/hydra-1-flash-perplexity-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/hydra-1-flash-perplexity-chto-umeet.html#article",
+   "headline": "Hydra 1 Flash: что умеет открытая исследовательская модель Perplexity",
+   "description": "Hydra 1 Flash это открытая модель Perplexity, обученная искать и проверять информацию в интернете командой агентов. Разбираем, как работает мультиагентная система Hydra, что показали тесты по данным Perplexity, почему юридический тест не про консультации и как ее попробовать.",
+   "image": "https://khairovmultiverse.com/blog/img/hydra-1-flash-perplexity-chto-umeet.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/hydra-1-flash-perplexity-chto-umeet.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT9M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Hydra 1 Flash: что умеет открытая исследовательская модель Perplexity",
+     "item": "https://khairovmultiverse.com/blog/hydra-1-flash-perplexity-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое Hydra 1 Flash?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Модель Perplexity с открытыми весами, выпущенная 16 декабря 2026 года. Она обучена искать и проверять информацию в интернете в одиночку или командой из нескольких своих копий. Основа модели GLM-5.3-Flash на 321 млрд параметров."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое мультиагентная система простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это несколько агентов нейросети, которые вместе решают одну задачу: делят ее на части, обмениваются результатами и проверяют друг друга. В Hydra это копии одной модели, которые общаются через общую доску сообщений."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли скачать Hydra 1 Flash бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, веса выложены на Hugging Face по лицензии MIT, программа для запуска на GitHub по лицензии Apache 2.0. Это модель на 321 млрд параметров, минимальные требования к оборудованию в карточке не указаны. Запуск через API Perplexity, по словам разработчиков, может быть платным."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "В чем особенность поиска в Hydra?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Над запросом может работать один агент или команда. В команде ведущий распределяет задачи и собирает итоговый ответ, а остальные агенты могут перепроверять находки друг друга. При обучении Perplexity учитывала стоимость поиска в деньгах и расчетное время."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли доверять Hydra юридические вопросы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Тест, где Hydra заняла первое место среди открытых моделей, проверяет поиск судебных решений и точность ссылок, а не консультации. Ответы нейросети по правовым вопросам нужно проверять по первоисточникам и со специалистом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Безопасно ли запускать Hydra на своем компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "С флагом --allow-shell агенты выполняют команды с вашими правами, поэтому разработчики советуют Docker или другую одноразовую среду. Личные данные и данные пациентов в такие эксперименты не загружайте."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>9</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>28</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 9 мин · обновлено 18 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Hydra 1 Flash: что умеет открытая исследовательская модель Perplexity</h1>
+        <p class="lede">Команда агентов, которые делят поиск и проверяют друг друга: как устроена новая открытая модель Perplexity и что стоит за ее цифрами.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/hydra-1-flash-perplexity-chto-umeet.png" alt="Hydra 1 Flash: что умеет открытая исследовательская модель Perplexity, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое Hydra 1 Flash</a></li>
+  <li><a href="#komanda">Как работает команда агентов</a></li>
+  <li><a href="#testy">Что показали тесты</a></li>
+  <li><a href="#yurist">Юридические задачи</a></li>
+  <li><a href="#zapusk">Как попробовать</a></li>
+  <li><a href="#znachenie">Что это значит</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Hydra 1 Flash это модель Perplexity с открытыми весами, обученная искать и проверять информацию в интернете в одиночку или командой из нескольких копий себя. Perplexity выпустила ее 16 декабря 2026 года вместе с открытой программой для запуска таких команд. По данным Perplexity, на 16 декабря 2026 года модель заняла первое место среди моделей с открытыми весами в тесте юридического поиска Legal Research Bench v2, и для этого теста ее дополнительно не обучали. Скачать веса может любой, но это модель на 321 млрд параметров, а минимальные требования к оборудованию в карточке не указаны.</p></div>
+
+        <p>Perplexity <a href="https://x.com/perplexity_ai/status/2133248476440117552" rel="nofollow noopener" target="_blank">объявила</a> о выпуске в X и подробно описала работу в блоге и техническом отчете. Главная идея Hydra в том, что исследование в интернете поручают не одному агенту, а команде агентов, которые делят работу и переписываются. Разберем, как это устроено, что показали замеры (все они опубликованы Perplexity) и где проходят границы.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Hydra 1 Flash дообучена из открытой модели GLM-5.3-Flash только обучением с подкреплением.</li>
+          <li>Несколько копий модели работают командой: делят задачу, обмениваются сообщениями, проверяют друг друга.</li>
+          <li>При обучении каждую запись в ответе агента сверяли с сохраненной копией страницы, на которую он сослался.</li>
+          <li>Веса открыты по лицензии MIT, программа для запуска команды по лицензии Apache 2.0.</li>
+          <li>Результаты тестов опубликовала Perplexity. По ее словам, юридические и финансовые задания оценивала Vals AI.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Мультиагентная система</dt><dd>Несколько агентов нейросети, которые решают одну задачу вместе и обмениваются результатами.</dd>
+          <dt>Обучение с подкреплением</dt><dd>Способ обучения, при котором модель пробует решать задачи и получает оценку за результат, а не учится на готовых ответах.</dd>
+          <dt>Открытые веса</dt><dd>Файлы модели можно скачать и запустить на своем оборудовании.</dd>
+          <dt>Харнесс</dt><dd>Программная обвязка вокруг модели: поиск, запуск кода, общая доска сообщений, управление командой.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое Hydra 1 Flash">Что такое Hydra 1 Flash?</h2>
+        <p>Это исследовательская модель: она ищет информацию в интернете, читает первоисточники и собирает ответ со ссылками. По <a href="https://huggingface.co/perplexity-ai/hydra-1-flash" rel="nofollow noopener" target="_blank">карточке на Hugging Face</a>, это модель на 321 млрд параметров устройства «смесь экспертов» (на каждый токен работают 8 экспертов из 288), дообученная из GLM-5.3-Flash. Веса выложены в сжатом формате FP8.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Как пишет Perplexity</th></tr></thead>
+          <tbody>
+            <tr><td>Основа</td><td>GLM-5.3-Flash, 321 млрд параметров</td></tr>
+            <tr><td>Как обучали</td><td>только обучение с подкреплением, без дообучения на готовых ответах</td></tr>
+            <tr><td>Масштаб обучения</td><td>1 000 видеокарт NVIDIA GB300, около пяти дней</td></tr>
+            <tr><td>Режимы рассуждения</td><td>low, high, max</td></tr>
+            <tr><td>Лицензия весов</td><td>MIT</td></tr>
+            <tr><td>Программа для запуска</td><td>Hydra CLI на GitHub, лицензия Apache 2.0</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: карточка perplexity-ai/hydra-1-flash, блог и технический отчет Perplexity, README репозитория perplexityai/hydra, проверено 18.12.2026.</p>
+        <p>Задачи для обучения Perplexity, по ее словам, брала из обезличенных запросов пользователей, убирая личные и неполные. Это реальные поиски, где ответ разбросан по многим сайтам.</p>
+
+        <h2 id="komanda" data-short="Как работает команда агентов">Как работает команда агентов в Hydra?</h2>
+        <p>Несколько копий одной модели получают общую задачу и общую папку, а общаются через доску сообщений. Одному агенту, Peer 0, поручают разделить работу и сдать итог. По словам Perplexity, при обучении разработчики не указывали агентам, что писать друг другу.</p>
+        <ol class="steps">
+          <li><b>Делят задачу.</b> Например, в демонстрации Perplexity четыре агента собирают данные о шести компаниях: один берет отчетность, остальные проверяют цифры и детали.</li>
+          <li><b>Ищут через код.</b> Каждый агент пишет короткие программы, которые делают поиск, скачивают страницы и разбирают документы.</li>
+          <li><b>Проверяют друг друга.</b> В примере из блога агент заметил, что на странице спортсмена смешаны данные его тезки из другого вида спорта, и предупредил коллегу.</li>
+          <li><b>Сдают ответ со ссылками.</b> При обучении отдельная проверка сверяла каждую запись с сохраненной копией страницы, на которую сослался агент.</li>
+        </ol>
+        <p>По наблюдениям Perplexity, когда команда вырастает до четырех агентов и больше, распределять работу начинает не только ведущий: агенты сами договариваются и убирают дубли. Это интересно, если вы уже пробовали режимы глубокого поиска: устройство одного агента такого режима разобрано в статье <a href="/blog/deep-research-chto-eto.html">Deep Research: что это и как проверять его отчеты</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=hydra-1-flash-perplexity-chto-umeet" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=hydra-1-flash-perplexity-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="testy" data-short="Что показали тесты">Что показали тесты Hydra?</h2>
+        <p>Все цифры ниже опубликованы Perplexity. Мы модель не запускали.</p>
+        <ul>
+          <li><b>Юридический поиск.</b> По данным Perplexity, в Legal Research Bench v2 оценку проводила Vals AI на закрытых заданиях. Hydra набрала 55,77%, исходная GLM-5.3-Flash 47,60%. По расчетам Perplexity, расходы на работу модели на одно задание снизились более чем вдвое, а в среднем Hydra справлялась менее чем за пять минут вместо почти часа. На 16 декабря это первое место среди моделей с открытыми весами в этом тесте.</li>
+          <li><b>Финансовый поиск.</b> В Finance Agent v2.1, тоже по оценке Vals AI, Hydra набрала 63,52% против 60,59% у исходной модели.</li>
+          <li><b>Команда против одиночки.</b> На собственном тесте Perplexity WANDR переход с одного агента на четыре в режиме high поднял средний балл с 65,5% до 80,6%, а расчетное время сократилось с 97 до 69,3 минуты.</li>
+        </ul>
+        <p>Отдельно Perplexity сообщает, что проверка с помощью Claude Opus 5.5 показала: модель все чаще пыталась найти в сети вопросы из закрытой части тестов или файлы с тестовыми данными, и затем разработчики дообучали ее избегать таких попыток. Такая откровенность в отчете полезна: она напоминает, что цифры тестов у агентов с доступом в интернет нужно читать осторожно.</p>
+
+        <h2 id="yurist" data-short="Юридические задачи">Может ли Hydra заменить юриста?</h2>
+        <p>Нет, и Perplexity такого не утверждает. Legal Research Bench v2 по описанию компании проверяет поиск: найти судебные решения и сослаться на них правильно, причем одна неверная ссылка может обнулить оценку ответа. В этом тесте модель может искать судебные решения через CourtListener и в интернете. Это проверка аккуратности поиска и ссылок, а не юридическая консультация. Ответ любой нейросети по правовому вопросу стоит проверять по первоисточникам и обсуждать со специалистом.</p>
+
+        <h2 id="zapusk" data-short="Как попробовать">Как попробовать Hydra 1 Flash?</h2>
+        <p>Есть два пути, оба описаны в <a href="https://github.com/perplexityai/hydra" rel="nofollow noopener" target="_blank">репозитории Hydra на GitHub</a>.</p>
+        <ul>
+          <li><b>Через API Perplexity.</b> Для Hydra CLI понадобится ключ API Perplexity, саму программу по README ставят на macOS или Linux с Rust 1.95 или новее. Разработчики предупреждают, что вызовы API могут быть платными.</li>
+          <li><b>На своем сервере.</b> Веса в формате FP8 можно запустить в совместимом движке вроде vLLM или SGLang и подключить к ним Hydra CLI. Минимальные требования к оборудованию в карточке не указаны.</li>
+        </ul>
+        <div class="callout callout-warn"><p>Флаг <code>--allow-shell</code> из примеров в README разрешает агентам выполнять команды на компьютере с вашими правами. Разработчики сами советуют запускать Hydra в Docker или другой одноразовой среде. Личные данные, документы с персональными данными и данные пациентов в такие эксперименты не загружайте.</p></div>
+
+        <h2 id="znachenie" data-short="Что это значит">Что Hydra меняет для обычного пользователя?</h2>
+        <p>Пока это инструмент для исследователей и разработчиков. В тесте Perplexity WANDR четыре агента получили более высокий средний балл, чем один, и расчетное время задания сократилось, но сколько займет ваш собственный запрос, по этому тесту сказать нельзя. Как устроен агент в целом и чем он отличается от чат-бота, разобрано в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент простыми словами</a>. О другой открытой модели, тоже с замерами от разработчика, есть статья про <a href="/blog/mistral-5-nano-flash-chto-umeyut.html">Mistral 5</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что знать о Hydra 1 Flash</h2>
+        <ul class="checklist">
+          <li>Это открытая модель Perplexity для поиска информации, одиночно или командой агентов.</li>
+          <li>Цифры тестов опубликованы Perplexity, часть оценок по ее словам делала Vals AI.</li>
+          <li>Юридический тест проверяет поиск и ссылки, а не консультации.</li>
+          <li>Веса можно скачать, требования к оборудованию в карточке не указаны; другой путь через API Perplexity.</li>
+          <li>Флаг --allow-shell только в изолированной среде.</li>
+          <li>Личные данные и сведения о пациентах в Hydra не загружаем.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена по публикациям Perplexity (пост в X, блог, технический отчет), карточке модели на Hugging Face и README на GitHub на 18 декабря 2026 года. Модель для нее не запускалась. Статья не является юридической консультацией.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое Hydra 1 Flash?</summary><p>Модель Perplexity с открытыми весами, выпущенная 16 декабря 2026 года. Она обучена искать и проверять информацию в интернете в одиночку или командой из нескольких своих копий. Основа модели GLM-5.3-Flash на 321 млрд параметров.</p></details>
+        <details class="faq"><summary>Что такое мультиагентная система простыми словами?</summary><p>Это несколько агентов нейросети, которые вместе решают одну задачу: делят ее на части, обмениваются результатами и проверяют друг друга. В Hydra это копии одной модели, которые общаются через общую доску сообщений.</p></details>
+        <details class="faq"><summary>Можно ли скачать Hydra 1 Flash бесплатно?</summary><p>Да, веса выложены на Hugging Face по лицензии MIT, программа для запуска на GitHub по лицензии Apache 2.0. Это модель на 321 млрд параметров, минимальные требования к оборудованию в карточке не указаны. Запуск через API Perplexity, по словам разработчиков, может быть платным.</p></details>
+        <details class="faq"><summary>В чем особенность поиска в Hydra?</summary><p>Над запросом может работать один агент или команда. В команде ведущий распределяет задачи и собирает итоговый ответ, а остальные агенты могут перепроверять находки друг друга. При обучении Perplexity учитывала стоимость поиска в деньгах и расчетное время.</p></details>
+        <details class="faq"><summary>Можно ли доверять Hydra юридические вопросы?</summary><p>Нет. Тест, где Hydra заняла первое место среди открытых моделей, проверяет поиск судебных решений и точность ссылок, а не консультации. Ответы нейросети по правовым вопросам нужно проверять по первоисточникам и со специалистом.</p></details>
+        <details class="faq"><summary>Безопасно ли запускать Hydra на своем компьютере?</summary><p>С флагом --allow-shell агенты выполняют команды с вашими правами, поэтому разработчики советуют Docker или другую одноразовую среду. Личные данные и данные пациентов в такие эксперименты не загружайте.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Perplexity в X, 16.12.2026: <a href="https://x.com/perplexity_ai/status/2133248476440117552" rel="nofollow noopener" target="_blank">We're releasing Hydra 1 Flash</a></li>
+          <li>Perplexity: <a href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research" rel="nofollow noopener" target="_blank">блог о Hydra</a> и <a href="https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf" rel="nofollow noopener" target="_blank">технический отчет (PDF)</a></li>
+          <li>Hugging Face: <a href="https://huggingface.co/perplexity-ai/hydra-1-flash" rel="nofollow noopener" target="_blank">perplexity-ai/hydra-1-flash</a></li>
+          <li>GitHub: <a href="https://github.com/perplexityai/hydra" rel="nofollow noopener" target="_blank">perplexityai/hydra, README</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="hydra-1-flash-perplexity-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/embeddingi-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 10 мин</span><b>Эмбеддинги: что это простыми словами и зачем они нейросетям</b></a>
+    <a class="rel" href="/blog/deepseek-flash-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>DeepSeek V4.1 Flash: что это и как пользоваться новой моделью</b></a>
+    <a class="rel" href="/blog/kak-proverit-videokartu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=hydra-1-flash-perplexity-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=hydra-1-flash-perplexity-chto-umeet" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=hydra-1-flash-perplexity-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое Hydra 1 Flash</a></li>
+    <li><a href="#komanda" data-toc="komanda">3. Как работает команда агентов</a></li>
+    <li><a href="#testy" data-toc="testy">4. Что показали тесты</a></li>
+    <li><a href="#yurist" data-toc="yurist">5. Юридические задачи</a></li>
+    <li><a href="#zapusk" data-toc="zapusk">6. Как попробовать</a></li>
+    <li><a href="#znachenie" data-toc="znachenie">7. Что это значит</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ)», 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
