@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Нейросеть управляет компьютером: что такое computer use и как этим пользоваться</title>
+<link>https://khairovmultiverse.com/blog/neyroset-upravlyaet-kompyuterom-computer-use.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-upravlyaet-kompyuterom-computer-use.html</guid>
+<pubDate>Sat, 19 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Computer use: нейросеть сама кликает, печатает и заполняет формы в программах компьютера. С 15.12.2026 Google начала бесплатно открывать эту функцию в Gemini для Mac. Что это такое, кому доступно, что умеют Claude и ChatGPT, с чего начать и что агенту не доверять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-upravlyaet-kompyuterom-computer-use.png" type="image/png"/>
+</item>
 <item>
 <title>Ollama: как пользоваться и какие команды нужны новичку</title>
 <link>https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html</link>
@@ -295,16 +305,6 @@
 <category>Здоровые зубы</category>
 <description>Коронками занимается стоматолог-ортопед, установкой имплантов стоматолог-хирург, брекетами ортодонт. Разбираем, какие стоматологические специальности есть в номенклатуре Минздрава 2026 года, к кому с чем записываются и где проверить врача и клинику.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/vidy-stomatologov.png" type="image/png"/>
-</item>
-<item>
-<title>Сколько зубов у человека: у взрослых и детей</title>
-<link>https://khairovmultiverse.com/blog/skolko-zubov-u-cheloveka.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-zubov-u-cheloveka.html</guid>
-<pubDate>Mon, 14 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>У взрослого 32 постоянных зуба вместе с зубами мудрости или 28 без них, у ребенка 20 молочных. Разбираем, какие бывают зубы и сколько каких, в каком возрасте они прорезываются и почему зубов мудрости может не быть.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/skolko-zubov-u-cheloveka.png" type="image/png"/>
 </item>
 </channel>
 </rss>
