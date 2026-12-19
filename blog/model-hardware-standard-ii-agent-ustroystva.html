@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ИИ-агент управляет устройствами: что такое Model Hardware Standard</title>
+<meta name="description" content="Model Hardware Standard (MHS) это общий язык, через который ИИ-агент находит прибор, робота или датчик и управляет им в пределах, заданных владельцем. 16.12.2026 Arm стала соразработчиком вместе с Anthropic и HHMI Janelia. Что объявлено, как это связано с MCP и где граница безопасности." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-19" />
+<meta name="updated" content="2026-12-19" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html" />
+<meta property="og:title" content="Нейросеть выходит из экрана: Arm и Anthropic учат агентов работать с приборами" />
+<meta property="og:description" content="Что такое Model Hardware Standard, кто его делает, как он связан с MCP и почему агенту у реального прибора нужны жесткие границы." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/model-hardware-standard-ii-agent-ustroystva.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-19" />
+<meta property="article:modified_time" content="2026-12-19" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/model-hardware-standard-ii-agent-ustroystva.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html#article",
+   "headline": "ИИ-агент управляет устройствами: что такое Model Hardware Standard",
+   "description": "Model Hardware Standard (MHS) это общий язык, через который ИИ-агент находит прибор, робота или датчик и управляет им в пределах, заданных владельцем. 16.12.2026 Arm стала соразработчиком вместе с Anthropic и HHMI Janelia. Что объявлено, как это связано с MCP и где граница безопасности.",
+   "image": "https://khairovmultiverse.com/blog/img/model-hardware-standard-ii-agent-ustroystva.png",
+   "datePublished": "2026-12-19",
+   "dateModified": "2026-12-19",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ИИ-агент управляет устройствами: что такое Model Hardware Standard",
+     "item": "https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое Model Hardware Standard?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это общая спецификация, через которую ИИ-агент находит физическое устройство, узнает его возможности и пределы и управляет им. Ее развивают Anthropic, HHMI Janelia Research Campus и Arm. Сейчас стандарт в исследовательской версии, доступ по заявке."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "MHS это то же самое, что MCP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. MCP это протокол, через который нейросеть подключается к сервисам и инструментам. MHS описывает устройства и их пределы, а MCP, по словам Anthropic, один из механизмов, через которые агент к ним обращается, наряду с командной строкой и файлами с кодом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли уже подключить ИИ-агента к умному дому через MHS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Готового решения для дома в материалах нет. Infineon пишет, что делает свои чипы совместимыми с MHS, и упоминает среди применений умный дом, а доступ к исследовательской версии дают по заявке. В первую группу Anthropic приглашала научные лаборатории и высокотехнологичные производства."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Стандарт MHS открытый?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пока нет. В декабре 2026 года Arm и Anthropic сообщили, что готовятся открыть исходный код стандарта, а на сайте MHS сказано, что сейчас это ограниченная исследовательская версия по заявкам. Отдельный проект Arm Device Connect, на котором, по словам Arm, построен MHS, уже лежит на GitHub под лицензией Apache 2.0."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Безопасно ли давать ИИ-агенту управлять роботом или прибором?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По общему описанию MHS о безопасности конкретной установки судить нельзя. По словам Arm, владелец определяет, о каких действиях агент может просить, а устройство соблюдает свои пределы. Anthropic предупреждает, что Claude может неверно оценить физическую ситуацию, поэтому нужен надзор специалиста."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какое оборудование поддерживает Model Hardware Standard?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По словам Anthropic, MHS работает с любым устройством, у которого есть программный интерфейс, а устройства без него пока не поддерживает. В примерах компаний это микроскопы, дозаторы жидкостей, роботы-манипуляторы, камеры, лазеры и датчики. Совместимость конкретной модели стоит уточнять у производителя."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>11</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>28</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 13 мин · обновлено 19 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>ИИ-агент управляет устройствами: что такое Model Hardware Standard</h1>
+        <p class="lede">Агент, который кликает по кнопкам на экране, уже никого не удивляет. Model Hardware Standard задуман как общий способ пустить его к настоящим приборам, роботам и датчикам, причем так, чтобы правила задавал владелец, а каждое устройство само держало свои пределы. 16 декабря 2026 года Anthropic объявила соразработчиком стандарта компанию Arm. Разбираем по первоисточникам, что это, кто участвует и где проходит граница безопасности.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/model-hardware-standard-ii-agent-ustroystva.png" alt="ИИ-агент управляет устройствами: что такое Model Hardware Standard, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое MHS</a></li>
+  <li><a href="#mcp">Связь с MCP</a></li>
+  <li><a href="#chto-obyavleno">Что объявлено</a></li>
+  <li><a href="#bezopasnost">Безопасность и ограничения</a></li>
+  <li><a href="#medicina">Лаборатория и клиника</a></li>
+  <li><a href="#chto-delat">Что сделать сейчас</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Model Hardware Standard (MHS) это общая спецификация, через которую ИИ-агент находит физическое устройство, понимает, что оно умеет, и управляет им: от микроскопа и дозатора жидкостей до робота-манипулятора и датчика температуры. Стандарт начинали Anthropic и научный кампус HHMI Janelia Research Campus, а 16 декабря 2026 года Anthropic назвала Arm одним из ведущих соразработчиков. Сейчас это исследовательская версия с доступом по заявке, в первую группу пригласили научные лаборатории и производства, а открыть исходный код компании только готовятся. Главная идея безопасности, по словам Arm: владелец решает, какие агенты подключаются и о каких действиях могут просить, а устройство само соблюдает свои пределы.</p></div>
+
+        <p>Представьте, что агент, который сегодня заполняет за вас таблицу, завтра скажет лабораторному термостату «поставь 37 градусов», попросит робота на конвейере переложить деталь или снимет показания с датчика в соседнем цеху. Звучит удобно ровно до той секунды, пока не вспоминаешь, что ошибку в таблице можно отменить, а деталь, которую робот уже уронил, кнопкой «отменить» не вернешь. Про то, как нейросеть кликает в программах на экране, мы писали в статье <a href="/blog/neyroset-upravlyaet-kompyuterom-computer-use.html">про computer use</a>, здесь следующий шаг: агент у реального железа. Все факты ниже взяты из новости Arm, двух материалов Anthropic, сайта стандарта и репозитория Arm на GitHub по состоянию на 19 декабря 2026 года. Сами мы стандарт не запускали.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>MHS: общий способ для ИИ-агента найти устройство, узнать его возможности и пределы и попросить его что-то сделать.</li>
+          <li>Начинали Anthropic и HHMI Janelia, 16.12.2026 Arm объявлена соразработчиком.</li>
+          <li>Сейчас это исследовательская версия (research preview), доступ по заявке. Код обещают открыть позже, Arm обещает подробности в первой половине 2027 года.</li>
+          <li>Стандарт работает только с устройствами, у которых есть программный интерфейс.</li>
+          <li>Подключаться к стандарту агент может в том числе через MCP, тот же протокол, через который нейросеть ходит в почту и календарь.</li>
+          <li>Anthropic прямо пишет: пространственное и физическое мышление Claude ограничено и требует надзора специалиста.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>ИИ-агент</dt><dd>Программа на основе нейросети, которая получает цель и сама выбирает следующие шаги.</dd>
+          <dt>Драйвер</dt><dd>Программа-переводчик между компьютером и устройством. В MHS это общий драйвер с простыми командами вроде «прочитать» и «записать».</dd>
+          <dt>Программный интерфейс</dt><dd>Способ управлять устройством командами из программы, а не только кнопками на корпусе.</dd>
+          <dt>Research preview</dt><dd>Ранняя исследовательская версия для ограниченного круга участников, до общего запуска.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое MHS">Что такое Model Hardware Standard простыми словами?</h2>
+        <p>Это общий язык между агентом и железом. У каждого прибора свой способ управления, своя программа от производителя и свое руководство, и чтобы связать микроскоп одной фирмы с камерой другой и роботом третьей, лаборатория, по словам Anthropic, обычно тратит недели, если не месяцы. MHS предлагает общий драйвер: устройство описывает себя в едином формате, а агент общается с ним простыми командами вроде «прочитать» (например, узнать температуру) и «записать» (задать температуру). Устройства и агенты находят друг друга в сети без отдельной программы-посредника под каждую пару.</p>
+        <p>Вторая половина идеи про знания, которые обычно лежат в бумажной инструкции или в голове инженера. Anthropic приводит пример: вес руки робота из кода не виден, а он важен, чтобы понимать, как безопасно ею управлять. В MHS такие сведения записывают обычными словами, сами или в разговоре с агентом, который расспрашивает про установку. Из них драйвер собирает справочный файл: что устройство умеет измерять, что в нем можно менять и какие пределы безопасности будут соблюдаться. По описанию Anthropic, этого файла агенту хватает, чтобы работать с прибором, который он видит впервые.</p>
+
+        <h2 id="mcp" data-short="Связь с MCP">Как Model Hardware Standard связан с протоколом MCP?</h2>
+        <p>MCP здесь один из способов, которым агент дотягивается до устройств, а не замена стандарта. В материале Anthropic от 27 августа 2026 года сказано, что MHS не привязан к конкретной модели и любая агентная среда может подключиться к нему через стандартные протоколы, например через Model Context Protocol. Там же названы три механизма, которыми агент управляет железом: MCP, командная строка и файлы с кодом (API). Если вы не сталкивались с MCP, сначала прочитайте нашу статью <a href="/blog/mcp-prostymi-slovami.html">MCP простыми словами</a>: это открытый стандарт, через который нейросеть подключается к почте, календарю, файлам и другим сервисам.</p>
+        <p>Роли делятся так. MHS описывает само устройство: что оно умеет, где его пределы, как его найти в сети. MCP и другие механизмы дают агенту способ отправить устройству команду. В открытом репозитории Arm Device Connect, на котором, по словам Arm, построен MHS, есть набор инструментов для агентов с функциями «найти устройства» и «вызвать устройство» и адаптерами для Strands, LangChain и MCP.</p>
+        <p>Для долгих задач или для скорости, с которой агент не успевает обдумывать каждый шаг, Anthropic описывает третий механизм: агент собирает цепочку команд в файл с кодом, и приборы выполняют ее сами. В тестах, по словам компании, Claude так выравнивал лазер: сдвигал его, смотрел через камеру, куда ушел луч, повторял, а потом записал выученное в скрипт, который делает всю настройку одной командой.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 2 499 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=model-hardware-standard-ii-agent-ustroystva" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=model-hardware-standard-ii-agent-ustroystva" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="chto-obyavleno" data-short="Что объявлено">Что объявили Arm и Anthropic и кто участвует?</h2>
+        <p>16 декабря 2026 года обе компании выпустили по новости. Arm пишет, что вместе с Anthropic и HHMI Janelia выводит MHS из научных лабораторий в робототехнику, промышленную автоматизацию и другие задачи физического ИИ и передала в стандарт свою разработку Device Connect. Anthropic называет Arm одним из ведущих соразработчиков: Arm помогла перейти от отдельных устройств к большим паркам, где авторизованный агент находит и ведет много устройств по сети, например роботов и камеры разных производителей в одном цеху. Другая часть работы Arm касается слабого железа: по словам Anthropic, MHS может работать прямо на чипе внутри датчика температуры, без отдельного компьютера-посредника.</p>
+        <table>
+          <thead><tr><th>Участник</th><th>Что заявлено</th></tr></thead>
+          <tbody>
+            <tr><td>Anthropic и HHMI Janelia</td><td>Начали MHS. Стандарт вырос из установки для визуализации мозга, где лазеры, моторизованные фокусеры и камеры разных фирм не имели общего интерфейса</td></tr>
+            <tr><td>Arm</td><td>Соразработчик, передала Device Connect: описание возможностей устройств, поиск их в сети, правила доступа</td></tr>
+            <tr><td>AWS</td><td>Добавляет поддержку MHS в Strands Agents, свой открытый набор для создания агентов</td></tr>
+            <tr><td>Infineon</td><td>Делает свои чипы совместимыми с MHS</td></tr>
+            <tr><td>NXP Semiconductors</td><td>Изучает встраивание MHS в свою экосистему ПО eIQ</td></tr>
+            <tr><td>Oracle</td><td>Присоединилась к исследовательской версии, изучает управление роботами и оборудованием из своего облака</td></tr>
+            <tr><td>Universal Robots</td><td>Показала, как агенты пишут программы для ее роботов через MHS, пока система безопасности робота остается главной</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: новость Arm от 16.12.2026, материалы Anthropic от 27.08.2026 и 16.12.2026. Дата доступа 19.12.2026.</p>
+        <p>В августовском материале Anthropic есть и ранние партнеры из науки и лабораторной техники, среди них Genentech, Danaher, QIAGEN, Tecan, Automata и Doosan Robotics, а Hugging Face и Raspberry Pi названы среди первых, кто добавляет поддержку в свои продукты. Оценки компаний оставим им. Элизабет Келли из Anthropic говорит, что MHS создавали ради науки, а применений у него гораздо больше: промышленность, производство, робототехника. Дрю Генри из Arm говорит, что, когда агенты выходят за пределы экрана, для безопасной и надежной работы с физическим миром нужны стандарты.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность и ограничения">Почему агенту у реального устройства нужны общие правила?</h2>
+        <p>Потому что в физическом мире ошибка портит вещи, а не текст, и пределы прибора должны быть записаны там, где их увидит и агент, и само устройство. Anthropic описывает проблему так: у каждого устройства свой интерфейс, единого способа их связать не было, и даже после подключения не было общего способа делиться данными с агентом и давать ему безопасно управлять приборами. MHS предлагает такой общий способ: сообщить агенту, какие действия доступны, и задать ограничения для каждого прибора.</p>
+        <p>Какие ограничения описаны в первоисточниках:</p>
+        <ul>
+          <li>Владелец оборудования решает, какие агенты могут подключаться и о каких действиях просить (Arm).</li>
+          <li>Каждое устройство само соблюдает свои пределы безопасности (Arm), у каждого они заданы отдельно (Anthropic).</li>
+          <li>В справочном файле устройства прописано, какие пределы будут соблюдаться (Anthropic).</li>
+          <li>Пространственное и физическое мышление Claude ограничено и требует надзора специалиста (Anthropic).</li>
+          <li>Устройства без программного интерфейса стандарт пока не поддерживает (Anthropic).</li>
+        </ul>
+        <p>Пример ограничения Anthropic приводит сама: в опытах с белковыми образцами исследователям Genentech пришлось подсказывать Claude, что ошибки из-за вспенивания образцов это физический сбой, а не баг в программе, и исправлять его нужно физически. Модель знает мир по текстам и картинкам, и пена в пробирке для нее не очевидна.</p>
+        <div class="callout callout-warn"><p>Стандарт не делает агента безошибочным: он позволяет задать ограничения для каждого устройства, а насколько они снижают ущерб от ошибок, по опубликованным описаниям оценить нельзя. По словам Anthropic, в исследовательской версии компания вместе с партнерами строит дополнительные проверки безопасности, готовит план защиты от злоупотреблений в физическом мире и обещает опубликовать выводы, когда откроет стандарт.</p></div>
+        <div class="hl-frame"><p><b>Агент только просит. Права ему задает владелец, а пределы держит само устройство.</b></p></div>
+
+        <h2 id="medicina" data-short="Лаборатория и клиника">Что это значит для лаборатории и клиники?</h2>
+        <p>Пока речь о научных лабораториях и производстве, а не о приеме пациентов. В примерах Anthropic агенты работают с микроскопами, дозаторами жидкостей, установками для ПЦР и лазерами в исследованиях: поиск лекарств, нейронаука, квантовые вычисления. Среди партнеров есть производители лабораторной техники, например QIAGEN на своей системе очистки нуклеиновых кислот показывает, как агент может помогать быстрее разбираться с неполадками прибора.</p>
+        <p>Про медицинское оборудование у кресла или у постели пациента в материалах ничего нет, и додумывать за компании мы не будем. Для врача вывод скромный: общий стандарт со временем может упростить совместную работу лабораторных приборов, но решения о диагностике и лечении остаются за врачом. А из описания MHS нельзя понять, какие данные получит агент и кому они будут доступны в конкретной установке, поэтому данным пациентов в таких экспериментах не место.</p>
+
+        <h2 id="chto-delat" data-short="Что сделать сейчас">Что можно сделать с Model Hardware Standard уже сейчас?</h2>
+        <p>Если вы обычный пользователь, пока только следить за новостями: стандарт в исследовательской версии, доступ к нему дают по заявке, и первыми его получили научные лаборатории и производства. Тем, кто работает с оборудованием или пишет код, уже есть с чего начать.</p>
+        <ol class="steps">
+          <li>Разберитесь в основе: что такое <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент</a> и как устроен MCP. Без этого MHS выглядит магией.</li>
+          <li>Если у вас лаборатория или производство, составьте список приборов и отметьте, у каких есть программный интерфейс. С остальными стандарт сейчас не работает.</li>
+          <li>Заявки на исследовательскую версию принимают на сайте стандарта modelhardwarestandard.com (источник 4). В первую группу участников приглашали научные лаборатории и высокотехнологичные производства.</li>
+          <li>Разработчикам: репозиторий Arm Device Connect открыт на GitHub под лицензией Apache 2.0. Пробуйте на тестовом стенде, не на рабочем оборудовании.</li>
+          <li>Заранее решите, о чем агенту можно просить каждое устройство, а о чем нельзя никогда. Эту часть стандарт оставляет владельцу.</li>
+          <li>Следите за первоисточниками: Arm обещает рассказать больше в первой половине 2027 года.</li>
+        </ol>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что выяснить, прежде чем пускать агента к устройству</h2>
+        <p>Первые три пункта взяты из описания MHS, остальные это вопросы, на которые общее описание стандарта не отвечает и которые владельцу установки придется решить самому.</p>
+        <ul class="checklist">
+          <li>У устройства есть программный интерфейс (без него MHS не работает).</li>
+          <li>Решено, какие агенты подключаются и о каких действиях могут просить.</li>
+          <li>Для устройства заданы пределы безопасности, которые оно соблюдает само.</li>
+          <li>Какие действия требуют отдельного подтверждения человека.</li>
+          <li>Как остановить конкретный прибор вручную.</li>
+          <li>Какие данные получит агент и кому они будут доступны.</li>
+          <li>Кто из специалистов контролирует работу агента, причем не только на первых запусках.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает официальные материалы Arm и Anthropic на 19 декабря 2026 года. Стандарт находится в исследовательской версии, его состав и условия доступа могут меняться. Обзор не охватывает работу с медицинским оборудованием, диагностику, лечение и обработку данных пациентов: решения о диагностике и лечении принимает врач.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое Model Hardware Standard?</summary><p>Это общая спецификация, через которую ИИ-агент находит физическое устройство, узнает его возможности и пределы и управляет им. Ее развивают Anthropic, HHMI Janelia Research Campus и Arm. Сейчас стандарт в исследовательской версии, доступ по заявке.</p></details>
+        <details class="faq"><summary>MHS это то же самое, что MCP?</summary><p>Нет. MCP это протокол, через который нейросеть подключается к сервисам и инструментам. MHS описывает устройства и их пределы, а MCP, по словам Anthropic, один из механизмов, через которые агент к ним обращается, наряду с командной строкой и файлами с кодом.</p></details>
+        <details class="faq"><summary>Можно ли уже подключить ИИ-агента к умному дому через MHS?</summary><p>Готового решения для дома в материалах нет. Infineon пишет, что делает свои чипы совместимыми с MHS, и упоминает среди применений умный дом, а доступ к исследовательской версии дают по заявке. В первую группу Anthropic приглашала научные лаборатории и высокотехнологичные производства.</p></details>
+        <details class="faq"><summary>Стандарт MHS открытый?</summary><p>Пока нет. В декабре 2026 года Arm и Anthropic сообщили, что готовятся открыть исходный код стандарта, а на сайте MHS сказано, что сейчас это ограниченная исследовательская версия по заявкам. Отдельный проект Arm Device Connect, на котором, по словам Arm, построен MHS, уже лежит на GitHub под лицензией Apache 2.0.</p></details>
+        <details class="faq"><summary>Безопасно ли давать ИИ-агенту управлять роботом или прибором?</summary><p>По общему описанию MHS о безопасности конкретной установки судить нельзя. По словам Arm, владелец определяет, о каких действиях агент может просить, а устройство соблюдает свои пределы. Anthropic предупреждает, что Claude может неверно оценить физическую ситуацию, поэтому нужен надзор специалиста.</p></details>
+        <details class="faq"><summary>Какое оборудование поддерживает Model Hardware Standard?</summary><p>По словам Anthropic, MHS работает с любым устройством, у которого есть программный интерфейс, а устройства без него пока не поддерживает. В примерах компаний это микроскопы, дозаторы жидкостей, роботы-манипуляторы, камеры, лазеры и датчики. Совместимость конкретной модели стоит уточнять у производителя.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard" rel="nofollow noopener" target="_blank">Arm. Arm and Anthropic join forces to connect AI agents to the physical world, Arm Newsroom, 16.12.2026</a></li>
+          <li><a href="https://www.anthropic.com/news/model-hardware-standard-research-preview" rel="nofollow noopener" target="_blank">Anthropic. Previewing the Model Hardware Standard, 27.08.2026 (обновлено 16.12.2026)</a></li>
+          <li><a href="https://www.anthropic.com/news/model-hardware-standard-arm" rel="nofollow noopener" target="_blank">Anthropic. Advancing the Model Hardware Standard with Arm, 16.12.2026</a></li>
+          <li><a href="https://www.modelhardwarestandard.com/" rel="nofollow noopener" target="_blank">Model Hardware Standard. Официальный сайт стандарта: о проекте и заявка на исследовательскую версию</a></li>
+          <li><a href="https://github.com/arm/device-connect" rel="nofollow noopener" target="_blank">Arm. Репозиторий Device Connect на GitHub, лицензия Apache 2.0</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="model-hardware-standard-ii-agent-ustroystva" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/mcp-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>MCP простыми словами: что это и как подключить нейросеть к своим сервисам</b></a>
+    <a class="rel" href="/blog/neyroset-upravlyaet-kompyuterom-computer-use.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Нейросеть управляет компьютером: что такое computer use и как этим пользоваться</b></a>
+    <a class="rel" href="/blog/gemini-agent-chto-umeet.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Gemini Agent: что умеет ИИ-агент Google и как им пользоваться</b></a>
+    <a class="rel" href="/blog/kak-sozdat-svoego-ii-agenta.html"><span class="rel-meta">Свой ИИ-ассистент · 10 мин</span><b>Как создать своего ИИ-агента бесплатно: пошагово без программирования</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=model-hardware-standard-ii-agent-ustroystva" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Индивидуально">
+  <div><span class="when">Индивидуально</span>
+    <h2>Твой персональный агент</h2>
+    <p>Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</p></div>
+  <div><a class="btn" href="/razbor/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=model-hardware-standard-ii-agent-ustroystva" data-goal="lead_block">Оставить заявку</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/razbor/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=model-hardware-standard-ii-agent-ustroystva" data-goal="offer_side">
+  <span class="body"><span class="k">Индивидуально</span><b>Твой персональный агент</b><span class="txt">Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</span></span>
+  <span class="btn">Оставить заявку</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое MHS</a></li>
+    <li><a href="#mcp" data-toc="mcp">3. Связь с MCP</a></li>
+    <li><a href="#chto-obyavleno" data-toc="chto-obyavleno">4. Что объявлено</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">5. Безопасность и ограничения</a></li>
+    <li><a href="#medicina" data-toc="medicina">6. Лаборатория и клиника</a></li>
+    <li><a href="#chto-delat" data-toc="chto-delat">7. Что сделать сейчас</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

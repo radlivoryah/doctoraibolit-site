@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-upravlyaet-kompyuterom-computer-use.png" type="image/png"/>
 </item>
 <item>
+<title>ИИ-агент управляет устройствами: что такое Model Hardware Standard</title>
+<link>https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/model-hardware-standard-ii-agent-ustroystva.html</guid>
+<pubDate>Sat, 19 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Свой ИИ-ассистент</category>
+<description>Model Hardware Standard (MHS) это общий язык, через который ИИ-агент находит прибор, робота или датчик и управляет им в пределах, заданных владельцем. 16.12.2026 Arm стала соразработчиком вместе с Anthropic и HHMI Janelia. Что объявлено, как это связано с MCP и где граница безопасности.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/model-hardware-standard-ii-agent-ustroystva.png" type="image/png"/>
+</item>
+<item>
 <title>Ollama: как пользоваться и какие команды нужны новичку</title>
 <link>https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>GPT-6.3 Astra вышла 11 декабря 2026 года: ChatGPT сам понимает видео и звук, а Codex получил постоянный режим. Разбираем, что умеет новая модель OpenAI, чьи цифры сравнения с Claude и Gemini, где она ошибается, кому доступна и почему запись приема ей не отдают.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/gpt-6-3-astra-chto-umeet.png" type="image/png"/>
-</item>
-<item>
-<title>Виды стоматологов и чем они занимаются: кто ставит коронки, импланты и брекеты</title>
-<link>https://khairovmultiverse.com/blog/vidy-stomatologov.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/vidy-stomatologov.html</guid>
-<pubDate>Mon, 14 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Здоровые зубы</category>
-<description>Коронками занимается стоматолог-ортопед, установкой имплантов стоматолог-хирург, брекетами ортодонт. Разбираем, какие стоматологические специальности есть в номенклатуре Минздрава 2026 года, к кому с чем записываются и где проверить врача и клинику.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/vidy-stomatologov.png" type="image/png"/>
 </item>
 </channel>
 </rss>
