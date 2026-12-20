@@ -195,3 +195,11 @@ footer a:hover,nav a:hover{color:var(--acc)}
 .badge{display:inline-block;align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.5px;color:var(--acc);border:1px dashed var(--acc);border-radius:20px;padding:2px 10px;margin:0 0 12px}
 .rp.rs{color:var(--mut);font-family:Inter,sans-serif;font-weight:600;font-size:13px}
 @media (max-width:1000px){.duo-card{flex-direction:column;align-items:flex-start}.duo-go{flex:auto}}
+/* RU/EN switcher (21.12) */
+.lang-sw{display:inline-flex;align-items:center;gap:2px;border:1px solid #2F3D44;border-radius:999px;
+  padding:2px;font-size:12px;font-weight:700;line-height:1;letter-spacing:.5px;vertical-align:middle;white-space:nowrap}
+.lang-sw a,.lang-sw b{display:inline-block;padding:5px 9px;border-radius:999px;margin:0!important;font-weight:700}
+.lang-sw a{color:inherit;opacity:.8}
+.lang-sw a:hover{opacity:1}
+.lang-sw b{background:#2BD4A0;color:#04251B}
+.top nav .lang-sw{margin-left:22px}

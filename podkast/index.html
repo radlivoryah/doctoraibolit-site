@@ -13,6 +13,9 @@ ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.refe
 <title>Подкаст «В гостях у Хайровых»: станьте гостем</title>
 <meta name="description" content="Ильдар и Зоя Хайровы, врачи, зовут в подкаст гостей разных профессий, не только врачей. Оставьте заявку на участие.">
 <link rel="canonical" href="https://khairovmultiverse.com/podkast/">
+<link rel="alternate" hreflang="ru" href="https://khairovmultiverse.com/podkast/">
+<link rel="alternate" hreflang="en" href="https://khairovmultiverse.com/en/podcast/">
+<link rel="alternate" hreflang="x-default" href="https://khairovmultiverse.com/podkast/">
 <meta property="og:title" content="Подкаст «В гостях у Хайровых»: станьте гостем">
 <meta property="og:description" content="Зовем гостей разных профессий, не только врачей. Оставьте заявку.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://khairovmultiverse.com/podkast/">
@@ -130,11 +133,18 @@ footer .docs{display:flex;flex-wrap:wrap;gap:6px 14px}
 }
 @media (max-width:420px){.steps{grid-template-columns:1fr}h1{font-size:38px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.lang-sw{display:inline-flex;align-items:center;gap:2px;border:1px solid #2F3D44;border-radius:999px;
+  padding:2px;font-size:12px;font-weight:700;line-height:1;letter-spacing:.5px;vertical-align:middle;white-space:nowrap}
+.lang-sw a,.lang-sw b{display:inline-block;padding:5px 9px;border-radius:999px;margin:0!important;font-weight:700}
+.lang-sw a{color:inherit;opacity:.8}
+.lang-sw a:hover{opacity:1}
+.lang-sw b{background:#2BD4A0;color:#04251B}
+.top nav .lang-sw{margin-left:22px}
 </style>
 </head><body>
 <header><div class="wrap">
   <a class="logo" href="/">Хайров's <b>Multiverse</b></a>
-  <a class="hdr-cta" href="#zayavka">Стать гостем</a>
+  <span style="display:flex;align-items:center;gap:10px"><a class="hdr-cta" href="#zayavka">Стать гостем</a><span class="lang-sw" aria-label="Язык"><b aria-current="page">RU</b><a href="/en/podcast/" hreflang="en" lang="en">EN</a></span></span>
 </div></header>
 
 <div class="hero"><div class="wrap">

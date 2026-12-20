@@ -1,0 +1,19 @@
+/* EN version additions (21.12): RU/EN language switcher and the "(in Russian)" link note.
+   Loaded after the page's own CSS; works on kmv, blog and docs headers. */
+.lang-sw{display:inline-flex;align-items:center;gap:2px;border:1px solid #2F3D44;border-radius:999px;
+  padding:2px;font-size:12px;font-weight:700;line-height:1;letter-spacing:.5px;vertical-align:middle;white-space:nowrap}
+.lang-sw a,.lang-sw b{display:inline-block;padding:5px 9px;border-radius:999px;margin:0!important;font-weight:700}
+.lang-sw a{color:inherit;opacity:.8}
+.lang-sw a:hover{opacity:1}
+.lang-sw b{background:#2BD4A0;color:#04251B}
+.top nav .lang-sw{margin-left:22px}
+.ru-note{font-size:.8em;font-weight:500;opacity:.7;white-space:nowrap}
+/* Long URLs in the legal docs must wrap on phones (the RU docs overflow by ~24px at 390px). */
+.post p,.post li{overflow-wrap:anywhere}
+/* Zoya hero on phones: the EN tagline is longer than the RU one and must wrap (RU CSS sets nowrap). */
+@media (max-width:820px){.zy .zh{grid-template-columns:minmax(0,1fr)}.zy .zscript{white-space:normal}}
+/* Podcast page header: keep the CTA pill on one line on phones. */
+.hdr-cta{white-space:nowrap}
+@media (max-width:420px){.hdr-cta{padding:6px 10px;font-size:13px}}
+/* Links inside lead paragraphs (price list on /en/apply/) must look like links. */
+.lead a{color:inherit;text-decoration:underline;text-underline-offset:3px}
