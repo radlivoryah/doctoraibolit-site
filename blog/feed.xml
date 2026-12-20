@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/skolko-operativnoy-pamyati-nuzhno-2026.png" type="image/png"/>
 </item>
 <item>
+<title>Промпт-инъекция: что это такое и как защититься, если пользуетесь ИИ-агентом</title>
+<link>https://khairovmultiverse.com/blog/prompt-inekciya-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/prompt-inekciya-chto-eto.html</guid>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Промпт-инъекция это скрытая команда в письме, на сайте или в документе, которую нейросеть принимает за вашу. Разбираем по OWASP, NCSC, OpenAI и Anthropic, чем она опасна для ИИ-агентов, почему ее пока нельзя полностью закрыть и как снизить риск.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/prompt-inekciya-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</title>
 <link>https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Для нейросети на своем компьютере главное в видеокарте объем видеопамяти: модель должна в нее поместиться. Разбираем, как посчитать память под модель, что дают 8, 12, 16 и 32 ГБ, подойдут ли AMD и Mac и как проверить, что нейросеть работает на видеокарте.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/videokarta-dlya-neyrosetey.png" type="image/png"/>
-</item>
-<item>
-<title>Вайб-кодинг что это такое простыми словами: с чего начать и какие минусы</title>
-<link>https://khairovmultiverse.com/blog/vayb-koding-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/vayb-koding-chto-eto.html</guid>
-<pubDate>Tue, 15 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Вайб-кодинг это когда программу пишет нейросеть по вашим словам, а вы не читаете код и смотрите только на результат. Разбираем, откуда взялся термин, что так можно сделать без программирования, с чего начать и какие у вайб-кодинга минусы: безопасность, деньги и личные данные.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/vayb-koding-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
