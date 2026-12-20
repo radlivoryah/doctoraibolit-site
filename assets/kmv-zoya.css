@@ -139,3 +139,23 @@
   .zy .zprod h1{font-size:38px}
   .zy .zbuy{position:static}
 }
+
+/* Zoya's New Year promo (request 20.12, until 10.01.2027): hat badge in the card corner, label,
+   regular price struck through. Markup comes from build-universes.py only while the promo is
+   active; /assets/promo-guard.js adds .promo-off after the last day as a safety net. */
+.zy .zcard.zpromo{position:relative}
+.zy .zhat{position:absolute;top:-14px;right:-10px;width:46px;height:46px;border-radius:50%;
+  background:var(--acc);box-shadow:0 6px 18px var(--shadow);transform:rotate(14deg);z-index:2;
+  pointer-events:none}
+.zy .zhat::after{content:"";position:absolute;inset:9px 8px 10px 9px;background:var(--acc-ink);
+  -webkit-mask:var(--xmas-hat) center/contain no-repeat;mask:var(--xmas-hat) center/contain no-repeat}
+.zy .zpromo-note{display:inline-block;align-self:flex-start;margin:0;padding:5px 12px;
+  border:1px solid var(--acc);border-radius:999px;color:var(--acc);font-size:13px;
+  font-weight:700;line-height:1.3}
+.zy .zcard .zpromo-note{margin-top:auto;color:var(--acc)}
+.zy .zcard .zpromo-note + .zfoot{margin-top:0}
+.zy .zcard.zpromo .zfoot{flex-wrap:wrap}
+.zy .zbuy .zpromo-note{margin:4px 0 6px}
+.zy .price s.pold{color:var(--mut);font-weight:500;font-size:.6em;margin-right:6px}
+.zy .promo-off .promo-only,.zy .promo-off .pnew{display:none}
+.zy .promo-off s.pold{text-decoration:none;color:inherit;font-size:inherit;margin:0}
