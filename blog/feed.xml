@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/skolko-operativnoy-pamyati-nuzhno-2026.png" type="image/png"/>
 </item>
 <item>
+<title>Как включить камеру в ChatGPT: видео и показ экрана в GPT-Live-1.2</title>
+<link>https://khairovmultiverse.com/blog/kak-vklyuchit-kameru-v-chatgpt.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-vklyuchit-kameru-v-chatgpt.html</guid>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Камера и показ экрана в ChatGPT работают в голосовом режиме на iPhone и Android с новой моделью GPT-Live-1.2, вышла 18.12.2026. Разбираем, на каких тарифах это есть, как включить, где модель ошибается и что не стоит показывать нейросети.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-vklyuchit-kameru-v-chatgpt.png" type="image/png"/>
+</item>
+<item>
 <title>Голосовой ввод текста на компьютере: функция quick write в Claude</title>
 <link>https://khairovmultiverse.com/blog/golosovoy-vvod-teksta-na-kompyutere-claude.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/golosovoy-vvod-teksta-na-kompyutere-claude.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>NPU, или нейропроцессор, это отдельный блок в процессоре для расчетов нейросетей: экономно и без интернета. Разбираем, что он делает уже сейчас, что значат 40 TOPS, в каких процессорах он есть, как найти его в Диспетчере задач и нужен ли он для ChatGPT и нейросети дома.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/npu-chto-eto-v-kompyutere.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</title>
-<link>https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html</guid>
-<pubDate>Tue, 15 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Нейросеть, которая управляет компьютером, видит экран и сама кликает по голосовой просьбе. Разбираем Skydive от OpenAI: как он устроен, чьи цифры скорости, что хранится, кому доступен и почему врачу нельзя пускать его к данным пациентов.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-kotoraya-upravlyaet-kompyuterom.png" type="image/png"/>
 </item>
 </channel>
 </rss>
