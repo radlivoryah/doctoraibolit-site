@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</title>
+<meta name="description" content="Для облачных нейросетей мощный ноутбук не нужен: считают серверы компании. Железо важно, если запускать модели у себя. Разбираем требования LM Studio и Ollama, видеокарту, Mac или Windows, зачем NPU и как проверить ноутбук перед покупкой." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-20" />
+<meta name="updated" content="2026-12-20" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html" />
+<meta property="og:title" content="Ноутбук для нейросетей: за что платить, а за что нет" />
+<meta property="og:description" content="Облако или своя модель, видеокарта, Mac или Windows, NPU: что говорят требования LM Studio, Ollama и Microsoft." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/noutbuk-dlya-raboty-s-ii.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-20" />
+<meta property="article:modified_time" content="2026-12-20" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/noutbuk-dlya-raboty-s-ii.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html#article",
+   "headline": "Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU",
+   "description": "Для облачных нейросетей мощный ноутбук не нужен: считают серверы компании. Железо важно, если запускать модели у себя. Разбираем требования LM Studio и Ollama, видеокарту, Mac или Windows, зачем NPU и как проверить ноутбук перед покупкой.",
+   "image": "https://khairovmultiverse.com/blog/img/noutbuk-dlya-raboty-s-ii.png",
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT11M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU",
+     "item": "https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какой ноутбук нужен для работы с ИИ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для облачных нейросетей мощная видеокарта не нужна: модель работает на серверах компании, а ноутбуку достаточно открыть сайт или приложение сервиса. Для локальных моделей ориентируйтесь на требования программ: LM Studio на Windows рекомендует от 16 ГБ оперативной памяти и от 4 ГБ видеопамяти, на Mac требует процессор Apple Silicon."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой ноутбук выбрать для своих нейросетей без интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ноутбук с поддерживаемой видеокартой и запасом видеопамяти или Mac на Apple Silicon. Ollama ускоряет модели на картах NVIDIA с compute capability от 5.0 (с подходящей версией драйвера), на картах AMD через ROCm или Vulkan и на графике Apple через Metal. Список видеокарт есть в документации Ollama."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запускать нейросети на MacBook?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если на вашем MacBook работает сайт или приложение облачного сервиса, мощная видеокарта для чата не нужна. Для локальных моделей в LM Studio нужен процессор Apple Silicon (в требованиях указаны M1, M2, M3 и M4) и macOS 14 или новее, Mac на Intel эта программа не поддерживает. На Mac с 8 ГБ разработчики LM Studio допускают запуск, но советуют небольшие модели и умеренный контекст."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли NPU для нейросетей?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для многих новых функций Windows на компьютерах Copilot+ Microsoft требует NPU от 40 TOPS. Для локальных моделей в Ollama и LM Studio смотрите на видеокарту и память: в их документации о поддерживаемом оборудовании и системных требованиях нейропроцессоры не упоминаются."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Хватит ли ноутбука без видеокарты для нейросетей?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для облачных нейросетей хватит. Локальную модель можно загрузить и в оперативную память, тогда ее считает процессор, но Ollama для лучшей скорости советует не выгружать модель на процессор."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как проверить, загружена ли нейросеть в видеокарту?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Ollama выполните команду ollama ps и посмотрите столбец PROCESSOR. «100% GPU» значит, что модель целиком в видеокарте, «100% CPU» значит, что она в оперативной памяти, а смешанная запись говорит о разделении между ними."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>12</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>12</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>32</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 11 мин · обновлено 20 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</h1>
+        <p class="lede">Стоит ли доплачивать за ноутбук с пометкой «для ИИ»? Разбираем по официальной документации LM Studio, Ollama и Microsoft, когда мощное железо действительно нужно, а когда вы заплатите за то, чем не воспользуетесь.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/noutbuk-dlya-raboty-s-ii.png" alt="Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#nuzhen-li-moshchnyy">Нужен ли мощный ноутбук</a></li>
+  <li><a href="#lokalnye-modeli">Требования для локальных моделей</a></li>
+  <li><a href="#videokarta">Видеокарта в ноутбуке</a></li>
+  <li><a href="#mac-ili-windows">MacBook или Windows</a></li>
+  <li><a href="#npu">Нужен ли NPU</a></li>
+  <li><a href="#proverit">Как проверить на деле</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Сначала решите, где будет работать нейросеть. Облачная модель считает на серверах компании, ноутбук только отправляет запрос и показывает ответ, поэтому мощная видеокарта для такой работы не нужна: достаточно, чтобы на ноутбуке работал сайт или приложение сервиса. Если же вы хотите запускать модели у себя, требования появляются: LM Studio, популярная программа для локальных моделей, на Windows рекомендует от 16 ГБ оперативной памяти и от 4 ГБ видеопамяти на отдельной видеокарте, а на Mac работает только с процессорами Apple Silicon. NPU, нейропроцессор в ноутбуках Copilot+, Microsoft связывает со встроенными функциями Windows, а в документации Ollama о поддерживаемом оборудовании нейропроцессоры не упоминаются.</p></div>
+
+        <p>Если вы пишете тексты и задаете вопросы облачной нейросети и ее сайт или приложение уже работает на вашем ноутбуке, покупать ради нее компьютер с мощной видеокартой не нужно. Все меняется, когда хочется, чтобы модель работала на вашем компьютере, а не на чужих серверах. Тогда решают видеокарта, ее память и платформа, и сверяться стоит с требованиями программ, а не с наклейкой на коробке.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Облачной нейросети мощный ноутбук не нужен: вычисления идут на серверах сервиса.</li>
+          <li>Для локальных моделей LM Studio на Windows рекомендует от 16 ГБ оперативной памяти и от 4 ГБ видеопамяти на отдельной видеокарте.</li>
+          <li>На Mac LM Studio работает только с Apple Silicon (в требованиях указаны M1, M2, M3 и M4) и macOS 14 или новее, Mac на Intel не поддерживаются.</li>
+          <li>Ollama ускоряет модели на видеокартах NVIDIA, AMD и на графике Apple, список моделей видеокарт есть в документации.</li>
+          <li>NPU от 40 TOPS нужен для многих новых функций Windows на ноутбуках Copilot+, а в документации Ollama о поддерживаемом оборудовании про NPU ничего нет.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Облачная нейросеть</dt><dd>Модель работает на серверах компании, а вы обращаетесь к ней через сайт, приложение или API.</dd>
+          <dt>Локальная модель</dt><dd>Модель, скачанная на ваш компьютер и запущенная на нем: считает ее ваше железо. LM Studio после загрузки файлов модели может работать без интернета, а отправляет ли программа что-то внешним сервисам, зависит от самой программы и ее настроек.</dd>
+          <dt>Видеопамять (VRAM)</dt><dd>Память видеокарты. Если модель целиком помещается в нее, программа может загрузить ее на видеокарту.</dd>
+          <dt>NPU</dt><dd>Нейропроцессор, отдельный блок в чипе для задач нейросетей. Подробно в статье <a href="/blog/npu-chto-eto-v-kompyutere.html">что такое NPU</a>.</dd>
+        </dl>
+
+        <h2 id="nuzhen-li-moshchnyy" data-short="Нужен ли мощный ноутбук">Нужен ли мощный ноутбук для работы с нейросетями?</h2>
+        <p>Для облачных нейросетей нет. Когда вы пишете в чат нейросети на сайте или в приложении, модель работает на серверах компании, а ноутбук отправляет текст и получает ответ. Поэтому скорость ответа зависит от сервиса и интернета, а не от вашей видеокарты.</p>
+        <p>Наглядно это видно в документации Ollama. Программа умеет запускать модели и у себя, и в облаке, и про облачный режим прямо пишет: он позволяет запускать модели крупнее без мощной видеокарты, потому что вычисления идут на облачном сервисе Ollama. Обратная сторона тоже названа: чтобы вычисления оставались на вашем железе, модель нужно запускать локально.</p>
+        <div class="hl-frame"><p>Требования к железу появляются не «для нейросетей вообще», а когда модель запускается у вас на компьютере, и насколько мощный нужен ноутбук, зависит от программы, размера модели и контекста.</p></div>
+
+        <h2 id="lokalnye-modeli" data-short="Требования для локальных моделей">Какой ноутбук нужен для локальных нейросетей?</h2>
+        <p>Ориентир дают сами программы. LM Studio публикует системные требования по каждой системе, они сведены в таблицу ниже.</p>
+        <table>
+          <thead><tr><th>Система</th><th>Что требует или рекомендует LM Studio</th></tr></thead>
+          <tbody>
+            <tr><td>macOS</td><td>Процессор Apple Silicon (M1, M2, M3, M4), macOS 14.0 или новее, рекомендовано от 16 ГБ памяти. На Mac с 8 ГБ разработчики допускают запуск, но советуют небольшие модели и умеренный контекст. Mac на Intel не поддерживаются.</td></tr>
+            <tr><td>Windows</td><td>Компьютеры на x64 и на ARM (Snapdragon X Elite). Для x64 обязательна поддержка инструкций AVX2. Рекомендовано от 16 ГБ оперативной памяти и от 4 ГБ видеопамяти на отдельной видеокарте.</td></tr>
+            <tr><td>Linux</td><td>x64 и ARM64, Ubuntu 20.04 или новее; версии новее 22 разработчики называют малопроверенными.</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: LM Studio, System Requirements, на 20.12.2026.</p>
+        <p>Это рекомендации для запуска программы, а не обещание, что пойдет любая модель. Сколько памяти займет конкретная модель, зависит от ее размера и формата, расчет мы разобрали в статье <a href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html">сколько оперативной памяти нужно в 2026 году</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=noutbuk-dlya-raboty-s-ii" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=noutbuk-dlya-raboty-s-ii" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="videokarta" data-short="Видеокарта в ноутбуке">Какая видеокарта в ноутбуке подойдет для нейросети?</h2>
+        <p>Ollama ускоряет работу на видеокартах трех типов. Для NVIDIA нужна карта с вычислительными возможностями (compute capability) 5.0 и выше и драйвер версии 550 или новее, а для карт с compute capability от 5.0 до 6.2 драйвер версии 570 или новее; в списке документации есть, например, GeForce RTX 30xx, 40xx и 50xx. Для AMD Radeon Ollama работает через библиотеку ROCm, а дополнительную поддержку на Windows и Linux дает Vulkan. На Mac Ollama ускоряет вычисления на графическом процессоре через Metal, программный интерфейс Apple.</p>
+        <p>В списке Ollama перечислены в основном настольные карты и серверные ускорители. Если в ноутбуке видеокарта NVIDIA, найдите ее точную модель в таблице compute capability на сайте NVIDIA (ссылка на нее есть в той же документации) и сверьте значение и версию драйвера с требованиями Ollama.</p>
+        <p>Второй вопрос после модели видеокарты: сколько у нее памяти. Ollama советует для лучшей скорости не выгружать модель на процессор. От видеопамяти зависит и контекст по умолчанию. Контекстом называют объем текста, который модель учитывает за один раз, его считают в токенах (слово или часть слова). При видеопамяти меньше 24 ГиБ Ollama по умолчанию ставит контекст 4 тысячи токенов, а для задач с большим контекстом, например поиска в интернете, агентов и инструментов для программирования, рекомендует от 64 тысяч. Чем больше контекст, тем больше нужно памяти. Подробно про выбор карты в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>.</p>
+
+        <h2 id="mac-ili-windows" data-short="MacBook или Windows">MacBook или ноутбук на Windows для нейросетей?</h2>
+        <p>Оба варианта поддерживаются, но условия разные. Для LM Studio на Mac нужен процессор Apple Silicon: Mac с Intel эта программа не поддерживает. Ollama на устройствах Apple ускоряет модели через Metal. Если присматриваете подержанный MacBook под LM Studio, первым делом проверьте процессор.</p>
+        <p>На Windows больше выбор железа, и тут смотрите на отдельную видеокарту и ее память. Компьютеры на ARM (Snapdragon X Elite) LM Studio тоже поддерживает. У обычного ноутбука на x64 проверьте поддержку AVX2: LM Studio называет ее обязательной.</p>
+        <div class="callout callout-note"><p>Мы не сравниваем скорость Mac и ноутбуков на Windows: по одним системным требованиям нельзя определить, на каком ноутбуке одна и та же модель будет работать быстрее.</p></div>
+
+        <h2 id="npu" data-short="Нужен ли NPU">Нужен ли NPU в ноутбуке для работы с ИИ?</h2>
+        <p>Зависит от того, чем пользоваться. Microsoft называет Copilot+ PC отдельным классом компьютеров на Windows 11 с нейропроцессором производительностью более 40 TOPS (триллионов операций в секунду) и пишет, что многие новые функции Windows с нейросетями требуют NPU производительностью от 40 TOPS.</p>
+        <p>Для программ локальных моделей картина другая: в документации Ollama о поддерживаемом оборудовании перечислены видеокарты NVIDIA, AMD и графика Apple, нейропроцессоры там не упоминаются, и в системных требованиях LM Studio NPU тоже нет. Поэтому для своих моделей в этих программах смотрите прежде всего на видеокарту и память, а NPU оценивайте как плюс для функций самой Windows.</p>
+
+        <h2 id="proverit" data-short="Как проверить на деле">Как в Ollama проверить, куда загружена модель: в видеокарту или в оперативную память?</h2>
+        <p>В Ollama это видно командой <code>ollama ps</code>. В столбце PROCESSOR программа пишет, куда загружена модель: «100% GPU» значит целиком в видеокарту, «100% CPU» значит целиком в оперативную память, а запись вроде «48%/52% CPU/GPU» значит, что модель разделена между ними. Как ставить и запускать модели, разобрано в статье <a href="/blog/ollama-kak-polzovatsya-komandy.html">Ollama: как пользоваться</a>.</p>
+        <ol class="steps">
+          <li>Установите Ollama и скачайте небольшую модель.</li>
+          <li>Запустите ее и задайте любой вопрос.</li>
+          <li>В другом окне терминала выполните <code>ollama ps</code> и посмотрите столбец PROCESSOR.</li>
+          <li>Если модель целиком ушла на процессор, а у ноутбука есть отдельная видеокарта, проверьте, есть ли карта в списке поддерживаемых и подходит ли версия драйвера.</li>
+        </ol>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: ноутбук для работы с нейросетями</h2>
+        <ul class="checklist">
+          <li>Я решил, нужны ли мне локальные модели или хватит облачных нейросетей.</li>
+          <li>Если хватит облака, я не переплачиваю за видеокарту ради нейросетей.</li>
+          <li>Для локальных моделей я сверил ноутбук с системными требованиями LM Studio или Ollama.</li>
+          <li>Я проверил модель видеокарты и объем видеопамяти, а не только надпись «для ИИ».</li>
+          <li>Если это Mac под LM Studio, я убедился, что процессор Apple Silicon, а не Intel.</li>
+          <li>Если это Windows на x64 под LM Studio, я проверил поддержку AVX2.</li>
+          <li>NPU я рассматриваю как плюс для функций Windows, а не как замену видеокарте.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на документацию LM Studio, Ollama и Microsoft на 20 декабря 2026 года. Требования программ и списки поддерживаемого железа меняются, сверяйте их на сайтах разработчиков перед покупкой. Конкретные модели ноутбуков и цены мы не советуем.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какой ноутбук нужен для работы с ИИ?</summary><p>Для облачных нейросетей мощная видеокарта не нужна: модель работает на серверах компании, а ноутбуку достаточно открыть сайт или приложение сервиса. Для локальных моделей ориентируйтесь на требования программ: LM Studio на Windows рекомендует от 16 ГБ оперативной памяти и от 4 ГБ видеопамяти, на Mac требует процессор Apple Silicon.</p></details>
+        <details class="faq"><summary>Какой ноутбук выбрать для своих нейросетей без интернета?</summary><p>Ноутбук с поддерживаемой видеокартой и запасом видеопамяти или Mac на Apple Silicon. Ollama ускоряет модели на картах NVIDIA с compute capability от 5.0 (с подходящей версией драйвера), на картах AMD через ROCm или Vulkan и на графике Apple через Metal. Список видеокарт есть в документации Ollama.</p></details>
+        <details class="faq"><summary>Можно ли запускать нейросети на MacBook?</summary><p>Если на вашем MacBook работает сайт или приложение облачного сервиса, мощная видеокарта для чата не нужна. Для локальных моделей в LM Studio нужен процессор Apple Silicon (в требованиях указаны M1, M2, M3 и M4) и macOS 14 или новее, Mac на Intel эта программа не поддерживает. На Mac с 8 ГБ разработчики LM Studio допускают запуск, но советуют небольшие модели и умеренный контекст.</p></details>
+        <details class="faq"><summary>Нужен ли NPU для нейросетей?</summary><p>Для многих новых функций Windows на компьютерах Copilot+ Microsoft требует NPU от 40 TOPS. Для локальных моделей в Ollama и LM Studio смотрите на видеокарту и память: в их документации о поддерживаемом оборудовании и системных требованиях нейропроцессоры не упоминаются.</p></details>
+        <details class="faq"><summary>Хватит ли ноутбука без видеокарты для нейросетей?</summary><p>Для облачных нейросетей хватит. Локальную модель можно загрузить и в оперативную память, тогда ее считает процессор, но Ollama для лучшей скорости советует не выгружать модель на процессор.</p></details>
+        <details class="faq"><summary>Как проверить, загружена ли нейросеть в видеокарту?</summary><p>В Ollama выполните команду ollama ps и посмотрите столбец PROCESSOR. «100% GPU» значит, что модель целиком в видеокарте, «100% CPU» значит, что она в оперативной памяти, а смешанная запись говорит о разделении между ними.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">LM Studio. System Requirements, дата доступа 20.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Ollama. Hardware support, дата доступа 20.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama. FAQ: How can I tell if my model was loaded onto the GPU?, дата доступа 20.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">Ollama. Context length, дата доступа 20.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/cloud" rel="nofollow noopener" target="_blank">Ollama. Cloud, дата доступа 20.12.2026</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/ai/npu-devices/" rel="nofollow noopener" target="_blank">Microsoft Learn. Copilot+ PCs developer guide, дата доступа 20.12.2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="noutbuk-dlya-raboty-s-ii" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/npu-chto-eto-v-kompyutere.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/mistral-5-nano-flash-chto-umeyut.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 10 мин</span><b>Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=noutbuk-dlya-raboty-s-ii" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=noutbuk-dlya-raboty-s-ii" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=noutbuk-dlya-raboty-s-ii" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#nuzhen-li-moshchnyy" data-toc="nuzhen-li-moshchnyy">2. Нужен ли мощный ноутбук</a></li>
+    <li><a href="#lokalnye-modeli" data-toc="lokalnye-modeli">3. Требования для локальных моделей</a></li>
+    <li><a href="#videokarta" data-toc="videokarta">4. Видеокарта в ноутбуке</a></li>
+    <li><a href="#mac-ili-windows" data-toc="mac-ili-windows">5. MacBook или Windows</a></li>
+    <li><a href="#npu" data-toc="npu">6. Нужен ли NPU</a></li>
+    <li><a href="#proverit" data-toc="proverit">7. Как проверить на деле</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/skolko-operativnoy-pamyati-nuzhno-2026.png" type="image/png"/>
 </item>
 <item>
+<title>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</title>
+<link>https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html</guid>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Для облачных нейросетей мощный ноутбук не нужен: считают серверы компании. Железо важно, если запускать модели у себя. Разбираем требования LM Studio и Ollama, видеокарту, Mac или Windows, зачем NPU и как проверить ноутбук перед покупкой.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/noutbuk-dlya-raboty-s-ii.png" type="image/png"/>
+</item>
+<item>
 <title>Как включить камеру в ChatGPT: видео и показ экрана в GPT-Live-1.2</title>
 <link>https://khairovmultiverse.com/blog/kak-vklyuchit-kameru-v-chatgpt.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-vklyuchit-kameru-v-chatgpt.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Вайб-кодинг это когда программу пишет нейросеть по вашим словам, а вы не читаете код и смотрите только на результат. Разбираем, откуда взялся термин, что так можно сделать без программирования, с чего начать и какие у вайб-кодинга минусы: безопасность, деньги и личные данные.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/vayb-koding-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>NPU что это в компьютере и ноутбуке: зачем нейропроцессор и нужен ли он для нейросетей</title>
-<link>https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/npu-chto-eto-v-kompyutere.html</guid>
-<pubDate>Tue, 15 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>NPU, или нейропроцессор, это отдельный блок в процессоре для расчетов нейросетей: экономно и без интернета. Разбираем, что он делает уже сейчас, что значат 40 TOPS, в каких процессорах он есть, как найти его в Диспетчере задач и нужен ли он для ChatGPT и нейросети дома.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/npu-chto-eto-v-kompyutere.png" type="image/png"/>
 </item>
 </channel>
 </rss>
