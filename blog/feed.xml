@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/golosovoy-vvod-teksta-na-kompyutere-claude.png" type="image/png"/>
 </item>
 <item>
+<title>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</title>
+<link>https://khairovmultiverse.com/blog/gemini-helium-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-helium-chto-umeet.html</guid>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Gemini Helium это новая быстрая модель Google, вышла 18.12.2026 и уже работает в приложении Gemini, AI Studio и API. Разбираем, чем она отличается от Hydrogen и больших моделей, сколько стоит, кому доступна бесплатно и о чем Google молчит.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/gemini-helium-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть управляет компьютером: что такое computer use и как этим пользоваться</title>
 <link>https://khairovmultiverse.com/blog/neyroset-upravlyaet-kompyuterom-computer-use.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-upravlyaet-kompyuterom-computer-use.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Пересказать видео с YouTube, VK Видео или Rutube, статью и PDF умеют Яндекс Браузер с Алисой AI, ChatGPT и Gemini. Разбираем, где что работает, какие ограничения, почему пересказ ошибается и как просить краткое содержание, которое можно проверить.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-pereskaza-video-i-teksta.png" type="image/png"/>
-</item>
-<item>
-<title>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</title>
-<link>https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-sozdat-svoy-vidzhet-na-telefone.html</guid>
-<pubDate>Tue, 15 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Свой виджет на телефоне теперь можно описать словами, и нейросеть Claude соберет его сама. Разбираем новинку Anthropic от 14 декабря 2026 года: что умеют такие виджеты, как добавить их на iPhone и Android, что они видят, сколько расходуют лимита и почему врачу не стоит выводить на них данные пациентов.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-sozdat-svoy-vidzhet-na-telefone.png" type="image/png"/>
 </item>
 </channel>
 </rss>
