@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RAG что это простыми словами: как нейросеть отвечает по вашим документам</title>
+<meta name="description" content="RAG это схема, в которой нейросеть сначала ищет нужные куски в ваших документах, а потом отвечает по ним, без переобучения модели. Разбираем, как работает RAG по шагам, чем отличается от дообучения и длинного контекста, где встречается и почему ответ со ссылкой нужно проверять." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-21" />
+<meta name="updated" content="2026-12-21" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html" />
+<meta property="og:title" content="RAG простыми словами: нейросеть со шпаргалкой из ваших файлов" />
+<meta property="og:description" content="Как нейросеть находит ответ в ваших документах, чем это отличается от обучения и почему ссылка рядом с ответом еще не гарантия." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/rag-chto-eto-prostymi-slovami.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-21" />
+<meta property="article:modified_time" content="2026-12-21" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/rag-chto-eto-prostymi-slovami.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html#article",
+   "headline": "RAG что это простыми словами: как нейросеть отвечает по вашим документам",
+   "description": "RAG это схема, в которой нейросеть сначала ищет нужные куски в ваших документах, а потом отвечает по ним, без переобучения модели. Разбираем, как работает RAG по шагам, чем отличается от дообучения и длинного контекста, где встречается и почему ответ со ссылкой нужно проверять.",
+   "image": "https://khairovmultiverse.com/blog/img/rag-chto-eto-prostymi-slovami.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "RAG что это простыми словами: как нейросеть отвечает по вашим документам",
+     "item": "https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое RAG простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это режим, в котором нейросеть отвечает не только по памяти, но и по найденным документам. Сначала система ищет в базе подходящие куски текста, потом модель пишет ответ с опорой на них и, если сервис это умеет, показывает, откуда он взят. Похоже на экзамен с разрешенной шпаргалкой."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как расшифровывается RAG?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Retrieval-augmented generation, по-русски примерно «генерация, дополненная поиском» или «генерация с опорой на найденное». Термин ввели авторы научной статьи 2020 года, первый автор Патрик Льюис."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое RAG-система в ИИ-агенте?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это часть агента, которая перед действием или ответом ищет нужные сведения в базе знаний: инструкциях, документах, прошлых записях. Агент не держит все в голове, а сверяется с базой, как сотрудник со справочником."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем RAG отличается от дообучения нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "При дообучении меняются параметры самой модели, для этого нужны примеры для обучения. RAG модель не трогает: чтобы обновить сведения, меняют базу документов и ждут, пока поиск ее обработает. Для свежих и часто меняющихся данных это удобнее."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть с RAG выдумывать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Может. Поиск иногда приносит не тот фрагмент, а модель иногда неверно его пересказывает. В исследовании трех платных юридических сервисов с RAG исследователи отнесли к галлюцинациям от 17 до 33% ответов на тестовые вопросы, в зависимости от сервиса, поэтому важные цифры и цитаты нужно проверять по ссылке."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли RAG, если у нейросети большое окно контекста?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не всегда. Если документы вместе с вопросом помещаются в окно модели и остается место для ответа, их можно вставить в запрос. Anthropic для своих моделей приводит пример: база меньше 200 000 токенов, примерно 500 страниц. Для большой или постоянно растущей базы удобнее поиск."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>13</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>39</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 21 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>RAG что это простыми словами: как нейросеть отвечает по вашим документам</h1>
+        <p class="lede">Вы загружаете в нейросеть свои файлы, задаете вопрос и получаете ответ по ним, иногда с указанием источника. Один из способов подготовить такой ответ называется RAG. Разбираем, как он устроен, чем отличается от обучения модели и почему ответ со ссылкой все равно нужно проверять.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/rag-chto-eto-prostymi-slovami.png" alt="RAG что это простыми словами: как нейросеть отвечает по вашим документам, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что такое RAG</a></li>
+  <li><a href="#kak-rabotaet">Как работает RAG</a></li>
+  <li><a href="#otlichie">RAG, дообучение и длинный контекст</a></li>
+  <li><a href="#primery">Где встречается RAG</a></li>
+  <li><a href="#oshibki">Где RAG ошибается</a></li>
+  <li><a href="#dannye">Какие файлы загружать</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+
+        <div class="callout callout-main"><p>RAG (retrieval-augmented generation, генерация с опорой на найденное) это схема, в которой нейросеть сначала ищет подходящие куски в ваших документах или базе знаний, а потом пишет ответ, опираясь на них. Модель при этом не переобучают: найденный текст просто подкладывают к вашему вопросу. Так нейросеть может отвечать по свежим и внутренним данным, которых не было в ее обучении, а некоторые сервисы еще и показывают, откуда взят ответ. Ошибки RAG не отменяет: поиск может промахнуться, а модель может неверно пересказать найденное.</p></div>
+
+        <p>Представьте студента на экзамене. Можно отвечать по памяти, а можно с разрешенной шпаргалкой: найти в ней нужную страницу и пересказать своими словами. Обычный чат с нейросетью это ответ по памяти, то есть по тому, что модель запомнила при обучении. RAG это ответ со шпаргалкой, которую собрали из ваших файлов. Ниже по шагам: откуда взялся термин, как работает поиск, чем RAG отличается от дообучения и длинного контекста, где он встречается в обычных сервисах и где ломается. Опираемся на исходную научную статью, документацию OpenAI, Google, AWS и исследование Anthropic, доступные на 21 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>RAG это два шага: найти подходящие куски текста и написать ответ по ним.</li>
+          <li>Модель не переучивают. Новые документы добавляют в базу, и после обработки они участвуют в поиске.</li>
+          <li>Главный плюс: ответ по вашим документам. Некоторые сервисы еще и показывают, на какие файлы опирались.</li>
+          <li>Если база маленькая, иногда проще вставить ее в запрос целиком, без поиска.</li>
+          <li>RAG не гарантирует ответов без выдумок: в исследовании трех платных юридических сервисов с RAG исследователи отнесли к галлюцинациям от 17 до 33% ответов на тестовые вопросы, в зависимости от сервиса.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Ретривер (поиск)</dt><dd>Часть системы, которая по вопросу находит самые подходящие куски из базы.</dd>
+          <dt>Чанк (фрагмент)</dt><dd>Фрагмент документа, например абзац, страница или раздел. На такие фрагменты документ режут перед поиском.</dd>
+          <dt>Эмбеддинг</dt><dd>Числовой отпечаток смысла текста. По близости таких отпечатков ищут похожие по смыслу фрагменты.</dd>
+          <dt>Векторная база</dt><dd>Хранилище эмбеддингов, в котором поиск по смыслу идет быстро.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что такое RAG">RAG что это такое в нейросетях?</h2>
+        <p>RAG это способ дать языковой модели доступ к знаниям, которых нет у нее внутри. Термин появился в научной статье Патрика Льюиса и соавторов «Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks», ее выложили 22 мая 2020 года и приняли на конференцию NeurIPS 2020. Авторы объединили два вида памяти: знания, зашитые в саму модель при обучении, и внешнюю базу, в их работе это был поисковый индекс по Википедии. В их опытах модели с RAG давали более конкретные и точные по фактам ответы, чем выбранная для сравнения модель без внешнего поиска.</p>
+        <p>Сегодня словом RAG называют не одну модель из той статьи, а целый подход. AWS описывает его так: перед ответом модель обращается к авторитетной базе знаний за пределами своих обучающих данных. Anthropic пишет еще проще: RAG находит нужные сведения в базе знаний и добавляет их к запросу пользователя. Про то, как устроена сама языковая модель, у нас есть отдельная статья: <a href="/blog/yazykovaya-model-chto-eto.html">языковая модель, что это</a>.</p>
+
+        <h2 id="kak-rabotaet" data-short="Как работает RAG">Как работает RAG по шагам?</h2>
+        <p>Если коротко: документы заранее режут и раскладывают для поиска, а на каждый вопрос система ищет подходящие куски и отдает их модели вместе с вопросом. В описании AWS это выглядит так.</p>
+        <ol class="steps">
+          <li><strong>Подготовка базы.</strong> Документы, таблицы, страницы режут на фрагменты. Модель эмбеддингов превращает каждый фрагмент в набор чисел и складывает в векторную базу.</li>
+          <li><strong>Поиск.</strong> Ваш вопрос тоже превращают в такой набор чисел и находят в базе самые близкие по смыслу фрагменты.</li>
+          <li><strong>Дополнение запроса.</strong> Найденные фрагменты добавляют к вопросу, и все вместе уходит в языковую модель.</li>
+          <li><strong>Ответ.</strong> Модель пишет текст по найденному и, если сервис это умеет, ставит ссылки на исходные файлы.</li>
+          <li><strong>Обновление.</strong> Новые документы обрабатывают и добавляют в базу, сразу или пачками по расписанию. Модель для этого не трогают.</li>
+        </ol>
+        <p>Поиск по смыслу не единственный вариант. Anthropic напоминает про метод BM25: он ищет точные совпадения слов и выручает там, где важны номера, коды и термины, на которых поиск по смыслу может промахнуться. Многие системы совмещают оба способа. Как устроен поиск по смыслу, подробно разобрано в статье <a href="/blog/embeddingi-chto-eto.html">эмбеддинги, что это</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=rag-chto-eto-prostymi-slovami" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=rag-chto-eto-prostymi-slovami" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="otlichie" data-short="RAG, дообучение и длинный контекст">Чем RAG отличается от дообучения и от длинного контекста?</h2>
+        <p>Есть три способа дать нейросети ваши данные, и решают они разные задачи. При дообучении меняются параметры самой модели. При RAG система добавляет к вопросу найденные фрагменты, и чтобы обновить сведения в базе, дообучать модель не обязательно. Эти способы можно и сочетать. Длинный контекст означает, что модель за один раз обрабатывает много текста, и документ можно передать ей целиком, без поиска.</p>
+        <table>
+          <thead><tr><th>Способ</th><th>Что меняется</th><th>Когда подходит</th><th>Чего ждать</th></tr></thead>
+          <tbody>
+            <tr><td>RAG</td><td>Ничего в модели, растет только база документов</td><td>Много документов, они часто обновляются, нужен ответ со ссылкой</td><td>Качество зависит от поиска: не нашел нужный кусок, ответ будет неполным</td></tr>
+            <tr><td>Дообучение</td><td>Сами веса модели</td><td>Нужен особый стиль, формат или узкий навык</td><td>Нужны примеры для обучения. AWS называет переобучение базовых моделей под данные организации дорогим, а RAG более дешевым способом добавить новые данные</td></tr>
+            <tr><td>Длинный контекст</td><td>Ничего, документ идет в запрос целиком</td><td>Документы вместе с вопросом помещаются в окно модели</td><td>Пример Anthropic для своих моделей: базу меньше 200 000 токенов, это около 500 страниц, можно вставить в запрос целиком. У других моделей окно другое</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: AWS «What is RAG», Anthropic «Introducing Contextual Retrieval» (19.09.2024).</p>
+        <p>Для обычного пользователя вывод простой. Если документы вместе с вопросом помещаются в окно контекста и остается место для ответа, их можно передать целиком. Для большого архива удобнее сначала найти нужные фрагменты, это и делает RAG. Что такое токены и окно контекста, есть в статье <a href="/blog/limity-i-tokeny-neyroseti.html">лимиты и токены нейросети</a>, а про настройку ChatGPT под себя без программирования в статье <a href="/blog/kak-obuchit-neyroset-pod-sebya.html">как обучить нейросеть под себя</a>.</p>
+
+        <h2 id="primery" data-short="Где встречается RAG">Где RAG уже работает в обычных сервисах?</h2>
+        <p>По одной кнопке «загрузить файл» нельзя понять, как сервис готовит ответ: он может передать модели весь документ или сначала найти подходящие фрагменты. Но есть сервисы, которые свое устройство описывают.</p>
+        <p>Пример с открытым описанием: NotebookLM от Google. Справка Google по адресу NotebookLM на 21 декабря 2026 года называет сервис Gemini Notebook. В блокнот загружают PDF, сайты, видео с YouTube, аудио, Google Документы и Презентации, а ответы в чате строятся по этим источникам со ссылками прямо в тексте. Справка пишет, что при большом числе источников сервис сначала отбирает самые подходящие сведения под ваш вопрос и только потом собирает ответ. Такой порядок работы и есть RAG.</p>
+        <p>Для разработчиков то же самое продают как готовый инструмент. У OpenAI это file search: файлы загружают в векторное хранилище, поиск идет и по смыслу, и по ключевым словам, а ответ может содержать ссылки на исходные файлы. По документации file search на 21 декабря 2026 года один файл должен быть не больше 512 МБ и 5 миллионов токенов. Это лимиты инструмента для разработчиков, а не загрузки в чат. На таких инструментах строят ботов поддержки, поиск по внутренним инструкциям компании и <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агентов</a>, которые сверяются с документами перед действием.</p>
+
+        <h2 id="oshibki" data-short="Где RAG ошибается">Почему нейросеть с RAG все равно ошибается?</h2>
+        <p>Потому что ошибиться можно на каждом из двух шагов. Поиск может принести не тот кусок, а модель может неверно пересказать даже правильный.</p>
+        <p>Первая беда в нарезке. Anthropic приводит пример фрагмента «выручка компании выросла на 3% по сравнению с прошлым кварталом»: отрезанный от документа, он не говорит, о какой компании и каком квартале речь. Без названия компании и даты поиск может пропустить этот фрагмент или показать его в ответ на вопрос о другом квартале. В своем исследовании Anthropic добавляла к каждому фрагменту короткое пояснение из всего документа и совмещала поиск по смыслу с BM25. Считали, как часто нужный фрагмент не попадал в первые 20 результатов поиска. По сравнению с исходным методом такие промахи стали реже на 49%, а с дополнительной пересортировкой результатов на 67%. Это замер самой компании на ее наборах данных, и он про поиск, а не про точность готовых ответов.</p>
+        <p>Вторая беда в доверии к слову «без ошибок». В 2024 году Варун Магеш и соавторы проверили три платных юридических сервиса LexisNexis и Thomson Reuters на основе RAG. Поставщики подобных сервисов заявляли, что RAG избавляет от выдуманных ответов. Галлюцинаций оказалось меньше, чем у обычного чат-бота GPT-4, но исследователи отнесли к галлюцинациям от 17 до 33% ответов на тестовые вопросы, в зависимости от сервиса. Это не значит, что RAG бесполезен. Это значит, что ссылка рядом с ответом это повод открыть источник, а не повод ему поверить.</p>
+        <div class="hl-frame"><p>Ответ со ссылкой проверяют так: откройте источник и прочитайте отрывок целиком. Подтверждает ли он вывод, совпадают ли цифры, даты и условия? Подтверждения нет, значит, ответ непроверенный.</p></div>
+
+        <h2 id="dannye" data-short="Какие файлы загружать">Какие документы можно загружать в нейросеть с RAG?</h2>
+        <p>Сначала убедитесь, что вправе передать материал выбранному сервису. Это касается и файлов, и текста, который вы вставляете прямо в запрос. Сам по себе RAG ничего не говорит о том, где хранятся файлы и кто может их читать. Перед загрузкой уточните в правилах сервиса, где он хранит файлы, кто к ним имеет доступ и как их удалить.</p>
+        <p>В общедоступные сервисы не стоит загружать паспортные данные, пароли, конфиденциальные документы организации и сведения о чужом здоровье. Врачам отдельно: документы пациентов в общедоступные нейросети не загружайте. Даже если убрать имя, человека иногда можно узнать по деталям случая. Для знакомства с RAG подойдут учебники, свои конспекты, открытые клинические рекомендации или вымышленные примеры.</p>
+        <div class="callout callout-note"><p>Ответ нейросети по медицинским документам, даже со ссылкой на клинические рекомендации, не заменяет осмотр и решение врача. Это способ быстрее найти нужное место в тексте, а не способ поставить диагноз.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как пользоваться нейросетью по своим документам</h2>
+        <ul class="checklist">
+          <li>Вы вправе передать эти файлы выбранному сервису, в них нет персональных данных, паролей, документов пациентов и конфиденциальных сведений организации.</li>
+          <li>Документов немного: попробуйте вставить их в запрос целиком, поиск может и не понадобиться.</li>
+          <li>Документов много или они часто меняются: выбирайте режим с базой файлов и ссылками на источник.</li>
+          <li>Вопрос задан конкретно: с названием документа, раздела, номера или даты.</li>
+          <li>Каждую важную цифру и цитату вы открыли в источнике сами и прочитали отрывок целиком.</li>
+          <li>Нейросеть ответила без ссылки или со ссылкой не туда: считаете ответ непроверенным.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на научные работы Lewis и соавторов (2020) и Magesh и соавторов (2024), документацию OpenAI и AWS, справку Google и исследование Anthropic, доступные на 21 декабря 2026 года. Цифры об улучшении поиска это замеры самой Anthropic, а не независимая проверка. Лимиты и названия сервисов меняются с обновлениями. Медицинские сведения нейросети не заменяют осмотр, диагноз и лечение у врача.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое RAG простыми словами?</summary><p>Это режим, в котором нейросеть отвечает не только по памяти, но и по найденным документам. Сначала система ищет в базе подходящие куски текста, потом модель пишет ответ с опорой на них и, если сервис это умеет, показывает, откуда он взят. Похоже на экзамен с разрешенной шпаргалкой.</p></details>
+        <details class="faq"><summary>Как расшифровывается RAG?</summary><p>Retrieval-augmented generation, по-русски примерно «генерация, дополненная поиском» или «генерация с опорой на найденное». Термин ввели авторы научной статьи 2020 года, первый автор Патрик Льюис.</p></details>
+        <details class="faq"><summary>Что такое RAG-система в ИИ-агенте?</summary><p>Это часть агента, которая перед действием или ответом ищет нужные сведения в базе знаний: инструкциях, документах, прошлых записях. Агент не держит все в голове, а сверяется с базой, как сотрудник со справочником.</p></details>
+        <details class="faq"><summary>Чем RAG отличается от дообучения нейросети?</summary><p>При дообучении меняются параметры самой модели, для этого нужны примеры для обучения. RAG модель не трогает: чтобы обновить сведения, меняют базу документов и ждут, пока поиск ее обработает. Для свежих и часто меняющихся данных это удобнее.</p></details>
+        <details class="faq"><summary>Может ли нейросеть с RAG выдумывать?</summary><p>Может. Поиск иногда приносит не тот фрагмент, а модель иногда неверно его пересказывает. В исследовании трех платных юридических сервисов с RAG исследователи отнесли к галлюцинациям от 17 до 33% ответов на тестовые вопросы, в зависимости от сервиса, поэтому важные цифры и цитаты нужно проверять по ссылке.</p></details>
+        <details class="faq"><summary>Нужен ли RAG, если у нейросети большое окно контекста?</summary><p>Не всегда. Если документы вместе с вопросом помещаются в окно модели и остается место для ответа, их можно вставить в запрос. Anthropic для своих моделей приводит пример: база меньше 200 000 токенов, примерно 500 страниц. Для большой или постоянно растущей базы удобнее поиск.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://arxiv.org/abs/2005.11401" rel="nofollow noopener" target="_blank">Lewis P. и соавт. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020, arXiv:2005.11401</a></li>
+          <li><a href="https://aws.amazon.com/what-is/retrieval-augmented-generation/" rel="nofollow noopener" target="_blank">AWS. What is RAG (Retrieval-Augmented Generation)?, дата доступа 21.12.2026</a></li>
+          <li><a href="https://www.anthropic.com/news/contextual-retrieval" rel="nofollow noopener" target="_blank">Anthropic. Introducing Contextual Retrieval, 19.09.2024</a></li>
+          <li><a href="https://developers.openai.com/api/docs/guides/tools-file-search" rel="nofollow noopener" target="_blank">OpenAI. File search, документация API, дата доступа 21.12.2026</a></li>
+          <li><a href="https://support.google.com/notebooklm/answer/16164461?hl=en" rel="nofollow noopener" target="_blank">Google. Learn about Gemini Notebook, справка, дата доступа 21.12.2026</a></li>
+          <li><a href="https://arxiv.org/abs/2405.20362" rel="nofollow noopener" target="_blank">Magesh V. и соавт. Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools. arXiv:2405.20362, 2024</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="rag-chto-eto-prostymi-slovami" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-grafikov-i-diagramm.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</b></a>
+    <a class="rel" href="/blog/yazykovaya-model-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Языковая модель: что это простыми словами и как она отвечает на вопросы</b></a>
+    <a class="rel" href="/blog/kak-proverit-tekst-na-neyroset.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить текст на нейросеть: работают ли детекторы ИИ</b></a>
+    <a class="rel" href="/blog/embeddingi-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 10 мин</span><b>Эмбеддинги: что это простыми словами и зачем они нейросетям</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=rag-chto-eto-prostymi-slovami" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=rag-chto-eto-prostymi-slovami" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=rag-chto-eto-prostymi-slovami" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что такое RAG</a></li>
+    <li><a href="#kak-rabotaet" data-toc="kak-rabotaet">3. Как работает RAG</a></li>
+    <li><a href="#otlichie" data-toc="otlichie">4. RAG, дообучение и длинный контекст</a></li>
+    <li><a href="#primery" data-toc="primery">5. Где встречается RAG</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">6. Где RAG ошибается</a></li>
+    <li><a href="#dannye" data-toc="dannye">7. Какие файлы загружать</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

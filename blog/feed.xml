@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" type="image/png"/>
 </item>
 <item>
+<title>RAG что это простыми словами: как нейросеть отвечает по вашим документам</title>
+<link>https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>RAG это схема, в которой нейросеть сначала ищет нужные куски в ваших документах, а потом отвечает по ним, без переобучения модели. Разбираем, как работает RAG по шагам, чем отличается от дообучения и длинного контекста, где встречается и почему ответ со ссылкой нужно проверять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/rag-chto-eto-prostymi-slovami.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</title>
 <link>https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>GPU это графический процессор, CPU центральный, а видеокарта это плата с GPU. Как они делят работу, зачем GPU нейросетям, что такое CUDA-ядра и hotspot, как узнать свою видеокарту в Windows и на Mac.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/chto-takoe-gpu-i-cpu.png" type="image/png"/>
-</item>
-<item>
-<title>Память UFS что это: как она влияет на нейросети в смартфоне</title>
-<link>https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ufs-pamyat-chto-eto.html</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>UFS это встроенное хранилище телефона, а не оперативная память. Разбираем, чем отличаются UFS 2.2, 3.1, 4.0 и 5.0, что Samsung заявила о UFS 5.0 15.12.2026 и как скорость памяти влияет на нейросети на телефоне.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
