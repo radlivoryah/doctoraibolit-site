@@ -1,82 +1,9 @@
 <!doctype html>
 <html lang="en"><head>
-<script type="text/javascript">
-(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
-for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
-k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474','ym');
-ym(113066474,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
-</script>
-<script src="/en/js/cookie-consent.js" defer></script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your personal AI agent: send a request</title>
-<meta name="description" content="Find out how an AI agent can help you specifically. Send a request: we'll look at your task, send you a tailored proposal as an HTML file and have a 15-minute call.">
-<link rel="canonical" href="https://khairovmultiverse.com/en/apply/">
-<link rel="alternate" hreflang="en" href="https://khairovmultiverse.com/en/apply/">
-<link rel="alternate" hreflang="ru" href="https://khairovmultiverse.com/razbor/">
-<link rel="alternate" hreflang="x-default" href="https://khairovmultiverse.com/razbor/">
-<meta property="og:title" content="Your personal AI agent">
-<meta property="og:description" content="Find out how an agent can help you specifically: a request, a tailored proposal and a 15-minute call.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://khairovmultiverse.com/en/apply/">
-<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:image" content="https://khairovmultiverse.com/img/kmv/og-multiverse.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/theme.css"><link rel="stylesheet" href="/assets/kmv.css"><link rel="stylesheet" href="/en/assets/en.css">
-</head><body><noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute;left:-9999px" alt=""></div></noscript>
-<header><div class="wrap">
-  <a class="logo" href="/en/">Khairov's <b>Multiverse</b></a>
-  <nav aria-label="Main navigation"><a href="/en/ildar/">Ildar's Universe</a><a href="/en/zoya/">Zoya's Universe</a><a href="/en/products/">Products</a><a href="/en/podcast/">Podcast</a><a href="/blog/" hreflang="ru">Blog <span class="ru-note">(in Russian)</span></a><span class="lang-sw" aria-label="Language"><a href="/razbor/" hreflang="ru" lang="ru">RU</a><b aria-current="page">EN</b></span></nav>
-</div></header>
-
-<section id="zayavka"><div class="wrap">
-  <p class="kick">One-on-one</p>
-  <h1 class="h1s">Your personal AI <em>agent</em></h1>
-  <p class="lead">Let's have a 15-minute call and figure out how an agent can help you specifically. Before the call, we'll send you a proposal tailored to your task.</p>
-  <p class="lead">Pricing depends on the project. The proposal will describe what the agent does, how long the work will take and how much it will cost. We agree on the price before work begins. See the <a href="/docs/price.html" hreflang="ru">price list (in Russian)</a>.</p>
-  <div class="formbox">
-    <div class="msg ok" id="lead-ok" hidden><b>We've got your request</b>We'll review your task and get back to you using the contact details you provided.</div>
-    <div class="msg err" id="lead-err" role="alert" hidden></div>
-    <!-- Same receiver as the RU form /razbor/; do not change the action. -->
-    <form id="lead-form" method="post" action="https://pay.doctoraibolit.online/razbor" accept-charset="utf-8">
-      <input type="hidden" name="lang" value="en">
-      <label class="field"><span>Your name</span><input name="name" required maxlength="100" autocomplete="name"></label>
-      <label class="field"><span>Who you are and what you do</span><textarea name="job" required maxlength="500" placeholder="For example, a dentist with a two-chair practice or a salon owner with three stylists"></textarea></label>
-      <label class="field"><span>What takes up your time</span><textarea name="task" required maxlength="1000" placeholder="For example, replying to clients, managing bookings, writing blog posts or preparing reports. Describe it in your own words. We'll work it out together."></textarea></label>
-      <label class="field"><span>Your request <small>(optional)</small></span><textarea name="request" maxlength="1000" placeholder="If you already have an idea of what to hand off to an agent, describe it here"></textarea></label>
-      <label class="field"><span>Telegram or phone</span><input name="contact" required maxlength="100" placeholder="@username or a phone number with country code"></label>
-      <label class="hp" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
-      <label class="consent"><input type="checkbox" name="consent" value="yes" required>
-        <span>I <a href="/en/docs/consent.html">consent to the processing of my personal data</a> from this form so that you can contact me, review my task and send me a proposal. <a href="/en/docs/privacy.html">Privacy policy</a>.</span>
-      </label>
-      <button class="btn" type="submit" disabled>Send request</button>
-      <p class="note">Please don't include any patient or client data here. If you're using a VPN and the form won't submit, try turning off the VPN and submitting again.</p>
-    </form>
-    <div class="tg-alt" id="tg-alt"><p>Prefer Telegram? The bot will ask the same questions and get your contact details from Telegram. The bot speaks Russian.</p><a class="btn ghost" id="tg-alt-link" href="https://t.me/doctorAImetod_bot?start=zayavka-razbor-site">Send a request via Telegram <span class="ru-note">(in Russian)</span></a></div>
-  </div>
-</div></section>
-
-<section id="kak"><div class="wrap">
-  <h2>What happens next</h2>
-  <div class="grid3">
-    <div class="card"><h3>We look at your task</h3><p>We review your request and identify which routine tasks an agent could handle and which you might prefer to do yourself.</p></div>
-    <div class="card"><h3>We send a proposal</h3><p>You'll receive a tailored proposal as an HTML file explaining what the agent will do, how it will work and how long it will take.</p></div>
-    <div class="card"><h3>A 15-minute call</h3><p>We briefly answer your questions. Then it's your call whether to go ahead or not.</p></div>
-  </div>
-  <p class="cta"><a class="btn ghost" href="https://t.me/il_khairov">Talk on Telegram</a></p>
-</div></section>
-
-<footer><div class="wrap">
-  <div class="fl">
-    <p>© 2026 Khairov's Multiverse, khairovmultiverse.com</p>
-    <p>This content is for informational purposes only. It does not constitute a medical service or replace an in-person consultation with a doctor.</p>
-    <p class="docs"><a href="/en/docs/privacy.html">Privacy policy</a><a href="/docs/price.html" hreflang="ru">Prices <span class="ru-note">(in Russian)</span></a><a href="/docs/oferta.html" hreflang="ru">Public offer <span class="ru-note">(in Russian)</span></a><a href="/docs/payment.html" hreflang="ru">Payment and refunds <span class="ru-note">(in Russian)</span></a><a href="/docs/soglasie-pd.html" hreflang="ru">General consent to personal data processing <span class="ru-note">(in Russian)</span></a><a href="/en/docs/consent.html">Consent to the processing of personal data in requests</a><a href="/docs/soglashenie.html" hreflang="ru">Terms of use <span class="ru-note">(in Russian)</span></a></p>
-  </div>
-  <div class="socs">
-    <div class="soc"><b><a href="/en/ildar/">Ildar</a></b><a href="https://t.me/dr_khairov_multiverse">Telegram channel</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* on AI</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* on dentistry</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div>
-    <div class="soc"><b><a href="/en/zoya/">Zoya</a></b><a href="https://t.me/doc_khairova">Telegram channel</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div>
-  </div>
-</div><p class="meta-note">*Instagram and Threads are owned by Meta, which is designated an extremist organization and banned in Russia.</p></footer>
-<script src="/js/goals.js" defer></script>
-<script src="/en/js/lead-form.js" defer></script>
-</body></html>
+<meta charset="utf-8">
+<title>This page has moved</title>
+<link rel="canonical" href="https://khairovmultiverse.com/en/">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=/en/">
+<script>location.replace("/en/"+location.search);</script>
+</head><body><p>This page has moved: <a href="/en/">https://khairovmultiverse.com/en/</a></p></body></html>

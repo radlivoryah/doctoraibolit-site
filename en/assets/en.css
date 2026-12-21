@@ -15,5 +15,16 @@
 /* Podcast page header: keep the CTA pill on one line on phones. */
 .hdr-cta{white-space:nowrap}
 @media (max-width:420px){.hdr-cta{padding:6px 10px;font-size:13px}}
-/* Links inside lead paragraphs (price list on /en/apply/) must look like links. */
+/* Links inside lead paragraphs must look like links. */
 .lead a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* Paid products not yet in English (21.12): kmv .badge + a muted line, no link. */
+.soon .badge{margin:6px 0 4px}
+.soon-note{display:block;color:var(--mut,#9AA8AE);font-size:13px;font-weight:500;margin:0}
+.card.soon .soon-note{margin-top:auto}
+.ri.soon:hover b{color:inherit}
+.site-footer .soon{display:block;color:var(--text)}
+.site-footer .soon .badge{display:table;font-size:11px;font-weight:700;letter-spacing:.5px;color:#2BD4A0;
+  border:1px dashed #2BD4A0;border-radius:20px;padding:1px 8px;margin:4px 0 2px}
+.site-footer .soon-note{color:var(--muted,#9AA8AE);font-size:12px}
+/* Podcast: guest line links to Telegram in the accent color. */
+#zayavka .lead a{color:var(--acc)}
