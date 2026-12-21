@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Субагенты: что это такое и как ИИ-агент делит работу между помощниками</title>
+<meta name="description" content="Субагент это помощник, которого главный нейросетевой агент запускает под отдельную задачу в своем контексте и с отчетом в виде сводки. Разбираем, зачем они нужны, как устроены в Claude Code, Codex и ChatGPT, сколько токенов тратят и когда лучше без них." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-21" />
+<meta name="updated" content="2026-12-21" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/subagenty-chto-eto.html" />
+<meta property="og:title" content="Субагенты: зачем нейросети помощники и во что они обходятся" />
+<meta property="og:description" content="Что такое субагенты в Claude Code, Codex и ChatGPT, когда они ускоряют работу и почему с ними быстрее кончается лимит." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/subagenty-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/subagenty-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-21" />
+<meta property="article:modified_time" content="2026-12-21" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/subagenty-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/subagenty-chto-eto.html#article",
+   "headline": "Субагенты: что это такое и как ИИ-агент делит работу между помощниками",
+   "description": "Субагент это помощник, которого главный нейросетевой агент запускает под отдельную задачу в своем контексте и с отчетом в виде сводки. Разбираем, зачем они нужны, как устроены в Claude Code, Codex и ChatGPT, сколько токенов тратят и когда лучше без них.",
+   "image": "https://khairovmultiverse.com/blog/img/subagenty-chto-eto.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/subagenty-chto-eto.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Субагенты: что это такое и как ИИ-агент делит работу между помощниками",
+     "item": "https://khairovmultiverse.com/blog/subagenty-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Субагенты это что такое в нейросетях?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это помощники, которых главный агент запускает под отдельные подзадачи. У каждого свое контекстное окно, инструкции и набор инструментов. Работу он делает у себя, а главному агенту возвращает итог."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем субагент отличается от агента?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По сути это тоже агент, но запущенный другим агентом под конкретную часть работы. Обычно он начинает с чистого контекста: в Claude Code такой помощник не видит историю вашего разговора и получает все нужное в задании от главного агента. Исключение: ответвление (fork) разговора."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как создать субагента в Claude Code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Попросите Claude Code создать его или сделайте файл сами в папке ~/.claude/agents/ (для всех проектов) либо в .claude/agents/ внутри проекта. В начале файла указывают имя, описание, разрешенные инструменты и модель, ниже инструкции. По описанию Claude решает, когда отдать задачу этому помощнику."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как запустить субагентов в Codex?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Попросите прямо: «запусти двух агентов», «раздели работу параллельно», «по одному агенту на пункт». По документации OpenAI текущие версии Codex включают субагентов по умолчанию, а в терминальной версии команда /subagents показывает их потоки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему с субагентами быстрее кончается лимит?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Каждый помощник сам обращается к модели и инструментам, поэтому токенов уходит больше. В Claude Code его запросы идут в те же лимиты, что и основной разговор. По данным Anthropic, системы из нескольких агентов тратят примерно в 15 раз больше токенов, чем обычный чат."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое мультиагентная система?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это схема, где над одной задачей работают несколько агентов. Частый вариант: главный агент делит задачу, раздает куски субагентам и собирает их выводы в один ответ. Anthropic называет эту схему «оркестратор и исполнители»."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>13</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>37</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 12 мин · обновлено 21 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Субагенты: что это такое и как ИИ-агент делит работу между помощниками</h1>
+        <p class="lede">В Claude Code, Codex и ChatGPT появилось слово «субагенты», и в окне агента вдруг бегут сразу несколько потоков работы. Разбираем по документации разработчиков, что это за помощники, зачем главный агент их запускает, во что это обходится по токенам и когда лучше обойтись без них.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/subagenty-chto-eto.png" alt="Субагенты: что это такое и как ИИ-агент делит работу между помощниками, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что такое субагент</a></li>
+  <li><a href="#zachem">Зачем они нужны</a></li>
+  <li><a href="#claude-code">Субагенты в Claude Code</a></li>
+  <li><a href="#codex-chatgpt">Codex и ChatGPT</a></li>
+  <li><a href="#tokeny">Сколько стоят и когда не нужны</a></li>
+  <li><a href="#zadacha">Как поставить задачу</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+
+
+        <div class="callout callout-main"><p>Субагент это помощник, которого главный нейросетевой агент запускает под отдельную часть задачи. У него свое контекстное окно, свои инструкции и свой набор инструментов, а назад он приносит не всю черновую работу, а короткую сводку. Так главный агент не захламляет свою память логами, поиском и чужими файлами и может вести несколько независимых направлений параллельно. Цена у этого есть: каждый субагент сам обращается к модели и инструментам, поэтому при сопоставимой задаче такая схема расходует больше токенов, чем один агент. В Claude Code субагенты есть встроенные и свои, в Codex и ChatGPT их обычно запускают прямой просьбой.</p></div>
+
+        <p>Ниже: чем субагент отличается от просто агента, что он дает на деле, как устроены субагенты в Claude Code, Codex и ChatGPT, сколько они «съедают» и как поставить им задачу, чтобы они не делали одно и то же. Опираемся на документацию Anthropic и OpenAI и на инженерные статьи Anthropic, доступные на 21 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Субагент работает в собственном контексте и возвращает главному агенту сводку, а не сырой результат.</li>
+          <li>Польза: главный разговор не забивается лишним, независимые части задачи идут одновременно, помощнику можно урезать инструменты.</li>
+          <li>Минус: токенов уходит больше. По данным Anthropic, системы из нескольких агентов тратят примерно в 15 раз больше токенов, чем обычный чат.</li>
+          <li>Подходят задачи, которые хорошо делятся на независимые куски: поиск, сравнение, разбор логов, проверка. Плохо подходят задачи, где все части тесно связаны.</li>
+          <li>Субагенту нужна четкая постановка: цель, формат ответа, источники и границы. Без нее помощники дублируют друг друга.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Субагент</dt><dd>Помощник, которого главный агент запускает для отдельной задачи. Работает в своем контексте и возвращает итог.</dd>
+          <dt>Оркестратор</dt><dd>Главный агент, который делит задачу на части, раздает их помощникам и собирает результаты в один ответ.</dd>
+          <dt>Контекстное окно</dt><dd>Объем текста, который модель держит в голове за один раз: ваши сообщения, файлы, результаты поиска и команд.</dd>
+          <dt>Мультиагентная система</dt><dd>Схема, в которой над одной задачей работают несколько агентов, обычно главный и его помощники.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что такое субагент">Субагенты это что такое простыми словами?</h2>
+        <p>Это отдельный агент со своим контекстом, которому главный агент поручает одну подзадачу. В документации Claude Code субагенты так и описаны: специализированные помощники для определенных типов задач, у каждого свое контекстное окно, свой системный промпт, свой доступ к инструментам и те же правила разрешений, что и у вас. В документации OpenAI для Codex и ChatGPT схема та же: главный агент запускает специализированных агентов параллельно и потом собирает их результаты в один ответ.</p>
+        <p>Если вы уже знаете, <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">чем ИИ-агент отличается от чат-бота</a>, то субагент это следующий шаг. Агент сам выполняет шаги задачи, а агент с субагентами еще и решает, какие шаги отдать помощникам. В инженерной статье Anthropic об устройстве агентов эта схема называется «оркестратор и исполнители»: центральная модель на ходу делит задачу, раздает куски исполнителям и сводит их результаты.</p>
+        <p>Главное отличие от обычного разговора с нейросетью в том, что обычный субагент начинает с чистого листа. Claude Code пишет, что субагент не видит историю вашего разговора, уже вызванные навыки и файлы, которые прочитал главный агент: все нужное главный агент передает в сообщении с заданием. Исключение там одно: ответвление (fork) текущего разговора, которое продолжает его с уже накопленным контекстом.</p>
+
+        <h2 id="zachem" data-short="Зачем они нужны">Зачем агенту субагенты, если он может все сам?</h2>
+        <p>Чтобы не утонуть в собственном черновике. Пока агент ищет по файлам, гоняет тесты или читает логи, все это оседает в его контекстном окне. OpenAI в документации Codex называет два эффекта: полезная информация теряется под шумом промежуточного вывода, а качество работы падает, когда чат заполняется малополезными деталями. Субагент делает шумную часть у себя и отдает главному только выжимку.</p>
+        <p>Документация Claude Code перечисляет, что еще дают субагенты:</p>
+        <ul>
+          <li>сохраняют контекст: поиск и реализация не попадают в основной разговор;</li>
+          <li>позволяют ограничить инструменты: помощнику, который только читает, можно не давать права редактировать файлы;</li>
+          <li>переиспользуются: субагент, описанный на уровне пользователя, доступен во всех проектах;</li>
+          <li>специализируются: у каждого свой промпт под узкую задачу;</li>
+          <li>экономят: простую работу можно отдать более быстрой и дешевой модели.</li>
+        </ul>
+        <p>Отдельный плюс это параллельность. Если надо изучить три независимых вопроса, три помощника сделают это одновременно, а главный агент потом сведет выводы. Anthropic пишет, что в их внутреннем тесте исследовательских задач связка из главного агента Claude Opus 4 и субагентов Claude Sonnet 4 показала результат на 90,2% лучше, чем один Claude Opus 4 (статья от 13 июня 2025 года). Речь о результате теста, а не о скорости, и это измерение самой компании на ее собственном наборе задач: переносить цифру на любую работу нельзя.</p>
+
+        <div class="hl-frame"><p>Субагент полезен не тем, что он умнее, а тем, что у него чистая голова. Главный агент держит цель и решения, помощники копаются в деталях и приносят короткий итог.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 2 499 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=subagenty-chto-eto" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=subagenty-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="claude-code" data-short="Субагенты в Claude Code">Как работают субагенты в Claude Code?</h2>
+        <p>В Claude Code субагенты есть из коробки, и агент сам решает, когда их позвать. Встроенных несколько. Explore ищет и разбирается в коде, и инструментов правки и записи файлов (Edit, Write, NotebookEdit) у него нет, хотя командная строка и подключенные MCP-инструменты остаются. Plan помогает составить план в режиме планирования. General-purpose берет сложные многошаговые задачи, где нужно и искать, и менять.</p>
+        <p>Можно описать и своего помощника. Это обычный файл в папке <code>~/.claude/agents/</code> (личный, для всех проектов) или в папке <code>.claude/agents/</code> внутри конкретного проекта. В начале файла указывают имя, описание, список разрешенных инструментов и модель, ниже идут инструкции. Документация советует писать описание коротко и ясно: по нему Claude решает, кому отдать задачу. Есть и вариант попроще: попросить Claude Code самому создать нужного субагента и потом проверить получившийся файл.</p>
+        <p>Несколько цифр из той же документации. По умолчанию в одной сессии одновременно могут работать не меньше 20 субагентов. Субагент может запускать своих помощников, но не глубже трех уровней ниже основного разговора. Запросы субагентов идут в те же лимиты, что и ваш основной разговор.</p>
+        <div class="callout callout-note"><p>Субагенты не заменяют навыки. Документация Claude Code советует брать навык, когда нужен повторяемый промпт или порядок работы прямо в основном разговоре, а субагента, когда работу лучше вынести в отдельный контекст.</p></div>
+
+        <h2 id="codex-chatgpt" data-short="Codex и ChatGPT">Как включить субагентов в Codex и ChatGPT?</h2>
+        <p>Обычно попросить словами. В документации OpenAI сказано, что текущие версии Codex включают работу с субагентами по умолчанию, а их активность видна в приложении ChatGPT для компьютера, в терминальной версии Codex и в расширении для редактора кода. Локальные версии Codex запускают помощников, когда вы просите об этом прямо или когда этого требуют инструкции проекта в файле AGENTS.md или в навыке. В терминальной версии команда <code>/subagents</code> показывает потоки помощников и позволяет переключаться между ними.</p>
+        <p>В ChatGPT, по той же документации, субагенты доступны подходящим аккаунтам, и на большинстве уровней «интеллекта» делегирование тоже нужно просить явно. На уровне Ultra, который есть не у всех аккаунтов и моделей, ChatGPT может сам решить, что параллельные помощники заметно ускорят работу или улучшат результат. Сведений о доступности этих функций в России в документации нет.</p>
+        <p>OpenAI приводит формулировки вроде «запусти двух агентов», «раздели эту работу параллельно», «по одному агенту на пункт». Если модель и уровень рассуждений помощнику не заданы, он берет те же, что у главного агента.</p>
+
+        <h2 id="tokeny" data-short="Сколько стоят и когда не нужны">Сколько токенов тратят субагенты и когда они не нужны?</h2>
+        <p>Больше, чем один агент, и это прямо написано у обоих разработчиков. OpenAI: каждый субагент сам работает с моделью и инструментами, поэтому такая схема тратит больше токенов, чем сравнимая работа одного агента. Anthropic приводит свои цифры: агенты обычно тратят примерно в 4 раза больше токенов, чем обычный чат, а системы из нескольких агентов примерно в 15 раз больше. В Claude Code запросы помощников учитываются в том же лимите, что и основной разговор, поэтому его можно исчерпать быстрее. Как устроены <a href="/blog/limity-i-tokeny-neyroseti.html">лимиты и токены</a>, мы разбирали отдельно.</p>
+        <p>Поэтому субагенты оправданы там, где задача того стоит. Anthropic пишет, что плохо подходят задачи, где всем агентам нужен общий контекст или много взаимных зависимостей, и что в большинстве задач по программированию по-настоящему параллельных кусков меньше, чем в исследовательских. В более ранней статье компания советует начинать с самого простого решения и усложнять, только когда это нужно.</p>
+        <p>Claude Code называет случаи, когда лучше остаться в основном разговоре:</p>
+        <ul>
+          <li>задача требует частых уточнений туда и обратно;</li>
+          <li>этапы плотно связаны общим контекстом, например план, реализация и проверка;</li>
+          <li>нужна быстрая точечная правка;</li>
+          <li>важна скорость: субагенту, который не является ответвлением разговора, нужно время, чтобы собрать контекст заново.</li>
+        </ul>
+        <p>OpenAI добавляет осторожность с параллельной записью: когда несколько агентов одновременно правят код, растет риск конфликтов. Для начала компания советует отдавать помощникам задачи в основном на чтение: исследование кода, тесты, сортировку задач, пересказ.</p>
+
+        <h2 id="zadacha" data-short="Как поставить задачу">Как поставить задачу субагентам, чтобы они не дублировали друг друга?</h2>
+        <p>Расписать каждому его кусок и формат ответа. Anthropic описывает свою ошибку на старте: главный агент давал помощникам короткие задания вроде «изучи дефицит полупроводников», и в итоге один разбирал кризис автомобильных чипов 2021 года, а двое других дублировали друг друга, изучая поставки 2025 года. По выводу компании, каждому субагенту нужны цель, формат результата, подсказка по инструментам и источникам и четкие границы задачи.</p>
+        <ol class="steps">
+          <li>Проверьте, делится ли задача на независимые части. Если нет, отдайте ее одному агенту.</li>
+          <li>Назовите части и число помощников: «один субагент на каждый из трех вариантов».</li>
+          <li>Каждому задайте цель, источники и что не трогать.</li>
+          <li>Скажите, ждать ли всех перед продолжением и в каком виде вернуть итог: список, таблица, ссылки.</li>
+          <li>Прочитайте сводку и проверьте выводы, прежде чем на них опираться.</li>
+        </ol>
+        <p>OpenAI в документации дает похожий пример: проверить ветку кода тремя помощниками, по одному на безопасность, пробелы в тестах и удобство сопровождения, дождаться всех и свести находки по категориям. По тому же принципу можно сравнивать несколько программ, тарифов или моделей. Масштаб тоже стоит подбирать: в исследовательской системе Anthropic простой поиск факта делает один агент за 3-10 вызовов инструментов, для прямого сравнения могут понадобиться 2-4 субагента, а для сложного исследования больше десяти.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: запускать ли субагентов</h2>
+        <ul class="checklist">
+          <li>Задача делится на части, которые можно делать независимо друг от друга.</li>
+          <li>Промежуточной работы много: поиск, логи, тесты, чтение длинных документов.</li>
+          <li>У каждого помощника есть цель, источники, границы и формат ответа.</li>
+          <li>Помощникам, которые только читают, не даны права на правку файлов.</li>
+          <li>Вы готовы к тому, что токенов уйдет больше, чем при работе одного агента.</li>
+          <li>Итоговую сводку вы проверите сами, прежде чем действовать по ней.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на документацию Claude Code о субагентах, документацию OpenAI о субагентах в Codex и ChatGPT и инженерные статьи Anthropic о мультиагентной исследовательской системе и об устройстве агентов, доступные на 21 декабря 2026 года. Цифры эффективности и расхода токенов это данные самих компаний. Функции и лимиты меняются с обновлениями, перед работой сверяйтесь с актуальной документацией.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Субагенты это что такое в нейросетях?</summary><p>Это помощники, которых главный агент запускает под отдельные подзадачи. У каждого свое контекстное окно, инструкции и набор инструментов. Работу он делает у себя, а главному агенту возвращает итог.</p></details>
+        <details class="faq"><summary>Чем субагент отличается от агента?</summary><p>По сути это тоже агент, но запущенный другим агентом под конкретную часть работы. Обычно он начинает с чистого контекста: в Claude Code такой помощник не видит историю вашего разговора и получает все нужное в задании от главного агента. Исключение: ответвление (fork) разговора.</p></details>
+        <details class="faq"><summary>Как создать субагента в Claude Code?</summary><p>Попросите Claude Code создать его или сделайте файл сами в папке ~/.claude/agents/ (для всех проектов) либо в .claude/agents/ внутри проекта. В начале файла указывают имя, описание, разрешенные инструменты и модель, ниже инструкции. По описанию Claude решает, когда отдать задачу этому помощнику.</p></details>
+        <details class="faq"><summary>Как запустить субагентов в Codex?</summary><p>Попросите прямо: «запусти двух агентов», «раздели работу параллельно», «по одному агенту на пункт». По документации OpenAI текущие версии Codex включают субагентов по умолчанию, а в терминальной версии команда /subagents показывает их потоки.</p></details>
+        <details class="faq"><summary>Почему с субагентами быстрее кончается лимит?</summary><p>Каждый помощник сам обращается к модели и инструментам, поэтому токенов уходит больше. В Claude Code его запросы идут в те же лимиты, что и основной разговор. По данным Anthropic, системы из нескольких агентов тратят примерно в 15 раз больше токенов, чем обычный чат.</p></details>
+        <details class="faq"><summary>Что такое мультиагентная система?</summary><p>Это схема, где над одной задачей работают несколько агентов. Частый вариант: главный агент делит задачу, раздает куски субагентам и собирает их выводы в один ответ. Anthropic называет эту схему «оркестратор и исполнители».</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://code.claude.com/docs/en/sub-agents" rel="nofollow noopener" target="_blank">Claude Code Docs. Create custom subagents, дата доступа 21.12.2026</a></li>
+          <li><a href="https://learn.chatgpt.com/docs/agent-configuration/subagents" rel="nofollow noopener" target="_blank">OpenAI. Subagents (ChatGPT и Codex), дата доступа 21.12.2026</a></li>
+          <li><a href="https://www.anthropic.com/engineering/multi-agent-research-system" rel="nofollow noopener" target="_blank">Anthropic Engineering. How we built our multi-agent research system, 13.06.2025</a></li>
+          <li><a href="https://www.anthropic.com/engineering/building-effective-agents" rel="nofollow noopener" target="_blank">Anthropic Engineering. Building effective agents, 19.12.2024</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="subagenty-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+    <a class="rel" href="/blog/kak-obuchit-neyroset-pod-sebya.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Как обучить нейросеть под себя и свои задачи без программирования</b></a>
+    <a class="rel" href="/blog/neyroset-upravlyaet-kompyuterom-computer-use.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Нейросеть управляет компьютером: что такое computer use и как этим пользоваться</b></a>
+    <a class="rel" href="/blog/vayb-koding-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Вайб-кодинг что это такое простыми словами: с чего начать и какие минусы</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=subagenty-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Индивидуально">
+  <div><span class="when">Индивидуально</span>
+    <h2>Твой персональный агент</h2>
+    <p>Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</p></div>
+  <div><a class="btn" href="/razbor/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=subagenty-chto-eto" data-goal="lead_block">Оставить заявку</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/razbor/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=subagenty-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Индивидуально</span><b>Твой персональный агент</b><span class="txt">Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</span></span>
+  <span class="btn">Оставить заявку</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что такое субагент</a></li>
+    <li><a href="#zachem" data-toc="zachem">3. Зачем они нужны</a></li>
+    <li><a href="#claude-code" data-toc="claude-code">4. Субагенты в Claude Code</a></li>
+    <li><a href="#codex-chatgpt" data-toc="codex-chatgpt">5. Codex и ChatGPT</a></li>
+    <li><a href="#tokeny" data-toc="tokeny">6. Сколько стоят и когда не нужны</a></li>
+    <li><a href="#zadacha" data-toc="zadacha">7. Как поставить задачу</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
