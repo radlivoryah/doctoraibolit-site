@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть</title>
+<meta name="description" content="Процессор, оперативная память и разрядность Windows видны в «Параметры», «Система», «О системе», видеопамять в диспетчере задач. Разбираем, где смотреть характеристики в Windows 10, 11 и на Mac и с какими требованиями LM Studio и Ollama их сравнить, чтобы понять, потянет ли компьютер нейросеть." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-21" />
+<meta name="updated" content="2026-12-21" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-uznat-harakteristiki-kompyutera.html" />
+<meta property="og:title" content="Потянет ли ваш компьютер нейросеть: где смотреть цифры" />
+<meta property="og:description" content="Где в Windows и на Mac найти процессор, память и видеопамять и с какими требованиями их сравнить перед установкой локальной нейросети." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-uznat-harakteristiki-kompyutera.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-uznat-harakteristiki-kompyutera.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-21" />
+<meta property="article:modified_time" content="2026-12-21" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-uznat-harakteristiki-kompyutera.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-uznat-harakteristiki-kompyutera.html#article",
+   "headline": "Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть",
+   "description": "Процессор, оперативная память и разрядность Windows видны в «Параметры», «Система», «О системе», видеопамять в диспетчере задач. Разбираем, где смотреть характеристики в Windows 10, 11 и на Mac и с какими требованиями LM Studio и Ollama их сравнить, чтобы понять, потянет ли компьютер нейросеть.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-uznat-harakteristiki-kompyutera.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-uznat-harakteristiki-kompyutera.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть",
+     "item": "https://khairovmultiverse.com/blog/kak-uznat-harakteristiki-kompyutera.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как узнать характеристики своего ноутбука на Windows 11?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Так же, как у настольного компьютера: правой кнопкой по «Пуску», «Параметры», «Система», «О системе». В блоке «Характеристики устройства» будут процессор, оперативная память и разрядность системы. Видеокарту и ее память смотрите в диспетчере задач на вкладке «Производительность»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как узнать, сколько видеопамяти на видеокарте?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Откройте диспетчер задач клавишами Ctrl+Shift+Esc, вкладку «Производительность» и выберите видеокарту в списке слева. У отдельной видеокарты ее собственная память подписана как выделенная память графического процессора. Общую память к ней не прибавляйте, это часть оперативной. У встроенной графики выделенная память, если она есть, тоже берется из оперативной."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько оперативной памяти нужно, чтобы запустить нейросеть на компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от модели и программы. LM Studio рекомендует от 16 ГБ оперативной памяти на Windows и на Mac, а на Mac с 8 ГБ советует ограничиться небольшими моделями и умеренной длиной контекста. Чем больше модель, тем больше памяти ей нужно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить нейросеть на компьютере без видеокарты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Ollama можно запустить модель на процессоре, если ей хватает оперативной памяти. После загрузки выполните команду ollama ps: значение 100% CPU означает, что модель целиком находится в оперативной памяти. Ollama для лучшей скорости советует не выгружать модель на процессор, поэтому без видеокарты начинают с небольших моделей."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Подойдет ли старый Mac с процессором Intel для локальной нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для LM Studio нет: программа поддерживает только Mac с чипами Apple серии M и macOS 14 или новее. Проверить, что у вас, можно в окне «Об этом Mac»: на Mac с чипом Apple там строка «Чип», на Mac с Intel строка «Процессор»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько места на диске занимает локальная нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для установки Ollama в Windows нужно не меньше 4 ГБ свободного места, а модели требуют места отдельно: большие, по словам Ollama, занимают десятки и даже сотни гигабайт. Перед загрузкой проверьте размер файла выбранной модели. Если на системном диске места мало, Ollama позволяет хранить модели в другом месте."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>12</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>37</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 21 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть</h1>
+        <p class="lede">Собрались поставить нейросеть на свой компьютер и не помните, сколько в нем памяти и какая видеокарта? Показываем, где в Windows 10, 11 и на Mac проверить процессор, оперативную память, видеокарту и свободное место и какие из этих цифр решают, запустится ли модель.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-uznat-harakteristiki-kompyutera.png" alt="Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#windows">Windows 10 и 11</a></li>
+  <li><a href="#videokarta">Видеокарта и видеопамять</a></li>
+  <li><a href="#dxdiag">dxdiag и подробный отчет</a></li>
+  <li><a href="#mac">Характеристики Mac</a></li>
+  <li><a href="#potyanet">Потянет ли нейросеть</a></li>
+  <li><a href="#npu">Нужен ли NPU</a></li>
+  <li><a href="#slabyy">Если компьютер не тянет</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+
+
+        <div class="callout callout-main"><p>В Windows 10 и 11 основные характеристики собраны в одном месте: правой кнопкой по «Пуску», затем «Параметры», «Система», «О системе». Там видно процессор, объем оперативной памяти и разрядность системы. Видеокарту и ее собственную память удобнее смотреть в диспетчере задач на вкладке «Производительность», а свободное место на диске в разделе хранилища. На Mac чип и память видны в меню Apple, пункт «Об этом Mac», а хранилище и подробный отчет об оборудовании открываются из «Системных настроек», раздел «Основные», «Об этом Mac». Чтобы понять, потянет ли компьютер нейросеть локально, эти цифры сравнивают с системными требованиями программы, например LM Studio рекомендует от 16 ГБ оперативной памяти и от 4 ГБ видеопамяти на Windows.</p></div>
+
+        <p>Ниже по шагам: где в Windows и на Mac смотреть процессор, память и видеокарту, какие цифры важны именно для нейросетей и с чем их сравнивать. Опираемся на справку Microsoft и Apple и на требования LM Studio и Ollama, доступные на 21 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Процессор, оперативная память и разрядность Windows: «Параметры», «Система», «О системе», блок «Характеристики устройства».</li>
+          <li>Видеокарта и ее выделенная память: диспетчер задач (Ctrl+Shift+Esc), вкладка «Производительность», пункт графического процессора.</li>
+          <li>Для локальных нейросетей сильнее всего ограничивают оперативная память и видеопамять: LM Studio на Windows рекомендует от 16 ГБ оперативной памяти и от 4 ГБ выделенной видеопамяти.</li>
+          <li>Для LM Studio на Windows с процессором x64 нужна поддержка набора инструкций AVX2, ноутбуки на Snapdragon X Elite программа тоже поддерживает. На Mac нужен чип Apple серии M и macOS 14 или новее, Mac с процессором Intel она не поддерживает.</li>
+          <li>Модели занимают место отдельно от программы: Ollama предупреждает, что большие языковые модели могут весить десятки и сотни гигабайт.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Оперативная память (ОЗУ)</dt><dd>Быстрая память, в которой работают запущенные программы. В Ollama модель может находиться целиком в видеопамяти, целиком в оперативной памяти или частично там и там.</dd>
+          <dt>Видеопамять (VRAM)</dt><dd>Собственная память видеокарты. В диспетчере задач Windows она называется выделенной памятью графического процессора.</dd>
+          <dt>AVX2</dt><dd>Набор инструкций процессора. LM Studio на компьютерах с x64-процессором требует его поддержку.</dd>
+          <dt>NPU</dt><dd>Нейропроцессор, отдельный блок для задач нейросетей. Microsoft называет порог 40 TOPS, нужный многим новым функциям Windows.</dd>
+        </dl>
+
+        <h2 id="windows" data-short="Windows 10 и 11">Как узнать характеристики компьютера в Windows 10 и 11?</h2>
+        <p>Через окно «О системе», без сторонних программ. Microsoft описывает один и тот же путь для Windows 10 и 11:</p>
+        <ol class="steps">
+          <li>Нажмите правой кнопкой мыши на «Пуск» и выберите «Параметры».</li>
+          <li>Откройте «Система», затем «О системе».</li>
+          <li>В блоке «Характеристики устройства» посмотрите процессор, объем установленной оперативной памяти и тип системы: 32 или 64 разряда.</li>
+          <li>Ниже, в блоке «Характеристики Windows», указаны выпуск и версия системы.</li>
+        </ol>
+        <p>Свободное место на диске показано в разделе хранилища: «Параметры», «Система», дальше пункт про хранилище (в русской Windows 11 он называется «Память»). Если дисков несколько, Microsoft советует открыть дополнительные параметры хранилища и пункт про использование памяти на других дисках: там видно все диски сразу. Названия пунктов в разных сборках Windows могут немного отличаться, но путь через «Систему» один и тот же.</p>
+        <p>Есть и способ для тех, кто не боится командной строки: команда <code>systeminfo</code>. По описанию Microsoft, она выводит сведения о системе и железе, включая объем оперативной памяти, место на диске и сетевые карты.</p>
+
+        <h2 id="videokarta" data-short="Видеокарта и видеопамять">Как узнать, какая видеокарта и сколько у нее видеопамяти?</h2>
+        <p>Быстрее всего в диспетчере задач. Нажмите Ctrl+Shift+Esc, откройте вкладку «Производительность» и выберите в левом списке графический процессор, у Windows он подписан как GPU 0, GPU 1 и так далее. Справа вверху будет название видеокарты, а ниже графики памяти.</p>
+        <p>Памяти там два вида, и путать их не стоит. Microsoft объясняет так: выделенная память у отдельной видеокарты это ее собственная видеопамять, та, что физически стоит на плате. Общая память это обычная оперативная память, которой по очереди пользуются и процессор, и видеокарта. Для оценки, потянет ли компьютер нейросеть, смотрите на выделенную память: именно ее называют VRAM в требованиях программ.</p>
+        <div class="callout callout-note"><p>У встроенной графики, которая живет внутри процессора, своей памяти обычно нет или почти нет: она берет оперативную. Поэтому в ноутбуке без отдельной видеокарты в диспетчере задач может стоять крошечная выделенная память и большая общая. Это нормально, просто в таком случае главная цифра для нейросети это объем оперативной памяти.</p></div>
+        <p>Если в списке две видеокарты, встроенная и отдельная, для нейросетей важна отдельная. Как узнать ее точную модель и проверить, что она исправна, подробно разобрано в статье <a href="/blog/chto-takoe-gpu-i-cpu.html">про GPU и процессор</a>.</p>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kak-uznat-harakteristiki-kompyutera" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="dxdiag" data-short="dxdiag и подробный отчет">Как посмотреть подробные характеристики через dxdiag?</h2>
+        <p>Наберите <code>dxdiag</code> в поиске на панели задач и откройте найденную программу. Это средство диагностики DirectX, встроенное в Windows. На вкладке «Система» в разделе сведений о системе Microsoft предлагает смотреть версию DirectX, а вкладка «Экран» относится к видеокарте: в ее разделе драйверов указана модель драйвера.</p>
+        <p>При первом запуске программа может спросить, проверить ли цифровые подписи драйверов. Microsoft советует согласиться: так проверяется, что драйверы подписаны издателем. Модель драйвера пригодится, если диспетчер задач не показывает видеокарту: Microsoft пишет, что для старых драйверов поколения WDDM 1.x данных о видеокарте в диспетчере задач нет.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kak-uznat-harakteristiki-kompyutera" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="mac" data-short="Характеристики Mac">Как посмотреть характеристики MacBook и другого Mac?</h2>
+        <p>Откройте меню Apple в углу экрана и выберите «Об этом Mac». Там сразу видно главное для нейросетей: чип или процессор и объем памяти. Apple уточняет простой признак: на Mac с чипом Apple в этом окне есть строка «Чип» с названием чипа, а на Mac с Intel строка «Процессор» с названием процессора Intel.</p>
+        <p>Подробнее: «Системные настройки», «Основные», «Об этом Mac», кнопка «Системный отчет». Apple пишет, что в отчете собраны сведения об установленном и подключенном оборудовании, сетевых подключениях и программах. Свободное место на диске открывается там же кнопкой настроек хранилища.</p>
+        <p>Для нейросетей этот признак важен: LM Studio работает на Mac только с чипами Apple серии M и macOS 14 или новее, а Mac с процессором Intel программа не поддерживает. Дальше смотрите на строку с объемом памяти: для Mac LM Studio рекомендует от 16 ГБ и пишет, что на Mac с 8 ГБ стоит ограничиться небольшими моделями и умеренной длиной контекста.</p>
+
+        <h2 id="potyanet" data-short="Потянет ли нейросеть">Потянет ли компьютер нейросеть: с чем сравнить цифры?</h2>
+        <p>С системными требованиями той программы, в которой вы собираетесь запускать модель. У двух популярных программ для локальных нейросетей они опубликованы, и сравнить с ними цифры из окна «О системе» и диспетчера задач несложно.</p>
+        <table>
+          <thead><tr><th>Что смотреть</th><th>Где в Windows</th><th>Что пишут LM Studio и Ollama</th></tr></thead>
+          <tbody>
+            <tr><td>Оперативная память</td><td>«О системе», «Установленная оперативная память»</td><td>LM Studio: рекомендуется от 16 ГБ</td></tr>
+            <tr><td>Выделенная видеопамять</td><td>Диспетчер задач, «Производительность», GPU</td><td>LM Studio: рекомендуется от 4 ГБ</td></tr>
+            <tr><td>Процессор</td><td>«О системе», строка «Процессор»</td><td>LM Studio: для x64 нужна поддержка AVX2; поддерживаются и ноутбуки на Snapdragon X Elite</td></tr>
+            <tr><td>Версия Windows</td><td>«О системе», «Характеристики Windows»</td><td>Ollama: Windows 10 22H2 или новее</td></tr>
+            <tr><td>Драйвер видеокарты NVIDIA</td><td>Диспетчер задач, «Производительность», GPU: строка с версией драйвера</td><td>Ollama: для Windows драйвер NVIDIA 551.61 или новее; для карт с compute capability от 5.0 до 6.2 нужна версия 570 или новее</td></tr>
+            <tr><td>Место на диске</td><td>«Система», раздел хранилища</td><td>Ollama: от 4 ГБ под программу плюс отдельно место под модели, большие занимают десятки и сотни ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: системные требования LM Studio и документация Ollama для Windows, на 21 декабря 2026 года.</p>
+        <p>Поддержку AVX2 в окне «О системе» не видно. Возьмите точную модель процессора из строки «Процессор» и откройте ее страницу на сайте производителя: там перечислены поддерживаемые наборы инструкций. С видеокартами NVIDIA похожая история: Ollama работает с картами, у которых вычислительная способность (compute capability) 5.0 и выше, а свою карту можно найти в таблице на сайте NVIDIA.</p>
+        <div class="hl-frame"><p>Требования программы отвечают только на вопрос, установится ли она на ваш компьютер. Сколько памяти займет конкретная модель и как быстро она будет отвечать, по ним не предсказать: это зависит от размера модели и длины контекста, то есть объема текста, который она обрабатывает за раз. Поэтому на слабом железе начинают с небольших моделей.</p></div>
+        <p>Почему выделенная видеопамять так важна, видно по документации Ollama: команда <code>ollama ps</code> показывает, куда загружена модель. 100% GPU значит, что модель целиком в видеокарте, 100% CPU значит, что целиком в оперативной памяти, а смешанный вариант значит, что она поделена между ними. Для лучшей скорости Ollama советует не выгружать модель на процессор. Подробнее о выборе карты в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>, о памяти в статье <a href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html">сколько оперативной памяти нужно в 2026 году</a>.</p>
+
+        <h2 id="npu" data-short="Нужен ли NPU">Нужен ли нейропроцессор NPU, чтобы запускать нейросеть на компьютере?</h2>
+        <p>Для LM Studio и Ollama, судя по их опубликованным требованиям, нет: NPU там не указан, речь идет о процессоре, оперативной памяти и видеокарте. NPU нужен для части встроенных функций Windows с нейросетями. Microsoft пишет, что компьютеры Copilot+ оснащены нейропроцессором производительностью более 40 триллионов операций в секунду (TOPS), и что многим новым функциям Windows с нейросетями нужен NPU как раз от 40 TOPS. Есть ли он в вашем процессоре, проверьте на странице модели у производителя. Подробнее в статье <a href="/blog/npu-chto-eto-v-kompyutere.html">NPU: что это в компьютере</a>.</p>
+
+        <h2 id="slabyy" data-short="Если компьютер не тянет">Что делать, если компьютер не тянет нейросеть?</h2>
+        <p>Есть три честных пути, и ни один не требует сразу покупать новое железо.</p>
+        <ol class="steps">
+          <li>Взять модель поменьше. Чем меньше модель, тем меньше памяти ей нужно; для этого же существуют сжатые версии моделей, подробнее в статье <a href="/blog/kvantovanie-modeli-chto-eto.html">про квантование</a>.</li>
+          <li>Пользоваться облачной нейросетью. Модель работает на серверах компании, а компьютеру достаточно браузера. Взамен ваши запросы уходят на чужие серверы, поэтому личные и рабочие данные туда лучше не отправлять.</li>
+          <li>Добавить то, что упирается. Если не хватает места, Ollama позволяет хранить модели на другом диске. Если не хватает оперативной памяти, уточните у производителя вашей модели, можно ли ее добавить.</li>
+        </ol>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: проверить компьютер перед установкой нейросети</h2>
+        <ul class="checklist">
+          <li>«Параметры», «Система», «О системе»: записать процессор, объем оперативной памяти, 64-разрядная ли система и версию Windows.</li>
+          <li>Диспетчер задач, «Производительность»: найти отдельную видеокарту и объем ее выделенной памяти.</li>
+          <li>На сайте производителя процессора проверить поддержку AVX2, если планируете LM Studio на x64.</li>
+          <li>Для NVIDIA сверить модель карты с таблицей compute capability и обновить драйвер.</li>
+          <li>В разделе хранилища убедиться, что свободного места хватает на программу и модели.</li>
+          <li>На Mac: «Об этом Mac», строка «Чип» и объем памяти.</li>
+          <li>Сравнить все это с требованиями выбранной программы и начать с небольшой модели.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на справку Microsoft о характеристиках устройства, средстве диагностики DirectX, команде systeminfo и памяти видеокарты в диспетчере задач, справку Apple о сведениях о Mac, системные требования LM Studio и документацию Ollama, доступные на 21 декабря 2026 года. Требования программ и названия пунктов меню меняются с обновлениями, перед установкой сверяйтесь с актуальной страницей разработчика.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Как узнать характеристики своего ноутбука на Windows 11?</summary><p>Так же, как у настольного компьютера: правой кнопкой по «Пуску», «Параметры», «Система», «О системе». В блоке «Характеристики устройства» будут процессор, оперативная память и разрядность системы. Видеокарту и ее память смотрите в диспетчере задач на вкладке «Производительность».</p></details>
+        <details class="faq"><summary>Как узнать, сколько видеопамяти на видеокарте?</summary><p>Откройте диспетчер задач клавишами Ctrl+Shift+Esc, вкладку «Производительность» и выберите видеокарту в списке слева. У отдельной видеокарты ее собственная память подписана как выделенная память графического процессора. Общую память к ней не прибавляйте, это часть оперативной. У встроенной графики выделенная память, если она есть, тоже берется из оперативной.</p></details>
+        <details class="faq"><summary>Сколько оперативной памяти нужно, чтобы запустить нейросеть на компьютере?</summary><p>Зависит от модели и программы. LM Studio рекомендует от 16 ГБ оперативной памяти на Windows и на Mac, а на Mac с 8 ГБ советует ограничиться небольшими моделями и умеренной длиной контекста. Чем больше модель, тем больше памяти ей нужно.</p></details>
+        <details class="faq"><summary>Можно ли запустить нейросеть на компьютере без видеокарты?</summary><p>В Ollama можно запустить модель на процессоре, если ей хватает оперативной памяти. После загрузки выполните команду ollama ps: значение 100% CPU означает, что модель целиком находится в оперативной памяти. Ollama для лучшей скорости советует не выгружать модель на процессор, поэтому без видеокарты начинают с небольших моделей.</p></details>
+        <details class="faq"><summary>Подойдет ли старый Mac с процессором Intel для локальной нейросети?</summary><p>Для LM Studio нет: программа поддерживает только Mac с чипами Apple серии M и macOS 14 или новее. Проверить, что у вас, можно в окне «Об этом Mac»: на Mac с чипом Apple там строка «Чип», на Mac с Intel строка «Процессор».</p></details>
+        <details class="faq"><summary>Сколько места на диске занимает локальная нейросеть?</summary><p>Для установки Ollama в Windows нужно не меньше 4 ГБ свободного места, а модели требуют места отдельно: большие, по словам Ollama, занимают десятки и даже сотни гигабайт. Перед загрузкой проверьте размер файла выбранной модели. Если на системном диске места мало, Ollama позволяет хранить модели в другом месте.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://support.microsoft.com/en-us/windows/which-version-of-windows-operating-system-am-i-running-628bec99-476a-2c13-5296-9dd081cdd808" rel="nofollow noopener" target="_blank">Microsoft Support. Which version of Windows operating system am I running?, дата доступа 21.12.2026</a></li>
+          <li><a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/" rel="nofollow noopener" target="_blank">Microsoft DirectX Developer Blog. GPUs in the Task Manager, дата доступа 21.12.2026</a></li>
+          <li><a href="https://support.microsoft.com/en-us/windows/open-and-run-dxdiag-exe-dad7792c-2ad5-f6cd-5a37-bf92228dfd85" rel="nofollow noopener" target="_blank">Microsoft Support. Which version of DirectX is on your PC?, дата доступа 21.12.2026</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo" rel="nofollow noopener" target="_blank">Microsoft Learn. systeminfo, дата доступа 21.12.2026</a></li>
+          <li><a href="https://support.apple.com/guide/mac-help/get-system-information-about-your-mac-syspr35536/mac" rel="nofollow noopener" target="_blank">Apple Support. Get system information about your Mac, дата доступа 21.12.2026</a></li>
+          <li><a href="https://support.apple.com/en-us/116943" rel="nofollow noopener" target="_blank">Apple Support. Mac computers with Apple silicon, дата доступа 21.12.2026</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">LM Studio. System Requirements, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/windows" rel="nofollow noopener" target="_blank">Ollama. Windows, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Ollama. Hardware support (GPU), дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama. FAQ, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">Ollama. Context length, дата доступа 21.12.2026</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/ai/npu-devices/" rel="nofollow noopener" target="_blank">Microsoft Learn. Copilot+ PCs developer guide, дата доступа 21.12.2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-uznat-harakteristiki-kompyutera" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/chto-takoe-gpu-i-cpu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое GPU в компьютере и чем видеокарта отличается от процессора</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-uznat-harakteristiki-kompyutera" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kak-uznat-harakteristiki-kompyutera" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kak-uznat-harakteristiki-kompyutera" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#windows" data-toc="windows">2. Windows 10 и 11</a></li>
+    <li><a href="#videokarta" data-toc="videokarta">3. Видеокарта и видеопамять</a></li>
+    <li><a href="#dxdiag" data-toc="dxdiag">4. dxdiag и подробный отчет</a></li>
+    <li><a href="#mac" data-toc="mac">5. Характеристики Mac</a></li>
+    <li><a href="#potyanet" data-toc="potyanet">6. Потянет ли нейросеть</a></li>
+    <li><a href="#npu" data-toc="npu">7. Нужен ли NPU</a></li>
+    <li><a href="#slabyy" data-toc="slabyy">8. Если компьютер не тянет</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
