@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/subagenty-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер</title>
+<link>https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Stable Diffusion на ПК проще всего поставить через Comfy Desktop: установщик ComfyUI для Windows, Mac на Apple Silicon и Linux, потом скачать модель в папку checkpoints. Разбираем системные требования, установку, первую картинку, лицензии моделей и безопасность дополнений.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</title>
 <link>https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>UFS это встроенное хранилище телефона, а не оперативная память. Разбираем, чем отличаются UFS 2.2, 3.1, 4.0 и 5.0, что Samsung заявила о UFS 5.0 15.12.2026 и как скорость памяти влияет на нейросети на телефоне.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/ufs-pamyat-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Польза и вред нейросетей: отучают ли они думать</title>
-<link>https://khairovmultiverse.com/blog/polza-i-vred-neyrosetey.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/polza-i-vred-neyrosetey.html</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Нейросеть полезна как черновик, проверка и репетитор, но после готовых ответов самому бывает труднее. Что написала OpenAI, что показали опыты со школьниками, студентами и взрослыми, чего ученые пока не знают, и три запроса, чтобы думать самому.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/polza-i-vred-neyrosetey.png" type="image/png"/>
 </item>
 </channel>
 </rss>

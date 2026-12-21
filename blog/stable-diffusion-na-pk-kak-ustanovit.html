@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер</title>
+<meta name="description" content="Stable Diffusion на ПК проще всего поставить через Comfy Desktop: установщик ComfyUI для Windows, Mac на Apple Silicon и Linux, потом скачать модель в папку checkpoints. Разбираем системные требования, установку, первую картинку, лицензии моделей и безопасность дополнений." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-21" />
+<meta name="updated" content="2026-12-21" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html" />
+<meta property="og:title" content="Stable Diffusion у себя на компьютере: установка и требования" />
+<meta property="og:description" content="Что нужно от железа, как поставить ComfyUI и первую модель и что проверить в лицензиях и дополнениях." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-21" />
+<meta property="article:modified_time" content="2026-12-21" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html#article",
+   "headline": "Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер",
+   "description": "Stable Diffusion на ПК проще всего поставить через Comfy Desktop: установщик ComfyUI для Windows, Mac на Apple Silicon и Linux, потом скачать модель в папку checkpoints. Разбираем системные требования, установку, первую картинку, лицензии моделей и безопасность дополнений.",
+   "image": "https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер",
+     "item": "https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить Stable Diffusion без видеокарты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Можно. ComfyUI работает на процессоре: скачайте портативную сборку для Windows x64 с пометкой NVIDIA и запустите run_cpu.bat из папки advanced, при ручной установке используют параметр --cpu. Документация предупреждает, что так генерация идет медленнее, поэтому начинать лучше с легкой модели вроде Stable Diffusion 1.5."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько места на диске нужно для Stable Diffusion?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Comfy Desktop просит от 4,85 ГБ на каждую сборку. К этому добавьте модели: Stable Diffusion 1.5 в формате fp16 весит около 2,1 ГБ, базовая SDXL около 6,9 ГБ. С несколькими моделями счет быстро идет на десятки гигабайт."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что выбрать: Comfy Desktop или портативную версию?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Новичкам с видеокартой NVIDIA или AMD документация ComfyUI советует Comfy Desktop: это обычный установщик для Windows, Mac и Linux. Портативная сборка для Windows рассчитана на опытных пользователей, которые хотят самые свежие версии и сами обновляют зависимости."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли интернет для работы ComfyUI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Интернет нужен, чтобы скачать программу и модели. По словам разработчиков, само ядро ComfyUI потом работает офлайн и ничего не скачивает без вашей просьбы. Платные облачные узлы внутри программы необязательны, их можно отключить параметром --offline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли ComfyUI на Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, на Mac с процессором Apple M1 и новее под macOS 13 Ventura или новее. Для ускорения ComfyUI использует графику Apple через Metal. На Mac с процессором Intel Comfy Desktop не поддерживается."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как установить менеджер в ComfyUI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Comfy Desktop менеджер дополнений уже настроен, ставить его отдельно не нужно. В портативной и ручной установке его включают параметром запуска --enable-manager после установки зависимостей из файла manager_requirements.txt, как описано в инструкции по установке в репозитории проекта."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>13</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>38</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 21 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер</h1>
+        <p class="lede">Картинки нейросетью можно делать не только в облаке, но и на своем компьютере, без оплаты облачных генераций. Разбираем по официальной документации ComfyUI, что для этого нужно от железа, как поставить программу и первую модель Stable Diffusion и где тут подводные камни с лицензиями и безопасностью.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" alt="Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Stable Diffusion и ComfyUI</a></li>
+  <li><a href="#trebovaniya">Системные требования</a></li>
+  <li><a href="#ustanovka">Как установить</a></li>
+  <li><a href="#pervaya-kartinka">Первая картинка</a></li>
+  <li><a href="#licenzii">Лицензии моделей</a></li>
+  <li><a href="#bezopasnost">Безопасность дополнений</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+
+
+        <div class="callout callout-main"><p>Проще всего поставить Stable Diffusion на ПК через Comfy Desktop: это программа-установщик ComfyUI для Windows 10 и новее, Mac на Apple Silicon и Linux. После установки скачайте файл модели, например Stable Diffusion 1.5 (около 2,1 ГБ), положите его в папку checkpoints, откройте схему из урока ComfyUI, выберите модель в узле Load Checkpoint, впишите запрос и нажмите Queue. На Windows x64 и Linux видеокарта NVIDIA или AMD желательна, но не обязательна: без нее ComfyUI можно запустить на процессоре, только генерация идет медленнее. Получится ли картинка на вашем ПК и как быстро, зависит еще от модели и объема памяти.</p></div>
+
+        <p>Сначала разведем два слова, которые путают чаще всего. Stable Diffusion это семейство моделей для генерации картинок от компании Stability AI: 1.5, SDXL, 3.5 и другие версии, у каждой свой файл с весами на несколько гигабайт. ComfyUI это программа, которая такой файл загружает, принимает ваш текст и отдает готовое изображение. Без программы модель не запустить, без модели программа ничего не нарисует. Ниже по шагам: потянет ли компьютер, как поставить, как сделать первую картинку и что проверить, прежде чем ставить чужие дополнения. Опираемся на документацию ComfyUI и страницы Stability AI и Hugging Face, доступные на 21 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Stable Diffusion это модель, ComfyUI это программа для ее запуска. Нужны обе.</li>
+          <li>Новичкам с видеокартой NVIDIA или AMD документация советует Comfy Desktop, портативную сборку для Windows оставляет опытным пользователям.</li>
+          <li>Каждая сборка Comfy Desktop просит от 4,85 ГБ на диске, плюс модели: по данным Hugging Face, файл Stable Diffusion 1.5 из урока весит около 2,1 ГБ, базовой SDXL около 6,9 ГБ.</li>
+          <li>С отдельной видеокартой генерация идет быстрее, но ComfyUI запускается и на процессоре.</li>
+          <li>Ядро ComfyUI работает без интернета и само ничего не скачивает, пока вы не попросите.</li>
+          <li>У каждой модели своя лицензия. Сторонние дополнения ставьте только из реестра, это вопрос безопасности.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Модель (чекпойнт)</dt><dd>Файл с весами нейросети, который и рисует картинку. Лежит в папке models/checkpoints.</dd>
+          <dt>Видеопамять (VRAM)</dt><dd>Собственная память видеокарты. От ее объема зависит, какие модели и с какой скоростью пойдут.</dd>
+          <dt>Воркфлоу</dt><dd>Схема из блоков-узлов на экране ComfyUI: загрузка модели, текст запроса, генерация, сохранение.</dd>
+          <dt>Узел (нода)</dt><dd>Один блок в схеме, который делает одну операцию. Сторонние узлы ставят как дополнения.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Stable Diffusion и ComfyUI">ComfyUI что это и чем отличается от Stable Diffusion?</h2>
+        <p>ComfyUI это бесплатная программа для запуска нейросетей, которые создают картинки, видео, звук и 3D, у себя на компьютере. Работа в ней устроена как схема: вы соединяете блоки «загрузить модель», «текст запроса», «сгенерировать», «сохранить», и программа проходит их по порядку. Звучит сложнее, чем обычный чат с нейросетью, зато каждый шаг виден и его можно поменять.</p>
+        <p>Stable Diffusion в этой схеме только один из вариантов модели. По описанию на странице проекта, ComfyUI поддерживает Stable Diffusion 1.5, SDXL и SD3.5, а еще десятки других моделей для картинок: Flux, Qwen Image, Z-Image и другие. Поэтому запрос «скачать Stable Diffusion на ПК» на деле означает две загрузки: программу и файл модели.</p>
+        <p>Главный плюс локального запуска в том, что картинки делаются на вашем железе. Разработчики пишут, что ядро ComfyUI работает полностью офлайн и ничего не скачивает без вашей просьбы. Платные облачные узлы внутри программы тоже есть, но они необязательны, и их можно отключить параметром запуска.</p>
+
+        <h2 id="trebovaniya" data-short="Системные требования">Stable Diffusion системные требования: потянет ли мой компьютер?</h2>
+        <p>Требования Comfy Desktop помогут понять, встанет ли программа. Пойдет ли на вашем компьютере конкретная модель, зависит еще от ее размера, видеопамяти и оперативной памяти. Официальные требования такие.</p>
+        <table>
+          <thead><tr><th>Система</th><th>Что нужно</th><th>Видеокарта</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Windows 10 или новее, x64 или ARM64; от 4,85 ГБ на диске на каждую сборку</td><td>На x64 NVIDIA или AMD желательна, но не обязательна; на ARM64 для локальной сборки нужна NVIDIA</td></tr>
+            <tr><td>Mac</td><td>macOS 13 Ventura или новее, процессор Apple M1 и новее; от 4,85 ГБ на диске</td><td>Встроенная графика Apple Silicon через Metal</td></tr>
+            <tr><td>Linux</td><td>x64, рекомендуют Ubuntu 22.04 или новее; от 4,85 ГБ на диске</td><td>NVIDIA или AMD желательна, но не обязательна</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: документация ComfyUI, установка Comfy Desktop и системные требования, 21.12.2026.</p>
+        <p>К этим гигабайтам прибавьте модели. Файл Stable Diffusion 1.5 в формате fp16, который берут в официальном уроке, весит около 2,1 ГБ, базовая модель SDXL около 6,9 ГБ. Несколько моделей легко занимают десятки гигабайт, так что место на диске лучше прикинуть заранее.</p>
+        <p>Про видеопамять. На странице проекта ComfyUI утверждает, что даже самые большие открытые модели у них идут на 4 ГБ видеопамяти и 8 ГБ оперативной памяти «относительно быстро» за счет подгрузки весов по частям. Это слова разработчика, а не независимый замер: по ним нельзя предсказать, запустится ли выбранная модель на вашем компьютере и сколько займет генерация. Без видеокарты ComfyUI можно запустить на процессоре: в портативной сборке для Windows с пометкой NVIDIA для этого есть файл run_cpu.bat в папке advanced, и документация прямо предупреждает, что так медленнее.</p>
+        <p>Сравнить свой компьютер с требованиями помогут статьи «<a href="/blog/kak-uznat-harakteristiki-kompyutera.html">Как узнать характеристики компьютера</a>» и «<a href="/blog/videokarta-dlya-neyrosetey.html">Какая видеокарта нужна для нейросетей</a>».</p>
+
+        <div class="hl-frame"><p>Требования говорят, встанет ли программа, а не как быстро пойдет картинка. Начинайте с легкой модели вроде Stable Diffusion 1.5 и переходите к тяжелым, когда поймете, на что способен ваш компьютер.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=stable-diffusion-na-pk-kak-ustanovit" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=stable-diffusion-na-pk-kak-ustanovit" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="ustanovka" data-short="Как установить">Как установить ComfyUI на компьютер?</h2>
+        <p>Новичкам с видеокартой NVIDIA или AMD документация советует Comfy Desktop: обычный установщик, который сам ставит ComfyUI и нужное окружение. Порядок для Windows по официальной инструкции:</p>
+        <ol class="steps">
+          <li>Откройте страницу загрузки comfy.org/download и нажмите DOWNLOAD DESKTOP. Сайт сам определит систему; другой вариант можно выбрать в списке All installers.</li>
+          <li>Запустите скачанный файл .exe и пройдите шаги установщика.</li>
+          <li>Откройте Comfy Desktop из меню «Пуск» или ярлыком на рабочем столе. При первом запуске подтвердите настройки на экране и дождитесь, пока программа закончит установку.</li>
+        </ol>
+        <p>На Mac порядок другой: откройте скачанный файл .dmg и перетащите Comfy Desktop в папку «Программы». Если macOS блокирует первый запуск, сначала прочитайте сообщение и сверьтесь с инструкцией на сайте ComfyUI. Если причина блокировки непонятна, файл не открывайте.</p>
+        <p>Есть и второй путь, портативная сборка для Windows: архив, который распаковывают через 7-Zip и запускают двойным щелчком по run_nvidia_gpu.bat (для AMD и Intel свои файлы). Документация называет ее вариантом для опытных пользователей, которые хотят самые свежие версии и сами следят за обновлениями. После запуска портативной сборки ComfyUI открывается в браузере по адресу http://127.0.0.1:8188, а черное окно командной строки закрывать нельзя: вместе с ним остановится и программа.</p>
+
+        <h2 id="pervaya-kartinka" data-short="Первая картинка">Как сделать первую картинку в ComfyUI?</h2>
+        <p>Официальный урок для первого запуска строит самую простую схему на модели Stable Diffusion 1.5 и делает картинку 512 на 512 точек. Шаги такие:</p>
+        <ol class="steps">
+          <li>Скачайте файл модели v1-5-pruned-emaonly-fp16.safetensors со страницы Comfy-Org на Hugging Face, ссылка есть в уроке ComfyUI.</li>
+          <li>Положите файл в папку checkpoints. В Comfy Desktop откройте Menu, Desktop Settings, вкладку Storage и в разделе Shared Models нажмите на путь с пометкой Downloads; в открывшейся папке перенесите файл в подпапку checkpoints, а если ее нет, создайте. В портативной сборке это ComfyUI_windows_portable\ComfyUI\models\checkpoints.</li>
+          <li>Если ComfyUI уже открыт, нажмите R, чтобы программа заново прочитала папки с моделями.</li>
+          <li>Соберите схему из узлов по уроку или перетащите в окно готовую картинку-пример из документации: в нее зашита вся схема.</li>
+          <li>В узле Load Checkpoint выберите скачанную модель, в узлах с текстом напишите, что хотите увидеть и чего не хотите.</li>
+          <li>Нажмите Queue или Ctrl + Enter. Готовая картинка появится в узле Save Image и сохранится в папку output.</li>
+        </ol>
+        <p>Для Stable Diffusion 1.5 документация советует писать запросы по-английски, короткими фразами через запятую и конкретно. Не понравился результат, запустите еще раз: в примере из урока Text to Image в документации ComfyUI узел KSampler при каждом запуске берет новое случайное число (seed), и картинка меняется. Если собирали схему сами, проверьте, меняется ли seed. Если хотите картинку без установки программ, посмотрите обзор облачных сервисов «<a href="/blog/neyroset-dlya-foto-besplatno.html">Нейросеть для фото бесплатно</a>».</p>
+
+        <h2 id="licenzii" data-short="Лицензии моделей">Stable Diffusion бесплатно: что можно делать с картинками?</h2>
+        <p>Сам ComfyUI бесплатный, но правила использования задает каждая модель. Перед тем как публиковать картинки или брать их в работу, найдите лицензию именно той версии модели, которой пользовались, и проверьте, что в ней сказано про результаты и ваше использование. Обычно ссылка на лицензию есть в карточке модели, а если нет, ищите полный текст у разработчика.</p>
+        <ul>
+          <li>Stable Diffusion 1.5 в архиве Comfy-Org выложена под лицензией CreativeML OpenRAIL-M.</li>
+          <li>В карточке базовой модели SDXL 1.0 на Hugging Face указана лицензия CreativeML Open RAIL++-M. Для других версий, например SDXL Turbo, условия проверяйте отдельно.</li>
+          <li>Для моделей Stable Diffusion 3.5 действует Community License от Stability AI. По FAQ Stability AI на 21.12.2026, пользоваться ими бесплатно может любой, кроме случая, когда использование коммерческое, а годовая выручка пользователя или его организации превышает 1 млн долларов США: тогда нужна лицензия Enterprise. Перед работой сверьте условия с действующим текстом лицензии.</li>
+          <li>Доступ к файлам Stable Diffusion 3.5 Medium на Hugging Face ограничен: чтобы скачать их, нужно войти в аккаунт и выполнить требования доступа, указанные на странице модели.</li>
+        </ul>
+        <p>Для базовой SDXL 1.0 запрещенные виды использования перечислены в приложении A к лицензии; для других моделей ограничения проверяйте в лицензии конкретной версии. Если картинка идет в соцсети или в рекламу, проверьте еще и требования площадки к пометке контента, сделанного нейросетью.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность дополнений">Безопасно ли ставить модели и дополнения для ComfyUI?</h2>
+        <p>Скачивайте программу с сайта проекта, а модели по ссылкам из документации. Полной гарантии не дает ни официальный источник, ни реестр дополнений. Отдельное внимание сторонним узлам: по предупреждению разработчиков ComfyUI, если узел передает введенные данные в функции eval или exec, злоумышленник может запустить на компьютере чужой код, например программу, которая записывает нажатия клавиш или шифрует файлы.</p>
+        <p>Поэтому в Comfy Desktop встроенный менеджер дополнений по умолчанию работает на уровне защиты Standard: он ставит узлы из реестра и блокирует установку из незарегистрированных источников, например по произвольной ссылке на Git-репозиторий. Проверкой кода на безопасность это не является. Этот уровень разработчики и рекомендуют, ослаблять его без понимания, что именно вы ставите, не нужно.</p>
+        <div class="callout callout-warn"><p>Модели скачивайте в формате .safetensors. Hugging Face описывает его как формат для безопасного хранения весов, в отличие от формата pickle. Файл модели из неизвестного источника под видом «улучшенной сборки» это повод остановиться.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед установкой Stable Diffusion на ПК</h2>
+        <ul class="checklist">
+          <li>Система подходит: Windows 10 и новее (на ARM64 нужна видеокарта NVIDIA), Mac на M1 и новее с macOS 13 Ventura или новее, Linux x64.</li>
+          <li>На диске свободно больше 7 ГБ: 4,85 ГБ под программу и около 2,1 ГБ под первую модель, лучше с запасом.</li>
+          <li>Вы знаете свою видеокарту и объем видеопамяти, а если карты нет, готовы ждать дольше.</li>
+          <li>Программа скачана с comfy.org, модель со страницы на Hugging Face, на которую ведет документация.</li>
+          <li>Файл модели в формате .safetensors, лицензия модели прочитана.</li>
+          <li>Уровень защиты менеджера дополнений оставлен Standard.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на документацию ComfyUI (системные требования, установка Comfy Desktop, первый запуск, настройки менеджера дополнений), страницу проекта ComfyUI на GitHub, страницу лицензий Stability AI и документацию Hugging Face, доступные на 21 декабря 2026 года. Данные о скорости на слабом железе это заявления разработчика, а не независимый замер. Версии, требования и лицензии меняются с обновлениями, перед установкой сверяйтесь с актуальными страницами.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Можно ли запустить Stable Diffusion без видеокарты?</summary><p>Можно. ComfyUI работает на процессоре: скачайте портативную сборку для Windows x64 с пометкой NVIDIA и запустите run_cpu.bat из папки advanced, при ручной установке используют параметр --cpu. Документация предупреждает, что так генерация идет медленнее, поэтому начинать лучше с легкой модели вроде Stable Diffusion 1.5.</p></details>
+        <details class="faq"><summary>Сколько места на диске нужно для Stable Diffusion?</summary><p>Comfy Desktop просит от 4,85 ГБ на каждую сборку. К этому добавьте модели: Stable Diffusion 1.5 в формате fp16 весит около 2,1 ГБ, базовая SDXL около 6,9 ГБ. С несколькими моделями счет быстро идет на десятки гигабайт.</p></details>
+        <details class="faq"><summary>Что выбрать: Comfy Desktop или портативную версию?</summary><p>Новичкам с видеокартой NVIDIA или AMD документация ComfyUI советует Comfy Desktop: это обычный установщик для Windows, Mac и Linux. Портативная сборка для Windows рассчитана на опытных пользователей, которые хотят самые свежие версии и сами обновляют зависимости.</p></details>
+        <details class="faq"><summary>Нужен ли интернет для работы ComfyUI?</summary><p>Интернет нужен, чтобы скачать программу и модели. По словам разработчиков, само ядро ComfyUI потом работает офлайн и ничего не скачивает без вашей просьбы. Платные облачные узлы внутри программы необязательны, их можно отключить параметром --offline.</p></details>
+        <details class="faq"><summary>Работает ли ComfyUI на Mac?</summary><p>Да, на Mac с процессором Apple M1 и новее под macOS 13 Ventura или новее. Для ускорения ComfyUI использует графику Apple через Metal. На Mac с процессором Intel Comfy Desktop не поддерживается.</p></details>
+        <details class="faq"><summary>Как установить менеджер в ComfyUI?</summary><p>В Comfy Desktop менеджер дополнений уже настроен, ставить его отдельно не нужно. В портативной и ручной установке его включают параметром запуска --enable-manager после установки зависимостей из файла manager_requirements.txt, как описано в инструкции по установке в репозитории проекта.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://docs.comfy.org/installation/system_requirements" rel="nofollow noopener" target="_blank">ComfyUI Docs. ComfyUI System Requirements: OS, Python, and GPU, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.comfy.org/installation/desktop/windows" rel="nofollow noopener" target="_blank">ComfyUI Docs. Install Comfy Desktop, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.comfy.org/get_started/first_generation" rel="nofollow noopener" target="_blank">ComfyUI Docs. Первая генерация (text-to-image), дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.comfy.org/tutorials/basic/text-to-image" rel="nofollow noopener" target="_blank">ComfyUI Docs. Text to Image Workflow, дата доступа 21.12.2026</a></li>
+          <li><a href="https://github.com/Comfy-Org/ComfyUI" rel="nofollow noopener" target="_blank">Comfy-Org. ComfyUI на GitHub, описание проекта, дата доступа 21.12.2026</a></li>
+          <li><a href="https://stability.ai/license" rel="nofollow noopener" target="_blank">Stability AI. Лицензии: Community и Enterprise, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.comfy.org/installation/desktop/usage/build-startup-arguments" rel="nofollow noopener" target="_blank">ComfyUI Docs. Build startup arguments: Manager security level, дата доступа 21.12.2026</a></li>
+          <li><a href="https://docs.comfy.org/registry/standards" rel="nofollow noopener" target="_blank">ComfyUI Docs. Registry standards: требования к узлам в реестре, дата доступа 21.12.2026</a></li>
+          <li><a href="https://huggingface.co/docs/safetensors/index" rel="nofollow noopener" target="_blank">Hugging Face. Safetensors, документация, дата доступа 21.12.2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="stable-diffusion-na-pk-kak-ustanovit" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/kak-uznat-harakteristiki-kompyutera.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=stable-diffusion-na-pk-kak-ustanovit" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=stable-diffusion-na-pk-kak-ustanovit" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=stable-diffusion-na-pk-kak-ustanovit" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Stable Diffusion и ComfyUI</a></li>
+    <li><a href="#trebovaniya" data-toc="trebovaniya">3. Системные требования</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">4. Как установить</a></li>
+    <li><a href="#pervaya-kartinka" data-toc="pervaya-kartinka">5. Первая картинка</a></li>
+    <li><a href="#licenzii" data-toc="licenzii">6. Лицензии моделей</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">7. Безопасность дополнений</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
