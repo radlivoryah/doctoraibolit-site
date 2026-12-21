@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png" type="image/png"/>
 </item>
 <item>
+<title>Как проверить текст на нейросеть: работают ли детекторы ИИ</title>
+<link>https://khairovmultiverse.com/blog/kak-proverit-tekst-na-neyroset.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-proverit-tekst-na-neyroset.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Детектор нейросети показывает сходство со сгенерированным текстом, а не доказывает авторство: он пропускает правленый текст и принимает за ИИ тексты людей с простым языком. Разбираем, насколько точны детекторы, почему ошибаются, что дают водяные знаки и как проверить текст без ложного обвинения.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-proverit-tekst-na-neyroset.png" type="image/png"/>
+</item>
+<item>
 <title>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</title>
 <link>https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Да, Алиса AI может позвонить за вас: агент «Действуй!» бронирует столик, записывает к врачу и уточняет детали, работает в России с опцией Алиса Плюс. Разбираем, как поручить звонок, кто отвечает за результат и как клинике говорить с таким звонящим.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-alisa-zvonit-za-vas.png" type="image/png"/>
-</item>
-<item>
-<title>Google Flow: что это и как нейросети делают в нем видео с озвучкой и музыкой</title>
-<link>https://khairovmultiverse.com/blog/google-flow-neyroset-dlya-video.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/google-flow-neyroset-dlya-video.html</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Google Flow это сервис Google для создания видео и картинок нейросетями. Что умеет новый агент от 15 декабря 2026 года, чем Flow отличается от Veo и Nano Banana, сколько стоит в кредитах, есть ли Россия в списке стран и как подготовить задание.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/google-flow-neyroset-dlya-video.png" type="image/png"/>
 </item>
 </channel>
 </rss>
