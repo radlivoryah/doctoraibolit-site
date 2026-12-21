@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Sun, 20 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>С 7 октября 2026 года в ChatGPT есть функция Intelligent UI: модель может сама встроить в ответ график, схему, калькулятор или сравнение. Разбираем, как это работает, как попросить нужный формат, кому функция доступна, где код ответа изолирован и почему цифры на красивом графике все равно надо проверять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png" type="image/png"/>
+</item>
 <item>
 <title>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</title>
 <link>https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</link>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Для чего используют нейросети на самом деле? По отчету Google ATLAS 2.0 (60 млн обращений, 151 страна) около 90% диалогов не про работу: досуг, учеба, дом и покупки. Разбираем цифры, что в работе, кто пользуется и чего отчет не показывает.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/dlya-chego-ispolzuyut-neyroseti.png" type="image/png"/>
-</item>
-<item>
-<title>Deep Research: что это за режим нейросети и как проверять его отчеты</title>
-<link>https://khairovmultiverse.com/blog/deep-research-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/deep-research-chto-eto.html</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Deep Research это режим, в котором нейросеть проводит серию поисков и собирает отчет. Где он есть в ChatGPT, Gemini и Claude, что известно о лимитах, почему отчет со ссылками ошибается и как его проверить.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/deep-research-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</title>
+<meta name="description" content="С 7 октября 2026 года в ChatGPT есть функция Intelligent UI: модель может сама встроить в ответ график, схему, калькулятор или сравнение. Разбираем, как это работает, как попросить нужный формат, кому функция доступна, где код ответа изолирован и почему цифры на красивом графике все равно надо проверять." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-21" />
+<meta name="updated" content="2026-12-21" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html" />
+<meta property="og:title" content="ChatGPT теперь отвечает графиками и кнопками" />
+<meta property="og:description" content="Что такое Intelligent UI, как получить схему или калькулятор вместо текста и где красивый ответ может подвести." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-21" />
+<meta property="article:modified_time" content="2026-12-21" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html#article",
+   "headline": "Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом",
+   "description": "С 7 октября 2026 года в ChatGPT есть функция Intelligent UI: модель может сама встроить в ответ график, схему, калькулятор или сравнение. Разбираем, как это работает, как попросить нужный формат, кому функция доступна, где код ответа изолирован и почему цифры на красивом графике все равно надо проверять.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть делает графики и диаграммы бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По заметке OpenAI от 7 октября 2026 года, подключение Intelligent UI на бесплатном тарифе было запланировано с 8 октября, там ответы строит модель GPT-6 Luna. В справке Anthropic сказано, что артефакты Claude, включая схемы и дашборды, тоже есть на бесплатном плане. Ограничения по объему у бесплатных тарифов свои, их стоит смотреть в справке сервиса."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как сделать диаграмму в ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Вставьте в обычный чат свои числа и напишите, что нужно: например, «покажи эти расходы по месяцам столбчатой диаграммой». Модель может выбрать визуальный формат и сама, а прямая просьба сразу задает, что вы хотите увидеть. Потом уточняйте словами: подписи, период, цвета."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему ChatGPT ответил текстом, а не графиком?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Модель сама решает, когда визуальный ответ полезнее, и OpenAI пишет, что простой текст она выбирает, если он работает лучше. Еще одна причина: режим рассуждения Pro Intelligent UI не поддерживает. Попробуйте прямо попросить график в обычном чате."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли нейросети сделать схему по тексту?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, OpenAI приводит в примерах интерактивные схемы, которые объясняют, как что-то устроено, а Claude делает блок-схемы и диаграммы в артефактах. Вставьте текст и попросите разложить его на шаги или блоки. Проверьте, что модель не пропустила и не добавила пунктов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Безопасно ли вставлять свои данные для графика?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Код ответа, по описанию OpenAI, работает в изолированной среде без прямых запросов наружу, но сами данные вы отправляете на серверы сервиса. Поэтому для графика используйте обезличенные числа. Анализы, выписки, паспортные и банковские данные, чужие персональные сведения в чат не вставляйте."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работают ли графики ChatGPT в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На 21.12.2026 Россия не указана в официальном списке стран, где OpenAI поддерживает ChatGPT. Отдельно о России в анонсе Intelligent UI ничего не сказано. Обходных путей мы не советуем."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>12</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>34</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 21 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</h1>
+        <p class="lede">С 7 октября 2026 года в ChatGPT есть функция Intelligent UI: модель может сама встроить в ответ график, схему, калькулятор или сравнение. Как это устроено, как попросить нужный формат, кому доступно и где красивый ответ может подвести.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-grafikov-i-diagramm.png" alt="Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#kakaya-neyroset">Какая нейросеть строит графики</a></li>
+  <li><a href="#kak-poprosit">Как попросить график</a></li>
+  <li><a href="#otlichie">Чем отличается от текста</a></li>
+  <li><a href="#bezopasnost">Безопасен ли код в ответе</a></li>
+  <li><a href="#komu-dostupno">Кому доступно</a></li>
+  <li><a href="#ogranicheniya">Где ответ подведет</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Строить графики и диаграммы прямо в ответе теперь умеет обычный ChatGPT. 7 октября 2026 года OpenAI объявила о запуске функции Intelligent UI: ответ может состоять не только из текста, но и из графика, схемы, сравнения бок о бок, кнопок, формы или маленького калькулятора, которым пользуются тут же, в переписке. Формат модель выбирает сама, а если простой текст полезнее, отвечает текстом. Попросить график можно и прямо: опишите данные и скажите, что хотите увидеть. По заметке OpenAI от 7 октября, подключение началось в тот же день для Plus, Pro, Business и Enterprise (в Enterprise доступ зависит от настроек администратора), а для Free и Go было запланировано с 8 октября. В режиме рассуждения Pro функция не работает. На 21.12.2026 России нет в списке стран, где OpenAI поддерживает ChatGPT.</p></div>
+
+        <p>18 декабря 2026 года инженеры OpenAI опубликовали подробный разбор того, как они построили Intelligent UI. Самой функции к этому моменту уже два с половиной месяца, но разбор хорошо объясняет то, что обычно остается за кадром: почему ChatGPT вдруг перестал отвечать одной простыней текста, откуда в ответе берутся ползунки и графики и что происходит с кодом, который нейросеть пишет ради этих кнопок. Дальше по порядку: что это, как этим пользоваться и чего компания не говорит.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>ChatGPT может ответить графиком, схемой, сравнением, формой или калькулятором вместо текста.</li>
+          <li>Формат выбирает модель, но его можно попросить словами: «покажи графиком», «сделай калькулятор».</li>
+          <li>По заметке OpenAI, подключение шло с 7 октября для Plus, Pro, Business и Enterprise и с 8 октября для Free и Go; в Enterprise доступ зависит от администратора.</li>
+          <li>По описанию OpenAI, код, который модель пишет для кнопок и графиков, выполняется в изолированной среде, где прямые запросы наружу заблокированы.</li>
+          <li>Красивый график не гарантирует верных цифр: данные и расчеты проверяйте сами.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Intelligent UI</dt><dd>Функция ChatGPT, которая собирает ответ из текста, картинок и интерактивных элементов под конкретный вопрос.</dd>
+          <dt>Markdown</dt><dd>Простая разметка текста: заголовки, списки, таблицы. Раньше почти все ответы ChatGPT были в этом формате.</dd>
+          <dt>Интерактивный ответ</dt><dd>Ответ, с которым можно что-то сделать: сдвинуть ползунок, нажать кнопку, ввести число и сразу увидеть результат.</dd>
+          <dt>Песочница</dt><dd>Изолированная среда для выполнения кода, отделенная от остальной страницы и системы.</dd>
+        </dl>
+
+        <h2 id="kakaya-neyroset" data-short="Какая нейросеть строит графики">Какая нейросеть умеет строить графики и диаграммы прямо в чате?</h2>
+        <p>Среди массовых чат-ботов это прежде всего ChatGPT с Intelligent UI. OpenAI в анонсе от 7 октября 2026 года пишет, что ответы теперь могут включать графику, кнопки, формы, графики и интерактивные элементы, а формат зависит от вопроса: сравнение удобнее показать бок о бок, объяснение понятнее через интерактивную схему. В примерах компании маршрут поездки на карте, расписание готовки рядом с рецептом, калькулятор накоплений, деление счета в ресторане и даже простая игра прямо в переписке.</p>
+        <p>Похожее умеет Claude: в справке Anthropic сказано, что он делает «артефакты», среди них схемы, блок-схемы, дашборды и небольшие интерактивные инструменты. Разница в подаче. Артефакт Claude открывается отдельным окном рядом с разговором, его можно править, хранить и показывать другим. Intelligent UI встроен прямо в ответ ChatGPT, и готовой частью ответа можно пользоваться, пока модель дописывает остальное. На 21.12.2026 Россия не указана в списках поддерживаемых стран ни у <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" rel="nofollow noopener" target="_blank">OpenAI</a>, ни у <a href="https://www.anthropic.com/supported-countries" rel="nofollow noopener" target="_blank">Anthropic</a>. Если вам нужна формула для таблицы, а не картинка, у нас есть отдельный разбор: <a href="/blog/neyroset-dlya-tablic-excel.html">нейросеть для таблиц Excel</a>.</p>
+
+        <h2 id="kak-poprosit" data-short="Как попросить график">Как попросить ChatGPT построить график или диаграмму?</h2>
+        <p>Укажите данные и желаемый формат. Модель может выбрать визуальный формат и без просьбы, а OpenAI отдельно пишет, что ChatGPT можно попросить сделать инструмент под задачу. Пример запроса с вымышленными числами: «Покажи расходы по месяцам столбчатой диаграммой: январь 3000 рублей, февраль 2500, март 4000». По данным OpenAI, функция работает во вкладке Chat.</p>
+        <ol class="steps">
+          <li>Откройте обычный чат, не режим Work и не Codex: по словам OpenAI, их модели в этом обновлении не менялись.</li>
+          <li>Дайте данные: вставьте числа текстом или опишите их словами. Чем точнее, тем меньше модель додумает сама.</li>
+          <li>Назовите формат: «покажи на графике», «нарисуй схему по шагам», «сравни два варианта таблицей бок о бок», «сделай калькулятор, где я меняю сумму».</li>
+          <li>Посмотрите на результат и уточните: «подпиши оси», «оставь только последние полгода», «добавь ползунок для срока».</li>
+          <li>Сверьте пару чисел на графике с исходными данными, прежде чем показывать его кому-то еще.</li>
+        </ol>
+        <p>Не путайте тариф Pro и режим рассуждения Pro. Тариф входит в список, где подключали Intelligent UI. А в режиме рассуждения Pro, который, по заметке OpenAI, работает на модели GPT-6 Astra, эта функция не поддерживается.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-grafikov-i-diagramm" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-grafikov-i-diagramm" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="otlichie" data-short="Чем отличается от текста">Чем интерактивный ответ отличается от обычного текста?</h2>
+        <p>Обычный ответ можно только прочитать. С интерактивным можно работать: сдвинуть ползунок и посмотреть, как меняется результат, переключить вкладки, нажать на часть схемы и получить пояснение именно к ней. В разборе от 18 декабря OpenAI объясняет, зачем это понадобилось: модель может хорошо понимать сложную идею, но текстом ее не всегда удается донести, а схема часто объясняет быстрее.</p>
+        <p>До Intelligent UI компания пробовала два пути. Первый: дать модели писать готовые веб-страницы на HTML прямо в ответе. Это оказалось медленно, потому что на одну разметку уходит много токенов, а на телефонах приложения иногда падали, когда открывалось несколько таких вставок. Второй: заранее нарисованные карточки, например для погоды. Они быстрые и аккуратные, но ломаются от небольшого изменения вопроса: по примеру OpenAI, карточка погоды показывала один город и не умела поставить два прогноза рядом для сравнения.</p>
+        <p>В итоге модель собирает ответ из небольших готовых деталей интерфейса, а интерактив дописывает на JavaScript. Детали уже оформлены в стиле ChatGPT, поэтому модели не нужно каждый раз решать, какой отступ ставить, и ответ выходит короче и быстрее. Еще одна особенность: кнопкой можно пользоваться, пока остальной ответ дописывается.</p>
+        <div class="hl-frame"><p>Нейросеть больше не выбирает из набора готовых шаблонов, а собирает интерфейс под ваш вопрос. Поэтому одна и та же просьба может дать разный по виду ответ.</p></div>
+
+        <h2 id="bezopasnost" data-short="Безопасен ли код в ответе">Безопасно ли, что нейросеть сама пишет код для ответа?</h2>
+        <p>По описанию OpenAI, код из ответа выполняется в изолированной среде, песочнице. Если бы он запускался прямо на странице chatgpt.com, у него были бы права самой страницы, включая возможность менять то, что находится за пределами ответа. В песочнице он только передает безопасные обновления интерфейса, а прямые сетевые запросы наружу заблокированы на границе.</p>
+        <p>Компания пишет и о проверке: модели атаковали систему в автоматических учениях, в том числе пытались вывести тестовые данные на специальный адрес-ловушку, и каждую успешную попытку, по словам компании, закрывали, пока самые сильные модели не перестали справляться. Это слова самой OpenAI, независимой проверки в разборе нет.</p>
+        <p>Эти ограничения касаются кода ответа. Они не решают вопрос, что вы сами отправили в чат: данные, которые вы вставили для графика, уходят на серверы сервиса так же, как любой другой текст. Подробнее о том, как текст в чате может обернуться против пользователя агента, в статье <a href="/blog/prompt-inekciya-chto-eto.html">про промпт-инъекцию</a>.</p>
+        <div class="callout callout-warn"><p>Не вставляйте в чат для графика выписки пациентов, анализы, паспортные данные, банковские выгрузки и чужие персональные данные. Даже без имени человека можно узнать по сочетанию деталей. Для графика обычно хватает обезличенных чисел.</p></div>
+
+        <h2 id="komu-dostupno" data-short="Кому доступно">Кому доступны графики в ChatGPT и на какой модели?</h2>
+        <p>По заметке OpenAI от 7 октября 2026 года, подключение началось в тот день для Plus, Pro, Business и Enterprise, а для Free и Go было запланировано со следующего дня. На Plus, Pro, Business и Enterprise ответы строит GPT-6 Sol, на Free и Go GPT-6 Luna.</p>
+        <table>
+          <thead><tr><th>Тариф или режим</th><th>Модель в чате</th><th>Intelligent UI</th></tr></thead>
+          <tbody>
+            <tr><td>Free, Go</td><td>GPT-6 Luna</td><td>Подключение запланировано с 8 октября 2026</td></tr>
+            <tr><td>Plus, Pro, Business</td><td>GPT-6 Sol</td><td>Подключение с 7 октября 2026</td></tr>
+            <tr><td>Enterprise</td><td>GPT-6 Sol</td><td>Зависит от настроек администратора</td></tr>
+            <tr><td>Режим рассуждения Pro</td><td>GPT-6 Astra</td><td>Не поддерживается</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: анонс OpenAI «GPT-6 and Intelligent UI for everyone» и заметки о выпусках ChatGPT от 7 октября 2026 года, данные на 21.12.2026.</p>
+        <p>В заметках о выпусках уточняется, что функция работает на всех уровнях рассуждения от Instant до Extra High. Отдельных лимитов на интерактивные ответы в анонсе нет, о русском языке интерфейсов тоже ничего не сказано. На 21.12.2026 Россия не указана в списке стран, где OpenAI поддерживает ChatGPT. Отдельно о России в анонсе ничего не сказано, обходных путей мы не советуем.</p>
+
+        <h2 id="ogranicheniya" data-short="Где ответ подведет">Где красивый график может подвести?</h2>
+        <p>Главное: внешний вид ответа и правильность цифр в нем это разные вещи. Аккуратный график с подписанными осями выглядит убедительнее абзаца текста, но если модель неверно поняла данные или ошиблась в расчете, ошибка просто станет нагляднее.</p>
+        <p>OpenAI сама пишет, что модели еще предстоит улучшать «дизайнерское суждение», то есть умение решать, как разложить информацию и когда интерактив вообще нужен. Значит, схема может оказаться перегруженной или выбрать не тот тип графика. На практике помогают три простые вещи: давать модели собственные числа, а не просить «найди и построй», сверять несколько точек с исходником и просить показать расчет текстом, если по графику принимается решение.</p>
+        <p>И последнее, о чем новость не говорит: как такие ответы сохранять, выгружать в таблицу или вставлять в презентацию. В анонсе и разборе этого нет, поэтому если график нужен в документе, надежнее попросить еще и таблицу с числами.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как получить от нейросети нормальный график</h2>
+        <ul class="checklist">
+          <li>Вы в обычном чате ChatGPT, а не в режиме рассуждения Pro, Work или Codex.</li>
+          <li>Числа дали сами, текстом или списком, а не попросили модель их найти.</li>
+          <li>Прямо назвали формат: график, схема, сравнение, калькулятор.</li>
+          <li>В данных нет имен, анализов, выписок и чужих персональных данных.</li>
+          <li>Сверили две-три точки графика с исходными числами.</li>
+          <li>Если график идет в документ, попросили рядом таблицу с теми же данными.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает официальные страницы OpenAI и Anthropic на 21 декабря 2026 года: анонс GPT-6 и Intelligent UI, заметки о выпусках ChatGPT, инженерный разбор OpenAI и справку Claude об артефактах. Мы функцию не тестировали. Тарифы, модели и доступность могут меняться, сверяйте их на сайте сервиса. Ответ нейросети не заменяет консультацию врача.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть делает графики и диаграммы бесплатно?</summary><p>По заметке OpenAI от 7 октября 2026 года, подключение Intelligent UI на бесплатном тарифе было запланировано с 8 октября, там ответы строит модель GPT-6 Luna. В справке Anthropic сказано, что артефакты Claude, включая схемы и дашборды, тоже есть на бесплатном плане. Ограничения по объему у бесплатных тарифов свои, их стоит смотреть в справке сервиса.</p></details>
+        <details class="faq"><summary>Как сделать диаграмму в ChatGPT?</summary><p>Вставьте в обычный чат свои числа и напишите, что нужно: например, «покажи эти расходы по месяцам столбчатой диаграммой». Модель может выбрать визуальный формат и сама, а прямая просьба сразу задает, что вы хотите увидеть. Потом уточняйте словами: подписи, период, цвета.</p></details>
+        <details class="faq"><summary>Почему ChatGPT ответил текстом, а не графиком?</summary><p>Модель сама решает, когда визуальный ответ полезнее, и OpenAI пишет, что простой текст она выбирает, если он работает лучше. Еще одна причина: режим рассуждения Pro Intelligent UI не поддерживает. Попробуйте прямо попросить график в обычном чате.</p></details>
+        <details class="faq"><summary>Можно ли нейросети сделать схему по тексту?</summary><p>Да, OpenAI приводит в примерах интерактивные схемы, которые объясняют, как что-то устроено, а Claude делает блок-схемы и диаграммы в артефактах. Вставьте текст и попросите разложить его на шаги или блоки. Проверьте, что модель не пропустила и не добавила пунктов.</p></details>
+        <details class="faq"><summary>Безопасно ли вставлять свои данные для графика?</summary><p>Код ответа, по описанию OpenAI, работает в изолированной среде без прямых запросов наружу, но сами данные вы отправляете на серверы сервиса. Поэтому для графика используйте обезличенные числа. Анализы, выписки, паспортные и банковские данные, чужие персональные сведения в чат не вставляйте.</p></details>
+        <details class="faq"><summary>Работают ли графики ChatGPT в России?</summary><p>На 21.12.2026 Россия не указана в официальном списке стран, где OpenAI поддерживает ChatGPT. Отдельно о России в анонсе Intelligent UI ничего не сказано. Обходных путей мы не советуем.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://openai.com/index/how-we-built-intelligent-ui" rel="nofollow noopener" target="_blank">OpenAI. How we built Intelligent UI in ChatGPT. Инженерный разбор, 18 декабря 2026</a></li>
+          <li><a href="https://openai.com/index/gpt-6-for-everyone/" rel="nofollow noopener" target="_blank">OpenAI. GPT-6 and Intelligent UI for everyone. Анонс, 7 октября 2026</a></li>
+          <li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="nofollow noopener" target="_blank">OpenAI Help Center. ChatGPT release notes, запись от 7 октября 2026</a></li>
+          <li><a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" rel="nofollow noopener" target="_blank">OpenAI Help Center. ChatGPT and OpenAI API supported countries and territories</a></li>
+          <li><a href="https://www.anthropic.com/supported-countries" rel="nofollow noopener" target="_blank">Anthropic. Supported Regions Policy</a></li>
+          <li><a href="https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them" rel="nofollow noopener" target="_blank">Claude Help Center. What are artifacts and how do I use them?</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-grafikov-i-diagramm" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/kak-vklyuchit-kameru-v-chatgpt.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Как включить камеру в ChatGPT: видео и показ экрана в GPT-Live-1.2</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/neyroset-kotoraya-upravlyaet-kompyuterom.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Нейросеть, которая управляет компьютером: что умеет Skydive от OpenAI</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-grafikov-i-diagramm" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-grafikov-i-diagramm" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-grafikov-i-diagramm" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#kakaya-neyroset" data-toc="kakaya-neyroset">2. Какая нейросеть строит графики</a></li>
+    <li><a href="#kak-poprosit" data-toc="kak-poprosit">3. Как попросить график</a></li>
+    <li><a href="#otlichie" data-toc="otlichie">4. Чем отличается от текста</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">5. Безопасен ли код в ответе</a></li>
+    <li><a href="#komu-dostupno" data-toc="komu-dostupno">6. Кому доступно</a></li>
+    <li><a href="#ogranicheniya" data-toc="ogranicheniya">7. Где ответ подведет</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
