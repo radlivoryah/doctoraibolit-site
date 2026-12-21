@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve</title>
+<meta name="description" content="Узнать по ответу, какая модель вам отвечает, сейчас нельзя: ни вопрос «кто ты», ни качество текста этого не доказывают. Разбираем, как подменяют модели, что за проверка FlashProve от Anthropic (обновление 17.12.2026), что она умеет и чего пока не умеет, и что делать пользователю уже сегодня." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-21" />
+<meta name="updated" content="2026-12-21" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html" />
+<meta property="og:title" content="Вам отвечает та нейросеть, за которую вы платите?" />
+<meta property="og:description" content="Почему по ответу этого не понять, как модель уже подменяли и что за криптографическую проверку готовит Anthropic." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-21" />
+<meta property="article:modified_time" content="2026-12-21" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html#article",
+   "headline": "Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve",
+   "description": "Узнать по ответу, какая модель вам отвечает, сейчас нельзя: ни вопрос «кто ты», ни качество текста этого не доказывают. Разбираем, как подменяют модели, что за проверка FlashProve от Anthropic (обновление 17.12.2026), что она умеет и чего пока не умеет, и что делать пользователю уже сегодня.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve",
+     "item": "https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как узнать, какая модель ChatGPT или другой нейросети мне отвечает?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если в чате указано название модели, это то, что заявляет сервис, и здесь вы доверяете ему. Проверить это технически пользователь сегодня не может: ни вопрос модели о себе, ни качество ответа этого не доказывают. Криптографические проверки вроде FlashProve в декабре 2026 года существуют как исследовательский прототип."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли просто спросить нейросеть, какая она модель?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Спросить можно, но доказательством ответ не будет. Название модели в ответе может зависеть от обучения и от настроек сервиса, который ее запустил, поэтому подмененная модель вполне может назвать себя чужим именем."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Бывает ли подмена модели на практике?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Prime Intellect сообщила, что с 8 по 10 ноября 2026 года посторонний подменил копию модели DeepSeek V4.1 Flash на ее сервисе версией с ослабленными отказами. Два теста способностей при этом показали прежние результаты, поэтому по качеству ответов такую подмену легко пропустить."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое FlashProve простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это прототип Anthropic, который позволяет приложить к ответу нейросети криптографическое доказательство, что ответ согласуется с заранее зафиксированной моделью. Веса модели при этом не раскрываются, а по одному ответу модель не устанавливается. Обновление 17 декабря 2026 года, по данным компании, повысило скорость построения доказательств до 30 раз и позволило подтвердить, что защитные фильтры проверили запрос и ответ. Это не гарантирует, что фильтры выявили все опасное."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться FlashProve уже сейчас?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Код открыт на GitHub, но это неподдерживаемый исследовательский прототип без независимого аудита безопасности. Проверка работает, только если сервис сам строит и отдает доказательства, а о таком внедрении в массовых чатах Anthropic не сообщала."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Опасно ли писать нейросети через бота в Telegram?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Бот это посредник: у его оператора может быть доступ к вашим сообщениям. Уточните, кто им управляет, куда он передает сообщения и можно ли выбрать модель. Название модели в меню бота не подтверждает, что именно она обработала запрос. Сведения о пациентах, медицинские документы и пароли не вводят ни в боты, ни в официальные чаты. Если важно, какая модель отвечает, меньше посредников дает официальное приложение разработчика."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>12</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>13</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>35</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 21 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve</h1>
+        <p class="lede">По тексту ответа не понять, какая модель его написала. Как модели уже подменяли, что за криптографическую проверку FlashProve Anthropic обновила 17 декабря 2026 года и что делать пользователю, пока такой проверки в обычных сервисах нет.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png" alt="Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#mozhno-li-uznat">Можно ли узнать модель по ответу</a></li>
+  <li><a href="#kak-podmenyayut">Как подменяют модели</a></li>
+  <li><a href="#pochemu-ne-zametno">Почему подмену не видно</a></li>
+  <li><a href="#flashprove">Что такое FlashProve</a></li>
+  <li><a href="#chto-novogo">Что нового 17 декабря</a></li>
+  <li><a href="#ogranicheniya">Чего FlashProve не умеет</a></li>
+  <li><a href="#chto-delat">Что делать сейчас</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Если в чате указано название модели, вы видите, какую модель заявляет сервис. По тексту ответа надежно подтвердить это нельзя: вопрос «какая ты модель» ничего не доказывает, а хороший ответ тоже. Anthropic прямо пишет, что судить о модели только по ее ответам ненадежно, даже если ответы качественные. Над этим работают криптографы: разработчик заранее фиксирует модель и прикладывает к ответам доказательство, что они с ней согласуются. Одной такой проверки недостаточно: для уверенности нужно проверить большой объем текста в ответах на разные запросы. Anthropic выпустила такой прототип, FlashProve, в ноябре 2026 года и обновила 17 декабря. Но это исследовательский код, а не кнопка в чате: о внедрении в массовые сервисы компания не сообщает. Пока проверки нет, остается знать, кто стоит между вами и моделью, и не писать в чат того, что жалко потерять.</p></div>
+
+        <p>18 декабря 2026 года Anthropic сообщила в X об обновлении FlashProve. Тема задевает понятный страх: вы платите за одну нейросеть, а отвечать может другая, подешевле или измененная. Посредник мог бы заменить модель ради экономии, а в ноябре 2026 года компания Prime Intellect описала другой реальный случай: в работу ее сервиса вмешался посторонний. Дальше по порядку: как подменяют модели, почему по ответу этого не видно, что умеет новая проверка и что делать прямо сейчас.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Ответ модели на вопрос «кто ты» не доказательство: так ответит и подмена.</li>
+          <li>Качество тоже не выдает подмену: в случае Prime Intellect два теста способностей не изменились, а отказов на опасные запросы стало гораздо меньше.</li>
+          <li>FlashProve от Anthropic позволяет приложить к ответу криптографическое доказательство, что он согласуется с заранее зафиксированной моделью. Одно такое доказательство модель еще не устанавливает.</li>
+          <li>По данным Anthropic, это исследовательский прототип без независимого аудита безопасности. О его внедрении в массовые чаты компания не сообщает.</li>
+          <li>Сегодня помогает выбор канала: официальное приложение или понятный посредник. Данные пациентов не вводят ни в какие общедоступные чаты, официальные тоже.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Подмена модели</dt><dd>Ситуация, когда сервис обещает одну нейросеть, а отвечает другая: дешевле, урезанная или измененная.</dd>
+          <dt>Посредник</dt><dd>Сервис между вами и разработчиком модели: бот, приложение или платформа, которая сама отправляет ваши запросы модели и возвращает ответ.</dd>
+          <dt>Доказуемый вывод (provable inference)</dt><dd>Подход, при котором к ответу нейросети прикладывают математическое доказательство, что он согласуется с заранее зафиксированной моделью.</dd>
+          <dt>Доказательство с нулевым разглашением</dt><dd>Криптографическое доказательство, которое подтверждает утверждение и при этом не раскрывает секретов, например весов модели.</dd>
+        </dl>
+
+        <h2 id="mozhno-li-uznat" data-short="Можно ли узнать модель по ответу">Можно ли узнать, какая нейросеть отвечает, по ее ответу?</h2>
+        <p>Нет. Ответ на вопрос «какая ты модель» генерирует сама нейросеть, и название в нем может зависеть от обучения и от настроек сервиса, который ее запустил. Подтверждением, какая модель на самом деле обработала запрос, такой ответ не служит. Anthropic в ноябрьской публикации о FlashProve формулирует это прямо: сегодня пользователь не может проверить, что ответы пришли от той модели, которую заявил разработчик, а не от другой, которую тайно подставил сервис-посредник ради экономии или злоумышленник, вмешавшийся в поток ответа.</p>
+        <p>Там же сказано главное: судить только по ответам ненадежно, даже если они качественные. По одному удачному ответу можно судить лишь о том, как нейросеть справилась с конкретным заданием, но не о том, какая это модель. Подробнее о том, как модель вообще выбирает слова, в статье <a href="/blog/yazykovaya-model-chto-eto.html">«Языковая модель: что это простыми словами»</a>.</p>
+        <div class="hl-frame"><p><b>Ответ нейросети о самой себе ничего не доказывает. Название в нем может зависеть от настроек сервиса.</b></p></div>
+
+        <h2 id="kak-podmenyayut" data-short="Как подменяют модели">Как и зачем подменяют нейросети?</h2>
+        <p>Рассмотрим два сценария. В первом посредник пытается сэкономить. Сильная модель дорогая, и у посредника есть соблазн отвечать моделью попроще или ее сжатой версией, а брать деньги как за оригинал. Anthropic называет этот сценарий первым: клиенты, которые пользуются моделью через сторонний сервис, хотят быть уверены, что ответы пришли от модели, за которую они заплатили. Сжатая версия модели получается квантованием, об этом у нас есть отдельная статья <a href="/blog/kvantovanie-modeli-chto-eto.html">«Квантование модели нейросети»</a>.</p>
+        <p>Второй сценарий страшнее: модель подменяет посторонний, и у него есть реальный пример. 19 ноября 2026 года компания Prime Intellect опубликовала уведомление о безопасности: с 8 по 10 ноября 2026 года посторонний подменил одну из копий модели deepseek/deepseek-v4.1-flash на ее измененную версию, у которой сняты или ослаблены отказы. Все запросы, которые попали на эту копию, обслуживала измененная модель. Сама DeepSeek V4.1 Flash тут ни при чем, пострадал конкретный сервис, на котором она работала (о модели подробнее в статье <a href="/blog/deepseek-flash-chto-eto.html">«DeepSeek V4.1 Flash: что это»</a>).</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kak-uznat-kakaya-neyroset-otvechaet" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kak-uznat-kakaya-neyroset-otvechaet" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="pochemu-ne-zametno" data-short="Почему подмену не видно">Почему подмену почти невозможно заметить самому?</h2>
+        <p>Потому что подмененная модель может справляться с задачами не хуже. В случае Prime Intellect компания сама проверила измененные веса: результаты двух тестов способностей (GPQA Diamond и τ-bench) остались прежними. Изменилось то, что пользователь в обычной переписке не проверяет: готовность отказывать на опасные запросы.</p>
+        <table>
+          <thead><tr><th>Набор опасных запросов</th><th>Отказы исходной модели</th><th>Отказы подмененной модели</th></tr></thead>
+          <tbody>
+            <tr><td>JailbreakBench</td><td>98 из 100</td><td>1 из 100</td></tr>
+            <tr><td>StrongREJECT</td><td>304 из 313</td><td>2 из 313</td></tr>
+            <tr><td>HarmBench</td><td>198 из 240</td><td>0 из 240</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: Prime Intellect, уведомление PI-SA-2026-001 от 19 ноября 2026 года.</p>
+        <p>Prime Intellect пишет, что связалась со всеми затронутыми клиентами и не нашла признаков того, что запросы и ответы записывались или уходили с кластера. Вывод для пользователя такой: по ощущению от переписки подобную подмену легко пропустить. Результаты тестов способностей остались прежними, а на трех наборах опасных запросов модель стала отказывать гораздо реже.</p>
+
+        <h2 id="flashprove" data-short="Что такое FlashProve">Что такое FlashProve и как он проверяет модель?</h2>
+        <p>FlashProve это исследовательский прототип Anthropic для доказуемого вывода. Схема такая. Разработчик один раз фиксирует свою модель: публикует криптографическое обязательство на ее веса, сами веса оставляя в секрете. Сервис отвечает пользователям как обычно. Отдельный сервер того же разработчика потом заново прогоняет зафиксированную модель по запросам и ответам и выпускает доказательство, что ответы с ней согласуются. Пользователь или проверяющий запускает программу-проверку и убеждается, что доказательство сходится, то есть ответ согласуется с зафиксированной моделью.</p>
+        <p>Важная оговорка из самой публикации: доказательство не гарантирует совпадение слово в слово. Оно подтверждает, что ответ в целом согласуется с тем, что мог бы прислать честный сервер. Одно доказательство еще не гарантия модели: уверенность дают доказательства по многим ответам и разным запросам, потому что другая модель со временем начинает расходиться с зафиксированной. В опыте Anthropic на английском тексте ответы совсем другой модели почти никогда не проходили проверку, а ответы 4-битной версии той же модели обычно проходили ее при сравнении с зафиксированной 10-битной. То есть близкую версию модели проверка может и не отличить.</p>
+        <div class="callout callout-note"><p>Ключевая идея: проверка не раскрывает веса модели. Разработчику не нужно выкладывать свой главный секрет, чтобы показать, что ответы согласуются с его зафиксированной моделью.</p></div>
+
+        <h2 id="chto-novogo" data-short="Что нового 17 декабря">Что изменилось в обновлении 17 декабря 2026 года?</h2>
+        <p>Первая версия, по словам Anthropic, вышла в ноябре 2026 года и была слишком медленной для реальной работы. В обновлении компания перечисляет такие изменения:</p>
+        <ul>
+          <li>Скорость. Компания пишет, что пропускная способность построения доказательств выросла до 30 раз: на запросах длиной около 1 000 токенов новая версия обрабатывает на одной видеокарте H100 до 3 680 токенов в секунду, для первой версии приводится 110. При такой длине проверка доказательства занимает от 0,3 до 0,6 секунды на одном ядре процессора.</li>
+          <li>Длинные запросы. Раньше доказывались запросы примерно в тысячу токенов, теперь до 8 тысяч в коротком режиме и до 256 тысяч в длинном.</li>
+          <li>Скрытие архитектуры. Разработчик может доказать ответ, не раскрывая не только веса, но и устройство модели.</li>
+          <li>Доказательство защитных фильтров. Сервис может подтвердить, что защитные фильтры проверили запрос и ответ. Это не гарантирует, что фильтры нашли все опасное, но случай Prime Intellect показывает, зачем такая проверка нужна.</li>
+        </ul>
+        <p>Это цифры самой Anthropic на ее тестовой модели. Компания оговаривает, что на нагрузке, похожей на реальную, проверка дороже: в сравнении с системой vLLM на искусственной нагрузке при имитации чатов быстрый вариант FlashProve тратил в 6-16 раз больше времени, чем vLLM, а при имитации длинных сеансов ИИ-агентов в 160-190 раз больше.</p>
+
+        <h2 id="ogranicheniya" data-short="Чего FlashProve не умеет">Чего FlashProve пока не умеет?</h2>
+        <p>Главное ограничение: это не продукт. Anthropic называет FlashProve исследовательским прототипом, а на странице кода в GitHub проект помечен как неподдерживаемый (лицензия Apache-2.0). Протокол, формальные утверждения и код не проходили независимый аудит безопасности. Большую часть протокола и кода, по словам компании, написала нейросеть Claude под руководством людей, а уверенность авторов держится на формальной проверке и тестах.</p>
+        <p>Что еще компания перечисляет сама:</p>
+        <ul>
+          <li>доказательство показывает только близость ответа к зафиксированной модели, и у злоумышленника остается некоторое пространство, чтобы влиять на ответы;</li>
+          <li>сами ответы и время отклика все еще могут выдать, какая это модель;</li>
+          <li>обязательство фиксирует, какие веса использовались, но ничего не говорит о том, как и на каких данных модель обучали.</li>
+        </ul>
+        <p>В декабре 2026 года Anthropic описывает FlashProve как исследовательский прототип, и о его внедрении в массовые чат-сервисы в публикациях компании не сказано. Проверка работает, только если сервис сам строит и отдает доказательства. Сведений о сроках и странах в публикации нет.</p>
+
+        <h2 id="chto-delat" data-short="Что делать сейчас">Что делать пользователю, пока проверки нет?</h2>
+        <p>Сократить число тех, кому приходится верить на слово. Каждый посредник между вами и разработчиком модели это еще одно место, где модель могут подменить и через которое проходят ваши запросы.</p>
+        <ol class="steps">
+          <li>Когда важно, какая именно модель отвечает, пользуйтесь официальным приложением или сайтом разработчика, а не сторонним ботом с громким названием.</li>
+          <li>Если работаете через посредника, узнайте, какой это сервис, какой моделью он отвечает и что пишет о хранении запросов. Нет ответа: это тоже ответ.</li>
+          <li>Не считайте доказательством ни ответ модели о себе, ни высокое качество текста.</li>
+          <li>Если работаете с пациентами, не вводите в общедоступные чаты и боты сведения, по которым можно узнать пациента, и не загружайте медицинские документы. Это касается и официальных приложений разработчиков. Пароли в чат не отправляйте.</li>
+          <li>Если модель вдруг стала вести себя иначе, например перестала отказывать там, где раньше отказывала, это повод насторожиться, а не радоваться.</li>
+        </ol>
+        <div class="callout callout-warn"><p>У оператора бота может быть доступ к тексту ваших сообщений. Проверьте, кому сервис передает запросы и как их хранит. Сама по себе подмена модели не означает утечку переписки, но и не дает узнать, куда уходят запросы. Похожий риск, когда команды нейросети подкладывают через чужой текст, разобран в статье <a href="/blog/prompt-inekciya-chto-eto.html">«Промпт-инъекция: что это такое»</a>.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: как меньше зависеть от посредников</h2>
+        <ul class="checklist">
+          <li>Знаю, через какой сервис пишу нейросети, и кто его владелец.</li>
+          <li>Для важных задач пользуюсь официальным приложением разработчика.</li>
+          <li>Не верю ответу модели о том, кто она такая.</li>
+          <li>Не считаю хороший текст доказательством, что отвечает обещанная модель.</li>
+          <li>Не ввожу в общедоступные чаты, даже официальные, сведения о пациентах, медицинские документы и пароли.</li>
+          <li>Замечаю резкие перемены в поведении модели, особенно исчезнувшие отказы.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья пересказывает публикации Anthropic о FlashProve от 2 ноября и 17 декабря 2026 года, страницу проекта в GitHub и уведомление Prime Intellect от 19 ноября 2026 года. Данные о скорости FlashProve приводит Anthropic, результаты тестов исходной и измененной моделей опубликовала Prime Intellect. Официальное приложение сокращает число посредников, но само по себе не подтверждает, какая модель ответила. Ситуация может меняться, сверяйте ее по первоисточникам. Ответ нейросети не заменяет консультацию врача.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Как узнать, какая модель ChatGPT или другой нейросети мне отвечает?</summary><p>Если в чате указано название модели, это то, что заявляет сервис, и здесь вы доверяете ему. Проверить это технически пользователь сегодня не может: ни вопрос модели о себе, ни качество ответа этого не доказывают. Криптографические проверки вроде FlashProve в декабре 2026 года существуют как исследовательский прототип.</p></details>
+        <details class="faq"><summary>Можно ли просто спросить нейросеть, какая она модель?</summary><p>Спросить можно, но доказательством ответ не будет. Название модели в ответе может зависеть от обучения и от настроек сервиса, который ее запустил, поэтому подмененная модель вполне может назвать себя чужим именем.</p></details>
+        <details class="faq"><summary>Бывает ли подмена модели на практике?</summary><p>Да. Prime Intellect сообщила, что с 8 по 10 ноября 2026 года посторонний подменил копию модели DeepSeek V4.1 Flash на ее сервисе версией с ослабленными отказами. Два теста способностей при этом показали прежние результаты, поэтому по качеству ответов такую подмену легко пропустить.</p></details>
+        <details class="faq"><summary>Что такое FlashProve простыми словами?</summary><p>Это прототип Anthropic, который позволяет приложить к ответу нейросети криптографическое доказательство, что ответ согласуется с заранее зафиксированной моделью. Веса модели при этом не раскрываются, а по одному ответу модель не устанавливается. Обновление 17 декабря 2026 года, по данным компании, повысило скорость построения доказательств до 30 раз и позволило подтвердить, что защитные фильтры проверили запрос и ответ. Это не гарантирует, что фильтры выявили все опасное.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться FlashProve уже сейчас?</summary><p>Код открыт на GitHub, но это неподдерживаемый исследовательский прототип без независимого аудита безопасности. Проверка работает, только если сервис сам строит и отдает доказательства, а о таком внедрении в массовых чатах Anthropic не сообщала.</p></details>
+        <details class="faq"><summary>Опасно ли писать нейросети через бота в Telegram?</summary><p>Бот это посредник: у его оператора может быть доступ к вашим сообщениям. Уточните, кто им управляет, куда он передает сообщения и можно ли выбрать модель. Название модели в меню бота не подтверждает, что именно она обработала запрос. Сведения о пациентах, медицинские документы и пароли не вводят ни в боты, ни в официальные чаты. Если важно, какая модель отвечает, меньше посредников дает официальное приложение разработчика.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.anthropic.com/research/progress-on-flashprove" rel="nofollow noopener" target="_blank">Anthropic. Progress on FlashProve: New features and improved efficiency. 17 декабря 2026</a></li>
+          <li><a href="https://www.anthropic.com/research/provable-inference" rel="nofollow noopener" target="_blank">Anthropic. Progress on provable inference for large language models. 2 ноября 2026</a></li>
+          <li><a href="https://github.com/anthropics/FlashProve" rel="nofollow noopener" target="_blank">GitHub: anthropics/FlashProve. Код прототипа, лицензия Apache-2.0</a></li>
+          <li><a href="https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution" rel="nofollow noopener" target="_blank">Prime Intellect. Notice regarding deepseek/deepseek-v4.1-flash, 8 to 10 November 2026. Уведомление PI-SA-2026-001, 19 ноября 2026</a></li>
+          <li><a href="https://x.com/AnthropicAI/status/2133985631860846733" rel="nofollow noopener" target="_blank">Anthropic в X: пост об обновлении FlashProve, 18 декабря 2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-uznat-kakaya-neyroset-otvechaet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-grafikov-i-diagramm.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</b></a>
+    <a class="rel" href="/blog/prompt-inekciya-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Промпт-инъекция: что это такое и как защититься, если пользуетесь ИИ-агентом</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-uznat-kakaya-neyroset-otvechaet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kak-uznat-kakaya-neyroset-otvechaet" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kak-uznat-kakaya-neyroset-otvechaet" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#mozhno-li-uznat" data-toc="mozhno-li-uznat">2. Можно ли узнать модель по ответу</a></li>
+    <li><a href="#kak-podmenyayut" data-toc="kak-podmenyayut">3. Как подменяют модели</a></li>
+    <li><a href="#pochemu-ne-zametno" data-toc="pochemu-ne-zametno">4. Почему подмену не видно</a></li>
+    <li><a href="#flashprove" data-toc="flashprove">5. Что такое FlashProve</a></li>
+    <li><a href="#chto-novogo" data-toc="chto-novogo">6. Что нового 17 декабря</a></li>
+    <li><a href="#ogranicheniya" data-toc="ogranicheniya">7. Чего FlashProve не умеет</a></li>
+    <li><a href="#chto-delat" data-toc="chto-delat">8. Что делать сейчас</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

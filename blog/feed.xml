@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png" type="image/png"/>
 </item>
 <item>
+<title>Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve</title>
+<link>https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Узнать по ответу, какая модель вам отвечает, сейчас нельзя: ни вопрос «кто ты», ни качество текста этого не доказывают. Разбираем, как подменяют модели, что за проверка FlashProve от Anthropic (обновление 17.12.2026), что она умеет и чего пока не умеет, и что делать пользователю уже сегодня.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png" type="image/png"/>
+</item>
+<item>
 <title>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</title>
 <link>https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Google Flow это сервис Google для создания видео и картинок нейросетями. Что умеет новый агент от 15 декабря 2026 года, чем Flow отличается от Veo и Nano Banana, сколько стоит в кредитах, есть ли Россия в списке стран и как подготовить задание.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/google-flow-neyroset-dlya-video.png" type="image/png"/>
-</item>
-<item>
-<title>Для чего используют нейросети: что показал отчет Google по 60 млн обращений</title>
-<link>https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/dlya-chego-ispolzuyut-neyroseti.html</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Для чего используют нейросети на самом деле? По отчету Google ATLAS 2.0 (60 млн обращений, 151 страна) около 90% диалогов не про работу: досуг, учеба, дом и покупки. Разбираем цифры, что в работе, кто пользуется и чего отчет не показывает.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/dlya-chego-ispolzuyut-neyroseti.png" type="image/png"/>
 </item>
 </channel>
 </rss>
