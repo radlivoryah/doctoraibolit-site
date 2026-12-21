@@ -269,6 +269,9 @@
     if (!form || !box || !sec || !root.KARTA_BLOCKS) return;
     var nojs = document.getElementById('karta-nojs');
     if (nojs) nojs.hidden = true;
+    // The button ships disabled: without this script the form must not submit the answers into the URL.
+    var submit = form.querySelector('button[type="submit"]');
+    if (submit) submit.disabled = false;
     var query = new URLSearchParams(location.search);
     var note = form.elements.note;
     var count = document.getElementById('note-count');
