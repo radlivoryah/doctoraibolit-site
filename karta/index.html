@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru"><head>
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474','ym');
+ym(113066474,'init',{ssr:true,webvisor:false,clickmap:false,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute;left:-9999px" alt=""></div></noscript>
+<script src="/js/cookie-consent.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта твоей вселенной: 5 вопросов о нейросетях в твоей рутине</title>
+<meta name="description" content="Узнай, какую вселенную ты можешь выстроить с ИИ-агентом. 5 вопросов, и твоя карта внедрения откроется сразу, бесплатно и без звонков.">
+<link rel="canonical" href="https://khairovmultiverse.com/karta/">
+<meta property="og:title" content="Карта твоей вселенной">
+<meta property="og:description" content="5 вопросов, и карта внедрения нейросетей в твою рутину откроется сразу, бесплатно и без звонков.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://khairovmultiverse.com/karta/">
+<meta property="og:image" content="https://khairovmultiverse.com/img/kmv/og-multiverse.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/theme.css"><link rel="stylesheet" href="/assets/kmv.css">
+<style>
+/* /karta/ (21.12, Shef 8846): question chips, the map and its print version. */
+.q{border:0;margin:0 0 26px}
+.q legend{font-family:Montserrat,sans-serif;font-weight:800;font-size:19px;margin-bottom:12px;line-height:1.3}
+.q legend i{font-style:normal;display:inline-block;min-width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-size:15px;margin-right:10px}
+.q legend small{font-family:Inter,sans-serif;font-weight:500;font-size:14px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-block;border:1px solid var(--line2);border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px;background:var(--bg2);transition:border-color .15s,background .15s}
+.chip:hover span{border-color:var(--acc)}
+.chip input:checked+span{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.chip input:checked+span::before{content:"\2713\00a0"}
+@media (forced-colors:active){.chip input{position:static;opacity:1;width:auto;height:auto;margin-right:6px}.chip input:checked+span::before{content:none}}
+.k-hint{color:var(--err);font-weight:600;margin:10px 0 0;min-height:1px}
+.k-hint:empty{display:none}
+.k-opt{margin:4px 0 0}
+.k-note span,.k-code,.k-sec{overflow-wrap:anywhere}
+.k-print-note{display:none}
+#karta-title:focus{outline:none}
+.chip input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.chip input:disabled+span{opacity:.4;cursor:not-allowed}
+.counter{display:block;text-align:right;font-size:13px;color:var(--mut);margin-top:4px}
+.warn{color:var(--todo);font-size:14px;font-weight:600;margin:0 0 8px}
+.k-who{color:var(--mut);font-size:15px;max-width:640px}
+#karta-result{max-width:820px;scroll-margin-top:130px}
+#karta-q{scroll-margin-top:70px}
+.k-head{background:var(--card);border:1px solid var(--acc2);border-radius:22px;padding:26px;box-shadow:0 10px 40px var(--glow);margin-bottom:30px}
+.k-title{font-size:40px;margin-bottom:14px}
+.k-phrase{font-size:19px;margin-bottom:8px}
+.k-goal{color:var(--acc);font-weight:700;margin-bottom:16px}
+.k-sum-h{font-weight:700;margin-bottom:6px}
+.k-sum{margin:0 0 6px 22px;color:var(--mut)}
+.k-act{margin-top:18px}
+.k-act .btn{border:0;cursor:pointer;font:inherit;font-weight:800}
+.k-act .btn.ghost{border:1px solid var(--line2)}
+.k-note{border-left:3px solid var(--acc);padding:6px 0 6px 16px;margin:0 0 30px}
+.k-note b{display:block;color:var(--acc);font-family:Montserrat,sans-serif;margin-bottom:4px}
+.k-note small{display:block;color:var(--mut);margin-top:6px}
+.k-sec{margin:0 0 34px}
+.k-sec h2{font-size:28px;margin-bottom:14px}
+.k-sec .kick{margin-bottom:8px}
+.k-p{color:var(--mut);margin-bottom:14px}
+.k-for{color:var(--txt);font-weight:600}
+.k-task{margin-bottom:14px}
+.k-task h3{font-size:20px}
+.k-tag{display:block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.k-task p.k-was,.k-task p.k-now{color:var(--mut);margin-bottom:8px;font-size:16px}
+.k-task b{color:var(--txt)}
+.k-now b{color:var(--acc)!important}
+.k-steps,.k-sum{padding:0}
+.k-steps{margin:0 0 16px 22px}
+.k-steps li,.k-traps li,.k-dont li,.k-next li{margin-bottom:10px;color:var(--mut)}
+.k-traps,.k-dont,.k-next{margin:0 0 14px 20px}
+.k-traps b{color:var(--txt)}
+.k-sub{font-weight:700;margin:6px 0 10px}
+.k-prompt{background:var(--bg2);border:1px dashed var(--line2);border-radius:14px;padding:16px;margin:0 0 16px}
+.k-prompt b{display:block;font-size:14px;color:var(--acc);margin-bottom:6px}
+.k-code{font-size:15px;margin-bottom:12px}
+.k-copy{border:1px solid var(--line2)!important;cursor:pointer;font:inherit;font-size:14px;padding:9px 14px}
+.k-agent{background:var(--card);border:1px solid var(--acc2);border-radius:22px;padding:26px;box-shadow:0 10px 40px var(--glow)}
+.k-agent p{color:var(--mut)}
+@media (max-width:820px){
+  .k-title{font-size:30px}.k-head,.k-agent{padding:20px 16px}
+  .chip span{padding:9px 13px;font-size:14px}
+  .k-act .btn,.k-agent .btn{width:100%;text-align:center}
+}
+@media print{
+  body:not(.has-map) .k-print-only{display:none}
+  body.has-map{background:#fff!important;color:#111;font-size:12pt}
+  body.has-map{--bg:#fff;--bg2:#fff;--card:#fff;--txt:#111;--mut:#333;--acc:#0B7F5E;--acc2:#0B7F5E;--line:#ccc;--line2:#ccc;--glow:transparent;--shadow:transparent}
+  html:has(body.has-map){background:#fff!important}
+  body.has-map header,body.has-map footer,body.has-map #karta-hero,body.has-map #karta-q,body.has-map .k-act,
+  body.has-map .k-agent,body.has-map .k-copy,body.has-map .k-note,body.has-map .meta-note{display:none!important}
+  body.has-map section{padding:0;border:0}
+  body.has-map .k-head,body.has-map .card,body.has-map .k-prompt{box-shadow:none!important;break-inside:avoid}
+  body.has-map .k-print-note{display:block;font-size:10pt;color:#333;margin-top:16px}
+}
+</style>
+</head><body>
+<!-- kmv:header:start -->
+<header><div class="wrap">
+  <a class="logo" href="/">Хайров's <b>Multiverse</b></a>
+  <nav aria-label="Основная навигация"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/produkty/">Продукты</a><a href="/podkast/">Подкаст</a><a href="/blog/">Блог</a><span class="lang-sw" aria-label="Язык"><b aria-current="page">RU</b><a href="/en/" hreflang="en" lang="en">EN</a></span></nav>
+</div></header>
+<!-- kmv:header:end -->
+
+<section id="karta-hero"><div class="wrap">
+  <p class="kick">Бесплатно и без звонков</p>
+  <h1 class="h1s">Карта твоей <em>вселенной</em></h1>
+  <p class="lead">Узнай, какую вселенную ты можешь выстроить с ИИ-агентом. 5 вопросов, и твоя карта внедрения откроется сразу, бесплатно и без звонков.</p>
+  <p class="k-who">Карту собрал Ильдар Хайров: врач-стоматолог, 700+ часов в изучении нейросетей и автоматизаций, больше 50 сервисов опробовано в работе и в жизни. Карта собирается прямо в твоем браузере, ответы на сервер не отправляются. Сайт считает посещения через Яндекс Метрику, запись действий на этой странице отключена.</p>
+</div></section>
+
+<section id="karta-q"><div class="wrap">
+  <div class="formbox">
+    <form id="karta-form" novalidate>
+      <fieldset class="q">
+        <legend><i>1</i>Кто ты</legend>
+        <div class="chips">
+        <label class="chip"><input type="radio" name="who" value="vrach"><span>Врач</span></label>
+        <label class="chip"><input type="radio" name="who" value="delo"><span>Свое дело или кабинет</span></label>
+        <label class="chip"><input type="radio" name="who" value="naem"><span>Работаю в найме</span></label>
+        <label class="chip"><input type="radio" name="who" value="blog"><span>Веду блог</span></label>
+        <label class="chip"><input type="radio" name="who" value="dom"><span>Для себя и семьи</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q">
+        <legend><i>2</i>Что съедает больше всего времени <small>до двух вариантов</small></legend>
+        <div class="chips">
+        <label class="chip"><input type="checkbox" name="need" value="perepiska"><span>Переписка и запись</span></label>
+        <label class="chip"><input type="checkbox" name="need" value="dokumenty"><span>Документы и отчеты</span></label>
+        <label class="chip"><input type="checkbox" name="need" value="kontent"><span>Контент и соцсети</span></label>
+        <label class="chip"><input type="checkbox" name="need" value="ucheba"><span>Учеба и поиск информации</span></label>
+        <label class="chip"><input type="checkbox" name="need" value="byt"><span>Быт и семья</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q">
+        <legend><i>3</i>Сколько часов в неделю на это уходит</legend>
+        <div class="chips">
+        <label class="chip"><input type="radio" name="hours" value="h1"><span>До 3</span></label>
+        <label class="chip"><input type="radio" name="hours" value="h2"><span>3-10</span></label>
+        <label class="chip"><input type="radio" name="hours" value="h3"><span>Больше 10</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q">
+        <legend><i>4</i>Опыт с нейросетями</legend>
+        <div class="chips">
+        <label class="chip"><input type="radio" name="exp" value="e0"><span>Не пробовал</span></label>
+        <label class="chip"><input type="radio" name="exp" value="e1"><span>Иногда спрашиваю чат</span></label>
+        <label class="chip"><input type="radio" name="exp" value="e2"><span>Пользуюсь каждый день</span></label>
+        <label class="chip"><input type="radio" name="exp" value="e3"><span>Уже есть автоматизации</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q">
+        <legend><i>5</i>Что важнее получить</legend>
+        <div class="chips">
+        <label class="chip"><input type="radio" name="goal" value="vremya"><span>Время</span></label>
+        <label class="chip"><input type="radio" name="goal" value="poryadok"><span>Порядок и спокойствие</span></label>
+        <label class="chip"><input type="radio" name="goal" value="auditoriya"><span>Рост аудитории</span></label>
+        <label class="chip"><input type="radio" name="goal" value="dengi"><span>Деньги</span></label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="karta-note"><span>6. Одна рутина своими словами <small>(необязательно)</small></span></label>
+        <p class="warn" id="karta-note-warn">Опиши только задачу. Не пиши данные пациентов и клиентов, имена, контакты, адреса, данные детей и сведения о здоровье, не вставляй переписку и документы.</p>
+        <textarea id="karta-note" aria-describedby="karta-note-warn note-count" name="note" class="ym-disable-keys ym-hide-content" maxlength="300" placeholder="Например: каждый вечер отвечаю на одинаковые вопросы о записи"></textarea>
+        <p class="counter" id="note-count">0 из 300</p>
+      </div>
+      <button class="btn" type="submit">Открыть карту</button>
+      <p class="k-hint" id="karta-hint" role="alert"></p>
+      <p class="note">Нужны ответы на вопросы 1-5, во втором можно отметить до двух вариантов, первый отмеченный станет главным. Карта собирается из готовых блоков прямо на странице, без нейросетей.</p>
+      <p class="msg err" id="karta-nojs">Для карты нужен JavaScript. Если вопросы не работают, <a href="/razbor/">оставь заявку через форму</a>.</p>
+    </form>
+  </div>
+</div></section>
+
+<p id="karta-status" class="hp" role="status"></p>
+<section id="karta-map" hidden><div class="wrap">
+  <div id="karta-result" class="ym-hide-content" hidden></div>
+</div></section>
+
+<!-- kmv:footer:start -->
+<footer><div class="wrap">
+  <div class="fl">
+    <p>© 2026 Хайров's Multiverse, khairovmultiverse.com</p>
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p class="docs"><a href="/docs/price.html">Цены</a><a href="/docs/oferta.html">Оферта</a><a href="/docs/soglashenie.html">Пользовательское соглашение</a><a href="/docs/privacy.html">Политика конфиденциальности</a><a href="/docs/soglasie-pd.html">Согласие на обработку данных</a><a href="/docs/payment.html">Оплата и возврат</a></p>
+  </div>
+  <div class="socs">
+    <div class="soc"><b><a href="/ildar/">Ильдар</a></b><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div>
+    <div class="soc"><b><a href="/zoya/">Зоя</a></b><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div>
+  </div>
+</div><p class="meta-note">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p></footer>
+<!-- kmv:footer:end -->
+<script src="/js/goals.js" defer></script>
+<script src="/js/karta-blocks.js" defer></script>
+<script src="/js/karta.js" defer></script>
+</body></html>
