@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть для создания сайта: как сделать сайт бесплатно и что проверить</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-sayta.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-sayta.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Черновик сайта нейросеть соберет бесплатно, а свой домен и страница без чужой рекламы часто платные. Три пути без программирования, пример промпта, проверка перед публикацией, персональные данные и поиск.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-sayta.png" type="image/png"/>
+</item>
+<item>
 <title>Что такое CUDA в видеокарте и нужна ли она для нейросетей</title>
 <link>https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Начинать проще с одной частой задачи, результат которой легко проверить. Где нейросети уже работают в компаниях, что на самом деле измерила OpenAI, что видят независимые исследователи и какие данные не отдавать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/ii-v-biznese-primery.png" type="image/png"/>
-</item>
-<item>
-<title>HBM память: что это и почему от нее зависит скорость нейросетей</title>
-<link>https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/hbm-pamyat-chto-eto.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>HBM это оперативная память, собранная стопкой и поставленная рядом с чипом ускорителя. Чем она отличается от GDDR и DDR, зачем она нейросетям, в каких видеокартах стоит и нужна ли дома.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
