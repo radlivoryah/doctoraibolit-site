@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" type="image/png"/>
 </item>
 <item>
+<title>Что такое CUDA в видеокарте и нужна ли она для нейросетей</title>
+<link>https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>CUDA это программная платформа NVIDIA для вычислений на видеокарте. Для облачных нейросетей она вам не нужна, а модель на своем компьютере часто можно запустить и без нее. Разбираем ядра, версии, ошибки, замены и что смотреть при покупке.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/cuda-chto-eto-v-videokarte.png" type="image/png"/>
+</item>
+<item>
 <title>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</title>
 <link>https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>HBM это оперативная память, собранная стопкой и поставленная рядом с чипом ускорителя. Чем она отличается от GDDR и DDR, зачем она нейросетям, в каких видеокартах стоит и нужна ли дома.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/hbm-pamyat-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Gemini Agent: что умеет ИИ-агент Google и как им пользоваться</title>
-<link>https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-agent-chto-umeet.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Gemini Agent ведет один общий чат, присылает сводку по почте и календарю и выполняет поручения в фоне. Где он доступен, сколько стоит, на что спрашивает разрешение, какие данные видит и как его отключить.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>

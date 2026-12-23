@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Что такое CUDA в видеокарте и нужна ли она для нейросетей</title>
+<meta name="description" content="CUDA это программная платформа NVIDIA для вычислений на видеокарте. Для облачных нейросетей она вам не нужна, а модель на своем компьютере часто можно запустить и без нее. Разбираем ядра, версии, ошибки, замены и что смотреть при покупке." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-23" />
+<meta name="updated" content="2026-12-23" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html" />
+<meta property="og:title" content="CUDA на коробке видеокарты: платить за нее или нет" />
+<meta property="og:description" content="Что значит это слово, как узнать версию, что делать с ошибкой CUDA out of memory и когда подойдет карта другой марки." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/cuda-chto-eto-v-videokarte.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-23" />
+<meta property="article:modified_time" content="2026-12-23" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/cuda-chto-eto-v-videokarte.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html#article",
+   "headline": "Что такое CUDA в видеокарте и нужна ли она для нейросетей",
+   "description": "CUDA это программная платформа NVIDIA для вычислений на видеокарте. Для облачных нейросетей она вам не нужна, а модель на своем компьютере часто можно запустить и без нее. Разбираем ядра, версии, ошибки, замены и что смотреть при покупке.",
+   "image": "https://khairovmultiverse.com/blog/img/cuda-chto-eto-v-videokarte.png",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Что такое CUDA в видеокарте и нужна ли она для нейросетей",
+     "item": "https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какие видеокарты поддерживают CUDA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NVIDIA называет CUDA стандартной функцией всех GeForce, Quadro и Tesla. Но версия и возможности зависят от поколения. Номер compute capability своей карты ищите на странице CUDA GPUs на сайте NVIDIA, а затем сравните с требованиями программы."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ядра CUDA это тензорные ядра?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, это разные блоки одного чипа. Ядра CUDA универсальные, а тензорные рассчитаны на операции с матрицами, на которых держатся нейросети. NVIDIA указывает их в характеристиках отдельными строками."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли ядра CUDA у AMD?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, это название NVIDIA. У Radeon свои вычислительные блоки, и сравнивать их число с ядрами CUDA бессмысленно. Для нейросетей у AMD есть платформа ROCm, а часть программ работает с Radeon через Vulkan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как установить CUDA на Windows 11?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для готовых программ обычно достаточно установить драйвер NVIDIA: поддержка CUDA входит в него. Проверить можно командой nvidia-smi. CUDA Toolkit ставят отдельно с сайта NVIDIA, если собирают программы сами или этого требует инструкция."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему nvidia-smi показывает одну версию CUDA, а программа другую?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "nvidia-smi показывает последнюю версию, которую поддерживает драйвер, а у программы может быть своя версия CUDA в комплекте. Если драйвер новее, это нормально. Если версия у программы выше, начните с обновления драйвера."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить нейросеть без CUDA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Ollama и llama.cpp работают с картами AMD и Intel, с чипами Apple и на процессоре. Для запуска на процессоре нужно достаточно свободной оперативной памяти, а для лучшей скорости Ollama советует держать модель в видеопамяти. Облачные нейросети считают на своем сервере, им ваша видеокарта не нужна."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>14</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>16</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>43</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 23 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Что такое CUDA в видеокарте и нужна ли она для нейросетей</h1>
+        <p class="lede">CUDA это программная платформа NVIDIA для вычислений на видеокарте. Для облачных нейросетей она вам не нужна, а модель на своем компьютере часто можно запустить и без нее. Разбираем ядра, версии, ошибки, замены и что смотреть при покупке.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/cuda-chto-eto-v-videokarte.png" alt="Что такое CUDA в видеокарте и нужна ли она для нейросетей, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#yadra-cuda">CUDA и ядра CUDA</a></li>
+  <li><a href="#cuda-v-ii">Зачем CUDA нейросетям</a></li>
+  <li><a href="#bez-cuda">Что работает без CUDA</a></li>
+  <li><a href="#uznat-versiyu">Как узнать версию CUDA</a></li>
+  <li><a href="#cuda-toolkit">Нужен ли CUDA Toolkit</a></li>
+  <li><a href="#oshibki">Что значат ошибки CUDA</a></li>
+  <li><a href="#pokupka">Что важнее при покупке</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>CUDA это программная платформа NVIDIA, через которую программы считают на видеокарте не только графику, но и нейросети. Работает она на видеокартах NVIDIA. Если вы пользуетесь облачной нейросетью через браузер, CUDA дома не нужна: считает сервер. Если запускаете модель у себя, она упрощает жизнь, но обязательна не всегда: многие программы умеют работать с картами AMD и Intel, с чипами Apple и просто на процессоре. При покупке сначала проверьте свою программу и объем видеопамяти.</p></div>
+
+        <p>С этим словом обычно знакомятся в двух местах. В магазине, где в характеристиках стоит «CUDA: есть» и рядом число ядер в несколько тысяч. Или в программе, которая вместо картинки выдала красную строчку «CUDA out of memory». В первом случае непонятно, надо ли за это платить, во втором, что сломалось. Чаще всего ничего. Ниже по порядку, по документации разработчиков на 23 декабря 2026 года. Своих замеров у нас нет.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>CUDA это программная часть, а ядра CUDA это вычислительные блоки в чипе. Слово одно, вещи разные.</li>
+          <li>По числу ядер карты разных поколений не сравнивают.</li>
+          <li>Строка CUDA Version в nvidia-smi показывает, какую версию поддерживает драйвер, а не что установлено.</li>
+          <li>Для готовых программ CUDA Toolkit обычно не нужен, нужен свежий драйвер.</li>
+          <li>У AMD есть ROCm, у Apple Metal, у Intel свои средства, а Vulkan работает с картами разных марок.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Драйвер</dt><dd>Программа, без которой система не может работать с видеокартой. Поддержка CUDA идет вместе с драйвером NVIDIA.</dd>
+          <dt>CUDA Toolkit</dt><dd>Отдельный набор для разработчиков: библиотеки, компилятор, инструменты.</dd>
+          <dt>PyTorch</dt><dd>Библиотека, на которой построены многие программы для нейросетей, например ComfyUI.</dd>
+          <dt>ROCm</dt><dd>Открытая платформа AMD для вычислений на видеокартах.</dd>
+          <dt>Compute capability</dt><dd>Номер, по которому программы узнают поколение и возможности чипа NVIDIA.</dd>
+        </dl>
+
+        <h2 id="yadra-cuda" data-short="CUDA и ядра CUDA">CUDA и ядра CUDA: что это и в чем разница?</h2>
+        <p>CUDA это посредник между программой и чипом. NVIDIA представила ее в 2006 году и описывает как программный слой, который дает приложениям доступ к мощности видеокарты. Ядра CUDA это сами исполнители внутри чипа, маленькие и многочисленные. Зачем их столько, мы разбирали в статье о том, <a href="/blog/chto-takoe-gpu-i-cpu.html">чем видеокарта отличается от процессора</a>.</p>
+        <p>Число ядер кажется удобной меркой, но она обманывает. Вот две карты из таблиц NVIDIA:</p>
+        <table>
+          <thead><tr><th>Характеристика</th><th>GeForce RTX 3070</th><th>GeForce RTX 4070</th></tr></thead>
+          <tbody>
+            <tr><td>Ядра CUDA</td><td>5888</td><td>5888</td></tr>
+            <tr><td>Частота в режиме Boost</td><td>1,73 ГГц</td><td>2,48 ГГц</td></tr>
+            <tr><td>Видеопамять</td><td>8 ГБ</td><td>12 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: таблицы сравнения GeForce на сайте NVIDIA, 23.12.2026. Это пример, а не рекомендация.</p>
+        <p>Ядер поровну, а карты разные: другое поколение чипа, другая частота, в полтора раза больше памяти. Сравнивать по ядрам имеет смысл разве что карты одного поколения, и то вместе с частотой и памятью.</p>
+
+        <h2 id="cuda-v-ii" data-short="Зачем CUDA нейросетям">Что такое CUDA в нейросетях и почему о ней столько говорят?</h2>
+        <p>Это самый обжитый путь от программы к видеокарте. Вокруг CUDA много лет росли готовые библиотеки, и разработчику не нужно писать расчеты с нуля. PyTorch до сих пор советует для Windows видеокарту NVIDIA, чтобы использовать поддержку CUDA в полную силу, хотя и отмечает, что это не обязательно.</p>
+        <p>Перенести программу на другую марку можно, но не всегда одной кнопкой. AMD дает для этого инструменты HIP и сама предупреждает: часть кода придется править и настраивать вручную. Поэтому популярные программы давно работают на разных картах, а небольшой проект энтузиаста может требовать именно CUDA.</p>
+        <p>К облаку все это не относится. Когда ответ готовит сервер, ваша видеокарта в расчетах модели не участвует.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=cuda-chto-eto-v-videokarte" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=cuda-chto-eto-v-videokarte" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="bez-cuda" data-short="Что работает без CUDA">Работает ли CUDA на AMD и чем ее заменить?</h2>
+        <p>На Radeon программа пойдет не через CUDA, а через ROCm или Vulkan, если разработчик это предусмотрел. Что есть у каждой марки:</p>
+        <table>
+          <thead><tr><th>Что у вас</th><th>Чем заменяют CUDA</th><th>Что поддерживается</th></tr></thead>
+          <tbody>
+            <tr><td>AMD Radeon и Ryzen</td><td>ROCm</td><td>В ROCm 10.2.0: Radeon RX 9000 от 9050 до 9070 XT, из RX 7000 модели 7600, 7700, 7700 XT, 7800 XT и 7900, отдельные процессоры Ryzen с графикой Radeon. Windows 11 25H2 и Ubuntu, для Radeon еще RHEL. Игровых RX 6000 в списке нет</td></tr>
+            <tr><td>Intel Arc и Core Ultra</td><td>PyTorch XPU, а в llama.cpp SYCL и OpenVINO</td><td>PyTorch: Arc серий A и B, графика Arc в ряде Core Ultra. Windows 11 и Ubuntu</td></tr>
+            <tr><td>Mac на чипе Apple</td><td>Metal</td><td>PyTorch, Ollama, ComfyUI, llama.cpp. У Apple есть и своя библиотека MLX, с ней работает LM Studio</td></tr>
+            <tr><td>Карты разных марок</td><td>Vulkan</td><td>Ollama и llama.cpp, если карта и драйвер совместимы</td></tr>
+            <tr><td>Подходящей карты нет</td><td>Процессор</td><td>Ollama, llama.cpp, ComfyUI. Готовьтесь ждать дольше</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: документация AMD, PyTorch, Apple, Ollama, LM Studio, ComfyUI и llama.cpp, 23.12.2026. Про ожидание: Ollama для лучшей скорости советует не выгружать модель на процессор, ComfyUI называет такой режим очень медленным. Замеров мы не делали.</p>
+        <p>Одного списка AMD мало, у программ списки свои. У Ollama в таблице ROCm для Linux есть, например, RX 6800 и RX 9070, а в таблице для Windows из игровых карт только модели RX 7000. Для RX 6000 на Windows она предлагает Vulkan. ComfyUI для Windows, наоборот, пишет о поддержке архитектур от RDNA 2, это поколение RX 6000. Так что вопрос «работает ли AMD» без названия программы и системы ответа не имеет.</p>
+
+        <h2 id="uznat-versiyu" data-short="Как узнать версию CUDA">Как узнать версию CUDA в Windows 10 и 11?</h2>
+        <p>Сначала посмотрите, чья у вас карта, потом спросите у драйвера.</p>
+        <ol class="steps">
+          <li>Нажмите Ctrl + Shift + Esc, откройте «Производительность» и выберите GPU. Нужна NVIDIA. Другие способы найти модель карты собраны в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">про характеристики компьютера</a>.</li>
+          <li>Откройте командную строку: «Пуск», наберите cmd, нажмите Enter.</li>
+          <li>Введите <code>nvidia-smi</code>. В верхней строке таблицы будут версия драйвера и CUDA Version. В новых версиях она может называться CUDA UMD Version.</li>
+          <li>Нужна версия Toolkit? Введите <code>nvcc -V</code>. Если команда не найдена, набор не установлен или Windows не знает, где он лежит. Для готовых программ это обычно не помеха.</li>
+        </ol>
+        <p>Цифры в третьем и четвертом шаге могут не совпасть, и это не поломка. NVIDIA поясняет, что nvidia-smi показывает последнюю версию CUDA, которую поддерживает драйвер. А <code>nvcc -V</code> показывает установленный Toolkit. Новый драйвер запускает программы, собранные под старую CUDA. Наоборот сложнее: в общей таблице NVIDIA для CUDA 13 указан драйвер от 580, для CUDA 12 от 525. Точное требование для Windows смотрите у своей программы.</p>
+
+        <h2 id="cuda-toolkit" data-short="Нужен ли CUDA Toolkit">Нужно ли скачивать CUDA Toolkit?</h2>
+        <p>Чтобы пользоваться готовой программой, обычно нет. Toolkit нужен тем, кто пишет и собирает программы. Проверили по документации четыре популярных варианта:</p>
+        <table>
+          <thead><tr><th>Программа</th><th>Что нужно для карты NVIDIA</th></tr></thead>
+          <tbody>
+            <tr><td>Ollama для Windows</td><td>Драйвер 551.61 или новее, для GTX 10 и карт старше от 570. Библиотеки для NVIDIA идут в комплекте</td></tr>
+            <tr><td>LM Studio</td><td>В системных требованиях Toolkit не упомянут, движки для моделей скачиваются средствами самой программы</td></tr>
+            <tr><td>ComfyUI</td><td>Основная портативная сборка для Windows включает PyTorch с CUDA 13.0. Не запускается: обновите драйвер. Для GTX 10 и старше сборка отдельная</td></tr>
+            <tr><td>PyTorch</td><td>Готовая сборка под нужную версию CUDA с pytorch.org. Toolkit инструкция просит только при сборке из исходников</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: документация Ollama, LM Studio, ComfyUI, PyTorch, 23.12.2026.</p>
+        <p>Если Toolkit все же понадобился, берите его только на developer.nvidia.com, без сборников «CUDA скачать бесплатно». И учтите, что с версии 13.1 драйвер для Windows в него не входит, его ставят отдельно.</p>
+
+        <h2 id="oshibki" data-short="Что значат ошибки CUDA">Что делать с ошибкой CUDA out of memory и другими?</h2>
+        <p>Прочитать ее целиком: по тексту обычно понятно, чего не хватило. Три сообщения встречаются в программах на PyTorch.</p>
+        <p><b>CUDA out of memory.</b> Закончилась видеопамять. О поломке карты это сообщение само по себе не говорит. Закройте игры и другие программы, которые занимают видеокарту, уменьшите размер картинки или их число за раз, возьмите модель поменьше. В ComfyUI есть режим <code>--lowvram</code> для карт с небольшой памятью.</p>
+        <p><b>Torch not compiled with CUDA enabled.</b> Установлена сборка PyTorch без поддержки CUDA. Скачивание Toolkit ее не изменит. ComfyUI при ручной установке советует удалить torch и поставить сборку с CUDA по команде из инструкции. Делайте это внутри окружения этой программы, чтобы не задеть остальные. Карта AMD или Intel? Тогда нужна сборка под нее, а не под CUDA.</p>
+        <p><b>Not compatible with the current PyTorch installation.</b> Карта есть, но установленная сборка с ней несовместима. Найдите compute capability своей модели в таблице NVIDIA и сверьте со списком для сборки. У PyTorch 2.16 для Windows он начинается с 7.5, это, например, RTX 2060. У GTX 10 номер 6.1, и для таких карт у ComfyUI есть отдельная сборка с CUDA 12.6.</p>
+        <div class="callout callout-warn"><p>Не скачивайте отдельные файлы dll с посторонних сайтов и не вставляйте в командную строку команды, смысла которых не понимаете. Драйвер берите у производителя карты, программу у ее разработчика. Если вместе с ошибками на экране появляются полосы или компьютер выключается, это уже другой разговор: <a href="/blog/kak-proverit-videokartu.html">как проверить видеокарту</a>.</p></div>
+
+        <h2 id="pokupka" data-short="Что важнее при покупке">Нужна ли видеокарта с CUDA при покупке под нейросети?</h2>
+        <p>Начните с программы, а не с логотипа. Порядок такой: поддержка вашей карты в нужной программе, потом объем видеопамяти, потом все остальное.</p>
+        <ul>
+          <li><b>Только облачные нейросети.</b> CUDA не имеет значения.</li>
+          <li><b>Чат с моделью у себя, Ollama или LM Studio.</b> CUDA не обязательна. У Ollama есть список поддерживаемых карт, начните с него и посчитайте память, для этого есть разбор <a href="/blog/videokarta-dlya-neyrosetey.html">про видеокарту для нейросетей</a>.</li>
+          <li><b>Картинки и видео в ComfyUI.</b> Есть сборки для NVIDIA, AMD и Intel. Требования дополнений проверяйте отдельно.</li>
+          <li><b>Чужие проекты с GitHub, учеба, обучение моделей.</b> Тут с NVIDIA, по нашей оценке, меньше шансов упереться в «поддерживается только CUDA».</li>
+        </ul>
+        <p>У обеих сторон есть цена. С NVIDIA вы привязаны к одному производителю, и сама надпись CUDA не спасает ни от нехватки памяти, ни от старости: GTX 10 ее поддерживают, а в свежие сборки PyTorch уже не попали. С AMD и Intel нужно внимательнее сверять модель, систему и программу. Зато есть выбор, а у AMD платформа ROCm открыта и работает на Windows, хотя готовых сборок под нее для Windows на pytorch.org нет, их выпускает сама AMD.</p>
+        <div class="hl-frame"><p><b>CUDA отвечает на вопрос «запустится ли», и то не всегда. На вопрос «поместится ли» отвечает видеопамять.</b></p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: CUDA перед покупкой и перед установкой</h2>
+        <ul class="checklist">
+          <li>Запишите, в какой программе будете работать и в какой системе.</li>
+          <li>Найдите точное название карты в списке поддержки этой программы.</li>
+          <li>Проверьте объем видеопамяти у конкретной версии карты.</li>
+          <li>Не сравнивайте карты разных поколений и марок по числу ядер.</li>
+          <li>Перед установкой обновите драйвер с сайта производителя.</li>
+          <li>Toolkit ставьте, только если его прямо просит инструкция.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена 23 декабря 2026 года по открытой документации разработчиков, сами мы карты и программы для нее не тестировали. Версии и списки поддержки меняются, перед покупкой сверьтесь с оригиналом.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какие видеокарты поддерживают CUDA?</summary><p>NVIDIA называет CUDA стандартной функцией всех GeForce, Quadro и Tesla. Но версия и возможности зависят от поколения. Номер compute capability своей карты ищите на странице CUDA GPUs на сайте NVIDIA, а затем сравните с требованиями программы.</p></details>
+        <details class="faq"><summary>Ядра CUDA это тензорные ядра?</summary><p>Нет, это разные блоки одного чипа. Ядра CUDA универсальные, а тензорные рассчитаны на операции с матрицами, на которых держатся нейросети. NVIDIA указывает их в характеристиках отдельными строками.</p></details>
+        <details class="faq"><summary>Есть ли ядра CUDA у AMD?</summary><p>Нет, это название NVIDIA. У Radeon свои вычислительные блоки, и сравнивать их число с ядрами CUDA бессмысленно. Для нейросетей у AMD есть платформа ROCm, а часть программ работает с Radeon через Vulkan.</p></details>
+        <details class="faq"><summary>Как установить CUDA на Windows 11?</summary><p>Для готовых программ обычно достаточно установить драйвер NVIDIA: поддержка CUDA входит в него. Проверить можно командой nvidia-smi. CUDA Toolkit ставят отдельно с сайта NVIDIA, если собирают программы сами или этого требует инструкция.</p></details>
+        <details class="faq"><summary>Почему nvidia-smi показывает одну версию CUDA, а программа другую?</summary><p>nvidia-smi показывает последнюю версию, которую поддерживает драйвер, а у программы может быть своя версия CUDA в комплекте. Если драйвер новее, это нормально. Если версия у программы выше, начните с обновления драйвера.</p></details>
+        <details class="faq"><summary>Можно ли запустить нейросеть без CUDA?</summary><p>Да. Ollama и llama.cpp работают с картами AMD и Intel, с чипами Apple и на процессоре. Для запуска на процессоре нужно достаточно свободной оперативной памяти, а для лучшей скорости Ollama советует держать модель в видеопамяти. Облачные нейросети считают на своем сервере, им ваша видеокарта не нужна.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>NVIDIA. <a href="https://developer.nvidia.com/cuda" rel="nofollow noopener" target="_blank">Что такое CUDA</a>, <a href="https://developer.nvidia.com/cuda/faq" rel="nofollow noopener" target="_blank">ответы на вопросы</a>, <a href="https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/cuda-platform.html" rel="nofollow noopener" target="_blank">драйвер и Toolkit</a>, <a href="https://developer.nvidia.com/cuda/gpus" rel="nofollow noopener" target="_blank">compute capability по картам</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/compare/" rel="nofollow noopener" target="_blank">сравнение GeForce</a>, <a href="https://developer.nvidia.com/blog/nvidia-turing-architecture-in-depth/" rel="nofollow noopener" target="_blank">тензорные ядра в архитектуре Turing</a></li>
+          <li>NVIDIA. <a href="https://docs.nvidia.com/deploy/cuda-compatibility/latest/minor-version-compatibility.html" rel="nofollow noopener" target="_blank">Совместимость CUDA и драйверов</a>, <a href="https://docs.nvidia.com/deploy/nvidia-smi/index.html" rel="nofollow noopener" target="_blank">справка nvidia-smi</a>, <a href="https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html" rel="nofollow noopener" target="_blank">установка Toolkit в Windows</a></li>
+          <li>AMD. <a href="https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html" rel="nofollow noopener" target="_blank">Таблица совместимости ROCm 10.2.0</a>, <a href="https://rocm.docs.amd.com/projects/HIP/en/latest/what_is_hip.html" rel="nofollow noopener" target="_blank">что такое HIP</a>, <a href="https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/frameworks/pytorch/install.html" rel="nofollow noopener" target="_blank">PyTorch для ROCm</a></li>
+          <li>PyTorch. <a href="https://pytorch.org/get-started/locally/" rel="nofollow noopener" target="_blank">Установка</a>, <a href="https://pytorch.org/get-started/previous-versions/" rel="nofollow noopener" target="_blank">команды по версиям</a>, <a href="https://github.com/pytorch/pytorch/blob/main/RELEASE.md" rel="nofollow noopener" target="_blank">версии CUDA и поколения карт в сборках</a>, <a href="https://github.com/pytorch/pytorch/blob/main/docs/source/notes/faq.md" rel="nofollow noopener" target="_blank">о нехватке памяти</a>, <a href="https://github.com/pytorch/pytorch/blob/main/docs/source/notes/get_start_xpu.md" rel="nofollow noopener" target="_blank">карты Intel</a></li>
+          <li>Ollama. <a href="https://docs.ollama.com/gpu" rel="nofollow noopener" target="_blank">Поддержка видеокарт</a>, <a href="https://docs.ollama.com/windows" rel="nofollow noopener" target="_blank">Ollama для Windows</a>, <a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">о выгрузке на процессор</a>. LM Studio. <a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">Системные требования</a>, <a href="https://lmstudio.ai/docs/cli/runtime/runtime" rel="nofollow noopener" target="_blank">движки</a></li>
+          <li>ComfyUI. <a href="https://github.com/comfyanonymous/ComfyUI/blob/master/docs/installation.md" rel="nofollow noopener" target="_blank">Установка для разных карт</a>, <a href="https://docs.comfy.org/troubleshooting/overview" rel="nofollow noopener" target="_blank">решение проблем</a></li>
+          <li>llama.cpp. <a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md" rel="nofollow noopener" target="_blank">CUDA, SYCL, Vulkan, Metal</a></li>
+          <li>Apple. <a href="https://developer.apple.com/metal/pytorch/" rel="nofollow noopener" target="_blank">PyTorch на Mac через Metal</a>, <a href="https://ml-explore.github.io/mlx/build/html/index.html" rel="nofollow noopener" target="_blank">MLX</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="cuda-chto-eto-v-videokarte" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/chto-takoe-gpu-i-cpu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое GPU в компьютере и чем видеокарта отличается от процессора</b></a>
+    <a class="rel" href="/blog/kak-uznat-kakaya-neyroset-otvechaet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=cuda-chto-eto-v-videokarte" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=cuda-chto-eto-v-videokarte" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=cuda-chto-eto-v-videokarte" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#yadra-cuda" data-toc="yadra-cuda">2. CUDA и ядра CUDA</a></li>
+    <li><a href="#cuda-v-ii" data-toc="cuda-v-ii">3. Зачем CUDA нейросетям</a></li>
+    <li><a href="#bez-cuda" data-toc="bez-cuda">4. Что работает без CUDA</a></li>
+    <li><a href="#uznat-versiyu" data-toc="uznat-versiyu">5. Как узнать версию CUDA</a></li>
+    <li><a href="#cuda-toolkit" data-toc="cuda-toolkit">6. Нужен ли CUDA Toolkit</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">7. Что значат ошибки CUDA</a></li>
+    <li><a href="#pokupka" data-toc="pokupka">8. Что важнее при покупке</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
