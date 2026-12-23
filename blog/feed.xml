@@ -47,6 +47,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/cuda-chto-eto-v-videokarte.png" type="image/png"/>
 </item>
 <item>
+<title>Браузер с ИИ: что умеет, какой выбрать и что ему нельзя доверять</title>
+<link>https://khairovmultiverse.com/blog/brauzer-s-ii-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/brauzer-s-ii-chto-umeet.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Помощник в браузере пересказывает и переводит страницу, агент сам нажимает кнопки. Сравниваем шесть вариантов по официальным страницам, разбираем, какие данные уходят на сервер и чего браузеру с ИИ не доверять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/brauzer-s-ii-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</title>
 <link>https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Языковая модель это программа, которая продолжает текст по кусочкам. Как ее учат, откуда берется следующее слово, почему нейросеть уверенно ошибается и чем модель отличается от чат-бота и ИИ-агента.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/yazykovaya-model-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для перевода текста, документов и видео: как получить точный перевод</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-perevoda.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-perevoda.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Текст переводят онлайн-переводчик или чат-бот, файлы Яндекс, Google и DeepL, видео Яндекс Браузер. Пределы сервисов по справкам, исследования точности, типичные ошибки, готовые запросы и порядок проверки.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-perevoda.png" type="image/png"/>
 </item>
 </channel>
 </rss>
