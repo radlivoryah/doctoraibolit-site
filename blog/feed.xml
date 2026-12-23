@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Wed, 23 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Температура видеокарты: какая норма в играх и при работе с нейросетью</title>
+<link>https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Единой нормы нет: у каждой видеокарты свой предел, у моделей NVIDIA из нашей таблицы он от 85 до 93 °C. Разбираем, что значат 75, 80 и 90 градусов, чем отличается hot spot, где посмотреть температуру и как ее снизить.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/temperatura-videokarty-norma.png" type="image/png"/>
+</item>
+<item>
 <title>Как перенести чаты и память из ChatGPT в Gemini</title>
 <link>https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Текст переводят онлайн-переводчик или чат-бот, файлы Яндекс, Google и DeepL, видео Яндекс Браузер. Пределы сервисов по справкам, исследования точности, типичные ошибки, готовые запросы и порядок проверки.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-perevoda.png" type="image/png"/>
-</item>
-<item>
-<title>ИИ в бизнесе: примеры и с чего начать внедрение</title>
-<link>https://khairovmultiverse.com/blog/ii-v-biznese-primery.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-v-biznese-primery.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Начинать проще с одной частой задачи, результат которой легко проверить. Где нейросети уже работают в компаниях, что на самом деле измерила OpenAI, что видят независимые исследователи и какие данные не отдавать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ii-v-biznese-primery.png" type="image/png"/>
 </item>
 </channel>
 </rss>

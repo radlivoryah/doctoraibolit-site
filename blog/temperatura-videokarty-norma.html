@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Температура видеокарты: какая норма в играх и при работе с нейросетью</title>
+<meta name="description" content="Единой нормы нет: у каждой видеокарты свой предел, у моделей NVIDIA из нашей таблицы он от 85 до 93 °C. Разбираем, что значат 75, 80 и 90 градусов, чем отличается hot spot, где посмотреть температуру и как ее снизить." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-23" />
+<meta name="updated" content="2026-12-23" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html" />
+<meta property="og:title" content="78 градусов на видеокарте: паника или норма" />
+<meta property="og:description" content="У одной карты предел 85 °C, у другой 93 °C. Где найти свой и когда пора в сервис." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/temperatura-videokarty-norma.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-23" />
+<meta property="article:modified_time" content="2026-12-23" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/temperatura-videokarty-norma.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html#article",
+   "headline": "Температура видеокарты: какая норма в играх и при работе с нейросетью",
+   "description": "Единой нормы нет: у каждой видеокарты свой предел, у моделей NVIDIA из нашей таблицы он от 85 до 93 °C. Разбираем, что значат 75, 80 и 90 градусов, чем отличается hot spot, где посмотреть температуру и как ее снизить.",
+   "image": "https://khairovmultiverse.com/blog/img/temperatura-videokarty-norma.png",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Температура видеокарты: какая норма в играх и при работе с нейросетью",
+     "item": "https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нормальная температура видеокарты RTX 3060?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NVIDIA указывает для RTX 3060 максимальную температуру GPU 93 °C. Чем больше запас до нее, тем спокойнее. У карт других производителей и у ноутбуков параметры могут отличаться, сверяйте со страницей своей модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Температура видеокарты в простое 50 градусов, это много?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не обязательно. У многих карт вентиляторы без нагрузки стоят, и чип остывает медленнее. ASUS, например, для своих карт RTX 4070 и серии RTX 50 указывает включение вентиляторов выше 55 °C или при потреблении выше 100 Вт."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какая нормальная температура видеокарты в играх на ноутбуке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Общей официальной цифры мы не нашли, а предел настольной карты с тем же названием на ноутбук переносить нельзя. Спросите производителя ноутбука, а пока поставьте его на твердый стол и освободите решетки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какая нормальная температура видеопамяти?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для карт из нашей таблицы производители предел памяти на прочитанных страницах не указывают. Не сравнивайте показания памяти с пределом GPU: это разные микросхемы. Точную цифру спрашивайте в поддержке производителя карты."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли видеокарта сгореть от нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для карты нейросеть такая же вычислительная работа, и защита от перегрева у нее та же. Обещать, что ничего не сломается, нельзя ни для игр, ни для нейросетей, поэтому у предела нагрузку останавливайте."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>14</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>17</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>44</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 23 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Температура видеокарты: какая норма в играх и при работе с нейросетью</h1>
+        <p class="lede">Вентиляторы загудели, на экране 78 градусов, и рука тянется к кнопке выключения. Не спешите. Сначала узнаем предел именно вашей карты, потом решим, есть ли о чем волноваться.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/temperatura-videokarty-norma.png" alt="Температура видеокарты: какая норма в играх и при работе с нейросетью, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#norma">Норма и предел по моделям</a></li>
+  <li><a href="#gradusy">75, 80, 85 и 90 градусов</a></li>
+  <li><a href="#hot-spot">Hot spot и видеопамять</a></li>
+  <li><a href="#peregrev">Что карта делает при перегреве</a></li>
+  <li><a href="#neyroset">Нейросеть и игра</a></li>
+  <li><a href="#uznat">Как узнать температуру</a></li>
+  <li><a href="#snizit">Как снизить температуру</a></li>
+  <li><a href="#servis">Когда пора в сервис</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Единой нормы для всех видеокарт нет, есть предел конкретной модели, то есть максимальная температура чипа от производителя. У карт NVIDIA из таблицы ниже производитель указывает от 85 до 93 °C. Поэтому 75 градусов в игре для них ниже предела, 80 тоже, а вот 90 для одной карты уже выше него, а для другой еще нет. Найдите свою цифру на странице производителя и сравните с ней показания под нагрузкой.</p></div>
+
+        <p>С нейросетью правило то же: сравнивайте с той же цифрой. Значения ниже взяты со страниц производителей, открытых 23 декабря 2026 года. Где рассуждаем мы, так и сказано.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Предел смотрят в полных характеристиках своей модели, у NVIDIA это строка Maximum GPU Temperature.</li>
+          <li>Hot spot обычно выше температуры GPU, и сама по себе разница не поломка.</li>
+          <li>У карт NVIDIA от перегрева есть защита: снижение частот и порог отключения. Доводить до нее не надо.</li>
+          <li>Вентиляторы, которые стоят в простое, у многих карт работают как задумано.</li>
+          <li>Начинать стоит с пыли и воздуха вокруг корпуса, а не с отвертки.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>GPU</dt><dd>Сам чип видеокарты. Его температуру обычно и показывают программы.</dd>
+          <dt>Hot spot, он же junction</dt><dd>Показание самого горячего из датчиков чипа.</dd>
+          <dt>Видеопамять</dt><dd>Отдельные микросхемы рядом с чипом. Их температуру показывают отдельно и не на всех картах.</dd>
+          <dt>Thermal slowdown</dt><dd>Снижение частоты из-за температуры. Карта работает медленнее, чтобы остыть.</dd>
+        </dl>
+
+        <h2 id="norma" data-short="Норма и предел по моделям">Какая температура видеокарты считается нормальной?</h2>
+        <p>Единого рабочего диапазона производители не дают, поэтому ориентир один: температура GPU должна быть ниже максимума вашей модели. Исправность охлаждения это еще не доказывает. Вот что указывает NVIDIA:</p>
+        <table>
+          <thead><tr><th>Видеокарта</th><th>Максимальная температура GPU</th></tr></thead>
+          <tbody>
+            <tr><td>GeForce RTX 5080</td><td>88 °C</td></tr>
+            <tr><td>GeForce RTX 5070</td><td>85 °C</td></tr>
+            <tr><td>GeForce RTX 4070</td><td>90 °C</td></tr>
+            <tr><td>GeForce RTX 4060</td><td>90 °C</td></tr>
+            <tr><td>GeForce RTX 3060</td><td>93 °C</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: страницы моделей на сайте NVIDIA, 23.12.2026. Цифры даны для карт Founders Edition или эталонных, у других производителей параметры могут отличаться.</p>
+        <p>AMD в характеристиках RX 9070 XT предел температуры не публикует, Intel для Arc B580 тоже. Для серии RX 5700 AMD называла 110 °C, но это другой показатель, hot spot, о нем ниже. У Intel есть справка для владельцев Arc, где 90 °C в игре описаны как повод проверить охлаждение, но нормой или пределом эту цифру она не называет. Нет строки у вашей карты? Спросите поддержку того, кто ее выпустил.</p>
+        <p>Модель не помните? Способы посмотреть ее собраны в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">как узнать характеристики компьютера</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=temperatura-videokarty-norma" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="gradusy" data-short="75, 80, 85 и 90 градусов">Температура видеокарты 75, 80, 85, 90 градусов: это нормально?</h2>
+        <p>Смотря у какой карты. Возьмем две настольные из таблицы, RTX 5070 с пределом 85 °C и RTX 3060 с пределом 93 °C. Совет прерывать нагрузку на пределе здесь и дальше наш, из осторожности:</p>
+        <ul>
+          <li><strong>75 градусов в игре.</strong> Ниже предела у обеих, запас 10 и 18 градусов.</li>
+          <li><strong>80 градусов при нагрузке.</strong> Тоже ниже, но у RTX 5070 осталось всего 5 градусов. Следите внимательнее.</li>
+          <li><strong>85 градусов.</strong> RTX 5070 дошла до предела, нагрузку прерываем. У RTX 3060 в запасе 8.</li>
+          <li><strong>90 градусов.</strong> Для RTX 5070 это выше предела: останавливайте игру или генерацию и разбирайтесь с охлаждением. Для RTX 3060 почти вплотную к нему.</li>
+        </ul>
+        <p>Какой запас считать хорошим, NVIDIA на этих страницах не пишет. Наша оценка простая: чем дальше от предела, тем спокойнее, а если карта греется заметно сильнее, чем месяц назад в той же игре, причину стоит поискать при любой цифре.</p>
+        <p>С простоем похожая история: официальной нормы мы не нашли. Зато есть подсказка от ASUS. У ее карт RTX 4070 и серии RTX 50 вентиляторы включаются, когда чип горячее 55 °C или потребление выше 100 Вт. В режиме 0dB они останавливаются, если чип холоднее 50 °C и потребление при этом ниже 50 Вт. Значит, 50 градусов на рабочем столе у такой карты могут быть следствием тишины, а не поломки. Стало заметно горячее, чем обычно, хотя вы ничего не запускали? Посмотрите в Диспетчере задач, не занял ли карту кто-то в фоне.</p>
+        <div class="hl-frame"><p>Смотрите не на саму цифру, а на расстояние от нее до предела вашей карты.</p></div>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=temperatura-videokarty-norma" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="hot-spot" data-short="Hot spot и видеопамять">Hot spot видеокарты: что это и почему он горячее?</h2>
+        <p>Это показание самого горячего из множества датчиков на чипе. AMD на примере серии RX 5700 объясняет так: раньше чип оценивали по одному датчику, хотя разные его участки загружены по-разному, а теперь показывают две цифры, среднюю температуру GPU и junction. Самая горячая точка обычно горячее среднего, так что разница сама по себе не дефект.</p>
+        <p>Hotspot 90 градусов это нормально? Для серии RX 5700 AMD в 2019 году называла ожидаемой работу в играх при junction до 110 °C. На другие карты это не распространяется. Для них ищите данные своей модели, а с пределом GPU из таблицы hot spot напрямую не сравнивайте. С какой разницы между датчиками пора беспокоиться, в прочитанных документах не сказано.</p>
+        <p>Температура видеопамяти это третий показатель, и доступен он не везде: nvidia-smi показывает ее отдельной строкой только на поддерживаемых устройствах. Официального предела памяти для карт из таблицы мы не нашли.</p>
+
+        <h2 id="peregrev" data-short="Что карта делает при перегреве">Что делает видеокарта при перегреве?</h2>
+        <p>Карты NVIDIA снижают частоты, а на случай сильного перегрева у них есть порог отключения. Вот как это названо в справке к программе nvidia-smi:</p>
+        <ul>
+          <li><strong>SW Thermal Slowdown.</strong> Температура выше максимальной рабочей, и программное управление снижает частоты.</li>
+          <li><strong>HW Thermal Slowdown.</strong> Вмешивается сам чип: частота ядра падает вдвое или сильнее.</li>
+          <li><strong>GPU Shutdown Temp.</strong> Температура, при которой GPU отключается.</li>
+        </ul>
+        <p>Radeon RX 5700, по описанию AMD, перестает разгоняться, когда hot spot доходит до 110 °C. Когда именно защита сработает у вашей карты, по цифре из характеристик не узнать, так что ждать ее не стоит.</p>
+        <p>В игре снижение частот может выглядеть как внезапное падение частоты кадров, а в чате с локальной моделью как ответ, который пополз медленнее. Это наш вывод, и у тормозов бывают другие причины. Проверить можно под нагрузкой командой <code>nvidia-smi -q</code>: найдите обе строки, SW и HW Thermal Slowdown. Active значит, что этот механизм сейчас снижает частоты, Not Active относится только к своей строке. На GeForce программа показывает не все, и пустая строка перегрева не исключает.</p>
+
+        <h2 id="neyroset" data-short="Нейросеть и игра">Почему нейросеть греет видеокарту не так, как игра?</h2>
+        <p>Главное отличие, на наш взгляд, в ровности. В игре нагрузка скачет: меню, загрузка, бой, пустой коридор. Генерация пачки картинок или видео может загрузить карту надолго и без пауз, и тепло успевает накопиться в корпусе. Это логика, а не замер, и утверждать, что нейросеть всегда греет сильнее, мы не будем.</p>
+        <p>Отсюда практический совет: первую длинную генерацию не оставляйте без присмотра и смотрите на температуру с самого начала. Дошла до предела вашей модели? Останавливайте, не ждите, пока цифра замрет. Как подобрать карту под такие задачи, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>.</p>
+
+        <h2 id="uznat" data-short="Как узнать температуру">Как узнать температуру видеокарты в Windows 10 и 11?</h2>
+        <p>Быстрее всего через Диспетчер задач, ставить ничего не надо.</p>
+        <ul>
+          <li><strong>Диспетчер задач.</strong> Ctrl + Shift + Esc, «Производительность», графический процессор. Когда функция появилась в тестовой Windows 10 в 2019 году, Microsoft назвала условия: карта дискретная, то есть отдельная, драйвер с поддержкой WDDM 2.4 или новее. Цифры нет? Проверьте карту и драйвер по этим условиям.</li>
+          <li><strong>nvidia-smi.</strong> Для карт NVIDIA. Откройте командную строку и введите <code>nvidia-smi</code>, температура будет в таблице. Команда <code>nvidia-smi -q -d TEMPERATURE</code> покажет и пороги, если карта их отдает. Часть карт пишет вместо них T.Limit: это не температура, а сколько градусов осталось до максимальной рабочей.</li>
+          <li><strong>Приложение NVIDIA.</strong> Alt + Z, внизу панели раздел Statistics. Настроенные показатели включаются поверх игры по Alt + R.</li>
+          <li><strong>AMD Software.</strong> В поиске программы наберите Metrics. Там отдельными строками идут температура GPU и junction. Поверх игры: Ctrl + Shift + O.</li>
+        </ul>
+        <p>На ноутбуке с двумя видеокартами программы иногда показывают ноль. NVIDIA объясняет это тем, что ее чип без нагрузки спит.</p>
+
+        <h2 id="snizit" data-short="Как снизить температуру">Как снизить температуру видеокарты?</h2>
+        <p>Начните с воздуха: карту для этого разбирать не надо. Порядок наш, сами советы из справок ASUS, NVIDIA и AMD.</p>
+        <ol class="steps">
+          <li>Освободите место вокруг корпуса. Он должен стоять на твердом и ровном, не на ковре и не в закрытой нише.</li>
+          <li>Уберите пыль с фильтров и решеток. Компьютер выключен, вилка вынута. ASUS советует баллон со сжатым воздухом: на расстоянии и не переворачивая. Компрессор не берите, были случаи, когда напор повреждал лопасти.</li>
+          <li>Проверка от ASUS: снимите боковую крышку корпуса и сравните температуру. Заметно упала? Значит, дело, скорее всего, в жаре внутри корпуса или в комнате. Снимайте крышку на выключенном компьютере, внутрь работающего руками не лезьте, потом верните ее на место.</li>
+          <li>Верните заводские частоты, если карту разгоняли.</li>
+          <li>Ограничьте частоту кадров. В панели управления NVIDIA это Max Frame Rate, у AMD похожую работу делает Radeon Chill.</li>
+          <li>Лимит кадров рассчитан на игры, генерации он, по нашей логике, не касается. Для нее есть настройка мощности: в приложении NVIDIA это цели по мощности и температуре, в AMD Software ползунок Power Limit. Шаг необязательный, и пункт есть не на каждой карте. Выше заводского значения не поднимайте и сначала прочитайте соглашение: AMD предупреждает, что ущерб от работы вне заводских настроек ее гарантия не покрывает.</li>
+        </ol>
+        <p><strong>Как снизить температуру видеокарты на ноутбуке?</strong> Стол вместо дивана и подушки, свободные решетки, подставка, чтобы приподнять корпус. В играх еще лимит кадров.</p>
+        <p>Без опыта не разбирайте карту ради термопасты, не прошивайте BIOS и не разгоняйте. По нашей оценке, риск больше выигрыша.</p>
+
+        <h2 id="servis" data-short="Когда пора в сервис">Перегрев видеокарты: когда пора в сервис?</h2>
+        <p>Когда карта упирается в предел и после чистки, с заводскими частотами. А с признаками ниже повторения не ждите и нарочно их не вызывайте:</p>
+        <ul>
+          <li>Компьютер выключается или перезагружается под нагрузкой. Виноват может быть и блок питания.</li>
+          <li>На экране полосы, квадраты или цветные точки. Сначала отсейте кабель и драйвер, порядок есть в статье <a href="/blog/kak-proverit-videokartu.html">как проверить видеокарту</a>.</li>
+          <li>Вентилятор скрежещет, за что-то задевает или стоит, когда уже должен крутиться.</li>
+        </ul>
+        <p>Пахнет горелым? Прекратите работу и не включайте компьютер до осмотра. Розетку и вилку, если запах от них, не трогайте. Подозреваете пожар, даже без видимого огня: выходите и звоните 101 или 112.</p>
+        <p>А вот неподвижный вентилятор на рабочем столе поводом не считается. У AMD это называется Zero RPM и включено по умолчанию на картах, где функция есть, у ASUS похожий режим 0dB. Условия запуска ищите в справке к своей карте. Они уже выполнены, а лопасти стоят? Прервите нагрузку. ASUS советует проверить, не включен ли режим 0dB, и если дело не в нем, обращаться в сервис.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: видеокарта греется</h2>
+        <ul class="checklist">
+          <li>Узнайте точную модель карты.</li>
+          <li>Посмотрите, что показывает программа: GPU, hot spot или память.</li>
+          <li>Найдите предел для того же показателя. Не опубликован: спросите поддержку.</li>
+          <li>Следите за температурой с начала нагрузки. Дошла до предела: прервите.</li>
+          <li>Близко к пределу? Пыль, место вокруг корпуса, заводские частоты, лимит кадров.</li>
+          <li>Не помогло или компьютер выключается: сервис.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья составлена 23 декабря 2026 года по открытым страницам производителей, сами мы температуру карт для нее не измеряли. Характеристики зависят от модели и сборки, сверяйте их с оригиналом. Причину неисправности определяет сервис.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нормальная температура видеокарты RTX 3060?</summary><p>NVIDIA указывает для RTX 3060 максимальную температуру GPU 93 °C. Чем больше запас до нее, тем спокойнее. У карт других производителей и у ноутбуков параметры могут отличаться, сверяйте со страницей своей модели.</p></details>
+        <details class="faq"><summary>Температура видеокарты в простое 50 градусов, это много?</summary><p>Не обязательно. У многих карт вентиляторы без нагрузки стоят, и чип остывает медленнее. ASUS, например, для своих карт RTX 4070 и серии RTX 50 указывает включение вентиляторов выше 55 °C или при потреблении выше 100 Вт.</p></details>
+        <details class="faq"><summary>Какая нормальная температура видеокарты в играх на ноутбуке?</summary><p>Общей официальной цифры мы не нашли, а предел настольной карты с тем же названием на ноутбук переносить нельзя. Спросите производителя ноутбука, а пока поставьте его на твердый стол и освободите решетки.</p></details>
+        <details class="faq"><summary>Какая нормальная температура видеопамяти?</summary><p>Для карт из нашей таблицы производители предел памяти на прочитанных страницах не указывают. Не сравнивайте показания памяти с пределом GPU: это разные микросхемы. Точную цифру спрашивайте в поддержке производителя карты.</p></details>
+        <details class="faq"><summary>Может ли видеокарта сгореть от нейросети?</summary><p>Для карты нейросеть такая же вычислительная работа, и защита от перегрева у нее та же. Обещать, что ничего не сломается, нельзя ни для игр, ни для нейросетей, поэтому у предела нагрузку останавливайте.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>NVIDIA. Характеристики: <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/" rel="nofollow noopener" target="_blank">RTX 5080</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/" rel="nofollow noopener" target="_blank">RTX 5070</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/" rel="nofollow noopener" target="_blank">RTX 4070</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/" rel="nofollow noopener" target="_blank">RTX 4060</a>, <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/" rel="nofollow noopener" target="_blank">RTX 3060</a></li>
+          <li>NVIDIA. <a href="https://docs.nvidia.com/deploy/nvidia-smi/index.html" rel="nofollow noopener" target="_blank">Справка nvidia-smi: температуры, пороги, причины снижения частот</a></li>
+          <li>NVIDIA. <a href="https://www.nvidia.com/en-us/geforce/news/nvidia-app-global-dlss-overrides-rtx-40-series-smooth-motion/" rel="nofollow noopener" target="_blank">Статистика поверх игры</a>, <a href="https://www.nvidia.com/en-us/geforce/news/gfecnt/20246/nvidia-app-beta-update-av1-performance-tuning/" rel="nofollow noopener" target="_blank">настройка мощности и температуры в приложении</a>, <a href="https://www.nvidia.com/en-us/geforce/news/nvidia-geforce-ces-2020-game-ready-driver/" rel="nofollow noopener" target="_blank">Max Frame Rate</a>, <a href="https://us.download.nvidia.com/Windows/576.02/576.02-win11-win10-release-notes.pdf" rel="nofollow noopener" target="_blank">заметки к драйверу 576.02</a> (раздел 5.5, ноль градусов на ноутбуках)</li>
+          <li>AMD. <a href="https://web.archive.org/web/20190825055006/https://community.amd.com/community/gaming/blog/2019/08/12/amd-radeon-community-update-more-control-over-gpu-power-and-performance-enhanced-thermal-monitoring-maximized-performance" rel="nofollow noopener" target="_blank">О температуре junction в серии RX 5700, 12 августа 2019</a> (копия в веб-архиве); <a href="https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html" rel="nofollow noopener" target="_blank">характеристики RX 9070 XT</a></li>
+          <li>AMD. <a href="https://www.amd.com/en/resources/support-articles/faqs/DH3-038.html" rel="nofollow noopener" target="_blank">Показатели в AMD Software</a>, <a href="https://www.amd.com/en/resources/support-articles/faqs/DH3-020.html" rel="nofollow noopener" target="_blank">настройка мощности и Zero RPM</a>, <a href="https://www.amd.com/en/resources/support-articles/faqs/DH3-033.html" rel="nofollow noopener" target="_blank">Radeon Chill</a></li>
+          <li>Intel. <a href="https://www.intel.com/content/www/us/en/support/articles/000093901/graphics.html" rel="nofollow noopener" target="_blank">Arc нагревается до 90 °C в играх</a>, <a href="https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html" rel="nofollow noopener" target="_blank">характеристики Arc B580</a></li>
+          <li>ASUS. <a href="https://www.asus.com/support/faq/1056058/" rel="nofollow noopener" target="_blank">Охлаждение видеокарты</a>, <a href="https://www.asus.com/support/faq/1044879/" rel="nofollow noopener" target="_blank">когда включаются вентиляторы RTX 30, 40 и 50</a>, <a href="https://www.asus.com/support/faq/1015064/" rel="nofollow noopener" target="_blank">перегрев ноутбуков и компьютеров</a></li>
+          <li>Microsoft. <a href="https://blogs.windows.com/windows-insider/2019/08/16/announcing-windows-10-insider-preview-build-18963/" rel="nofollow noopener" target="_blank">Температура GPU в Диспетчере задач, 16 августа 2019</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="temperatura-videokarty-norma" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kak-proverit-videokartu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить видеокарту на работоспособность: температура, стресс-тест и артефакты</b></a>
+    <a class="rel" href="/blog/cuda-chto-eto-v-videokarte.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое CUDA в видеокарте и нужна ли она для нейросетей</b></a>
+    <a class="rel" href="/blog/rag-chto-eto-prostymi-slovami.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>RAG что это простыми словами: как нейросеть отвечает по вашим документам</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=temperatura-videokarty-norma" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=temperatura-videokarty-norma" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=temperatura-videokarty-norma" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#norma" data-toc="norma">2. Норма и предел по моделям</a></li>
+    <li><a href="#gradusy" data-toc="gradusy">3. 75, 80, 85 и 90 градусов</a></li>
+    <li><a href="#hot-spot" data-toc="hot-spot">4. Hot spot и видеопамять</a></li>
+    <li><a href="#peregrev" data-toc="peregrev">5. Что карта делает при перегреве</a></li>
+    <li><a href="#neyroset" data-toc="neyroset">6. Нейросеть и игра</a></li>
+    <li><a href="#uznat" data-toc="uznat">7. Как узнать температуру</a></li>
+    <li><a href="#snizit" data-toc="snizit">8. Как снизить температуру</a></li>
+    <li><a href="#servis" data-toc="servis">9. Когда пора в сервис</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
