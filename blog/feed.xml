@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Mon, 21 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</title>
+<link>https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Бесплатны только веса модели. Для MiniMax H3 нужно скачать от 35 ГБ файлов, иметь видеокарту и запас оперативной памяти. Разбираем требования, лицензию и как проверить свой компьютер до загрузки.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png" type="image/png"/>
+</item>
 <item>
 <title>Субагенты: что это такое и как ИИ-агент делит работу между помощниками</title>
 <link>https://khairovmultiverse.com/blog/subagenty-chto-eto.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>DeepSeek V4.1 Flash это модель, на новую версию которой 14 декабря 2026 года перевели сайт, приложение и API DeepSeek. Чем Flash отличается от Pro, что показали тесты, как войти и включить поиск, куда уходят ваши данные.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/deepseek-flash-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Что такое GPU в компьютере и чем видеокарта отличается от процессора</title>
-<link>https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/chto-takoe-gpu-i-cpu.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>GPU это графический процессор, CPU центральный, а видеокарта это плата с GPU. Как они делят работу, зачем GPU нейросетям, что такое CUDA-ядра и hotspot, как узнать свою видеокарту в Windows и на Mac.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/chto-takoe-gpu-i-cpu.png" type="image/png"/>
 </item>
 </channel>
 </rss>

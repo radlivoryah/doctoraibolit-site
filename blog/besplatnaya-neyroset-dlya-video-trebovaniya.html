@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</title>
+<meta name="description" content="Бесплатны только веса модели. Для MiniMax H3 нужно скачать от 35 ГБ файлов, иметь видеокарту и запас оперативной памяти. Разбираем требования, лицензию и как проверить свой компьютер до загрузки." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-23" />
+<meta name="updated" content="2026-12-23" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html" />
+<meta property="og:title" content="Видео нейросетью дома: бесплатно, но сначала 35 ГБ" />
+<meta property="og:description" content="Сколько весит MiniMax H3, какая нужна видеокарта, что разрешает лицензия и как проверить компьютер до скачивания." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-23" />
+<meta property="article:modified_time" content="2026-12-23" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html#article",
+   "headline": "Бесплатная нейросеть для видео: что на самом деле нужно от компьютера",
+   "description": "Бесплатны только веса модели. Для MiniMax H3 нужно скачать от 35 ГБ файлов, иметь видеокарту и запас оперативной памяти. Разбираем требования, лицензию и как проверить свой компьютер до загрузки.",
+   "image": "https://khairovmultiverse.com/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT16M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Бесплатная нейросеть для видео: что на самом деле нужно от компьютера",
+     "item": "https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "MiniMax H3 это бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Файлы модели можно скачать без оплаты, и лицензия не требует отчислений. Но она действует не во всех странах: исключены ЕС, Великобритания, Южная Корея и США. Железо, место на диске и электричество за ваш счет, а облачные сервисы с этой моделью живут по своим тарифам."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пойдет ли MiniMax H3 на видеокарте с 8 ГБ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Точного ответа в официальных источниках мы не нашли. Блог ComfyUI называет RTX 3060, но не уточняет, о версии с 12 или с 8 ГБ речь. Замера с разрешением, длиной ролика и временем для 8 ГБ тоже нет, поэтому считайте такой запуск экспериментом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько времени занимает генерация видео на компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от карты, памяти, разрешения и длины. В документации SGLang ролик 1344×768 примерно на 4,5 секунды на RTX 4090 D со сжатием int8 занял 303 секунды. Для RTX 3060 официального времени мы не нашли, а своих замеров не делали."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли бесплатная нейросеть для видео без регистрации?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Локальная модель к этому ближе всего: ролики создаются на вашем компьютере, а файлы MiniMax H3 для ComfyUI на 23 декабря 2026 года начинали скачиваться с Hugging Face без входа в учетную запись, мы это проверили. Облачные сервисы с бесплатным лимитом обычно просят войти, чтобы этот лимит считать."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать видео из фото на своем компьютере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, MiniMax H3 принимает картинку как первый или последний кадр, и для ComfyUI есть готовый шаблон «видео из изображения». Он использует тот же основной набор файлов, что и видео по тексту. Если на фото другой человек, сначала спросите его согласия."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Говорит ли MiniMax H3 по-русски?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В карточке модели русский входит в список из 11 языков, для которых заявлена стабильная речь в кадре. Это слова разработчика, сами мы качество русской речи не проверяли."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>14</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>16</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>41</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 16 мин · обновлено 23 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</h1>
+        <p class="lede">Увидели ролик «бесплатная нейросеть делает видео прямо на вашем компьютере» и хотите понять, потянет ли ваш? Разбираем на примере MiniMax H3: сколько весят файлы, что с видеокартой и памятью, что разрешает лицензия.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png" alt="Бесплатная нейросеть для видео: что на самом деле нужно от компьютера, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#besplatno">Что значит «бесплатно»</a></li>
+  <li><a href="#skolko-vesit">Сколько весит MiniMax H3</a></li>
+  <li><a href="#videokarta">Какая нужна видеокарта</a></li>
+  <li><a href="#pamyat-i-disk">Оперативная память и SSD</a></li>
+  <li><a href="#kachestvo">Будет ли как в рекламе</a></li>
+  <li><a href="#licenziya">Что разрешает лицензия</a></li>
+  <li><a href="#proverit">Как проверить компьютер</a></li>
+  <li><a href="#komu-chto">Дома или в облаке</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нужны четыре вещи: видеокарта, запас оперативной памяти, быстрый диск и терпение. На примере открытой модели MiniMax H3: четыре основных файла для ComfyUI весят около 35 ГБ в самом легком варианте и около 40 ГБ в варианте из готового шаблона, и это без самой программы. Разработчики ComfyUI называют видеокарту уровня RTX 3060, но не пишут, с какой памятью, в каком разрешении и сколько придется ждать. Бесплатны здесь веса модели, а железо, место на диске, время и электричество ваши.</p></div>
+
+        <p>Ролики про «видео на вашем компьютере, бесплатно и без лимитов» обычно не врут в главном: скачать модель и правда можно без оплаты. Они просто заканчиваются раньше, чем начинается самое интересное, то есть полоса загрузки на десятки гигабайт и вопрос, хватит ли памяти. Мы сложили размеры файлов, прочитали документацию и лицензию. Сами MiniMax H3 не запускали и скорость не замеряли, поэтому все цифры ниже чужие, с указанием, чьи именно. Данные на 23 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Четыре основных файла MiniMax H3 для ComfyUI весят 35 ГБ в легком варианте и 40 ГБ в варианте из шаблона. Программа Comfy Desktop просит еще от 4,85 ГБ.</li>
+          <li>RTX 3060 в блоге ComfyUI названа, но без объема памяти, разрешения и времени. Замера для карт с 8 ГБ мы не нашли.</li>
+          <li>Оперативная память тоже важна: когда видеопамяти не хватает, части модели ждут в ней или на диске.</li>
+          <li>Дома модель делает видео с короткой стороной около 768 точек. Фирменный режим 2K в открытый набор не вошел.</li>
+          <li>Лицензия не действует в ЕС, Великобритании, Южной Корее и США. В остальных странах коммерческое использование разрешено с условиями.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Веса модели</dt><dd>Файлы с числами, которые нейросеть выучила. «Открытые веса» значит, что эти файлы можно скачать, а правила их использования описаны в лицензии.</dd>
+          <dt>Видеопамять (VRAM)</dt><dd>Собственная память видеокарты. Чем больше в нее помещается, тем реже компьютер гоняет данные туда и обратно.</dd>
+          <dt>Квантование</dt><dd>Сжатие весов: числа хранят с меньшей точностью, файл становится легче.</dd>
+          <dt>Выгрузка (offload)</dt><dd>Прием, при котором части модели ждут в оперативной памяти или на диске и подгружаются в видеокарту по очереди.</dd>
+          <dt>ComfyUI</dt><dd>Бесплатная программа, в которой такие модели запускают у себя. Работа в ней собирается из блоков, как схема.</dd>
+        </dl>
+
+        <h2 id="besplatno" data-short="Что значит «бесплатно»">Что значит «бесплатно», если нейросеть для видео работает на компьютере?</h2>
+        <p>Это значит, что вы не платите за файлы модели и за каждый ролик. Платите другим: видеокартой, местом на диске, временем и электричеством. Посчитать последнее легко самому: компьютер, который под нагрузкой берет 400 Вт, за час работы потратит 0,4 кВт·ч (это пример для расчета, у вашего мощность своя).</p>
+        <p>У облачного сервиса бесплатность устроена наоборот. Железо чужое, ваш компьютер почти ничего не делает, зато есть счетчик. Скажем, Comfy Cloud, облачная версия той же программы, дает новым пользователям, которые входят через Google, 5 бесплатных запусков, дальше нужен платный тариф. Хватит ли их именно на MiniMax H3, в условиях не сказано. У других сервисов счетчик идет в кредитах, пример есть в разборе <a href="/blog/google-flow-neyroset-dlya-video.html">Google Flow</a>.</p>
+        <table>
+          <thead><tr><th>Вопрос</th><th>Открытая модель дома</th><th>Бесплатный лимит в облаке</th></tr></thead>
+          <tbody>
+            <tr><td>За что платите</td><td>За железо, диск и электричество</td><td>Ни за что, пока не кончился лимит</td></tr>
+            <tr><td>Что ограничивает</td><td>Память, скорость карты и ваше терпение</td><td>Число запусков или кредитов</td></tr>
+            <tr><td>Что нужно до первого ролика</td><td>Установить программу и скачать десятки гигабайт</td><td>Обычно учетная запись и браузер</td></tr>
+            <tr><td>Кто задает правила</td><td>Лицензия модели</td><td>Условия сервиса</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="skolko-vesit" data-short="Сколько весит MiniMax H3">Сколько места на диске нужно, чтобы скачать MiniMax H3?</h2>
+        <p>Четыре основных файла займут от 35 ГБ, если брать самые легкие из сборки для ComfyUI. Модель это не один файл, а несколько частей: одна рисует видео, вторая понимает ваш текст, третья и четвертая превращают результат в картинку и звук. Вот что мы сложили по списку файлов на Hugging Face.</p>
+        <table>
+          <thead><tr><th>Часть</th><th>Самый легкий набор</th><th>Набор из шаблона ComfyUI</th></tr></thead>
+          <tbody>
+            <tr><td>Сама видеомодель (fl2va pruned)</td><td>w6a8, 15,98 ГБ</td><td>int8_convrot, 20,97 ГБ</td></tr>
+            <tr><td>Чтение текста (qwen3vl_32b)</td><td>nvfp4_awq, 15,69 ГБ</td><td>nvfp4_awq, 15,69 ГБ</td></tr>
+            <tr><td>Видеодекодер (video_vae)</td><td>int8_convrot, 2,81 ГБ</td><td>int8_convrot, 2,81 ГБ</td></tr>
+            <tr><td>Звуковой декодер (audio_vae)</td><td>fp32, 0,61 ГБ</td><td>fp32, 0,61 ГБ</td></tr>
+            <tr><td><b>Вместе четыре файла</b></td><td><b>35,09 ГБ</b></td><td><b>40,07 ГБ</b></td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: список файлов Comfy-Org/MiniMax-H3 на Hugging Face, 23.12.2026, сложение наше. ГБ десятичные, Windows покажет меньшие числа: примерно 32,7 и 37,3.</p>
+        <p>И это еще не все. Шаблон «видео по тексту» просит файл для увеличения картинки (0,69 ГБ, с пометкой «нужен, даже если увеличение выключено»), с ним стандартный набор вырастает до 40,76 ГБ. Еще шаблон предлагает ускоряющие дополнения по 1,96 ГБ. Если фото служит первым или последним кадром, хватит тех же четырех файлов. А вот для режима «по образцам», где модель берет с ваших фото, видео или записи героя, движение или голос, нужна вторая видеомодель, ref2va, это еще от 16 ГБ. Сама программа Comfy Desktop просит от 4,85 ГБ на каждую сборку. Поэтому мы бы не начинали загрузку, пока на диске не свободно хотя бы 60 ГБ для видео по тексту. Это наша прикидка с запасом, а не официальное требование, и для режима «по образцам» места нужно больше.</p>
+        <p>Для сравнения, те же четыре части без сжатия, по тому же списку файлов, весят 123,6 ГБ. Самому легкому варианту нужна свежая программа, версия 0.38.0 или новее.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=besplatnaya-neyroset-dlya-video-trebovaniya" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=besplatnaya-neyroset-dlya-video-trebovaniya" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="videokarta" data-short="Какая нужна видеокарта">Какая видеокарта нужна, чтобы генерировать видео в ComfyUI?</h2>
+        <p>По словам разработчиков ComfyUI, модель можно запустить на карте уровня RTX 3060. В блоге от 3 августа 2026 года сказано, что сжатие модели вместе с динамической выгрузкой памяти позволяет запускать ее «локально на видеокарте вроде RTX 3060». На этом конкретика заканчивается: объем памяти, разрешение, длина ролика и время не указаны. А RTX 3060 у NVIDIA бывает двух видов, с 12 и с 8 ГБ, и какая имелась в виду, из текста не понять.</p>
+        <p>Что удалось найти в документации, где условия названы:</p>
+        <table>
+          <thead><tr><th>Видеопамять</th><th>Что написано</th><th>Чего не хватает</th></tr></thead>
+          <tbody>
+            <tr><td>8 ГБ</td><td>Замера для MiniMax H3 мы не нашли</td><td>Всего: разрешения, времени, требований к памяти</td></tr>
+            <tr><td>12-16 ГБ</td><td>Diffusers: работает со сжатием int8, выгрузкой всех крупных частей и небольшим кадром, например 960×544. Веса при этом занимают около 75 ГБ оперативной памяти</td><td>Времени. И это другая сборка модели, тяжелее, чем в ComfyUI</td></tr>
+            <tr><td>24 ГБ (RTX 4090 D)</td><td>SGLang: ролик 1344×768 на 107 кадров, около 4,5 секунды, со сжатием int8 готов за 303 секунды</td><td>Это другая программа, не ComfyUI</td></tr>
+            <tr><td>32 ГБ (RTX 5090)</td><td>SGLang: в ComfyUI ролик 864×480 на 124 кадра, около 5 секунд, готов за 141-146 секунд на компьютере с 60 ГБ оперативной памяти</td><td>Веса взяты полные, без сжатия</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: документация Hugging Face Diffusers и SGLang по MiniMax H3, 23.12.2026. Условия в строках разные, сравнивать карты между собой по этой таблице нельзя.</p>
+        <p>В описании ComfyUI есть и более смелая фраза: программа способна запускать даже самые большие открытые модели с 4 ГБ видеопамяти и 8 ГБ оперативной. Но это общее обещание про программу, а не замер для этой модели. «Запустится» и «удобно пользоваться» вообще разные вещи. Как подбирать карту под другие задачи, разобрано в статье про <a href="/blog/videokarta-dlya-neyrosetey.html">видеокарту для нейросетей</a>.</p>
+
+        <h2 id="pamyat-i-disk" data-short="Оперативная память и SSD">Хватит ли оперативной памяти и обычного SSD?</h2>
+        <p>Официального минимума оперативной памяти для легкого набора мы не нашли, а по размеру файлов его точно не вычислить. Но логика понятна: набор на 35 ГБ не помещается целиком в карту на 8, 12, 16 или 24 ГБ, поэтому программа подгружает его частями из оперативной памяти или с диска. Чем меньше памяти, тем чаще приходится ходить на диск.</p>
+        <p>В документации SGLang есть показательный случай: на настольном компьютере с RTX 5090 и 60 ГБ оперативной памяти ComfyUI с обычными настройками не смог загрузить полные, несжатые веса, памяти не хватило. Помог специальный режим запуска. Сжатый набор заметно легче, но намек понятен: дорогая карта сама по себе вопрос не закрывает.</p>
+        <p>Там же про диск. Для полных весов на компьютере с 32 ГБ оперативной памяти авторы посчитали, что программа будет перечитывать модель с накопителя на каждом шаге, и для такого режима SATA SSD не годится, нужен быстрый NVMe. Для сжатого набора такого замера нет, но при выборе между двумя дисками мы бы положили модель на более быстрый.</p>
+        <div class="hl-frame"><p><b>Смотрите на три числа сразу: видеопамять, оперативная память, свободное место на SSD. Одно большое не заменяет двух маленьких.</b></p></div>
+
+        <h2 id="kachestvo" data-short="Будет ли как в рекламе">Получится ли дома такое же видео, как в рекламе?</h2>
+        <p>Не обязательно, потому что вся система MiniMax H3 состоит из трех частей, а скачать можно одну. В карточке модели это написано открыто. Открыта основа, которая делает видео со звуком: от 4 до 15 секунд, 24 кадра в секунду, короткая сторона по умолчанию 768 точек. Модуль, который пересобирает ролик в 2K, пока не опубликован. Модуль, который разбирает и при необходимости дополняет ваш запрос, работает на серверах и в открытый набор тоже не вошел, а сама MiniMax называет его критически важным для качества результата.</p>
+        <p>Поэтому фраза «2K у вас дома» требует уточнения: документация ComfyUI относит 2K к возможностям облачного сервиса, а дома предлагает увеличивать картинку отдельным проходом. Шаблон, кстати, открывается с настройкой 864×480 на 5 секунд. Для первой пробы самое то.</p>
+
+        <h2 id="licenziya" data-short="Что разрешает лицензия">Можно ли использовать такие видео для работы и продажи?</h2>
+        <p>В большинстве стран да, с условиями. Но лицензия MiniMax H3 действует не везде: из нее исключены Европейский союз, Великобритания, Республика Корея и США. Для этих территорий компания предлагает запрашивать отдельное разрешение. России в списке исключенных нет. Ограничение касается и готовых роликов: по пункту V.4 лицензия не разрешает использовать, распространять и показывать результаты за пределами разрешенной территории. Как это применять к видео, выложенному в интернет на весь мир, текст не поясняет.</p>
+        <p>Что еще там написано, если пересказать близко к тексту:</p>
+        <ul>
+          <li>Лицензия без отчислений, но ограниченная. Прав на созданные ролики MiniMax не заявляет, ответственность за них на вас.</li>
+          <li>Если ваши коммерческие продукты и услуги приносят больше 20 миллионов долларов выручки в год, нужно заранее получить письменное разрешение.</li>
+          <li>Коммерческий продукт или сервис, который использует модель, должен заметно показывать в интерфейсе название «MiniMax H3».</li>
+          <li>Публиковать созданное, не указав ясно, что это сделала машина, нельзя.</li>
+          <li>Использовать модель или результаты ее работы, чтобы улучшать другие нейросети, нельзя. Исключение: сама MiniMax H3 и модели на ее основе.</li>
+        </ul>
+        <div class="callout callout-note"><p>В документации ComfyUI есть путаница. Заметка в начале страницы говорит, что для коммерческого использования локальных роликов нужна отдельная коммерческая лицензия, ее продает Comfy. Раздел ниже уточняет: вне США, ЕС, Великобритании и Кореи и при выручке меньше 20 миллионов долларов в год хватает бесплатной. Второе ближе к тексту самой лицензии: отдельное разрешение она требует при выручке выше этого порога. Если на кону деньги, читайте оригинал и советуйтесь с юристом.</p></div>
+
+        <h2 id="proverit" data-short="Как проверить компьютер">Как проверить свой компьютер до скачивания?</h2>
+        <p>Все нужное уже есть в системе, скачивать ничего не придется. На Windows порядок такой:</p>
+        <ol class="steps">
+          <li>Нажмите Ctrl+Shift+Esc, откройте вкладку «Производительность» и выберите графический процессор. Запишите название карты и объем выделенной памяти. Общая память это не видеопамять, ее не считайте.</li>
+          <li>Там же, в пункте «Память», посмотрите, сколько стоит оперативной.</li>
+          <li>Откройте «Параметры», «Система» и раздел хранилища: сколько свободно на том диске, куда ляжет модель.</li>
+          <li>Сравните с числами выше: 35-40 ГБ файлов, программа и запас.</li>
+          <li>Поищите замер именно для своей карты и проверьте в нем четыре вещи: версию модели, разрешение, длину ролика и объем оперативной памяти. Без них «у меня работает» ничего не говорит.</li>
+        </ol>
+        <p>Подробно, с путями для Mac, это описано в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">как узнать характеристики компьютера</a>. А если ComfyUI вы раньше не открывали, начните с картинок: в разборе <a href="/blog/stable-diffusion-na-pk-kak-ustanovit.html">про Stable Diffusion на ПК</a> первая модель, Stable Diffusion 1.5, весит около 2,1 ГБ, а не 35. Не понравится, удалите без сожаления.</p>
+
+        <h2 id="komu-chto" data-short="Дома или в облаке">Кому запускать нейросеть для генерации видео локально, а кому проще облако?</h2>
+        <p>Локально есть смысл, если подходящая карта уже стоит, роликов нужно много и вам самому интересно разбираться. Облако проще, если нужно несколько роликов, компьютер без отдельной видеокарты или результат нужен сегодня. Это наше мнение, а не правило из документации.</p>
+        <table>
+          <thead><tr><th>Ваша ситуация</th><th>С чего начать</th></tr></thead>
+          <tbody>
+            <tr><td>Ноутбук без отдельной видеокарты</td><td>Облако</td></tr>
+            <tr><td>Карта с 8 ГБ</td><td>Облако, а дома только как эксперимент: официального замера нет</td></tr>
+            <tr><td>Карта с 12-16 ГБ и много оперативной памяти</td><td>Можно пробовать дома с маленьким кадром и коротким роликом</td></tr>
+            <tr><td>Карта с 24 ГБ и больше</td><td>Дома, для таких карт хотя бы есть опубликованные замеры</td></tr>
+            <tr><td>Нужны два ролика к празднику</td><td>Облако при любой карте</td></tr>
+          </tbody>
+        </table>
+        <p>Покупать видеокарту ради ролика из ленты мы бы точно не спешили. Сначала попробуйте ту же модель в облаке на своих задачах. Понравится результат, тогда и считайте железо.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как скачать нейросеть для видео</h2>
+        <ul class="checklist">
+          <li>Я знаю модель своей видеокарты и объем именно выделенной памяти.</li>
+          <li>Я знаю, сколько у меня оперативной памяти.</li>
+          <li>На быстром SSD хватает места под программу и все файлы выбранного шаблона. Для видео по тексту мы бы заложили около 60 ГБ.</li>
+          <li>Я сложил размеры всех нужных файлов, а не только главного.</li>
+          <li>Файлы беру со страницы разработчика или ComfyUI, а не по ссылке из комментариев.</li>
+          <li>Я прочитал лицензию: страна, коммерция, пометка о нейросети.</li>
+          <li>Первый ролик делаю коротким и в маленьком разрешении.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на карточку и лицензию MiniMax H3, блог и документацию ComfyUI, документацию Diffusers и SGLang, доступные на 23 декабря 2026 года. Файлы, версии и условия меняются, перед загрузкой сверьтесь с оригиналом. Пересказ лицензии не заменяет ее текст и консультацию юриста.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>MiniMax H3 это бесплатно?</summary><p>Файлы модели можно скачать без оплаты, и лицензия не требует отчислений. Но она действует не во всех странах: исключены ЕС, Великобритания, Южная Корея и США. Железо, место на диске и электричество за ваш счет, а облачные сервисы с этой моделью живут по своим тарифам.</p></details>
+        <details class="faq"><summary>Пойдет ли MiniMax H3 на видеокарте с 8 ГБ?</summary><p>Точного ответа в официальных источниках мы не нашли. Блог ComfyUI называет RTX 3060, но не уточняет, о версии с 12 или с 8 ГБ речь. Замера с разрешением, длиной ролика и временем для 8 ГБ тоже нет, поэтому считайте такой запуск экспериментом.</p></details>
+        <details class="faq"><summary>Сколько времени занимает генерация видео на компьютере?</summary><p>Зависит от карты, памяти, разрешения и длины. В документации SGLang ролик 1344×768 примерно на 4,5 секунды на RTX 4090 D со сжатием int8 занял 303 секунды. Для RTX 3060 официального времени мы не нашли, а своих замеров не делали.</p></details>
+        <details class="faq"><summary>Есть ли бесплатная нейросеть для видео без регистрации?</summary><p>Локальная модель к этому ближе всего: ролики создаются на вашем компьютере, а файлы MiniMax H3 для ComfyUI на 23 декабря 2026 года начинали скачиваться с Hugging Face без входа в учетную запись, мы это проверили. Облачные сервисы с бесплатным лимитом обычно просят войти, чтобы этот лимит считать.</p></details>
+        <details class="faq"><summary>Можно ли сделать видео из фото на своем компьютере?</summary><p>Да, MiniMax H3 принимает картинку как первый или последний кадр, и для ComfyUI есть готовый шаблон «видео из изображения». Он использует тот же основной набор файлов, что и видео по тексту. Если на фото другой человек, сначала спросите его согласия.</p></details>
+        <details class="faq"><summary>Говорит ли MiniMax H3 по-русски?</summary><p>В карточке модели русский входит в список из 11 языков, для которых заявлена стабильная речь в кадре. Это слова разработчика, сами мы качество русской речи не проверяли.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main" rel="nofollow noopener" target="_blank">Comfy-Org. MiniMax-H3, файлы для ComfyUI на Hugging Face, дата доступа 23.12.2026</a></li>
+          <li><a href="https://blog.comfy.org/p/minimax-h3-day-0-support-in-comfyui" rel="nofollow noopener" target="_blank">ComfyUI Blog. MiniMax H3 Day-0 Support in ComfyUI, 03.08.2026</a></li>
+          <li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3" rel="nofollow noopener" target="_blank">ComfyUI Docs. MiniMax H3 in ComfyUI: выбор файлов, разрешение, коммерческая лицензия, дата доступа 23.12.2026</a></li>
+          <li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" rel="nofollow noopener" target="_blank">MiniMax. Карточка модели MiniMax-H3, дата доступа 23.12.2026</a></li>
+          <li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3/raw/main/LICENSE" rel="nofollow noopener" target="_blank">MiniMax H3 Community License Agreement, 02.08.2026</a></li>
+          <li><a href="https://huggingface.co/docs/diffusers/main/en/api/pipelines/minimax_h3" rel="nofollow noopener" target="_blank">Hugging Face Diffusers. MiniMax-H3, раздел Memory, дата доступа 23.12.2026</a></li>
+          <li><a href="https://docs.sglang.io/cookbook/diffusion/MiniMax/MiniMax-H3" rel="nofollow noopener" target="_blank">SGLang. MiniMax-H3, замеры на домашних видеокартах, дата доступа 23.12.2026</a></li>
+          <li><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/" rel="nofollow noopener" target="_blank">NVIDIA. GeForce RTX 3060 и 3060 Ti, характеристики, дата доступа 23.12.2026</a></li>
+          <li><a href="https://github.com/Comfy-Org/ComfyUI" rel="nofollow noopener" target="_blank">Comfy-Org. ComfyUI на GitHub, описание проекта, дата доступа 23.12.2026</a></li>
+          <li><a href="https://docs.comfy.org/installation/desktop/windows" rel="nofollow noopener" target="_blank">ComfyUI Docs. Install Comfy Desktop, дата доступа 23.12.2026</a></li>
+          <li><a href="https://www.comfy.org/cloud/pricing" rel="nofollow noopener" target="_blank">Comfy Cloud. Условия бесплатных запусков, дата доступа 23.12.2026</a></li>
+          <li><a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/" rel="nofollow noopener" target="_blank">Microsoft. GPUs in the task manager: выделенная и общая память</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="besplatnaya-neyroset-dlya-video-trebovaniya" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/kak-uznat-kakaya-neyroset-otvechaet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=besplatnaya-neyroset-dlya-video-trebovaniya" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=besplatnaya-neyroset-dlya-video-trebovaniya" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=besplatnaya-neyroset-dlya-video-trebovaniya" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#besplatno" data-toc="besplatno">2. Что значит «бесплатно»</a></li>
+    <li><a href="#skolko-vesit" data-toc="skolko-vesit">3. Сколько весит MiniMax H3</a></li>
+    <li><a href="#videokarta" data-toc="videokarta">4. Какая нужна видеокарта</a></li>
+    <li><a href="#pamyat-i-disk" data-toc="pamyat-i-disk">5. Оперативная память и SSD</a></li>
+    <li><a href="#kachestvo" data-toc="kachestvo">6. Будет ли как в рекламе</a></li>
+    <li><a href="#licenziya" data-toc="licenziya">7. Что разрешает лицензия</a></li>
+    <li><a href="#proverit" data-toc="proverit">8. Как проверить компьютер</a></li>
+    <li><a href="#komu-chto" data-toc="komu-chto">9. Дома или в облаке</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
