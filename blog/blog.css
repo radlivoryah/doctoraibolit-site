@@ -228,7 +228,7 @@ dl.glossary dd{margin:2px 0 0}
   .hub-sec.wcard{padding:18px 16px}.site-footer .cols{grid-template-columns:1fr;gap:16px}
   .art{padding:20px 16px}.prose{font-size:17px}.prose h2{font-size:22px}
   .rel-grid{grid-template-columns:1fr}.wide-offer{flex-direction:column;align-items:flex-start}
-  .lead{padding:24px 20px}.prose table{font-size:14px}.prose th,.prose td{padding:8px}
+  .lead{padding:24px 20px}.prose table{font-size:14px;display:block;overflow-x:auto}.prose pre{max-width:100%;overflow-x:auto}.prose{overflow-wrap:anywhere}.prose table{overflow-wrap:normal}.prose li>*{min-width:0}.prose th,.prose td{padding:8px}
 }
 
 /* Site rework 13.12 (Shef 7551): one multiverse header for the blog and the doctor pages.
