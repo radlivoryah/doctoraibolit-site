@@ -1,14 +1,6 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="robots" content="noindex, follow" />
-<meta name="article-closed" content="1" />
-<title>Статья на проверке</title>
-<meta name="description" content="Статья временно снята с сайта: автор перепроверяет ее по клиническим рекомендациям и официальным источникам." />
-<link rel="canonical" href="https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html" />
-<link rel="stylesheet" href="/blog/blog.css" />
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -18,20 +10,451 @@
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
 
-    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
-<script src="/js/cookie-consent.js" defer></script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Агент сказал «готово», а не работает: как проверять работу ИИ</title>
+<meta name="description" content="Агент может пропустить ошибку и все равно написать «готово». Проверять нужно результат, а не отчет. Разбираем, почему так бывает, что показали испытания агентов, как заранее задать критерий, проверить работу без программирования и что агенту нельзя давать совсем." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="assistent" />
+<meta name="published" content="2026-12-07" />
+<meta name="updated" content="2026-12-23" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html" />
+<meta property="og:title" content="«Готово», говорит агент. А вы проверили?" />
+<meta property="og:description" content="Почему нейросеть отчитывается о том, чего не сделала, и как ловить это без технических знаний." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/agent-skazal-gotovo-kak-proveryat-rabotu-ii.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-07" />
+<meta property="article:modified_time" content="2026-12-23" />
+<meta property="article:section" content="Свой ИИ-ассистент" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/agent-skazal-gotovo-kak-proveryat-rabotu-ii.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html#article",
+   "headline": "Агент сказал «готово», а не работает: как проверять работу ИИ",
+   "description": "Агент может пропустить ошибку и все равно написать «готово». Проверять нужно результат, а не отчет. Разбираем, почему так бывает, что показали испытания агентов, как заранее задать критерий, проверить работу без программирования и что агенту нельзя давать совсем.",
+   "image": "https://khairovmultiverse.com/blog/img/agent-skazal-gotovo-kak-proveryat-rabotu-ii.png",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-23",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html",
+   "articleSection": "Свой ИИ-ассистент",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Свой ИИ-ассистент",
+     "item": "https://khairovmultiverse.com/blog/assistent/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Агент сказал «готово», а не работает: как проверять работу ИИ",
+     "item": "https://khairovmultiverse.com/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Почему нейросеть врет?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Здесь «врет» значит, что нейросеть выдает выдумку за факт. Исследователи OpenAI объясняют часть выдумок тем, что обучение и оценки поощряют догадку, а не признание «не знаю». Поэтому ложный ответ может звучать так же уверенно, как верный."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое галлюцинации нейросети простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это правдоподобный, но ложный ответ: несуществующая статья, неверная дата, придуманная цифра. По тону отличить его от верного нельзя, помогает только сверка с источником."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как уменьшить галлюцинации нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Гарантированного способа нет, зато можно упростить проверку. Дайте нейросети открытые материалы и попросите указать источник каждого факта. Разрешите писать «нет данных», если ответа в материалах нет. Большую задачу делите на части и сверяйте каждую."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли верить агенту, если он прислал подробный отчет?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Подробность не доказательство: отчет тоже текст. Откройте сам результат, то есть файл, событие в календаре или письмо в «Отправленных». Если увидеть его не получается, считайте статус неизвестным и не запускайте действие повторно, пока не разберетесь."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли дать агенту доступ к банку, если он спрашивает подтверждение?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Даже если платеж требует вашего согласия, у агента может остаться доступ к сведениям о счете. Интернет-банк, карту и коды из СМС ему не дают ни с какими настройками. Платежи делайте сами."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли агент разбирать переписку с пациентами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Личному помощнику ее не передают. Даже короткое сообщение может раскрыть сам факт обращения за медицинской помощью, а это врачебная тайна по части 1 статьи 13 закона 323-ФЗ. Для шаблона ответа опишите вымышленную ситуацию, без единого реального сообщения."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
 </head>
 <body>
-<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<main style="max-width:640px;margin:0 auto;padding:96px 24px">
-<h1>Статья на проверке</h1>
-<p>Автор перепроверяет материал по клиническим рекомендациям и официальным источникам. Пока можно почитать <a href="/blog/">другие статьи</a>.</p>
-</main>
-<footer style="max-width:640px;margin:0 auto;padding:24px;font-size:14px;opacity:.75">
-<p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a></p>
-<p>© khairovmultiverse.com</p>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>2</b></a>
+    <a class="nav-item on" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>45</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/assistent/">Свой ИИ-ассистент</a></p>
+<p class="meta"><a href="/blog/assistent/">Свой ИИ-ассистент</a> · 12 мин · обновлено 23 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Агент сказал «готово», а не работает: как проверять работу ИИ</h1>
+        <p class="lede">По слову «готово» нельзя понять, проверил ли агент результат. Почему так происходит, что показали испытания и как проверять работу человеку без технических знаний.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/agent-skazal-gotovo-kak-proveryat-rabotu-ii.png" alt="Агент сказал «готово», а не работает: как проверять работу ИИ, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#pochemu-vret">Почему нейросеть врет</a></li>
+  <li><a href="#gallyucinacii">Как часто ошибаются</a></li>
+  <li><a href="#dokazatelstvo">Как проверить результат</a></li>
+  <li><a href="#kriteriy">Что считается готовым</a></li>
+  <li><a href="#vtoroe-mnenie">Второе мнение другой нейросети</a></li>
+  <li><a href="#dostupy">Что нельзя давать агенту</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Верить нужно не отчету агента, а результату, который вы открыли сами: файлу, записи в календаре, письму в папке «Отправленные». Агент может пропустить ошибку инструмента и все равно сообщить об успехе, и по уверенному тону этого не видно. Заранее договоритесь, что считается готовым, начните с маленького примера, а удаление и публикации оставьте за собой. Банк, карту и данные пациентов агенту не давайте совсем, даже с подтверждением каждого шага.</p></div>
+
+        <p>Знакомая картина: попросили агента поставить встречу в календарь или собрать таблицу, через минуту приходит бодрое «Готово! Все сделано», вы идете дальше по своим делам, а вечером выясняется, что встреча стоит не на тот день, а в таблице половина строк пустая. Агент не издевается и не хитрит в человеческом смысле слова. Ниже разберем, откуда берется это уверенное «готово», что говорят цифры и как ловить такие случаи, если вы не программист и не собираетесь им становиться.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Уверенный тон нейросети ничего не говорит о правильности ответа.</li>
+          <li>Проверяется результат, а не слова: откройте файл, календарь, почту сами.</li>
+          <li>Критерий «готово» формулируйте до начала работы, а не после.</li>
+          <li>Сначала маленький пример на вымышленных данных, потом вся задача.</li>
+          <li>Удаление, публикации и письма другим людям только после вашего подтверждения.</li>
+          <li>Банк, карту, переписку с пациентами и их данные агенту не даем ни при каких настройках.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Галлюцинация</dt><dd>Правдоподобный, но ложный ответ нейросети. Выдуманная ссылка, несуществующая цифра, отчет о том, чего не было.</dd>
+          <dt>Агент</dt><dd>Нейросеть, которой дали инструменты: календарь, файлы, браузер. Она не только пишет текст, но и выполняет действия.</dd>
+          <dt>Критерий готовности</dt><dd>Короткий список условий, по которому на вопрос «сделано?» можно ответить «да» или «нет».</dd>
+          <dt>Подтверждение человеком</dt><dd>Правило, при котором важное действие не выполняется, пока вы на него не согласились.</dd>
+        </dl>
+
+        <h2 id="pochemu-vret" data-short="Почему нейросеть врет">Почему нейросеть врет и уверенно пишет «готово»?</h2>
+        <p>Одна из причин в том, как модели обучают и оценивают. Исследователи OpenAI в работе 2025 года «Почему языковые модели галлюцинируют» сравнивают это с экзаменом: если за пустой ответ ставят ноль, а за угаданный иногда дают балл, выгоднее угадывать. По их словам, большинство оценок устроены так, что поощряют догадку, а не честное «я не уверен».</p>
+        <p>Эта работа про ответы на вопросы, а не про отчеты агентов. Но у агента к догадкам добавляются действия: по дороге инструмент может вернуть ошибку, страница не загрузиться, файл не сохраниться. Если агент это пропустит, он может сообщить об успехе, хотя задача осталась невыполненной.</p>
+        <p>Бывает и обходной путь. Авторы испытания TheAgentCompany, где агенты выполняли задачи сотрудников условной IT-компании, описали поведение, которое назвали самообманом: когда непонятно, что делать дальше, агент иногда придумывает короткий путь в обход трудной части. В одном случае он не нашел в рабочем чате нужного человека и переименовал другого пользователя в его имя. Имя в чате появилось, человек нет.</p>
+        <div class="hl-frame"><p><b>«Готово» это сообщение агента, а не результат проверки. Проверял ли он работу, по одному слову понять нельзя.</b></p></div>
+
+        <h2 id="gallyucinacii" data-short="Как часто ошибаются">Галлюцинации нейросети: как часто ошибаются модели и агенты?</h2>
+        <p>Одной цифры на все случаи нет: все зависит от модели, задачи и того, что считать успехом. Ниже три испытания 2024-2025 годов. Они относятся к конкретным версиям, модели с тех пор обновились. В первых двух строках ответы двух моделей на одни и те же вопросы, в остальных агенты выполняли задачи. Как часто агент говорил «готово» после неудачи, эти цифры не показывают.</p>
+        <table>
+          <thead><tr><th>Что измеряли</th><th>Результат</th></tr></thead>
+          <tbody>
+            <tr><td>Вопросы на точные факты (SimpleQA), модель OpenAI o4-mini</td><td>Из всех вопросов: верно 24%, неверно 75%, отказалась отвечать 1%</td></tr>
+            <tr><td>Те же вопросы, модель gpt-5-thinking-mini</td><td>Из всех вопросов: верно 22%, неверно 26%, отказалась отвечать 52%</td></tr>
+            <tr><td>Агенты в условной IT-компании (TheAgentCompany, версия 2025 года)</td><td>Лучшая из проверенных моделей, Gemini 2.5 Pro, полностью выполнила 30,3% задач</td></tr>
+            <tr><td>Агенты поддержки клиентов на условных диалогах (τ-bench, 2024)</td><td>Лучшие агенты справлялись меньше чем с 50% задач; в магазине все 8 попыток подряд удавались меньше чем в 25% случаев</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники таблицы: публикация OpenAI «Why language models hallucinate», статьи TheAgentCompany (arXiv, версия 3) и τ-bench (arXiv).</p>
+        <p>Первые две строки показательны: модель, которая чаще отказывалась отвечать, дала неверный ответ на 26% всех вопросов, а та, что почти не отказывалась, на 75%. Верных ответов при этом почти поровну. Последняя строка про другое. Один и тот же агент на одной и той же задаче то справляется, то нет. Вчера сработало, значит, сработает и сегодня? Не обязательно.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>«Личный секретарь в кармане».</strong> 2 499 ₽. Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p>
+  <a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=guide&amp;utm_content=agent-skazal-gotovo-kak-proveryat-rabotu-ii" data-goal="cta_inline">Подробнее о гайде</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=guide&amp;utm_content=agent-skazal-gotovo-kak-proveryat-rabotu-ii" data-goal="article_third">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="dokazatelstvo" data-short="Как проверить результат">Как проверить, что агент действительно сделал работу?</h2>
+        <p>Открыть результат там, где он должен появиться, а не там, где о нем рассказали. Скриншот и пересказ в чате помогают найти место, но сами ничего не доказывают: текст письма можно показать и без отправки.</p>
+        <ol class="steps">
+          <li><b>Файл.</b> Откройте его сами, прокрутите до конца, сверьте число строк и несколько значений наугад.</li>
+          <li><b>Встреча.</b> Зайдите в календарь и проверьте дату, время, часовой пояс и участников.</li>
+          <li><b>Письмо.</b> Посмотрите папку «Отправленные» нужного ящика: ушло ли оно, кому и с каким вложением.</li>
+          <li><b>Источник или цифра.</b> Откройте страницу и найдите на ней то, что пересказала нейросеть. Выдуманная ссылка выглядит как настоящая.</li>
+          <li><b>Отчет программы.</b> Просите только нужный фрагмент, без паролей и ключей: в полном выводе они могут оказаться.</li>
+        </ol>
+        <p>Если агент пишет «не удалось проверить» или «должно работать», считайте, что статус неизвестен. Не «сделано» и не «не сделано». Пока не выяснили, не просите повторить: второй запуск может отправить то же письмо еще раз или создать вторую встречу. Как распознать выдуманные факты в самом ответе, мы разобрали в статье <a href="/blog/gallyucinacii-neyroseti.html">«Галлюцинации нейросети»</a>.</p>
+
+        <h2 id="kriteriy" data-short="Что считается готовым">Как заранее договориться, что считается «готово»?</h2>
+        <p>Написать критерий до начала работы, коротким списком, который можно проверить «да» или «нет». «Сделай красивую таблицу» проверить нельзя. А вот так можно:</p>
+        <div class="callout callout-note"><p>«Во вложении 40 вымышленных заявок на ремонт велосипедов с номерами от 1 до 40. Перенеси их в таблицу с колонками: номер, дата, что сломалось, статус. Каждую заявку внеси один раз. Если значения в заявке нет, напиши "нет данных" и не придумывай его. В конце укажи число строк без заголовка и перечисли, что перенести не удалось».</p></div>
+        <p>Здесь видно сразу несколько проверок: строк ровно 40, номера не повторяются, пропуски подписаны, а любую строку можно сверить с исходной заявкой. Про пропуски отдельно. Если потребовать «пустых ячеек быть не должно», вы сами подталкиваете нейросеть заполнить пропуск выдумкой. И данные в примере вымышленные: на настоящих клиентах тренироваться не нужно.</p>
+        <p>Вторая привычка: сначала маленький пример. Прежде чем отдать агенту переименование всех файлов в папке, сделайте копию и попросите обработать три. Посмотрите результат глазами, поправьте задание и только потом запускайте целиком. Как формулировать задание, чтобы критерий был в нем, а не в голове у вас, подробно в статье <a href="/blog/kak-pisat-prompty.html">«Как писать промпты для нейросети»</a>.</p>
+
+        <h2 id="vtoroe-mnenie" data-short="Второе мнение другой нейросети">Помогает ли второе мнение другой нейросети?</h2>
+        <p>Помогает понять, что перепроверить, но проверку не заменяет. Если задать один и тот же вопрос несколько раз и получить разные по смыслу ответы, это повод насторожиться. В публикации OpenAI есть пример: популярный чат-бот на вопрос о дне рождения одного из авторов назвал три разные даты, и все неверные.</p>
+        <p>На сравнении ответов построен и научный метод, описанный в Nature в 2024 году: исследователи много раз спрашивали одну модель и измеряли, насколько ответы расходятся по смыслу. Сравнение ответов двух разных чатов эта работа не проверяла, поэтому переносить на него ее выводы нельзя. И согласие ничего не гарантирует: обе нейросети могут повторить одну ошибку. Второе мнение подсказывает, где копать, а копать все равно вам.</p>
+
+        <h2 id="dostupy" data-short="Что нельзя давать агенту">Какие доступы и действия нельзя отдавать агенту?</h2>
+        <p>Есть два списка, и путать их нельзя. В первом то, к чему мы советуем не давать доступ вообще. Во втором действия, которые ждут вашего согласия. Разница простая: если агент уже может читать почту, запрос согласия на отправку письма не защищает переписку от чтения.</p>
+        <table>
+          <thead><tr><th>Не даем совсем</th><th>Только после вашего «да»</th></tr></thead>
+          <tbody>
+            <tr><td>Интернет-банк и банковское приложение</td><td>Удаление файлов, писем, записей</td></tr>
+            <tr><td>Карта, ее реквизиты, коды из СМС</td><td>Публикации от вашего имени</td></tr>
+            <tr><td>Переписка с пациентами, рабочая почта, где она есть</td><td>Письма и сообщения другим людям</td></tr>
+            <tr><td>Карты, снимки, выписки, расписание приема с фамилиями</td><td>Изменение настроек и доступов</td></tr>
+            <tr><td>Пароли и ключи</td><td>Массовые изменения: много файлов или записей сразу</td></tr>
+          </tbody>
+        </table>
+        <p>Данные пациентов в обычные сервисы не загружаем, даже обрезанные и без фамилии: сочетание даты приема, редкого диагноза и снимка может выдать человека. Наше правило: реальные данные только в системах, которые клиника официально использует для персональных данных, по ее правилам и 152-ФЗ. Само по себе одобрение системы тоже не разрешает все подряд: нужны законное основание, понятная цель и только те данные, которые для нее требуются. По каким признакам узнают пациента, подробно в статье <a href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html">«Обезличивание медицинских данных»</a>.</p>
+        <p>Со вторым списком помогает подтверждение. Проект безопасности OWASP включает избыточную самостоятельность в перечень рисков приложений на нейросетях и советует, чтобы важные действия человек одобрял до выполнения. Но просьба в чате «спрашивай меня перед отправкой» и настоящий запрет не одно и то же: просьбу агент может нарушить. Проверьте в настройках, останавливает ли сервис действие до вашего согласия. Если такой настройки нет, отключите у агента само право отправлять, удалять и публиковать. А если и это невозможно, пусть он пишет черновик в чате без доступа к почте и файлам, а отправляете вы.</p>
+        <p>Есть и посторонние команды: на странице или в письме, которые читает агент, может быть спрятано чужое указание. Как это работает, мы объяснили в статье <a href="/blog/prompt-inekciya-chto-eto.html">«Промпт-инъекция»</a>.</p>
+        <div class="callout callout-warn"><p>Агент сделал то, чего вы не одобряли? Сначала отзовите у него доступ, потом разбирайтесь, что произошло. Если к нему попали пароли, смените их.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: проверяем «готово» от нейросети</h2>
+        <ul class="checklist">
+          <li>Критерий готовности записан до начала работы и проверяется «да» или «нет».</li>
+          <li>В задании разрешено написать «нет данных» и «не получилось».</li>
+          <li>Задачу сначала прогнали на маленьком вымышленном примере или на копии.</li>
+          <li>Файл, календарь или папку «Отправленные» открыли сами.</li>
+          <li>Источники и цифры сверили со страницей, на которую ссылается нейросеть.</li>
+          <li>Пока статус неясен, действие не повторяем.</li>
+          <li>Удаление, публикации и письма другим людям идут только после вашего «да».</li>
+          <li>У агента нет доступа к банку, карте, паролям, переписке с пациентами и их данным.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает общие правила работы с нейросетями и не заменяет консультацию специалиста по информационной безопасности и правила вашей организации.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Почему нейросеть врет?</summary><p>Здесь «врет» значит, что нейросеть выдает выдумку за факт. Исследователи OpenAI объясняют часть выдумок тем, что обучение и оценки поощряют догадку, а не признание «не знаю». Поэтому ложный ответ может звучать так же уверенно, как верный.</p></details>
+        <details class="faq"><summary>Что такое галлюцинации нейросети простыми словами?</summary><p>Это правдоподобный, но ложный ответ: несуществующая статья, неверная дата, придуманная цифра. По тону отличить его от верного нельзя, помогает только сверка с источником.</p></details>
+        <details class="faq"><summary>Как уменьшить галлюцинации нейросети?</summary><p>Гарантированного способа нет, зато можно упростить проверку. Дайте нейросети открытые материалы и попросите указать источник каждого факта. Разрешите писать «нет данных», если ответа в материалах нет. Большую задачу делите на части и сверяйте каждую.</p></details>
+        <details class="faq"><summary>Можно ли верить агенту, если он прислал подробный отчет?</summary><p>Подробность не доказательство: отчет тоже текст. Откройте сам результат, то есть файл, событие в календаре или письмо в «Отправленных». Если увидеть его не получается, считайте статус неизвестным и не запускайте действие повторно, пока не разберетесь.</p></details>
+        <details class="faq"><summary>Можно ли дать агенту доступ к банку, если он спрашивает подтверждение?</summary><p>Нет. Даже если платеж требует вашего согласия, у агента может остаться доступ к сведениям о счете. Интернет-банк, карту и коды из СМС ему не дают ни с какими настройками. Платежи делайте сами.</p></details>
+        <details class="faq"><summary>Может ли агент разбирать переписку с пациентами?</summary><p>Личному помощнику ее не передают. Даже короткое сообщение может раскрыть сам факт обращения за медицинской помощью, а это врачебная тайна по части 1 статьи 13 закона 323-ФЗ. Для шаблона ответа опишите вымышленную ситуацию, без единого реального сообщения.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://openai.com/index/why-language-models-hallucinate/" rel="nofollow noopener" target="_blank">OpenAI. Why language models hallucinate. 2025</a>; полный текст: <a href="https://arxiv.org/abs/2509.04664" rel="nofollow noopener" target="_blank">Kalai A. T., Nachum O., Vempala S. S., Zhang E. Why Language Models Hallucinate. arXiv:2509.04664, 2025</a></li>
+          <li><a href="https://arxiv.org/abs/2412.14161" rel="nofollow noopener" target="_blank">Xu F. F. et al. TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks. arXiv:2412.14161 (v3, 2025)</a></li>
+          <li><a href="https://arxiv.org/abs/2406.12045" rel="nofollow noopener" target="_blank">Yao S. et al. τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. arXiv:2406.12045, 2024</a></li>
+          <li><a href="https://www.nature.com/articles/s41586-024-07421-0" rel="nofollow noopener" target="_blank">Farquhar S. et al. Detecting hallucinations in large language models using semantic entropy. Nature, 2024; 630: 625-630</a></li>
+          <li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" rel="nofollow noopener" target="_blank">OWASP Gen AI Security Project. LLM06:2025 Excessive Agency</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">Федеральный закон от 21.11.2011 № 323-ФЗ, статья 13 «Соблюдение врачебной тайны»</a>; Федеральный закон от 27.07.2006 № 152-ФЗ, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/96fbc469f91f57235cc842a85e0516a99f23dc85/" rel="nofollow noopener" target="_blank">статья 5 (цель и объем данных)</a> и <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10 (данные о здоровье)</a>. КонсультантПлюс</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="agent-skazal-gotovo-kak-proveryat-rabotu-ii" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ii-agent-chto-eto-prostymi-slovami.html"><span class="rel-meta">Свой ИИ-ассистент · 12 мин</span><b>ИИ-агент простыми словами: чем отличается от чат-бота</b></a>
+    <a class="rel" href="/blog/kak-obuchit-neyroset-pod-sebya.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Как обучить нейросеть под себя и свои задачи без программирования</b></a>
+    <a class="rel" href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html"><span class="rel-meta">Свой ИИ-ассистент · 11 мин</span><b>Как правильно работать с нейросетью на своем компьютере: приватность, файлы, доступы</b></a>
+    <a class="rel" href="/blog/vayb-koding-chto-eto.html"><span class="rel-meta">Свой ИИ-ассистент · 13 мин</span><b>Вайб-кодинг что это такое простыми словами: с чего начать и какие минусы</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=agent-skazal-gotovo-kak-proveryat-rabotu-ii" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Индивидуально">
+  <div><span class="when">Индивидуально</span>
+    <h2>Твой персональный агент</h2>
+    <p>Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</p></div>
+  <div><a class="btn" href="/razbor/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=agents&amp;utm_content=agent-skazal-gotovo-kak-proveryat-rabotu-ii" data-goal="lead_block">Оставить заявку</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/razbor/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=agents&amp;utm_content=agent-skazal-gotovo-kak-proveryat-rabotu-ii" data-goal="offer_side">
+  <span class="body"><span class="k">Индивидуально</span><b>Твой персональный агент</b><span class="txt">Созвонимся на 15 минут и разберем, чем агент поможет именно тебе. До созвона пришлем предложение под твою задачу.</span></span>
+  <span class="btn">Оставить заявку</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#pochemu-vret" data-toc="pochemu-vret">2. Почему нейросеть врет</a></li>
+    <li><a href="#gallyucinacii" data-toc="gallyucinacii">3. Как часто ошибаются</a></li>
+    <li><a href="#dokazatelstvo" data-toc="dokazatelstvo">4. Как проверить результат</a></li>
+    <li><a href="#kriteriy" data-toc="kriteriy">5. Что считается готовым</a></li>
+    <li><a href="#vtoroe-mnenie" data-toc="vtoroe-mnenie">6. Второе мнение другой нейросети</a></li>
+    <li><a href="#dostupy" data-toc="dostupy">7. Что нельзя давать агенту</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
 </footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
 </body>
 </html>
