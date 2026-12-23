@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как перенести чаты и память из ChatGPT в Gemini</title>
+<meta name="description" content="Память переносят текстом через готовый запрос, историю чатов ZIP-архивом до 5 ГБ. Разбираем шаги по справке Google и OpenAI, что не переедет, что вычистить до загрузки, как удалить импорт и как обойтись без архива." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-23" />
+<meta name="updated" content="2026-12-23" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html" />
+<meta property="og:title" content="Переезд в Gemini: что взять из ChatGPT, а что оставить" />
+<meta property="og:description" content="Как перенести память и историю чатов, что останется в старом сервисе и что проверить в архиве до загрузки." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-23" />
+<meta property="article:modified_time" content="2026-12-23" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html#article",
+   "headline": "Как перенести чаты и память из ChatGPT в Gemini",
+   "description": "Память переносят текстом через готовый запрос, историю чатов ZIP-архивом до 5 ГБ. Разбираем шаги по справке Google и OpenAI, что не переедет, что вычистить до загрузки, как удалить импорт и как обойтись без архива.",
+   "image": "https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как перенести чаты и память из ChatGPT в Gemini",
+     "item": "https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Можно ли перенести чаты из ChatGPT в Gemini с телефона?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, справка Google описывает импорт в приложении Gemini для Android и iPhone и на сайте с телефона. На iPhone импорт чатов в приложении лежит в меню, в настройках. Архив ChatGPT тоже можно заказать в приложении. Проверять большой архив удобнее на компьютере, а если ссылка на скачивание с телефона не открывается, OpenAI советует открыть ее на компьютере под тем же аккаунтом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Перенесутся ли картинки и файлы из ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. На странице Gemini о переносе сказано, что переезжает текст чатов, а картинки и файлы, созданные в прежнем приложении, не включаются. Файлы проектов импортировать тоже нельзя. Нужные файлы можно загрузить в Gemini отдельно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Удалятся ли чаты в ChatGPT после переноса?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Экспорт создает копию данных, поэтому сами чаты остаются в ChatGPT, пока вы их не удалите. После удаления чат сразу пропадает из аккаунта, а с серверов OpenAI его стирают в течение 30 дней, кроме случаев, когда данные уже обезличены или их нужно хранить по требованиям безопасности и закона."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему не приходит архив из ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По справке OpenAI, архив может готовиться до 7 дней. Проверьте спам и папку с рекламой, а если аккаунт привязан только к телефону, то SMS. Если неделя прошла, а активного запроса в настройках нет, попробуйте портал конфиденциальности OpenAI."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Увидят ли сотрудники Google мои старые чаты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Могут увидеть часть. Google пишет, что некоторые чаты проверяют специалисты компании и подрядчиков, а импортированные данные используются так же, как остальная история Gemini. Проверенные чаты хранят до трех лет отдельно от аккаунта, поэтому личное лучше убрать до загрузки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться ChatGPT и Gemini одновременно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, перенос не закрывает старый аккаунт. Но синхронизации между ними справка не обещает: новые разговоры в ChatGPT сами в Gemini не появятся. Чтобы их добавить, нужно выгрузить свежий архив и загрузить его еще раз."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>1</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>14</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>16</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>42</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 23 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как перенести чаты и память из ChatGPT в Gemini</h1>
+        <p class="lede">Память переносят текстом через готовый запрос, историю чатов ZIP-архивом до 5 ГБ. Разбираем шаги по справке Google и OpenAI, что не переедет, что вычистить до загрузки, как удалить импорт и как обойтись без архива.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" alt="Как перенести чаты и память из ChatGPT в Gemini, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chem-otlichaetsya">Память и чаты: в чем разница</a></li>
+  <li><a href="#perenesti-pamyat">Перенести память</a></li>
+  <li><a href="#perenesti-chaty">Скачать и загрузить чаты</a></li>
+  <li><a href="#usloviya">Кому доступен импорт</a></li>
+  <li><a href="#chto-proverit">Что проверить до загрузки</a></li>
+  <li><a href="#udalit-import">Как удалить импорт</a></li>
+  <li><a href="#vruchnuyu">Ручной способ и Claude</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Переносов два, и делаются они по-разному. Память, то есть то, что нейросеть о вас знает, переезжает текстом: Gemini дает готовый запрос, вы вставляете его в ChatGPT, а ответ возвращаете в Gemini. История чатов переезжает файлом: заказываете в ChatGPT архив, получаете ссылку на ZIP и загружаете его в Gemini, до 5 ГБ за файл. Нужны личный аккаунт Google и возраст от 18 лет. Переезжает только текст чатов, без картинок и файлов, а сам архив до загрузки нужно открыть и проверить.</p></div>
+
+        <p>21 декабря 2026 года аккаунт Gemini в X напомнил, что при переходе из другой нейросети память и историю чатов можно взять с собой. Сама функция не новая, Google начал открывать ее еще 26 марта 2026 года. Польза понятная: пробуете вторую нейросеть и не рассказываете ей с нуля, кто вы, чем заняты и почему просите отвечать без вступлений. Сами мы перенос не выполняли: шаги и названия кнопок ниже взяты из справки Google, OpenAI и Anthropic, какой она была 23 декабря 2026 года. России в официальных списках стран, где доступны Gemini и ChatGPT, на эту дату нет.</p>
+
+        <div class="callout callout-warn"><p>Прежде чем отправлять что-то в новую нейросеть, прочитайте, что отправляете. Врачебную тайну, чужие персональные данные, документы и пароли в Gemini не загружайте. Если отделить их от остального трудно, обойдитесь без архива и напишите короткую справку только о своих предпочтениях.</p></div>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Если нужно, чтобы Gemini знал вас и ваши привычки, начните с памяти. Архив для этого не нужен.</li>
+          <li>Если нужно продолжать старые разговоры, переносите историю чатов ZIP-файлом. Лимит: 5 ГБ на файл и до пяти файлов в день.</li>
+          <li>Переезжает текст чатов. Картинки и файлы, созданные в старом сервисе, и файлы проектов в импорт не входят.</li>
+          <li>Импорт недоступен в рабочих, учебных и детских аккаунтах Google, а также в странах ЕЭЗ, Швейцарии и Великобритании.</li>
+          <li>Google сохраняет импортированное в истории Gemini и пишет, что использует эти данные в том числе для обучения моделей.</li>
+          <li>Все чаты из одного архива можно потом удалить одним действием.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Память</dt><dd>Сведения о вас, которые нейросеть учитывает в новых разговорах: имя, работа, привычки, просьбы к стилю ответа.</dd>
+          <dt>История чатов</dt><dd>Сами переписки, вопросы и ответы целиком.</dd>
+          <dt>Экспорт данных</dt><dd>Выгрузка копии ваших данных из сервиса. В ChatGPT это ZIP-архив, ссылка на который приходит письмом или в SMS.</dd>
+          <dt>История Gemini</dt><dd>Раздел, где Google хранит ваши чаты с Gemini. Туда же попадает импорт, и там же настраивают срок хранения и обучение.</dd>
+        </dl>
+
+        <h2 id="chem-otlichaetsya" data-short="Память и чаты: в чем разница">Чем перенос памяти отличается от переноса чатов?</h2>
+        <p>Память это короткая выжимка о вас, а история это весь архив разговоров. Первое нужно, чтобы новая нейросеть сразу отвечала по-вашему, второе, чтобы найти мартовский чат про ремонт и продолжить его с того же места. Можно сделать что-то одно.</p>
+        <table>
+          <thead><tr><th>Вопрос</th><th>Память</th><th>История чатов</th></tr></thead>
+          <tbody>
+            <tr><td>Что переезжает</td><td>Предпочтения, факты о вас, общий контекст</td><td>Текст переписок</td></tr>
+            <tr><td>Как</td><td>Копируете запрос и вставляете ответ</td><td>Загружаете ZIP-файл</td></tr>
+            <tr><td>Сколько ждать</td><td>Архив заказывать не нужно</td><td>OpenAI готовит архив до 7 дней</td></tr>
+            <tr><td>Что видно до отправки</td><td>Весь текст, его можно поправить</td><td>Большой архив, нужно искать по нему</td></tr>
+            <tr><td>Что не переедет</td><td>То, чего старая нейросеть не назвала в ответе</td><td>Картинки и файлы, созданные в старом сервисе, файлы проектов</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: справка Google об импорте, страница Gemini о переносе, справка OpenAI об экспорте, 23.12.2026.</p>
+        <p>Про свои GPT, то есть помощников, которых вы собрали внутри ChatGPT, в справке Google об импорте нет ни слова. Рассчитывать на их перенос не стоит. Инструкцию такого помощника проще скопировать руками, а как ее составить, мы писали в статье о том, <a href="/blog/kak-obuchit-neyroset-pod-sebya.html">как настроить нейросеть под себя</a>.</p>
+
+        <h2 id="perenesti-pamyat" data-short="Перенести память">Как перенести память из ChatGPT в Gemini?</h2>
+        <p>Через готовый запрос, который дает сам Gemini. На компьютере, по справке Google, порядок такой:</p>
+        <ol class="steps">
+          <li>Откройте gemini.google.com и войдите в личный аккаунт Google.</li>
+          <li>Внизу нажмите «Настройки», затем «Импортировать записи в Gemini».</li>
+          <li>Скопируйте запрос, который там показан.</li>
+          <li>Вставьте его в чат ChatGPT и дождитесь ответа.</li>
+          <li>Прочитайте ответ. Лишнее уберите, ошибки поправьте.</li>
+          <li>Вернитесь в Gemini, вставьте текст в поле и нажмите «Добавить запись».</li>
+        </ol>
+        <p>Пятый шаг добавили мы, в справке его нет. После этого Gemini создаст новый чат с этими сведениями и, по словам Google, будет учитывать их в следующих разговорах. С телефона тоже можно: в приложении для Android и iPhone откройте меню, нажмите на значок профиля и выберите импорт памяти.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=perenesti-chaty-iz-chatgpt-v-gemini" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=perenesti-chaty-iz-chatgpt-v-gemini" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="perenesti-chaty" data-short="Скачать и загрузить чаты">Как скачать чаты из ChatGPT и загрузить их в Gemini?</h2>
+        <p>Сначала заказываете архив у OpenAI, потом отдаете ZIP в Gemini. Архив закажите заранее: OpenAI предупреждает, что ждать можно до 7 дней.</p>
+        <ol class="steps">
+          <li>В ChatGPT откройте «Настройки», затем «Управление данными».</li>
+          <li>Рядом с «Экспорт данных» нажмите «Экспорт» и подтвердите.</li>
+          <li>Дождитесь письма или SMS и скачайте архив. Ссылка живет 24 часа, а открывать ее нужно под тем же аккаунтом ChatGPT.</li>
+          <li>Распакуйте копию, откройте в браузере файл index.html и просмотрите чаты и остальные файлы. В Gemini уйдет весь ZIP, поэтому не смогли проверить его целиком, не загружайте.</li>
+          <li>В Gemini откройте «Настройки», «Импортировать записи в Gemini».</li>
+          <li>В разделе «Импорт чатов» нажмите «Добавить» и выберите ZIP.</li>
+        </ol>
+        <p>Экспорт из настроек есть на тарифах ChatGPT Free, Go, Plus и Pro, а в Edu зависит от вашей роли, настроек рабочего пространства и правил хранения данных по регионам. В рабочих пространствах Business, Enterprise и Healthcare самому выгрузить данные нельзя, это вопрос к владельцу пространства. Если архив не распаковывается или в нем не хватает чатов, OpenAI советует запросить копию через свой портал конфиденциальности.</p>
+        <p>Перенесенные чаты появятся в общем списке со значком импорта. Прервалось на середине: удалите запись об импорте и загрузите файл снова. А если позже загрузить свежий архив, новые чаты добавятся, а перенесенные раньше перезапишутся.</p>
+        <div class="callout callout-note"><p>Кроме ChatGPT, справка Google подробно описывает выгрузку чатов из Claude. Для других нейросетей пошаговой инструкции там нет, и примет ли Gemini их архив, заранее сказать нельзя.</p></div>
+
+        <h2 id="usloviya" data-short="Кому доступен импорт">Кому доступен импорт и сколько он стоит?</h2>
+        <p>Google называет перенос бесплатным и пишет, что он рассчитан на все личные аккаунты. Условия такие:</p>
+        <ul>
+          <li>возраст от 18 лет и личный аккаунт Google, не рабочий, не учебный и не под родительским контролем;</li>
+          <li>личный аккаунт и в старой нейросети: из корпоративного перенос может не сработать;</li>
+          <li>включенная персонализация в Gemini, это условие указано на странице переноса;</li>
+          <li>не работает в странах Европейской экономической зоны, Швейцарии и Великобритании;</li>
+          <li>не работает в Gemini внутри Chrome, Google Сообщений и на Android XR.</li>
+        </ul>
+        <p>Отдельного списка языков для импорта в справке мы не нашли, среди языков самого Gemini русский есть.</p>
+        <p>Перенос истории не делает нейросети одинаковыми: модель другая, лимиты и функции тоже. О расходе лимитов есть отдельный разбор <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>, а о том, что Gemini умеет делать сам, статья <a href="/blog/gemini-agent-chto-umeet.html">про агента Gemini</a>.</p>
+
+        <h2 id="chto-proverit" data-short="Что проверить до загрузки">Что проверить в архиве до загрузки в Gemini?</h2>
+        <p>Все, чем вы не поделились бы с посторонним. За год-два в чатах оседают анализы, договоры, паспортные данные, пароли, ссоры с близкими и рабочая переписка. Причем часть этого может быть чужой: сведения о коллегах, детях, клиентах, пациентах. Решать за них вы не можете, поэтому такие чаты в архиве не оставляйте.</p>
+        <p>Google пишет прямо: импортированные данные сохраняются в истории Gemini и используются для улучшения сервисов, включая обучение моделей, и для защиты Google и пользователей. Часть чатов читают люди, специалисты Google и подрядчиков. Перед передачей подрядчикам чаты отвязывают от аккаунта, но проверенные хранят до трех лет, даже если вы свою историю удалили. И там же просьба не вводить конфиденциальное, что вы не хотели бы показать проверяющему.</p>
+        <div class="hl-frame"><p><b>Чистить нужно до загрузки. Удаление после нее уже не гарантирует, что текст никто не увидит.</b></p></div>
+        <p>Выбрать отдельные чаты при экспорте справка OpenAI не предлагает. Поэтому рабочий порядок такой: найти личное через поиск в index.html, удалить эти чаты в самом ChatGPT, заказать новый архив и проверить уже его. Поиск находит только то, что вы догадались искать, поэтому полной гарантии чистоты он не дает: сомневаетесь в содержимом, не загружайте. И удаление в ChatGPT необратимо, вернуть чат не сможет и поддержка, так что нужное сначала сохраните у себя. Архивация не поможет: такой чат остается в аккаунте. Есть и вторая полка: сохраненная память хранится отдельно от чатов и сама вместе с ними не исчезает.</p>
+        <p>Если чистить слишком много, перенесите только память. Там весь текст перед глазами.</p>
+        <p>Еще до загрузки загляните в «Историю Gemini» в настройках. Там отключают использование содержания чатов для обучения, для пользователей старше 18 лет оно по умолчанию включено. Справка говорит, что отключение действует на будущие чаты, если вы сами не отправите отзыв, а про импортированные отдельной оговорки мы не нашли. Полной тишины оно тоже не дает: часть чатов Google продолжит проверять ради безопасности и улучшения сервисов.</p>
+        <p>В скачанном ZIP лежит ваша переписка и другие данные аккаунта, OpenAI отдельно просит хранить и ссылку, и файлы надежно. Не держите его в общей папке и в мессенджере, а когда перенос проверен, удалите и архив, и распакованную копию, и из корзины тоже. Пароль, который нашелся в старом чате, лучше сразу сменить.</p>
+
+        <h2 id="udalit-import" data-short="Как удалить импорт">Как удалить импортированные чаты в Gemini?</h2>
+        <p>Можно по одному, а можно весь архив сразу. Один чат: найдите его в списке по значку импорта, откройте меню с тремя точками и нажмите «Удалить». Весь перенос: в настройках импорта найдите запись о загруженном файле и нажмите «Удалить» рядом с ней, из истории исчезнут все чаты из этого ZIP. Копии, которые уже попали на проверку людям, Google хранит отдельно до трех лет.</p>
+        <p>С памятью чуть иначе. Чтобы Gemini забыл что-то о вас, Google советует удалить все чаты, где это есть, включая тот, что появился при импорте. Подействовать это может не сразу. По умолчанию история Gemini старше 18 месяцев удаляется сама, срок меняется на 3 или 36 месяцев либо отключается. Как считается возраст перенесенных чатов, справка не уточняет.</p>
+
+        <h2 id="vruchnuyu" data-short="Ручной способ и Claude">Как вручную передать сведения о себе любой нейросети?</h2>
+        <p>Попросите старую нейросеть написать о вас короткую справку, проверьте ее и вставьте в новую. Способ не зависит от кнопок импорта. Вот запрос, который можно взять за основу:</p>
+        <div class="callout callout-note"><p>Я начинаю работать с другой нейросетью. Собери все, что ты знаешь обо мне из памяти и наших чатов, в справку до одной страницы. Разделы: чем я занимаюсь, над чем работаю сейчас, как мне отвечать (тон, длина, формат), чего не делать, какие темы повторяются. Не включай здоровье, документы, адреса, пароли, деньги и сведения о других людях. Если в чем-то не уверен, пометь это. Ничего не додумывай.</p></div>
+        <p>Ответ читайте глазами, строчку за строчкой. Нейросеть могла что-то упустить, запомнить устаревшее или вопреки просьбе вписать личное. OpenAI и сам пишет, что память ChatGPT хранит не каждую деталь. Готовый текст вставьте первым сообщением и посмотрите, учла ли его нейросеть. Это контекст для одного чата, а чтобы он действовал и в новых, поищите в сервисе память или поле постоянных инструкций. Копию держите у себя: пригодится при следующем переезде.</p>
+        <p>У Claude для этого есть свой импорт памяти, в том числе на бесплатном тарифе, в веб-версии и в программе для компьютера. Исключение: организации Enterprise со старой версией памяти. Принцип тот же: запрос, ответ, вставка в «Settings», «Your Claude», «Import». Anthropic называет функцию экспериментальной и предупреждает, что Claude сосредоточен на рабочих темах и личные подробности может не сохранить. Если еще выбираете, куда переезжать, посмотрите <a href="/blog/claude-ili-chatgpt-chto-luchshe.html">сравнение Claude и ChatGPT</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: переезд из ChatGPT в Gemini</h2>
+        <ul class="checklist">
+          <li>Решите, что нужно: память, история чатов или и то и другое.</li>
+          <li>Проверьте условия: личные аккаунты, 18 лет, страна.</li>
+          <li>Закажите архив заранее и скачайте его в течение суток после письма.</li>
+          <li>Откройте index.html и поищите фамилии, диагнозы, документы, пароли.</li>
+          <li>Нашли лишнее или не уверены в содержимом: не загружайте архив. Удалять чаты в ChatGPT для этого не обязательно, а перенести можно только память, проверив каждую строку.</li>
+          <li>Все же чистите: сохраните нужное у себя, удалите чаты (вернуть их нельзя), закажите новый архив и проверьте его тоже.</li>
+          <li>Посмотрите настройки «Истории Gemini» до загрузки.</li>
+          <li>После импорта откройте несколько чатов и сверьте текст.</li>
+          <li>Удалите ZIP и распакованную копию с компьютера и телефона.</li>
+          <li>Старый аккаунт не закрывайте, пока не убедились, что все нужное на месте.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на справку Google, OpenAI и Anthropic, доступную на 23 декабря 2026 года. Интерфейс, лимиты и списки стран меняются, перед переносом сверьтесь с оригиналом. Если в чатах есть данные клиентов, пациентов или работодателя, сначала выясните, вправе ли вы их куда-либо передавать.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Можно ли перенести чаты из ChatGPT в Gemini с телефона?</summary><p>Да, справка Google описывает импорт в приложении Gemini для Android и iPhone и на сайте с телефона. На iPhone импорт чатов в приложении лежит в меню, в настройках. Архив ChatGPT тоже можно заказать в приложении. Проверять большой архив удобнее на компьютере, а если ссылка на скачивание с телефона не открывается, OpenAI советует открыть ее на компьютере под тем же аккаунтом.</p></details>
+        <details class="faq"><summary>Перенесутся ли картинки и файлы из ChatGPT?</summary><p>Нет. На странице Gemini о переносе сказано, что переезжает текст чатов, а картинки и файлы, созданные в прежнем приложении, не включаются. Файлы проектов импортировать тоже нельзя. Нужные файлы можно загрузить в Gemini отдельно.</p></details>
+        <details class="faq"><summary>Удалятся ли чаты в ChatGPT после переноса?</summary><p>Экспорт создает копию данных, поэтому сами чаты остаются в ChatGPT, пока вы их не удалите. После удаления чат сразу пропадает из аккаунта, а с серверов OpenAI его стирают в течение 30 дней, кроме случаев, когда данные уже обезличены или их нужно хранить по требованиям безопасности и закона.</p></details>
+        <details class="faq"><summary>Почему не приходит архив из ChatGPT?</summary><p>По справке OpenAI, архив может готовиться до 7 дней. Проверьте спам и папку с рекламой, а если аккаунт привязан только к телефону, то SMS. Если неделя прошла, а активного запроса в настройках нет, попробуйте портал конфиденциальности OpenAI.</p></details>
+        <details class="faq"><summary>Увидят ли сотрудники Google мои старые чаты?</summary><p>Могут увидеть часть. Google пишет, что некоторые чаты проверяют специалисты компании и подрядчиков, а импортированные данные используются так же, как остальная история Gemini. Проверенные чаты хранят до трех лет отдельно от аккаунта, поэтому личное лучше убрать до загрузки.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться ChatGPT и Gemini одновременно?</summary><p>Да, перенос не закрывает старый аккаунт. Но синхронизации между ними справка не обещает: новые разговоры в ChatGPT сами в Gemini не появятся. Чтобы их добавить, нужно выгрузить свежий архив и загрузить его еще раз.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://support.google.com/gemini/answer/16868299?hl=ru" rel="nofollow noopener" target="_blank">Справка Google: как импортировать чаты с других платформ в приложения Gemini</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/switch-to-gemini-app/" rel="nofollow noopener" target="_blank">Блог Google: Make the switch, 26 марта 2026 года</a> и <a href="https://gemini.google/za/import-memory/?hl=en-GB" rel="nofollow noopener" target="_blank">страница Gemini о переносе с ответами на вопросы</a></li>
+          <li><a href="https://support.google.com/gemini/answer/13594961?hl=ru" rel="nofollow noopener" target="_blank">Google: центр конфиденциальности приложений Gemini</a>, <a href="https://support.google.com/gemini/answer/13278892?hl=ru" rel="nofollow noopener" target="_blank">управление историей Gemini</a> и <a href="https://support.google.com/gemini/answer/16598469?hl=ru" rel="nofollow noopener" target="_blank">персонализация на основе прошлых чатов</a></li>
+          <li><a href="https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data" rel="nofollow noopener" target="_blank">OpenAI: экспорт истории и данных ChatGPT</a>, <a href="https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt" rel="nofollow noopener" target="_blank">удаление и архивация чатов</a>, <a href="https://help.openai.com/en/articles/8590148-memory-in-chatgpt" rel="nofollow noopener" target="_blank">память в ChatGPT</a></li>
+          <li><a href="https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude" rel="nofollow noopener" target="_blank">Anthropic: импорт и экспорт памяти Claude</a></li>
+          <li>Списки стран: <a href="https://support.google.com/gemini/answer/13575153?hl=en" rel="nofollow noopener" target="_blank">Gemini на сайте</a>, <a href="https://support.google.com/gemini/answer/14579026?hl=en" rel="nofollow noopener" target="_blank">приложение Gemini</a>, <a href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories" rel="nofollow noopener" target="_blank">ChatGPT</a></li>
+          <li><a href="https://x.com/GeminiApp/status/2134855153945903390" rel="nofollow noopener" target="_blank">Пост Google Gemini в X, 21 декабря 2026 года</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="perenesti-chaty-iz-chatgpt-v-gemini" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/embeddingi-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 10 мин</span><b>Эмбеддинги: что это простыми словами и зачем они нейросетям</b></a>
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=perenesti-chaty-iz-chatgpt-v-gemini" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=perenesti-chaty-iz-chatgpt-v-gemini" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=perenesti-chaty-iz-chatgpt-v-gemini" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chem-otlichaetsya" data-toc="chem-otlichaetsya">2. Память и чаты: в чем разница</a></li>
+    <li><a href="#perenesti-pamyat" data-toc="perenesti-pamyat">3. Перенести память</a></li>
+    <li><a href="#perenesti-chaty" data-toc="perenesti-chaty">4. Скачать и загрузить чаты</a></li>
+    <li><a href="#usloviya" data-toc="usloviya">5. Кому доступен импорт</a></li>
+    <li><a href="#chto-proverit" data-toc="chto-proverit">6. Что проверить до загрузки</a></li>
+    <li><a href="#udalit-import" data-toc="udalit-import">7. Как удалить импорт</a></li>
+    <li><a href="#vruchnuyu" data-toc="vruchnuyu">8. Ручной способ и Claude</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

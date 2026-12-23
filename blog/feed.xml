@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Wed, 23 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Как перенести чаты и память из ChatGPT в Gemini</title>
+<link>https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Память переносят текстом через готовый запрос, историю чатов ZIP-архивом до 5 ГБ. Разбираем шаги по справке Google и OpenAI, что не переедет, что вычистить до загрузки, как удалить импорт и как обойтись без архива.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" type="image/png"/>
+</item>
+<item>
 <title>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</title>
 <link>https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Gemini Agent ведет один общий чат, присылает сводку по почте и календарю и выполняет поручения в фоне. Где он доступен, сколько стоит, на что спрашивает разрешение, какие данные видит и как его отключить.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/gemini-agent-chto-umeet.png" type="image/png"/>
-</item>
-<item>
-<title>DeepSeek V4.1 Flash: что это и как пользоваться новой моделью</title>
-<link>https://khairovmultiverse.com/blog/deepseek-flash-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/deepseek-flash-chto-eto.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>DeepSeek V4.1 Flash это модель, на новую версию которой 14 декабря 2026 года перевели сайт, приложение и API DeepSeek. Чем Flash отличается от Pro, что показали тесты, как войти и включить поиск, куда уходят ваши данные.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/deepseek-flash-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
