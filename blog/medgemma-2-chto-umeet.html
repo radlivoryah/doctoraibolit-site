@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MedGemma 2: что умеет медицинская нейросеть от Google и как ее попробовать</title>
+<meta name="description" content="MedGemma 2 это открытая медицинская модель Google от 3 декабря 2026 года. Что она умеет, где на снимках уступает прошлой версии, какой компьютер нужен и почему она не для диагноза." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="vrachu" />
+<meta name="published" content="2026-12-23" />
+<meta name="updated" content="2026-12-23" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html" />
+<meta property="og:title" content="MedGemma 2: врачу помощник, но не диагност" />
+<meta property="og:description" content="Что умеет новая медицинская модель Google, где она слабее прошлой и какой компьютер нужен." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/medgemma-2-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-23" />
+<meta property="article:modified_time" content="2026-12-23" />
+<meta property="article:section" content="Врачу" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/medgemma-2-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html#article",
+   "headline": "MedGemma 2: что умеет медицинская нейросеть от Google и как ее попробовать",
+   "description": "MedGemma 2 это открытая медицинская модель Google от 3 декабря 2026 года. Что она умеет, где на снимках уступает прошлой версии, какой компьютер нужен и почему она не для диагноза.",
+   "image": "https://khairovmultiverse.com/blog/img/medgemma-2-chto-umeet.png",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html",
+   "articleSection": "Врачу",
+   "timeRequired": "PT11M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Врачу",
+     "item": "https://khairovmultiverse.com/blog/vrachu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "MedGemma 2: что умеет медицинская нейросеть от Google и как ее попробовать",
+     "item": "https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "MedGemma 2 бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это открытая модель: файлы можно скачать и запустить у себя, приняв условия Google. Цены за файлы на страницах Google, Hugging Face и Ollama мы не нашли. Аренда облака, если своего компьютера не хватает, оплачивается отдельно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Когда вышла MedGemma 2?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "3 декабря 2026 года. Первую MedGemma компания Google выпустила в 2025 году, между ними была версия 1.5."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем MedGemma 2 отличается от MedGemma 1.5?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Она умеет составлять запросы к другим программам. В тестах самой Google младшая версия опередила 1.5 4B в ответах по приложенным материалам и в медицинских вопросах MedQA с четырьмя вариантами ответа: 82,3 % верных против 69,1 %. А в трех тестах со снимками из пяти приведенных выше 1.5 осталась сильнее."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли MedGemma 2 без интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, после скачивания модель может работать полностью на вашем устройстве. Интернет нужен, чтобы загрузить файлы, и если вы сами подключите к ней внешние источники."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли показать MedGemma 2 снимок зубов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Технически картинку она примет, а вот полагаться на ответ не на что. Проверки на снимках зубов в карточке модели нет. Такой снимок должен читать врач."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли у MedGemma 2 сайт, где можно просто задать вопрос?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В анонсе Google такого сайта нет. Для телефона есть демонстрация в приложении Google AI Edge Gallery, для компьютера модель скачивают и запускают, например через Ollama."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item on" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>45</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/vrachu/">Врачу</a></p>
+<p class="meta"><a href="/blog/vrachu/">Врачу</a> · 11 мин · обновлено 23 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>MedGemma 2: что умеет медицинская нейросеть от Google и как ее попробовать</h1>
+        <p class="lede">MedGemma 2 это открытая медицинская модель Google от 3 декабря 2026 года. Что она умеет, где на снимках уступает прошлой версии, какой компьютер нужен и почему она не для диагноза.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/medgemma-2-chto-umeet.png" alt="MedGemma 2: что умеет медицинская нейросеть от Google и как ее попробовать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое MedGemma 2</a></li>
+  <li><a href="#chto-novogo">Что нового</a></li>
+  <li><a href="#snimki">Как она читает снимки</a></li>
+  <li><a href="#kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-poprobovat">Как попробовать</a></li>
+  <li><a href="#diagnoz">Можно ли ставить диагноз</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>MedGemma 2 это открытая медицинская модель Google, она вышла 3 декабря 2026 года. Она читает медицинские тексты и снимки, ищет данные в электронной карте, пишет код для клинических расчетов и отвечает со ссылкой на документ, который вы ей дали. Файлы модели открыты, их можно скачать и запустить на своем компьютере. Но сделана она для разработчиков: Google прямо пишет, что ответы модели не предназначены для постановки диагноза и выбора лечения.</p></div>
+
+        <p>О ней уже снимают короткие ролики, и из них легко вынести, что появилась нейросеть, которая читает снимки вместо врача. В карточке модели, это ее официальный паспорт с тестами и ограничениями, картина другая. На части снимков младшая версия справляется хуже прошлой. Зато в работе с документами она заметно прибавила. Саму модель мы не запускали, поэтому ниже то, что опубликовали Google и площадки, где ее скачивают, с пояснениями.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Вышла 3 декабря 2026 года, построена на модели Gemma 4.</li>
+          <li>Два размера: E4B для ноутбуков и телефонов, 26B для серверов и мощных компьютеров.</li>
+          <li>Главное новое: умеет составлять запросы к внешним программам, например к базе с картами пациентов.</li>
+          <li>На нескольких тестах со снимками E4B уступает прошлой MedGemma 1.5.</li>
+          <li>Проверки на зубных снимках в карточке модели нет.</li>
+          <li>Для диагноза и выбора лечения ее ответы не предназначены, это пишет сама Google.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Открытая модель</dt><dd>Файлы нейросети можно скачать и запустить у себя. Облачный чат-бот так не работает: он отвечает с серверов компании.</dd>
+          <dt>Карточка модели</dt><dd>Документ от разработчика: на чем учили, как проверяли, для чего модель не годится.</dd>
+          <dt>Вызов инструментов</dt><dd>Модель понимает, что ей не хватает данных, и составляет запрос к другой программе: к базе, справочнику, калькулятору.</dd>
+          <dt>FHIR</dt><dd>Международный стандарт, по которому медицинские программы обмениваются данными пациента.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое MedGemma 2">Что такое MedGemma 2 и чем она отличается от обычного чат-бота?</h2>
+        <p>Это заготовка, из которой разработчики собирают медицинские программы. Готового сайта с окошком «задайте вопрос» в анонсе нет. Google взяла свою открытую модель Gemma 4 и доучила ее на медицинских данных: на текстах, записях из электронных карт, документах, снимках. Для младшей версии добавили еще и медицинские аудиозаписи. Данные пациентов, как пишет компания, были обезличены.</p>
+        <p>Отсюда и разница с облачным чат-ботом. Там вы открыли страницу и спрашиваете, а ваш текст уходит на чужой сервер. Здесь файлы модели лежат у вас, и работать она может без интернета. Как вообще устроены такие нейросети, рассказано в статье <a href="/blog/yazykovaya-model-chto-eto.html">про языковую модель простыми словами</a>.</p>
+
+        <h2 id="chto-novogo" data-short="Что нового">Что умеет MedGemma 2 нового?</h2>
+        <p>Прошлые версии в основном отвечали на вопросы. Новую учили работать вместе с другими программами. По словам Google, на ее основе можно собрать помощника, который:</p>
+        <ul>
+          <li>достает из электронной карты нужную часть истории пациента и сводит ее вместе;</li>
+          <li>пишет код для расчета по клинической формуле, а считает уже отдельная программа;</li>
+          <li>отвечает по клиническим рекомендациям или статьям, которые ей дали, и показывает место в тексте;</li>
+          <li>вытаскивает данные из лабораторных отчетов в PDF и раскладывает по полям;</li>
+          <li>расшифровывает готовую запись диктовки врача, это есть только в версии E4B.</li>
+        </ul>
+        <p>Врачу здесь полезнее всего третий пункт. Когда нейросеть показывает абзац, на который опирается, его можно открыть и проверить. На внутреннем тесте Google доля верных ответов по приложенным материалам у E4B 94,8 %, а у MedGemma 1.5 4B было 13,1 %. Набор вопросов внутренний, измеряла сама компания, и та же карточка предупреждает: модель все равно может написать то, чего в источнике нет. Так что смотрите не только, есть ли цитата, но и следует ли из нее вывод. Почему так происходит, есть в статье <a href="/blog/gallyucinacii-neyroseti.html">про галлюцинации нейросетей</a>.</p>
+        <div class="callout callout-note"><p>С диктовкой тоже без волшебства. На внутреннем наборе диктовок рентгенологов показатель ошибок у E4B 10,6 %, а у отдельной модели Google для речи, MedASR, 5,4 %. Считают его так: пропущенные, лишние и перепутанные слова складывают и делят на длину верного текста. Слушать прием в реальном времени MedGemma 2 не умеет, только обрабатывает готовый файл.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Методичка «ИИ в практике врача».</strong> 899 ₽. 24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p>
+  <a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=metodichka&amp;utm_content=medgemma-2-chto-umeet" data-goal="cta_inline">Подробнее о методичке</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=metodichka&amp;utm_content=medgemma-2-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price"><s>1 799 ₽</s> 899 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="snimki" data-short="Как она читает снимки">Хорошо ли MedGemma 2 читает снимки?</h2>
+        <p>Неровно, и это самое любопытное в карточке. Младшая E4B на трех тестах из таблицы ниже набрала меньше, чем прошлая MedGemma 1.5 похожего размера. Старшая 26B держится лучше, но и она на срезах тканей уступила старой маленькой модели.</p>
+        <table>
+          <thead><tr><th>Что проверяли</th><th>MedGemma 1.5 4B</th><th>MedGemma 2 E4B</th><th>MedGemma 2 26B</th></tr></thead>
+          <tbody>
+            <tr><td>Рентген грудной клетки, набор MIMIC-CXR (F1)</td><td>89,5</td><td>86,3</td><td>89,8</td></tr>
+            <tr><td>Рентген грудной клетки, набор CheXpert (F1)</td><td>48,2</td><td>48,8</td><td>51,2</td></tr>
+            <tr><td>Срезы тканей под микроскопом (верные ответы, %)</td><td>70,0</td><td>63,3</td><td>68,0</td></tr>
+            <tr><td>Фотографии кожи (верные ответы, %)</td><td>73,5</td><td>68,5</td><td>77,2</td></tr>
+            <tr><td>Найти на рентгене нужную область (совпадение, IoU)</td><td>38,0</td><td>53,7</td><td>54,2</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: карточка модели MedGemma 2, раздел Imaging evaluations. Больше значит лучше. Показатели в строках разные, поэтому сравнивать можно только внутри строки. Измеряла сама Google.</p>
+        <p>Google этого не прячет: для части задач, где снимок нужно отнести к одной из групп, она оставила доступной MedGemma 1.5. Посмотрите и на две верхние строки. Область тела одна, показатель один, а результат E4B на разных наборах снимков 86,3 и 48,8. Хорошая цифра на одном наборе еще не обещает такой же на снимках с вашего аппарата.</p>
+        <div class="hl-frame"><p>Стоматологам: отдельной проверки на снимках зубов, в том числе панорамных, в карточке модели нет. По рентгену грудной клетки судить о том, как она прочитает зубной снимок, нельзя.</p></div>
+
+        <h2 id="kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен для MedGemma 2?</h2>
+        <p>Для сжатой младшей версии Google рекомендует от 12 ГБ памяти, для полной от 24 ГБ, для старшей от 80 ГБ. Сжатая занимает меньше места, но может отвечать иначе, чем исходная, и Google просит проверять такие сборки отдельно.</p>
+        <table>
+          <thead><tr><th>Версия</th><th>Занимает в памяти</th><th>Рекомендуемая память</th><th>На чем запускают</th></tr></thead>
+          <tbody>
+            <tr><td>E4B, сжатая (LiteRT-LM)</td><td>около 4-5 ГБ</td><td>от 12 ГБ</td><td>Телефоны и планшеты на Android и iOS, компьютеры</td></tr>
+            <tr><td>E4B, полная</td><td>около 18 ГБ</td><td>от 24 ГБ</td><td>Видеокарта уровня RTX 4090 или MacBook Pro с 24 ГБ</td></tr>
+            <tr><td>26B, полная</td><td>около 58 ГБ</td><td>от 80 ГБ</td><td>Сервер больницы, облако, компьютер с картой вроде A100 на 80 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: Google, страница Get started with MedGemma 2.</p>
+        <p>Если не знаете, сколько памяти у вашей видеокарты и на что ее хватит, начните со статьи <a href="/blog/videokarta-dlya-neyrosetey.html">о выборе видеокарты для нейросетей</a>.</p>
+
+        <h2 id="kak-poprobovat" data-short="Как попробовать">Как попробовать MedGemma 2 на своем компьютере?</h2>
+        <p>Один из простых путей - Ollama. Это программа, которая сама скачивает модель и запускает ее на компьютере. На 23 декабря 2026 года файлы E4B там занимают 6,6-7,5 ГБ, файлы 26B 18-19 ГБ. Это место на диске, а сколько памяти нужно для работы, смотрите на странице выбранной сборки: таблица выше про сборки самой Google.</p>
+        <ol class="steps">
+          <li>Установите Ollama с официального сайта. Что дальше и какие есть команды, разобрано в <a href="/blog/ollama-kak-polzovatsya-komandy.html">инструкции по Ollama</a>.</li>
+          <li>Откройте терминал и введите <code>ollama run medgemma2</code>. Скачается версия E4B.</li>
+          <li>Вставьте отрывок открытого документа, например клинических рекомендаций, и попросите ответить только по нему с цитатой.</li>
+          <li>Найдите цитату в исходном тексте. Не нашлась: ответ не годится.</li>
+        </ol>
+        <p>Есть и страница на Hugging Face, но там надо войти в аккаунт, принять условия и согласиться передать сведения из своего профиля. Про доступ из России в анонсе и карточке сведений нет. Отдельной оценки ответов на русском языке там тоже нет, а безопасность, как пишет Google, проверяли в основном на английских запросах.</p>
+        <div class="callout callout-warn"><p>Для пробы возьмите открытый документ, где нет сведений о пациентах. Настоящие карты, снимки и записи приема для эксперимента не годятся, даже если компьютер отключен от интернета. По каким признакам человека узнают даже без фамилии, есть в статье <a href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html">про обезличивание медицинских данных</a>.</p></div>
+
+        <h2 id="diagnoz" data-short="Можно ли ставить диагноз">Можно ли с MedGemma 2 ставить диагноз?</h2>
+        <p>Нет. В карточке написано, что ответы модели не предназначены для того, чтобы напрямую определять диагноз, ведение пациента, лечение и клинические расчеты. Любой ответ Google предлагает считать предварительным и проверять независимо. А тех, кто распространяет модель или продукт на ее основе, условия использования обязывают обращаться за разрешением медицинского регулятора, когда оно требуется.</p>
+        <p>Пациенту расшифровывать свои анализы и снимки через нее не стоит: она может ошибиться, а заметить ошибку без врача трудно. Врачу она интересна как заготовка для бумажной работы, где каждую строку можно сверить с документом. Что еще можно отдать нейросети на приеме, а что нельзя, собрано в статье <a href="/blog/ii-assistent-dlya-vracha.html">про ИИ-ассистента для врача</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что проверить до первого запуска</h2>
+        <ul class="checklist">
+          <li>Понимаю, что это заготовка для разработчиков, а не медицинский сервис.</li>
+          <li>Сверяю требования выбранной сборки к памяти со своим компьютером.</li>
+          <li>Пробую на открытых документах, данных пациентов в запросе нет.</li>
+          <li>Прошу цитату и сам нахожу ее в исходном тексте.</li>
+          <li>Диагноз, лечение и расчеты для пациента по ответу модели не делаю.</li>
+        </ul>
+        <div class="callout callout-legal"><p>Статья рассказывает о программе и не заменяет осмотр. Диагноз ставит и лечение назначает врач. Данные о модели приведены по документам Google на 23 декабря 2026 года.</p></div>
+
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>MedGemma 2 бесплатная?</summary><p>Это открытая модель: файлы можно скачать и запустить у себя, приняв условия Google. Цены за файлы на страницах Google, Hugging Face и Ollama мы не нашли. Аренда облака, если своего компьютера не хватает, оплачивается отдельно.</p></details>
+        <details class="faq"><summary>Когда вышла MedGemma 2?</summary><p>3 декабря 2026 года. Первую MedGemma компания Google выпустила в 2025 году, между ними была версия 1.5.</p></details>
+        <details class="faq"><summary>Чем MedGemma 2 отличается от MedGemma 1.5?</summary><p>Она умеет составлять запросы к другим программам. В тестах самой Google младшая версия опередила 1.5 4B в ответах по приложенным материалам и в медицинских вопросах MedQA с четырьмя вариантами ответа: 82,3 % верных против 69,1 %. А в трех тестах со снимками из пяти приведенных выше 1.5 осталась сильнее.</p></details>
+        <details class="faq"><summary>Работает ли MedGemma 2 без интернета?</summary><p>Да, после скачивания модель может работать полностью на вашем устройстве. Интернет нужен, чтобы загрузить файлы, и если вы сами подключите к ней внешние источники.</p></details>
+        <details class="faq"><summary>Можно ли показать MedGemma 2 снимок зубов?</summary><p>Технически картинку она примет, а вот полагаться на ответ не на что. Проверки на снимках зубов в карточке модели нет. Такой снимок должен читать врач.</p></details>
+        <details class="faq"><summary>Есть ли у MedGemma 2 сайт, где можно просто задать вопрос?</summary><p>В анонсе Google такого сайта нет. Для телефона есть демонстрация в приложении Google AI Edge Gallery, для компьютера модель скачивают и запускают, например через Ollama.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card" rel="nofollow noopener" target="_blank">Google. MedGemma 2 Model Card: назначение, ограничения, результаты тестов</a></li>
+          <li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" rel="nofollow noopener" target="_blank">Google Research, 3 декабря 2026. Introducing MedGemma 2: Our most capable open model for health AI developers</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" rel="nofollow noopener" target="_blank">Google, 3 декабря 2026. Introducing MedGemma 2: our most advanced open model for healthcare</a></li>
+          <li><a href="https://developers.google.com/health-ai-developer-foundations/medgemma/get-started" rel="nofollow noopener" target="_blank">Google. Get started with MedGemma 2: варианты запуска и требования к памяти</a></li>
+          <li><a href="https://developers.google.com/health-ai-developer-foundations/terms" rel="nofollow noopener" target="_blank">Google. Health AI Developer Foundations Terms of Use: условия использования</a></li>
+          <li><a href="https://ollama.com/library/medgemma2" rel="nofollow noopener" target="_blank">Ollama. Страница модели medgemma2: размеры файлов и команда запуска</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="medgemma-2-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html"><span class="rel-meta">Врачу · 15 мин</span><b>Обезличивание медицинских данных: 12 признаков, по которым узнают пациента, кроме фамилии</b></a>
+    <a class="rel" href="/blog/ii-assistent-dlya-vracha.html"><span class="rel-meta">Врачу · 13 мин</span><b>ИИ-ассистент для врача: что ему можно поручить, а что нельзя</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=medgemma-2-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when"><s>1 799 ₽</s> 899 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=medgemma-2-chto-umeet" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=medgemma-2-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price"><s>1 799 ₽</s> 899 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое MedGemma 2</a></li>
+    <li><a href="#chto-novogo" data-toc="chto-novogo">3. Что нового</a></li>
+    <li><a href="#snimki" data-toc="snimki">4. Как она читает снимки</a></li>
+    <li><a href="#kompyuter" data-toc="kompyuter">5. Какой компьютер нужен</a></li>
+    <li><a href="#kak-poprobovat" data-toc="kak-poprobovat">6. Как попробовать</a></li>
+    <li><a href="#diagnoz" data-toc="diagnoz">7. Можно ли ставить диагноз</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
