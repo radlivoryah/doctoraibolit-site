@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-sayta.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть для резюме: как составить резюме бесплатно и не соврать</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-rezyume.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-rezyume.html</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Подойдет бесплатный чат с нейросетью, который пишет по-русски: решают факты, которые вы ему дали. Разбираем порядок по шагам, три готовых запроса, помощников hh.ru и SuperJob, фото для резюме и то, какие данные в чат не вставлять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-rezyume.png" type="image/png"/>
+</item>
+<item>
 <title>Что такое CUDA в видеокарте и нужна ли она для нейросетей</title>
 <link>https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/cuda-chto-eto-v-videokarte.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Эмбеддинг это набор чисел, которым нейросеть описывает смысл текста или картинки: похожее по смыслу оказывается рядом. Разбираем, как на эмбеддингах работает поиск по смыслу и RAG, и что умеет открытая модель Google EmbeddingGemma for Biomedicine для медицинских текстов и снимков.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/embeddingi-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Языковая модель: что это простыми словами и как она отвечает на вопросы</title>
-<link>https://khairovmultiverse.com/blog/yazykovaya-model-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/yazykovaya-model-chto-eto.html</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Языковая модель это программа, которая продолжает текст по кусочкам. Как ее учат, откуда берется следующее слово, почему нейросеть уверенно ошибается и чем модель отличается от чат-бота и ИИ-агента.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/yazykovaya-model-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
