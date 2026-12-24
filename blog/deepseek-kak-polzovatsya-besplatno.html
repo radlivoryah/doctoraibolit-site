@@ -1,14 +1,6 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="robots" content="noindex, follow" />
-<meta name="article-closed" content="1" />
-<title>Статья на проверке</title>
-<meta name="description" content="Статья временно снята с сайта: автор перепроверяет ее по клиническим рекомендациям и официальным источникам." />
-<link rel="canonical" href="https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html" />
-<link rel="stylesheet" href="/blog/blog.css" />
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -18,20 +10,467 @@
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
 
-    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
-<script src="/js/cookie-consent.js" defer></script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DeepSeek: как пользоваться бесплатно и какие лимиты</title>
+<meta name="description" content="Чат DeepSeek бесплатный, но нужен аккаунт. Разобраны вход, кнопки DeepThink и Search, что компания пишет и чего не пишет о лимитах, цены API на декабрь 2026, где хранятся данные, как отключить обучение на переписке и почему медицинские файлы туда не загружают." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-03" />
+<meta name="updated" content="2026-12-24" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html" />
+<meta property="og:title" content="DeepSeek бесплатно: что можно, сколько и чем платите на самом деле" />
+<meta property="og:description" content="Как начать пользоваться DeepSeek, что известно о лимитах, сколько стоит API и почему медицинские файлы туда не загружают." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/deepseek-kak-polzovatsya-besplatno.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-03" />
+<meta property="article:modified_time" content="2026-12-24" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/deepseek-kak-polzovatsya-besplatno.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html#article",
+   "headline": "DeepSeek: как пользоваться бесплатно и какие лимиты",
+   "description": "Чат DeepSeek бесплатный, но нужен аккаунт. Разобраны вход, кнопки DeepThink и Search, что компания пишет и чего не пишет о лимитах, цены API на декабрь 2026, где хранятся данные, как отключить обучение на переписке и почему медицинские файлы туда не загружают.",
+   "image": "https://khairovmultiverse.com/blog/img/deepseek-kak-polzovatsya-besplatno.png",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-24",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT15M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "DeepSeek: как пользоваться бесплатно и какие лимиты",
+     "item": "https://khairovmultiverse.com/blog/deepseek-kak-polzovatsya-besplatno.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "DeepSeek бесплатный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чат на сайте chat.deepseek.com и официальное приложение бесплатные, компания так и пишет в описании приложения. Разработчики платят за API: там оплата по числу токенов с баланса аккаунта."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться DeepSeek без регистрации?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По условиям использования нет: перед началом работы нужно завести аккаунт через почту или сторонний сервис. Если другой сайт обещает DeepSeek без регистрации, сначала выясните, кто его держит и кто получит вашу переписку. Надежнее открыть chat.deepseek.com."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли в DeepSeek ограничения бесплатной версии?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Дневное число сообщений в открытых документах DeepSeek на 24 декабря 2026 года не названо. Заявлен контекст в 1 миллион токенов: столько текста модель может учесть при ответе, к числу сообщений это не относится. Справка упоминает предел размера и числа файлов, но без цифр. Ограничение на одновременные запросы опубликовано только для платного API."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как пользоваться DeepSeek на русском?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Просто пишите вопрос по-русски. Русский есть в списке языков приложения в App Store. Для задач с логикой включите DeepThink, для свежей информации Search, а важные факты сверяйте по источникам."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как пользоваться DeepSeek на телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Скачайте официальное приложение по ссылке со страницы загрузки на deepseek.com и войдите тем же аккаунтом, что на сайте: история синхронизируется. В магазине приложений проверяйте разработчика: в App Store на 24 декабря 2026 года указано Hangzhou DeepSeek Artificial Intelligence Co., Ltd."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли загружать в DeepSeek медицинские документы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, даже без фамилии и обрезанные, ни свои, ни чужие. Политика DeepSeek просит не передавать сведения о здоровье, а данные хранятся в КНР. О значении термина можно спросить в общем виде, без документа, а свой результат обсудите с лечащим врачом."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
 </head>
 <body>
-<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<main style="max-width:640px;margin:0 auto;padding:96px 24px">
-<h1>Статья на проверке</h1>
-<p>Автор перепроверяет материал по клиническим рекомендациям и официальным источникам. Пока можно почитать <a href="/blog/">другие статьи</a>.</p>
-</main>
-<footer style="max-width:640px;margin:0 auto;padding:24px;font-size:14px;opacity:.75">
-<p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a></p>
-<p>© khairovmultiverse.com</p>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>16</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>53</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 15 мин · обновлено 24 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>DeepSeek: как пользоваться бесплатно и какие лимиты</h1>
+        <p class="lede">Чат DeepSeek бесплатный, но по условиям для него нужен аккаунт. Разбираем, какие модели внутри, как начать, что известно о лимитах, сколько стоит API и почему медицинские файлы туда не загружают.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/deepseek-kak-polzovatsya-besplatno.png" alt="DeepSeek: как пользоваться бесплатно и какие лимиты, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое DeepSeek</a></li>
+  <li><a href="#kak-polzovatsya">Как начать бесплатно</a></li>
+  <li><a href="#limity">Лимиты бесплатного чата</a></li>
+  <li><a href="#api">Сколько стоит API</a></li>
+  <li><a href="#privatnost">Где хранятся данные</a></li>
+  <li><a href="#lokalno">Запуск у себя</a></li>
+  <li><a href="#dlya-chego">Для чего хорош</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Пользоваться DeepSeek бесплатно можно на сайте chat.deepseek.com и в официальном приложении: компания сама пишет, что общаться с ее моделями можно бесплатно. По условиям сервиса для этого нужен аккаунт. Единой цифры, сколько сообщений в день разрешено, в открытых документах DeepSeek мы не нашли. За API, доступ для программ, разработчики платят по числу токенов. Данные при этом хранятся в Китае, и сама компания просит не передавать ей сведения о здоровье, ни свои, ни чужие. Поэтому медицинские файлы туда не загружаем вообще.</p></div>
+
+        <p>Статья собрана по документам и справочным страницам DeepSeek и нескольким другим первоисточникам, сверено 24 декабря 2026 года, ссылки в конце. Сам сервис для статьи мы не испытывали.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>DeepSeek это китайская компания и одноименная нейросеть: чат на сайте, приложение и платный API.</li>
+          <li>Чат бесплатный, но нужен аккаунт.</li>
+          <li>Дневной лимит сообщений в открытых документах не назван. Ориентируйтесь на то, что показывает ваш аккаунт.</li>
+          <li>API: новый текст на входе у deepseek-flash стоит 0,3 доллара за миллион токенов в часы пик и 0,15 в остальное время. Ответ модели и кэш считаются отдельно.</li>
+          <li>Данные хранятся в КНР. От использования переписки для улучшения модели можно отказаться в настройках.</li>
+          <li>Медицинские файлы не загружаем: ни карты, ни снимки, ни анализы, ни выписки, даже обрезанные и без фамилии.</li>
+          <li>Веса моделей открыты. Для своего компьютера можно рассмотреть уменьшенные версии R1, выбор зависит от его характеристик.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Режим рассуждений (DeepThink)</dt><dd>Модель сначала разбирает задачу по шагам и только потом отвечает. Обычно дольше, зато уместно там, где нужна логика.</dd>
+          <dt>Контекст</dt><dd>Сколько текста модель держит в голове в одном чате: ваши сообщения, файлы и свои ответы. Считается в токенах.</dd>
+          <dt>Открытые веса</dt><dd>Файлы обученной модели выложены в открытый доступ, их можно скачать и запустить у себя.</dd>
+          <dt>API</dt><dd>Доступ к модели для программ и ботов, с оплатой за каждый токен.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое DeepSeek">Что такое DeepSeek и какие модели сейчас актуальны?</h2>
+        <p>DeepSeek это нейросеть китайской компании из Ханчжоу, и под этим именем живут сразу три вещи: чат в браузере, приложение для телефона и API для разработчиков. Громко о ней заговорили в январе 2025 года, когда вышла DeepSeek-R1, модель с рассуждениями, которую компания сравнивала с o1 от OpenAI и выложила в открытый доступ под лицензией MIT. До нее была DeepSeek-V3, выпущенная в декабре 2024-го.</p>
+        <p>Сейчас работают модели новее. В апреле 2026 года вышло семейство V4: большая V4-Pro и легкая V4-Flash. В сентябре появилась V4.1-Flash, а 14 декабря ее обновили до версии V4.1-Flash-1214, и, по <a href="https://api-docs.deepseek.com/updates" rel="nofollow noopener" target="_blank">журналу изменений</a>, эта версия уже работает на сайте, в приложении и в API. V4-Pro в API тоже остается. Про старые имена deepseek-chat и deepseek-reasoner компания в апреле объявила, что после 24 июля 2026 года они станут недоступны в API. Что изменилось в декабрьской версии, мы разбирали отдельно: <a href="/blog/deepseek-flash-chto-eto.html">DeepSeek V4.1 Flash, что это</a>.</p>
+        <p>На главной странице сайта у поля ввода две кнопки. DeepThink включает режим рассуждений: модель сначала разбирает задачу по шагам, потом отвечает. Search включает поиск в интернете, и ответ опирается на найденные страницы. По условиям DeepSeek, поиск может повысить точность, но ошибок полностью не убирает, поэтому ссылки открывайте и читайте.</p>
+
+        <h2 id="kak-polzovatsya" data-short="Как начать бесплатно">Как пользоваться DeepSeek бесплатно и можно ли без регистрации?</h2>
+        <p>Бесплатно и официально есть два пути: сайт chat.deepseek.com и приложение DeepSeek, ссылки на которое даны на странице загрузки deepseek.com. В описании приложения компания прямо пишет: общайтесь с моделями бесплатно. Аккаунт при этом обязателен: по условиям использования его заводят до начала работы через почту или сторонний сервис.</p>
+        <ol class="steps">
+          <li>Откройте chat.deepseek.com или скачайте приложение по ссылке со страницы загрузки на официальном сайте, а не из случайной выдачи.</li>
+          <li>Войдите тем способом, который предложит страница. В документах DeepSeek названы почта, номер телефона, Google и Apple, на почту или телефон приходит код. Какие варианты покажут именно вам, зависит от региона.</li>
+          <li>Откройте настройки и найдите переключатель Improve the model for everyone («Улучшать модель для всех»). Если не хотите, чтобы ваши запросы шли на развитие сервиса, выключите его.</li>
+          <li>Пишите по-русски: русский есть в списке языков приложения. Для задачи с логикой включите DeepThink, для свежих новостей поиск. Имена, телефоны, документы и сведения о здоровье в запрос не вставляйте.</li>
+          <li>История чатов синхронизируется между сайтом и приложением, чат можно переименовать, закрепить или удалить, а всю историю выгрузить через настройки, раздел Data.</li>
+        </ol>
+        <p>Если сайт обещает «DeepSeek без регистрации», это расходится с условиями самой компании. Кто его держит, какая модель там отвечает и куда попадают ваши вопросы, заранее не известно, поэтому лучше идти по ссылке с сайта самой компании. Какие еще чаты можно попробовать без оплаты, собрано в статье <a href="/blog/besplatnye-neyroseti.html">о бесплатных нейросетях</a>.</p>
+        <div class="callout callout-note"><p>Про Россию. Списка стран, где сервис работает или не работает, в документах DeepSeek мы не нашли, Россия там отдельно не названа. В условиях есть две общие оговорки: компания не гарантирует, что сервис доступен и останется доступен в отдельных юрисдикциях, и требует соблюдать экспортные и санкционные правила, страны не перечислены. Поэтому обещать, что у вас все откроется, мы не можем. Обходить ограничения и покупать доступ через посредников не советуем.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=deepseek-kak-polzovatsya-besplatno" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=deepseek-kak-polzovatsya-besplatno" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="limity" data-short="Лимиты бесплатного чата">Есть ли лимиты в бесплатном DeepSeek?</h2>
+        <p>Единой цифры в открытых документах мы не нашли. Посмотрели сайт, справку, условия и документацию API по состоянию на 24 декабря 2026 года: сколько сообщений в день можно отправить в бесплатном чате, там не сказано. Если сервис показывает ограничение в вашем аккаунте, верьте ему, а не числам из чужих обзоров.</p>
+        <p>Что в документах есть:</p>
+        <ul>
+          <li><b>Контекст.</b> При выходе V4 в апреле компания объявила, что 1 миллион токенов теперь стандарт во всех ее официальных сервисах. Это объем текста, который модель может учесть при ответе, а не длина всей переписки и не число сообщений в день. Что такое токен и как их считают, разобрано в статье про <a href="/blog/limity-i-tokeny-neyroseti.html">лимиты и токены</a>.</li>
+          <li><b>Файлы.</b> Справка называет среди причин неудачной загрузки превышение размера или общего числа файлов. Сами цифры в этом ответе не указаны.</li>
+          <li><b>API.</b> Здесь <a href="https://api-docs.deepseek.com/quick_start/rate_limit" rel="nofollow noopener" target="_blank">ограничение опубликовано</a>: до 2500 одновременных запросов на аккаунт для deepseek-flash и до 500 для V4-Pro. К бесплатному чату эти числа не относятся.</li>
+        </ul>
+        <div class="hl-frame"><p><b>Лимит, который не опубликован, это не безлимит. Срочную работу на один бесплатный чат лучше не завязывать.</b></p></div>
+
+        <h2 id="api" data-short="Сколько стоит API">Сколько стоит API DeepSeek?</h2>
+        <p>API платный: деньги списываются с баланса, цена указана за каждый миллион токенов. Нужен он тем, кто встраивает нейросеть в бота, программу или агента, а не тем, кто просто переписывается в чате. У DeepSeek две цены: пиковая и непиковая, вдвое ниже. Пиковые часы по будням с 01:00 до 04:00 и с 06:00 до 10:00 по UTC, по Москве это с 04:00 до 07:00 и с 09:00 до 13:00. Выходные и китайские государственные праздники целиком идут по непиковому тарифу.</p>
+        <table>
+          <thead><tr><th>За 1 млн токенов, $</th><th>deepseek-flash (пик / не пик)</th><th>deepseek-v4-pro (пик / не пик)</th></tr></thead>
+          <tbody>
+            <tr><td>Вход, повтор из кэша</td><td>0,006 / 0,003</td><td>0,044 / 0,022</td></tr>
+            <tr><td>Вход, новый текст</td><td>0,3 / 0,15</td><td>1,32 / 0,66</td></tr>
+            <tr><td>Выход (ответ модели)</td><td>1,2 / 0,6</td><td>3,96 / 1,98</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: DeepSeek API Docs, Models &amp; Pricing, проверено 24.12.2026. Имя deepseek-flash сейчас ведет на версию V4.1-Flash-1214, deepseek-v4-pro на V4-Pro-0813. Контекст у обеих 1 млн токенов, ответ до 384 тысяч, картинки через API понимает только flash. Цены компания может менять.</p>
+        <p>Кэш здесь это повторно отправленный кусок, например одна и та же инструкция в начале каждого запроса: он стоит в десятки раз дешевле нового текста. Но скидка действует, только если сервис нашел этот кусок в кэше, поэтому не считайте заранее все повторы по дешевой цене. Отдельно оплачиваются дополнительные услуги API: поиск, разбор файлов, распознавание и озвучка речи.</p>
+
+        <h2 id="privatnost" data-short="Где хранятся данные">Безопасно ли DeepSeek для личных данных?</h2>
+        <p>Для личного и чужого лучше не использовать. <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="nofollow noopener" target="_blank">Политика конфиденциальности</a> в редакции от 10 февраля 2026 года говорит прямо: компания собирает, обрабатывает и хранит персональные данные пользователей в Китайской Народной Республике. Среди того, что она может собирать, названы текст и голос, загруженные файлы, фото и история чатов.</p>
+        <p><b>Обучение.</b> По политике данные могут идти в том числе на обучение и улучшение моделей. По <a href="https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html" rel="nofollow noopener" target="_blank">условиям использования</a> от этого можно отказаться, выключив настройку Improve the model for everyone. О том, что после отключения переписку перестанут хранить, там не сказано.</p>
+        <p><b>Срок хранения.</b> Точного числа дней нет. Политика пишет: столько, сколько нужно для работы сервиса и других названных в ней целей, а запросы хранят, пока есть аккаунт. Чат и аккаунт можно удалить, справка предупреждает, что переписка при удалении аккаунта стирается навсегда. Но условия оставляют компании право сохранить часть данных, если этого требует закон.</p>
+        <p><b>Здоровье.</b> В политике есть фраза, которую полезно прочитать каждому: сервис не предназначен для чувствительных данных, и среди них отдельно названо здоровье. Компания просит не передавать такие сведения «ни о себе, ни о других людях».</p>
+        <div class="callout callout-warn"><p><b>Медицинские файлы в DeepSeek не загружаем.</b> Ни карты, ни снимки, ни анализы, ни выписки, ни свои, ни чужие, даже обрезанные и без фамилии. Убрать имя мало: человека могут узнать по дате приема, редкому диагнозу, снимку, лицу. Врачу для учебы и шаблонов подойдет полностью вымышленный случай. Реальные данные пациентов только в системах, которые клиника официально использует для персональных данных, по ее правилам и 152-ФЗ. Сторонний чат такой системой не является. Паспорта, СНИЛС, пароли, коды из СМС и договоры туда тоже не отправляйте.</p></div>
+        <p>По каким еще приметам узнают пациента без фамилии, разобрано в статье <a href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html">про обезличивание медицинских данных</a>.</p>
+        <p>К хранению в Китае были вопросы и у регуляторов. 30 января 2025 года итальянский надзор за персональными данными (Garante) срочно ограничил обработку данных пользователей из Италии. В пресс-релизе причиной назван ответ компаний, который ведомство сочло совершенно недостаточным, а в самом решении отмечено и хранение данных в КНР. Это решение касается Италии, на Россию его выводы не распространяются.</p>
+
+        <h2 id="lokalno" data-short="Запуск у себя">Можно ли запустить DeepSeek на своем компьютере?</h2>
+        <p>Уменьшенную версию можно, если хватит памяти. Та модель, что отвечает в чате, для обычного домашнего компьютера слишком велика. Веса DeepSeek открыты: V4-Pro, V4-Flash и V4.1-Flash лежат на Hugging Face под лицензией MIT. Но это огромные модели: у V4.1-Flash основная часть насчитывает 552 миллиарда параметров, у V4-Pro всего 1,6 триллиона. Для дома можно рассмотреть уменьшенные (дистиллированные) версии R1 из 2025 года: в <a href="https://ollama.com/library/deepseek-r1" rel="nofollow noopener" target="_blank">каталоге Ollama</a> они есть от 1,5 до 70 миллиардов параметров, файлы от 1,1 до 43 ГБ. От маленькой версии не ждите ответов такого же уровня, как в чате.</p>
+        <p>При локальном запуске текст не нужно отправлять в DeepSeek. Но «локально» не значит «никто не увидит»: остаются доступ к самому компьютеру, файлы истории, резервные копии, а в программах для запуска бывают облачные модели и веб-поиск. Поэтому карты и снимки пациентов на домашний компьютер тоже не переносят. Как поставить Ollama или LM Studio и что в них проверить, разобрано в статье <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">своя нейросеть на компьютере без облака</a>.</p>
+        <table>
+          <thead><tr><th></th><th>Бесплатный чат</th><th>API</th><th>Локальный запуск</th></tr></thead>
+          <tbody>
+            <tr><td>Цена</td><td>Бесплатно</td><td>За токены с баланса</td><td>Бесплатно, нужен мощный компьютер</td></tr>
+            <tr><td>Регистрация</td><td>Нужен аккаунт</td><td>Аккаунт на платформе и ключ API</td><td>Не нужна</td></tr>
+            <tr><td>Модель</td><td>Актуальная модель сервиса</td><td>deepseek-flash или V4-Pro</td><td>Уменьшенные версии R1 2025 года</td></tr>
+            <tr><td>Лимиты</td><td>Дневная норма в открытых документах не названа</td><td>2500 или 500 одновременных запросов</td><td>Память и скорость компьютера</td></tr>
+            <tr><td>Где данные</td><td>Хранятся в КНР</td><td>Персональные данные, по политике, в КНР. Сколько хранятся сами запросы к API, мы отдельного ответа не нашли</td><td>На вашем компьютере: их видит тот, у кого есть доступ к нему и к резервным копиям. Облачные функции программы могут отправлять текст наружу</td></tr>
+            <tr><td>Медицинские файлы</td><td>Не загружать</td><td>Не загружать</td><td>На домашний компьютер не переносить</td></tr>
+            <tr><td>Кому</td><td>Повседневные вопросы и тексты</td><td>Боты, программы, агенты</td><td>Тем, кто хочет разобраться и работать без сети</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По официальной документации DeepSeek, политике конфиденциальности и каталогу Ollama на 24.12.2026. Последние две строки это наш совет.</p>
+
+        <h2 id="dlya-chego" data-short="Для чего хорош">Для чего DeepSeek хорош, а где лучше осторожнее?</h2>
+        <p>Для знакомства подойдут задачи, где вы сами легко проверите ответ: набросать план, сократить открытую статью, перевести абзац, объяснить кусок кода или учебную задачу. Со включенным поиском можно спрашивать и о свежих событиях, но ссылки открывайте. Рекламу и рейтинги на сайте компании воспринимайте как слова разработчика о себе.</p>
+        <p>Осторожнее там, где ошибка стоит дорого. Условия DeepSeek прямо говорят, что ответы нельзя считать профессиональной консультацией, и отдельно называют медицину, право и финансы. Это касается любой нейросети. Вопросы о своем здоровье обсуждайте с лечащим врачом. Почему модель уверенно ошибается и как это заметить, разобрано в статье <a href="/blog/gallyucinacii-neyroseti.html">о галлюцинациях нейросети</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: DeepSeek бесплатно и без лишнего риска</h2>
+        <ul class="checklist">
+          <li>Заходите только на chat.deepseek.com или в приложение со страницы загрузки deepseek.com.</li>
+          <li>Не ищите «без регистрации»: по условиям DeepSeek аккаунт нужен.</li>
+          <li>Проверьте в настройках Improve the model for everyone.</li>
+          <li>Для логики включайте DeepThink, для свежих фактов поиск.</li>
+          <li>Не загружайте медицинские файлы, даже без фамилии, а также паспорта, пароли и договоры.</li>
+          <li>Числа лимитов из чужих обзоров не принимайте на веру, смотрите на уведомления в своем аккаунте.</li>
+          <li>Для API считайте по официальному прайсу и ставьте тяжелые задачи на непиковые часы.</li>
+          <li>Локальный запуск не делает данные невидимыми: проверьте доступ, копии и облачные функции.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья описывает сервис DeepSeek по его официальной документации, политике конфиденциальности и условиям использования на 24 декабря 2026 года. Модели, цены и правила меняются, перед оплатой API сверяйтесь с актуальной страницей цен. Нейросеть может ошибаться и не заменяет врача, юриста и финансового консультанта.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>DeepSeek бесплатный?</summary><p>Чат на сайте chat.deepseek.com и официальное приложение бесплатные, компания так и пишет в описании приложения. Разработчики платят за API: там оплата по числу токенов с баланса аккаунта.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться DeepSeek без регистрации?</summary><p>По условиям использования нет: перед началом работы нужно завести аккаунт через почту или сторонний сервис. Если другой сайт обещает DeepSeek без регистрации, сначала выясните, кто его держит и кто получит вашу переписку. Надежнее открыть chat.deepseek.com.</p></details>
+        <details class="faq"><summary>Есть ли в DeepSeek ограничения бесплатной версии?</summary><p>Дневное число сообщений в открытых документах DeepSeek на 24 декабря 2026 года не названо. Заявлен контекст в 1 миллион токенов: столько текста модель может учесть при ответе, к числу сообщений это не относится. Справка упоминает предел размера и числа файлов, но без цифр. Ограничение на одновременные запросы опубликовано только для платного API.</p></details>
+        <details class="faq"><summary>Как пользоваться DeepSeek на русском?</summary><p>Просто пишите вопрос по-русски. Русский есть в списке языков приложения в App Store. Для задач с логикой включите DeepThink, для свежей информации Search, а важные факты сверяйте по источникам.</p></details>
+        <details class="faq"><summary>Как пользоваться DeepSeek на телефоне?</summary><p>Скачайте официальное приложение по ссылке со страницы загрузки на deepseek.com и войдите тем же аккаунтом, что на сайте: история синхронизируется. В магазине приложений проверяйте разработчика: в App Store на 24 декабря 2026 года указано Hangzhou DeepSeek Artificial Intelligence Co., Ltd.</p></details>
+        <details class="faq"><summary>Можно ли загружать в DeepSeek медицинские документы?</summary><p>Нет, даже без фамилии и обрезанные, ни свои, ни чужие. Политика DeepSeek просит не передавать сведения о здоровье, а данные хранятся в КНР. О значении термина можно спросить в общем виде, без документа, а свой результат обсудите с лечащим врачом.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.deepseek.com/en/" rel="nofollow noopener" target="_blank">DeepSeek, официальный сайт</a>; <a href="https://www.deepseek.com/en/download/" rel="nofollow noopener" target="_blank">страница загрузки приложения</a>; <a href="https://static.deepseek.com/faq/index.html?lang=en" rel="nofollow noopener" target="_blank">справка (FAQ)</a></li>
+          <li><a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow noopener" target="_blank">DeepSeek API Docs. Models &amp; Pricing</a>; <a href="https://api-docs.deepseek.com/updates" rel="nofollow noopener" target="_blank">Change Log</a>; <a href="https://api-docs.deepseek.com/news/news260424" rel="nofollow noopener" target="_blank">DeepSeek V4 Preview Release</a>; <a href="https://api-docs.deepseek.com/news/news250120" rel="nofollow noopener" target="_blank">DeepSeek-R1 Release</a></li>
+          <li><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="nofollow noopener" target="_blank">DeepSeek Privacy Policy, 10.02.2026</a>; <a href="https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html" rel="nofollow noopener" target="_blank">DeepSeek Terms of Use, 27.03.2026</a></li>
+          <li><a href="https://apps.apple.com/ru/app/deepseek/id6737597349" rel="nofollow noopener" target="_blank">App Store. DeepSeek: разработчик и список языков</a></li>
+          <li><a href="https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450" rel="nofollow noopener" target="_blank">Garante per la protezione dei dati personali, пресс-релиз 30.01.2025</a>; <a href="https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477" rel="nofollow noopener" target="_blank">решение № 33 от 30.01.2025</a></li>
+          <li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" rel="nofollow noopener" target="_blank">Hugging Face: карточка DeepSeek-V4.1-Flash, размеры и лицензия</a>; <a href="https://ollama.com/library/deepseek-r1" rel="nofollow noopener" target="_blank">Ollama: deepseek-r1</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="deepseek-kak-polzovatsya-besplatno" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+    <a class="rel" href="/blog/deepseek-flash-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>DeepSeek V4.1 Flash: что это и как пользоваться новой моделью</b></a>
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/nano-banana-3-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Nano Banana 3: что умеет нейросеть Google для картинок и как пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=deepseek-kak-polzovatsya-besplatno" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=deepseek-kak-polzovatsya-besplatno" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=deepseek-kak-polzovatsya-besplatno" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое DeepSeek</a></li>
+    <li><a href="#kak-polzovatsya" data-toc="kak-polzovatsya">3. Как начать бесплатно</a></li>
+    <li><a href="#limity" data-toc="limity">4. Лимиты бесплатного чата</a></li>
+    <li><a href="#api" data-toc="api">5. Сколько стоит API</a></li>
+    <li><a href="#privatnost" data-toc="privatnost">6. Где хранятся данные</a></li>
+    <li><a href="#lokalno" data-toc="lokalno">7. Запуск у себя</a></li>
+    <li><a href="#dlya-chego" data-toc="dlya-chego">8. Для чего хорош</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
 </footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
 </body>
 </html>
