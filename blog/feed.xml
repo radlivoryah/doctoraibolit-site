@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Qwen 4: что это за нейросеть и какой компьютер нужен</title>
+<link>https://khairovmultiverse.com/blog/qwen-4-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/qwen-4-chto-eto.html</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Qwen 4 это нейросеть Alibaba, которую можно скачать и запустить у себя. Что значит 35B-A3B, сколько памяти нужно, как поставить через Ollama или LM Studio, что с Россией и данными.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/qwen-4-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>Nano Banana 3: что умеет нейросеть Google для картинок и как пользоваться</title>
 <link>https://khairovmultiverse.com/blog/nano-banana-3-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/nano-banana-3-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Квантование модели это хранение весов нейросети в меньшем числе бит, чтобы она поместилась в память обычного компьютера. Разбираем, что значат 4 бита, 1 бит и буквы Q4_K в названии файла, сколько теряется в точности и как DeepSeek V4.1 Flash ужали с 515 до 250 ГБ.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kvantovanie-modeli-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Kling нейросеть: что умеет Kling 4.5 и как создать видео</title>
-<link>https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kling-neyroset-chto-umeet.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Kling это нейросеть для создания видео по тексту и картинке. В декабре 2026 года вышла версия 4.5 Preview: до 45 секунд за одну генерацию, черновики в 480p, диалоги на русском. Разбираем, как сделать видео по шагам, что известно про бесплатный доступ и что сервис делает с вашими файлами.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kling-neyroset-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>

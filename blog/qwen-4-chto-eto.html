@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Qwen 4: что это за нейросеть и какой компьютер нужен</title>
+<meta name="description" content="Qwen 4 это нейросеть Alibaba, которую можно скачать и запустить у себя. Что значит 35B-A3B, сколько памяти нужно, как поставить через Ollama или LM Studio, что с Россией и данными." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-24" />
+<meta name="updated" content="2026-12-24" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/qwen-4-chto-eto.html" />
+<meta property="og:title" content="Qwen 4 на своем компьютере: сколько памяти нужно" />
+<meta property="og:description" content="Размеры сборок, расчет памяти, запуск через Ollama и LM Studio и четыре запроса на русском." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/qwen-4-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/qwen-4-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-24" />
+<meta property="article:modified_time" content="2026-12-24" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/qwen-4-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/qwen-4-chto-eto.html#article",
+   "headline": "Qwen 4: что это за нейросеть и какой компьютер нужен",
+   "description": "Qwen 4 это нейросеть Alibaba, которую можно скачать и запустить у себя. Что значит 35B-A3B, сколько памяти нужно, как поставить через Ollama или LM Studio, что с Россией и данными.",
+   "image": "https://khairovmultiverse.com/blog/img/qwen-4-chto-eto.png",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/qwen-4-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Qwen 4: что это за нейросеть и какой компьютер нужен",
+     "item": "https://khairovmultiverse.com/blog/qwen-4-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Когда выйдет Qwen 4?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Уже вышла: о выходе открытой модели Qwen4-35B-A3B Qwen сообщила 4 декабря 2026 года. Других размеров с открытыми файлами в официальном аккаунте Qwen на 24 декабря нет, сроков компания в карточке не называет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qwen 4 бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Файлы модели бесплатны, лицензия Apache 2.0 разрешает и рабочее использование. Платите вы компьютером и электричеством. Доступ через облако QwenCloud для разработчиков платный."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пойдет ли Qwen 4 на видеокарте с 16 ГБ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Целиком четырехбитная сборка в такую карту не войдет. Unsloth советует для 16 ГБ сборки на 2 или 3 бита. Второй путь: часть модели держать в оперативной памяти, тогда ориентируйтесь на сумму, в нашем расчете это 32 плюс 16 ГБ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему Qwen4-35B-A3B столько весит, если активных параметров всего около 3 миллиардов?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Активные параметры показывают, сколько чисел участвует в расчете одного токена. Хранить нужно все: 35 миллиардов основных, около 20 миллиардов в таблице сочетаний и 2 миллиарда в блоке ускорения."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить Qwen 4 без интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, после загрузки. LM Studio пишет, что скачанная модель работает полностью без сети. Интернет понадобится для поиска моделей, загрузки и обновлений."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой официальный сайт у Qwen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сайт разработчика qwen.ai, чат на chat.qwen.ai, файлы моделей в аккаунте Qwen на Hugging Face. Ссылку на скачивание берите оттуда или из каталога Ollama и LM Studio."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>47</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 24 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Qwen 4: что это за нейросеть и какой компьютер нужен</h1>
+        <p class="lede">Qwen 4 это нейросеть Alibaba, которую можно скачать и запустить у себя. Что значит 35B-A3B, сколько памяти нужно, как поставить через Ollama или LM Studio, что с Россией и данными.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/qwen-4-chto-eto.png" alt="Qwen 4: что это за нейросеть и какой компьютер нужен, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-vyshlo">Что вышло и что значит 35B-A3B</a></li>
+  <li><a href="#chto-umeet">Что умеет</a></li>
+  <li><a href="#kakoy-kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-zapustit">Как запустить</a></li>
+  <li><a href="#v-brauzere">Без установки и из России</a></li>
+  <li><a href="#privatnost">Куда уходят данные</a></li>
+  <li><a href="#oshibki">Где ошибается</a></li>
+  <li><a href="#zaprosy">Четыре запроса на русском</a></li>
+  <li><a href="#komu">Кому подходит</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Qwen 4 это новое семейство нейросетей китайской компании Alibaba. Скачать себе можно Qwen4-35B-A3B, о ее выходе разработчики объявили 4 декабря 2026 года. Модель бесплатная, лицензия разрешает работать с ней и в коммерческих проектах. Четырехбитная сборка из каталога LM Studio весит около 36 ГБ, и под нее, по нашему расчету, стоит закладывать 48 ГБ памяти, если сложить оперативную и видеопамять. Меньше тоже бывает: для своих сборок, где часть модели читается с диска, Unsloth называет 17-19 ГБ на три бита и 21-25 ГБ на четыре.</p></div>
+
+        <p>Название похоже на артикул холодильника, зато в нем есть почти все, что нужно перед покупкой памяти. Почти, потому что главная ловушка как раз в цифре 3B: по ней не угадать ни скорость, ни нужную память. Скачивать придется все файлы сборки, хотя часть из них некоторые программы умеют читать с диска. Сами мы Qwen 4 не запускали. Факты взяты со страниц Qwen, Hugging Face, Ollama, LM Studio и Unsloth 24 декабря 2026 года, расчеты и советы наши, и мы их так и подписываем.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Понимает текст, картинки и видео, отвечает только текстом.</li>
+          <li>Файлы пяти сборок из нашей таблицы занимают на диске от 29 до 114 ГБ.</li>
+          <li>В официальном чате Qwen без входа 24 декабря были Qwen3.7-Plus и Qwen3.8-Max, четвертой версии в списке нет.</li>
+          <li>Врачам: данные пациентов в облачный чат не загружайте, а локальную модель не просите поставить диагноз.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Параметры</dt><dd>Числа, из которых состоит обученная нейросеть. 35B значит 35 миллиардов.</dd>
+          <dt>Активные параметры</dt><dd>Та часть, которая работает над очередным кусочком ответа. A3B значит около 3 миллиардов, это цифра Qwen. В статье на Hugging Face названо около 3,8 миллиарда.</dd>
+          <dt>Токен</dt><dd>Кусочек текста, слово или его часть. Ими меряют длину разговора.</dd>
+          <dt>Контекст</dt><dd>Сколько токенов модель держит в поле зрения: ваш вопрос, документ и ее ответы.</dd>
+          <dt>Сжатие, или квантование</dt><dd>Запись тех же чисел короче. Файл становится меньше, а числа приблизительнее. Насколько это заметно в ответах, зависит от сборки и задачи.</dd>
+        </dl>
+
+        <h2 id="chto-vyshlo" data-short="Что вышло и что значит 35B-A3B">Qwen 4 вышла или нет и что значит 35B-A3B?</h2>
+        <p>Вышла. На странице Qwen на GitHub новость о доступности Qwen4-35B-A3B стоит под 4 декабря 2026 года. Рядом лежит FP8, та же модель в сжатом виде. Других моделей Qwen4 в официальном аккаунте на Hugging Face 24 декабря не было. Старшая, Qwen4-Max, доступна разработчикам через облако, а ее файлов там нет. Про открытую серию Qwen пишет, что она «на подходе», без сроков и размеров.</p>
+        <p>Теперь артикул. Представьте большую клинику, где к каждому пациенту выходит не весь штат, а несколько нужных врачей. Так устроена и модель: для каждого токена она выбирает несколько «экспертов», остальные ждут. Поэтому считать ей легче, чем обычной модели на 35 миллиардов. Но штат-то весь в здании.</p>
+        <p>И есть вторая строчка мелким шрифтом. Кроме 35 миллиардов у модели еще таблица сочетаний соседних токенов, около 20 миллиардов параметров, и блок ускорения на 2 миллиарда. Отсюда и размер файла, который удивляет, если считать только по названию.</p>
+
+        <h2 id="chto-umeet" data-short="Что умеет">Что умеет Qwen4-35B-A3B?</h2>
+        <p>Отвечать на вопросы, писать код, разбирать картинки и видео, работать с длинными документами. Через API ее подключают и к программам-агентам. Разработчик делает упор на долгие многошаговые задачи и программирование.</p>
+        <ul>
+          <li><b>Контекст.</b> По карточке, до 1 048 576 токенов. Это предел модели, а не то, что вы получите сразу: Ollama при видеопамяти меньше 24 ГиБ по умолчанию ставит 4 тысячи.</li>
+          <li><b>Рассуждение.</b> Четыре уровня: xhigh, high, low и off. По умолчанию high, off выключает размышления совсем.</li>
+          <li><b>Картинки и видео.</b> Модель принимает и то и другое, но программа для запуска может поддерживать не все. На странице Ollama указаны текст и изображения.</li>
+          <li><b>Языки.</b> Списка языков в карточке нет. Насколько хорошо она пишет по-русски, мы не проверяли и обещать не будем.</li>
+        </ul>
+        <p>Сравнение с другими моделями опубликовала сама Qwen, мы берем его в пересказе LM Studio. В тесте на программирование DeepSWE v1.1 Qwen4-35B-A3B набрала 61,8 балла, а в Terminal Bench 4.1 и FrontierCode-AA 2.0 уступила более крупной Qwen3.8-Flash-Next. К вашим письмам и таблицам такие баллы напрямую не относятся.</p>
+        <p>Лицензия Apache 2.0. Она бесплатная и дает право использовать, менять и распространять модель, в том числе в работе. Если передаете ее дальше, приложите текст лицензии и прочитайте ее раздел 4: там сказано, как отметить свои изменения и какие уведомления сохранить. Гарантий лицензия не дает.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=qwen-4-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=qwen-4-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kakoy-kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен для Qwen 4?</h2>
+        <p>Для обычной четырехбитной сборки ориентир такой: 48 ГБ на двоих у оперативной и видеопамяти, например 32 плюс 16. Считали просто: размер файла плюс 8 ГБ на систему и разговор. Эти 8 ГБ наш запас, а не требование разработчика, и на длинные документы его может не хватить.</p>
+        <table>
+          <thead><tr><th>Сборка</th><th>Файлы на диске</th><th>Файлы + 8 ГБ запаса</th><th>Пример памяти, запуск не проверяли</th></tr></thead>
+          <tbody>
+            <tr><td>3 бита, Unsloth UD-IQ3_XXS</td><td>28,7 ГБ</td><td>36,7 ГБ</td><td>40 ГБ (32 + 8)</td></tr>
+            <tr><td>4 бита, LM Studio Q4_K_M</td><td>36,1 ГБ</td><td>44,1 ГБ</td><td>48 ГБ (32 + 16)</td></tr>
+            <tr><td>6 бит, LM Studio Q6_K</td><td>51,3 ГБ</td><td>59,3 ГБ</td><td>64 ГБ</td></tr>
+            <tr><td>8 бит, LM Studio Q8_0</td><td>60,0 ГБ</td><td>68,0 ГБ</td><td>80 ГБ (64 + 16)</td></tr>
+            <tr><td>Без сжатия, оригинал Qwen</td><td>113,6 ГБ</td><td>121,6 ГБ</td><td>128 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Размеры: списки файлов на Hugging Face, 24 декабря 2026 года, без отдельного файла для картинок (еще около 0,9 ГБ у сжатых сборок). Запас и последние два столбца: наш расчет для случая, когда вся модель лежит в памяти.</p>
+        <p>А теперь странность: для самой маленькой сборки LM Studio называет минимум, 22 ГБ оперативной памяти. Unsloth, авторы популярных сжатых версий, называют 17-19 ГБ для трех бит и 21-25 ГБ для четырех. У Unsloth объяснение прямое: ее программа автоматически переносит таблицу на 20 миллиардов параметров на SSD. Сработает ли так же Ollama или LM Studio, мы не проверяли. В ее трехбитной сборке UD-IQ3_XXS таблица занимает 11,5 ГБ из 28,7, на остальное приходится 17,2 ГБ. Как получены 22 ГБ у LM Studio и к какой сборке они относятся, на странице не объяснено.</p>
+        <p>Для видеокарты на 24 ГБ или Mac с 24 ГБ общей памяти Unsloth советует начать со сборки UD-IQ4_XS. Для карт на 16 ГБ предлагает 2 или 3 бита. Если модель не влезла в видеокарту, Ollama может держать часть в оперативной памяти, но ради скорости советует этого избегать.</p>
+        <div class="hl-frame"><p><b>Наш совет: не покупайте железо под нижнюю границу. Минимум в 22 ГБ не обещает, что памяти хватит на договор в сто страниц.</b></p></div>
+        <p>Не помните, что у вас стоит? Вот <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">как узнать характеристики компьютера</a>, а про выбор карты есть <a href="/blog/videokarta-dlya-neyrosetey.html">отдельный разбор</a>.</p>
+
+        <h2 id="kak-zapustit" data-short="Как запустить">Как запустить Qwen 4 локально?</h2>
+        <p>Без командной строки проще через LM Studio, с одной командой через Ollama. Модель есть в каталогах обеих программ.</p>
+        <p><b>LM Studio</b></p>
+        <ol class="steps">
+          <li>Скачайте LM Studio с lmstudio.ai/download, а если она уже стоит, обновите. Рядом предлагают Bionic, это другая программа.</li>
+          <li>Во вкладке Discover найдите qwen/qwen4-35b-a3b.</li>
+          <li>Посмотрите размер выбранной сборки и свободное место на диске, потом скачивайте.</li>
+          <li>Во вкладке Chat откройте загрузчик моделей, выберите Qwen4 и задайте первый вопрос.</li>
+        </ol>
+        <p><b>Ollama</b></p>
+        <ol class="steps">
+          <li>Установите Ollama с ollama.com. Qwen4 появилась в выпуске 0.40.21, более старую версию обновите.</li>
+          <li>Откройте терминал и введите <code>ollama run qwen4</code>. Загрузится сборка на 37 ГБ.</li>
+          <li>Командой <code>ollama ps</code> проверьте, какая часть модели попала на видеокарту.</li>
+        </ol>
+        <p>Остальные команды собраны в статье <a href="/blog/ollama-kak-polzovatsya-komandy.html">как пользоваться Ollama</a>. Восьмибитной сборки на странице Ollama нет, там четырехбитные и несжатая на 114 ГБ.</p>
+
+        <h2 id="v-brauzere" data-short="Без установки и из России">Можно ли пользоваться Qwen 4 без установки и из России?</h2>
+        <p>Официальный чат chat.qwen.ai открывается в браузере, русский язык интерфейса в нем есть. Но без входа сервис отдает две модели, Qwen3.7-Plus и Qwen3.8-Max. Что видно после входа, мы не проверяли. Сама Qwen4-35B-A3B есть в облаке QwenCloud, это платный доступ для разработчиков.</p>
+        <p>Про телефон: в политике Qwen среди данных аккаунта названы имя, почта, ник и фото профиля, войти можно через Google, Apple или GitHub. Номер телефона не упомянут. Регистрацию мы не проходили, поэтому не обещаем, что его не спросят.</p>
+        <p>Про Россию: ни в условиях, ни в политике она не названа, ни как разрешенная, ни как закрытая. Есть общий запрет использовать сервис в регионах под всеобъемлющими санкциями, списка таких регионов в тексте нет. Из России чат мы не проверяли. Сервис рассчитан на пользователей от 18 лет.</p>
+
+        <h2 id="privatnost" data-short="Куда уходят данные">Куда уходят данные?</h2>
+        <p>При локальном запуске нейросеть работает на вашем компьютере. Ollama пишет, что в этом режиме не видит запросов, LM Studio обещает, что введенное в чат не покидает устройство. Это слова разработчиков, сами мы не проверяли. Убедитесь, что выбрали локальную модель, а не облачную: в Ollama есть и те и другие, и в облачном режиме она запросы обрабатывает. А если подключили к модели внешние инструменты, например поиск, посмотрите отдельно, какие данные получают они.</p>
+        <p>В чате иначе, текст уходит на серверы. Оператор сервиса зарегистрирован в Сингапуре. По политике от 17 декабря 2026 года, обезличенные материалы пользователей могут идти на обучение. В условиях это право записано шире, без слова «обезличенные», и там же разрешено отказаться письмом на privacy@qwen.com. Еще политика просит не загружать чувствительные данные, если вы сами не хотите, чтобы сервис их обработал. Первыми в примерах стоят медицинские записи.</p>
+        <div class="callout callout-warn"><p>Врачам. Карты, снимки, анализы и выписки пациентов в облачный чат не загружайте, даже без фамилии. Для знакомства с моделью берите вымышленные примеры, даже если интернет выключен. Локальный запуск сам по себе не дает права обрабатывать сведения о пациентах: есть <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">врачебная тайна</a> (статья 13 закона 323-ФЗ) и правила для <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">данных о здоровье</a> (статья 10 закона 152-ФЗ). И не принимайте ответ Qwen за медицинское заключение, даже если он на него похож. Чем от нее отличается модель для разработчиков медицинских программ, разобрано в статье <a href="/blog/medgemma-2-chto-umeet.html">про MedGemma 2</a>.</p></div>
+
+        <h2 id="oshibki" data-short="Где ошибается">Где Qwen 4 ошибается?</h2>
+        <p>Как и другие нейросети, она может уверенно написать неправду. В условиях сервиса Qwen прямо сказано, что ответы бывают неточными и не должны быть единственным источником фактов. У самой модели есть и свои особенности:</p>
+        <ul>
+          <li>На низком уровне рассуждения она отвечает быстрее, но, по словам Qwen, в многошаговых задачах может хуже разобраться и начать все заново.</li>
+          <li>Бывают бесконечные повторы. От них помогает настройка presence_penalty, но слишком высокое значение иногда смешивает языки.</li>
+          <li>Самые сильно сжатые сборки у Unsloth иногда зацикливались: речь об обеих на 1 бит и самой маленькой на 2 бита.</li>
+        </ul>
+
+        <h2 id="zaprosy" data-short="Четыре запроса на русском">Что спросить: четыре запроса на русском</h2>
+        <p>Запросы составили мы, в Qwen 4 их не прогоняли. Начните с задачи, где ответ легко проверить, и для первой пробы придумайте письмо или документ с вымышленными именами и суммами. Переписку с пациентами и бумаги клиники не вставляйте.</p>
+        <div class="callout callout-note"><p><b>Письмо.</b> Сократи письмо ниже до пяти предложений. Сохрани все даты, суммы и имена. Ничего не добавляй. В конце отдельным списком покажи, что убрал.</p></div>
+        <div class="callout callout-note"><p><b>Документ.</b> Ответь только по тексту ниже: какие сроки и штрафы в нем указаны? К каждому пункту приведи точную цитату. Если ответа в тексте нет, напиши «в тексте нет».</p></div>
+        <div class="callout callout-note"><p><b>Таблица.</b> Напиши формулу для Excel: сложить суммы из столбца C, если в столбце A стоит «декабрь». Объясни каждую часть формулы и дай пример на трех строках.</p></div>
+        <div class="callout callout-note"><p><b>Памятка.</b> Перепиши правила записи на прием простым языком, до 120 слов. Медицинских советов не добавляй. Непонятные места не додумывай, а вынеси вопросами в конец.</p></div>
+
+        <h2 id="komu" data-short="Кому подходит">Кому Qwen 4 подходит, а кому не нужна?</h2>
+        <p>Она для тех, у кого уже есть мощный компьютер и причина не отправлять текст в облако: черновики, внутренние документы, код. Еще для любопытных, кому нравится, что нейросеть живет в системном блоке под столом.</p>
+        <p>Не нужна, если у вас 8 или 16 ГБ памяти без большой видеокарты, если хватает пары вопросов в день в обычном чате или если нужен гарантированно верный ответ. Докупать память только ради нее мы бы не спешили. Сначала посмотрите, <a href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html">сколько оперативной памяти нужно</a> для остальных ваших дел.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как скачивать</h2>
+        <ul class="checklist">
+          <li>Я сложил оперативную и видеопамять и сравнил сумму с таблицей. На Mac с общей памятью считаю ее один раз.</li>
+          <li>На диске есть место под весь файл и еще запас.</li>
+          <li>Ollama или LM Studio обновлена.</li>
+          <li>Модель скачиваю со страницы qwen4 в самой программе, а не с незнакомого сайта.</li>
+          <li>Первую проверку сделаю на вымышленном тексте, без личных данных.</li>
+          <li>Числа, имена и цитаты из ответа сверю с исходником.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья опирается на страницы разработчиков, открытые 24 декабря 2026 года. Сборки, размеры и условия меняются. Это не юридическая консультация. Нейросеть не заменяет осмотр, диагноз и лечение определяет врач.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Когда выйдет Qwen 4?</summary><p>Уже вышла: о выходе открытой модели Qwen4-35B-A3B Qwen сообщила 4 декабря 2026 года. Других размеров с открытыми файлами в официальном аккаунте Qwen на 24 декабря нет, сроков компания в карточке не называет.</p></details>
+        <details class="faq"><summary>Qwen 4 бесплатная?</summary><p>Файлы модели бесплатны, лицензия Apache 2.0 разрешает и рабочее использование. Платите вы компьютером и электричеством. Доступ через облако QwenCloud для разработчиков платный.</p></details>
+        <details class="faq"><summary>Пойдет ли Qwen 4 на видеокарте с 16 ГБ?</summary><p>Целиком четырехбитная сборка в такую карту не войдет. Unsloth советует для 16 ГБ сборки на 2 или 3 бита. Второй путь: часть модели держать в оперативной памяти, тогда ориентируйтесь на сумму, в нашем расчете это 32 плюс 16 ГБ.</p></details>
+        <details class="faq"><summary>Почему Qwen4-35B-A3B столько весит, если активных параметров всего около 3 миллиардов?</summary><p>Активные параметры показывают, сколько чисел участвует в расчете одного токена. Хранить нужно все: 35 миллиардов основных, около 20 миллиардов в таблице сочетаний и 2 миллиарда в блоке ускорения.</p></details>
+        <details class="faq"><summary>Можно ли запустить Qwen 4 без интернета?</summary><p>Да, после загрузки. LM Studio пишет, что скачанная модель работает полностью без сети. Интернет понадобится для поиска моделей, загрузки и обновлений.</p></details>
+        <details class="faq"><summary>Какой официальный сайт у Qwen?</summary><p>Сайт разработчика qwen.ai, чат на chat.qwen.ai, файлы моделей в аккаунте Qwen на Hugging Face. Ссылку на скачивание берите оттуда или из каталога Ollama и LM Studio.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Qwen: <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="nofollow noopener" target="_blank">карточка Qwen4-35B-A3B</a>, <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE" rel="nofollow noopener" target="_blank">лицензия</a>, <a href="https://huggingface.co/Qwen" rel="nofollow noopener" target="_blank">список моделей</a> и <a href="https://github.com/QwenLM/Qwen4" rel="nofollow noopener" target="_blank">страница Qwen4 на GitHub</a></li>
+          <li>Hugging Face: <a href="https://huggingface.co/blog/qwen4" rel="nofollow noopener" target="_blank">статья о выходе Qwen 4</a> и <a href="https://huggingface.co/lmstudio-community/Qwen4-35B-A3B-GGUF/tree/main" rel="nofollow noopener" target="_blank">файлы сборок LM Studio</a></li>
+          <li>Ollama: <a href="https://ollama.com/library/qwen4" rel="nofollow noopener" target="_blank">страница qwen4</a>, <a href="https://github.com/ollama/ollama/releases/tag/v0.40.21" rel="nofollow noopener" target="_blank">выпуск 0.40.21</a>, <a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">длина контекста</a> и <a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">вопросы о данных</a></li>
+          <li>LM Studio: <a href="https://lmstudio.ai/models/qwen4" rel="nofollow noopener" target="_blank">страница Qwen4</a>, <a href="https://lmstudio.ai/docs/app/basics" rel="nofollow noopener" target="_blank">первый запуск</a>, <a href="https://lmstudio.ai/docs/app/offline" rel="nofollow noopener" target="_blank">работа без интернета</a> и <a href="https://lmstudio.ai/download" rel="nofollow noopener" target="_blank">загрузка</a></li>
+          <li>Unsloth: <a href="https://unsloth.ai/docs/models/qwen4" rel="nofollow noopener" target="_blank">требования к памяти и сборки</a>, <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main" rel="nofollow noopener" target="_blank">файлы</a></li>
+          <li>КонсультантПлюс: <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">статья 13 закона 323-ФЗ</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10 закона 152-ФЗ</a></li>
+          <li>Сервисы Qwen: <a href="https://chat.qwen.ai/" rel="nofollow noopener" target="_blank">чат</a>, <a href="https://qwen.ai/privacypolicy" rel="nofollow noopener" target="_blank">политика конфиденциальности</a>, <a href="https://qwen.ai/termsservice" rel="nofollow noopener" target="_blank">условия</a>, облако: <a href="https://www.qwencloud.com/models/qwen4-35b-a3b" rel="nofollow noopener" target="_blank">Qwen4-35B-A3B</a> и <a href="https://www.qwencloud.com/models/qwen4-max" rel="nofollow noopener" target="_blank">Qwen4-Max</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="qwen-4-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</b></a>
+    <a class="rel" href="/blog/cuda-chto-eto-v-videokarte.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое CUDA в видеокарте и нужна ли она для нейросетей</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=qwen-4-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=qwen-4-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=qwen-4-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-vyshlo" data-toc="chto-vyshlo">2. Что вышло и что значит 35B-A3B</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">3. Что умеет</a></li>
+    <li><a href="#kakoy-kompyuter" data-toc="kakoy-kompyuter">4. Какой компьютер нужен</a></li>
+    <li><a href="#kak-zapustit" data-toc="kak-zapustit">5. Как запустить</a></li>
+    <li><a href="#v-brauzere" data-toc="v-brauzere">6. Без установки и из России</a></li>
+    <li><a href="#privatnost" data-toc="privatnost">7. Куда уходят данные</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">8. Где ошибается</a></li>
+    <li><a href="#zaprosy" data-toc="zaprosy">9. Четыре запроса на русском</a></li>
+    <li><a href="#komu" data-toc="komu">10. Кому подходит</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">11. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">12. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
