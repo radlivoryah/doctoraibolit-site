@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/nano-banana-3-chto-umeet.png" type="image/png"/>
 </item>
 <item>
+<title>Kimi: что это за нейросеть и как ей пользоваться</title>
+<link>https://khairovmultiverse.com/blog/kimi-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kimi-kak-polzovatsya.html</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Kimi это нейросеть-помощник китайской Moonshot AI, официальный сайт kimi.ai, есть русский язык. Разбираем первые шаги, презентации, бесплатный доступ и тарифы, можно ли скачать K3, что известно про Россию и личные данные.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kimi-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>Как сделать мультфильм с помощью нейросети: пошаговая инструкция</title>
 <link>https://khairovmultiverse.com/blog/kak-sdelat-multfilm-neyrosetyu.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-sdelat-multfilm-neyrosetyu.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Ollama запускает открытые нейросети на вашем компьютере: ollama run скачивает модель и открывает чат. Разбираем установку на Windows, Mac и Linux, восемь основных команд, проверку видеокарты через ollama ps, где лежат модели и как отключить облако, на примере Nemotron 3.5 Bolt E2B.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/ollama-kak-polzovatsya-komandy.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для создания песен по тексту: что умеет ACE Music в Runway</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Нейросеть для создания песен по тексту делает трек с вокалом по описанию и вашим стихам. Разбираем ACE Music v1, которая 16 декабря 2026 года вышла в Runway: как разметить текст, длина до шести минут, MIDI и ноты, русский язык и что сказано в условиях Runway о правах на результат.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png" type="image/png"/>
 </item>
 </channel>
 </rss>
