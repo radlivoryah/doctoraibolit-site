@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Заработок на ИИ-мультиках: можно ли заработать и что проверить до старта</title>
+<link>https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Заработать на ИИ-мультиках можно, но доход не гарантирован: платят за зрителей, заказ или продукт. Условия YouTube, VK Видео, Rutube и Дзена, права на героев, налог, реклама и формула, по которой считают свой доход.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/zarabotok-na-ii-multikah.png" type="image/png"/>
+</item>
+<item>
 <title>Qwen 4: что это за нейросеть и какой компьютер нужен</title>
 <link>https://khairovmultiverse.com/blog/qwen-4-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/qwen-4-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Model Hardware Standard (MHS) это общий язык, через который ИИ-агент находит прибор, робота или датчик и управляет им в пределах, заданных владельцем. 16.12.2026 Arm стала соразработчиком вместе с Anthropic и HHMI Janelia. Что объявлено, как это связано с MCP и где граница безопасности.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/model-hardware-standard-ii-agent-ustroystva.png" type="image/png"/>
-</item>
-<item>
-<title>Ollama: как пользоваться и какие команды нужны новичку</title>
-<link>https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/ollama-kak-polzovatsya-komandy.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Ollama запускает открытые нейросети на вашем компьютере: ollama run скачивает модель и открывает чат. Разбираем установку на Windows, Mac и Linux, восемь основных команд, проверку видеокарты через ollama ps, где лежат модели и как отключить облако, на примере Nemotron 3.5 Bolt E2B.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/ollama-kak-polzovatsya-komandy.png" type="image/png"/>
 </item>
 </channel>
 </rss>
