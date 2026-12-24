@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Верификация в Claude: зачем просят документ и что проверить</title>
+<meta name="description" content="Claude может попросить документ и селфи: проверка личности описана в официальной справке, данные собирает партнер Persona. Разбираем, какой документ подойдет, куда уйдет паспорт, как узнать подделку и что с Россией." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-24" />
+<meta name="updated" content="2026-12-24" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/verifikaciya-claude.html" />
+<meta property="og:title" content="Claude просит паспорт: что проверить до отправки" />
+<meta property="og:description" content="Кто получит фото документа, чего справка не говорит и как узнать поддельный запрос." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/verifikaciya-claude.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/verifikaciya-claude.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-24" />
+<meta property="article:modified_time" content="2026-12-24" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/verifikaciya-claude.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/verifikaciya-claude.html#article",
+   "headline": "Верификация в Claude: зачем просят документ и что проверить",
+   "description": "Claude может попросить документ и селфи: проверка личности описана в официальной справке, данные собирает партнер Persona. Разбираем, какой документ подойдет, куда уйдет паспорт, как узнать подделку и что с Россией.",
+   "image": "https://khairovmultiverse.com/blog/img/verifikaciya-claude.png",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/verifikaciya-claude.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Верификация в Claude: зачем просят документ и что проверить",
+     "item": "https://khairovmultiverse.com/blog/verifikaciya-claude.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Верификация в Claude обязательна для всех?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Подтверждение телефона обязательно для всех новых пользователей. Документ, по справке, просят в отдельных случаях: при доступе к некоторым возможностям, при плановых проверках и по мерам безопасности. Полного списка случаев компания не публикует."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли отправить скан или фото паспорта из галереи?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Копии, сканы, скриншоты и фото с фотографии справка не принимает, нужен физический документ в руках. Про заранее сделанный снимок самого оригинала там прямо не сказано, поэтому снимайте тогда, когда об этом попросят на экране."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Подходит ли российский паспорт для верификации Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Справка этого не уточняет: сказано, что подходят документы большинства стран, без перечня. При этом самой России в списке поддерживаемых стран нет, и это отдельное ограничение."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как подтвердить номер телефона в Claude, если код не приходит?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Подождите пять минут, нажмите «Try again» и проверьте номер. Если снова ошибка, справка советует другой номер. Он должен принимать СМС и относиться к поддерживаемой стране. Чужие номера и сервисы приема СМС не берите."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько хранится документ после проверки?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для проверки личности точный срок в справке не назван, его определяет Anthropic. Для проверки возраста сказано, что партнер удаляет селфи и документ после нее. Запрос об удалении отправляют на privacy@anthropic.com."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Проверку прошел, а аккаунт заблокировали. Почему?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Справка объясняет, что причины бывают разные, в том числе повторные нарушения правил или условий. Войдите в заблокированный аккаунт на claude.ai и заполните форму апелляции. Результат никто не гарантирует."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>15</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>52</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 24 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Верификация в Claude: зачем просят документ и что проверить</h1>
+        <p class="lede">Чем проверка личности отличается от кода из СМС, какие документы принимают, у кого останется фото паспорта и как не отдать его мошенникам.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/verifikaciya-claude.png" alt="Верификация в Claude: зачем просят документ и что проверить, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#kakie-proverki">Почта, телефон, возраст, документ</a></li>
+  <li><a href="#zachem">Почему просят документ</a></li>
+  <li><a href="#kak-proyti">Документы и порядок</a></li>
+  <li><a href="#dannye">Куда уйдет паспорт</a></li>
+  <li><a href="#moshenniki">Настоящий запрос или подделка</a></li>
+  <li><a href="#otkaz">Отказ, ошибка, блокировка</a></li>
+  <li><a href="#rossiya">Верификация и Россия</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Верификация в Claude это подтверждение личности: компания Anthropic может попросить фото документа и селфи с телефона. Просят, по справке, не всех, а в отдельных случаях: при доступе к некоторым возможностям, при плановых проверках и по требованиям безопасности. Документ собирает и хранит партнер, компания Persona. Прежде чем что-то снимать, закройте письмо или сообщение со ссылкой, сами откройте claude.ai и посмотрите, есть ли запрос внутри аккаунта.</p></div>
+
+        <p>Нейросеть, которой вы вчера правили письмо, сегодня просит паспорт. Насторожиться тут нормально. Такая проверка у Claude действительно существует, она описана в официальной справке и в политике конфиденциальности, но это не значит, что настоящим будет каждый запрос с логотипом Claude. Ниже то, что компания говорит сама, и отдельно то, о чем она молчит. Страницы открыты 24 декабря 2026 года. Сами мы проверку для статьи не проходили.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Номер телефона подтверждают все новые пользователи. Документ просят только в отдельных случаях.</li>
+          <li>Нужен физический документ с фото: паспорт, права или национальное удостоверение. Скан и скриншот не подойдут.</li>
+          <li>Компания пишет, что не обучает модели на данных проверки и не отдает их для рекламы.</li>
+          <li>Точный срок хранения документа справка не называет.</li>
+          <li>России в списке поддерживаемых стран нет, и проверка документа этого не меняет.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Anthropic</dt><dd>Американская компания, которая делает Claude. Правила проверки устанавливает она.</dd>
+          <dt>Persona</dt><dd>Партнер, через которого проходит проверка. У него лежат фото документа и селфи.</dd>
+          <dt>Контролер данных</dt><dd>Тот, кто решает, как используют данные и сколько их хранят. Здесь это Anthropic.</dd>
+          <dt>Апелляция</dt><dd>Просьба пересмотреть блокировку аккаунта. Подается через форму после входа.</dd>
+        </dl>
+
+        <h2 id="kakie-proverki" data-short="Почта, телефон, возраст, документ">Верификация Claude: чем отличаются почта, телефон, возраст и документ?</h2>
+        <p>Это четыре разные проверки, и паспорт нужен не в каждой. Сначала поймите, какую именно просят у вас.</p>
+        <table>
+          <thead><tr><th>Проверка</th><th>Когда</th><th>Что просят</th></tr></thead>
+          <tbody>
+            <tr><td>Почта</td><td>При входе по адресу почты</td><td>Открыть ссылку из письма, на другом устройстве еще и ввести код</td></tr>
+            <tr><td>Телефон</td><td>При создании аккаунта</td><td>Шесть цифр из СМС</td></tr>
+            <tr><td>Возраст</td><td>Если система заподозрила, что вам нет 18</td><td>Селфи для оценки возраста, документ или приложение Yoti</td></tr>
+            <tr><td>Личность</td><td>В отдельных случаях, на усмотрение компании</td><td>Документ с фото, могут попросить живое селфи</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По справке Claude: вход, подтверждение телефона, проверка возраста, проверка личности.</p>
+        <p><b>Как подтвердить номер телефона в Claude.</b> Введите номер, дождитесь СМС и впишите код. Если за пять минут он не пришел, нажмите «Try again» и проверьте цифры. Подходят только номера из поддерживаемых стран, а виртуальные, городские и созданные в приложениях не принимаются. Пропустить этот шаг нельзя, сменить подтвержденный номер тоже, и на один номер приходится не больше трех аккаунтов.</p>
+        <p>Есть еще двухэтапный вход: код из СМС при каждом входе. Его вы включаете сами, к проверке личности он не относится.</p>
+
+        <h2 id="zachem" data-short="Почему просят документ">Почему Claude просит документ?</h2>
+        <p>Справка называет три причины: предотвращать злоупотребления, следить за соблюдением правил использования и выполнять требования закона. Запрос может появиться при доступе к некоторым возможностям, в ходе плановой проверки или из-за других мер безопасности.</p>
+        <p>Дальше начинается то, чего справка не объясняет. Какие именно возможности требуют документа, по каким признакам выбирают аккаунт и какой закон имеется в виду, там не сказано. Узнать точную причину своего случая можно попробовать через <a href="https://claude.com/form/identity-verification-help" rel="nofollow noopener" target="_blank">форму помощи по проверке</a>, но обещания раскрыть ее мы не нашли.</p>
+        <p>Законно ли это? Политика конфиденциальности прямо предусматривает, что компания может попросить подтвердить возраст или личность. Оценить запрос по законам вашей страны может юрист, мы этого не делаем.</p>
+
+<!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=verifikaciya-claude" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=verifikaciya-claude" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kak-proyti" data-short="Документы и порядок">Как пройти верификацию в Claude и какой документ подойдет?</h2>
+        <p>Понадобятся сам документ в руках и телефон с камерой. Справка просит оригинал, выданный государством: читаемый, целый, не просроченный и с вашей фотографией.</p>
+        <table>
+          <thead><tr><th>Подходит</th><th>Не подходит</th></tr></thead>
+          <tbody>
+            <tr><td>Паспорт</td><td>Копия, скан, скриншот, фото с фотографии</td></tr>
+            <tr><td>Водительские права</td><td>Электронный документ в телефоне</td></tr>
+            <tr><td>Национальное удостоверение личности</td><td>Студенческий, пропуск, банковская карта, временное бумажное удостоверение</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: справка Claude о проверке личности, редакция от 11 августа 2026 года.</p>
+        <p>Подходит ли российский паспорт, справка не уточняет. Там сказано, что принимаются документы «большинства стран», а перечня нет. Сколько занимает проверка, тоже не указано.</p>
+        <ol class="steps">
+          <li>Откройте claude.ai сами и найдите запрос внутри аккаунта.</li>
+          <li>Прочтите, что именно просят: номер, возраст или личность.</li>
+          <li>Возьмите оригинал документа, проверьте срок действия и включите хороший свет.</li>
+          <li>Следуйте шагам на экране и снимайте тогда, когда об этом попросят.</li>
+          <li>Не получилось: переснимите при лучшем свете или возьмите другой государственный документ с фото. Попыток дают несколько.</li>
+          <li>Попытки кончились: напишите через <a href="https://claude.com/form/identity-verification-help" rel="nofollow noopener" target="_blank">ту же форму помощи</a>.</li>
+        </ol>
+        <p>Проверяют и организации. У них дополнительно спросят юридическое название, адрес и регистрационный номер.</p>
+
+        <h2 id="dannye" data-short="Куда уйдет паспорт">Куда уйдет паспорт и кто его увидит?</h2>
+        <p>Фото документа и селфи попадут к Persona. Anthropic пишет, что у себя эти изображения не хранит, но может открыть записи на платформе партнера, например при разборе апелляции. Что еще обещает компания, коротко в нашем пересказе:</p>
+        <ul>
+          <li><b>Для чего.</b> Подтвердить, кто вы, и выполнить обязательства по закону и безопасности.</li>
+          <li><b>Для чего нет.</b> Данные проверки не идут на обучение моделей, в маркетинг и рекламу.</li>
+          <li><b>Кто еще.</b> Данные остаются между вами, Anthropic и партнерами по защите от мошенничества. Исключение: законные требования, на которые компания обязана ответить.</li>
+          <li><b>Защита.</b> Шифрование при передаче и хранении.</li>
+        </ul>
+        <p>Политика конфиденциальности описывает сам набор данных подробнее. В него, в зависимости от способа проверки, могут войти снимок документа, его номер, дата рождения, ваше фото или видео и шаблон геометрии лица, который в некоторых странах считается биометрией. Об этом стоит знать до съемки, а не после.</p>
+        <p>Со сроком хранения ясности меньше. Для проверки возраста справка обещает, что партнер удалит селфи и документ после проверки. Для проверки личности такой фразы нет: сказано только, что срок определяет Anthropic. Политику самой Persona нам открыть не удалось, поэтому пересказывать ее не будем.</p>
+        <p>Попросить об удалении можно письмом на privacy@anthropic.com. Права зависят от страны проживания, компания может запросить подтверждение личности и отказать, если для этого есть законное основание. Про чаты и обучение на них правила другие, мы разбирали их в сравнении <a href="/blog/claude-ili-chatgpt-chto-luchshe.html">Claude и ChatGPT</a>, а как с данными у китайского сервиса, есть в статье <a href="/blog/kimi-kak-polzovatsya.html#dannye">про Kimi</a>.</p>
+        <div class="callout callout-note"><p>Врачу: проверка личности не делает сервис местом для данных пациентов. Она подтверждает, кто вы, но не дает права передавать сервису сведения о пациентах.</p></div>
+
+        <h2 id="moshenniki" data-short="Настоящий запрос или подделка">Как отличить настоящий запрос от мошенников?</h2>
+        <p>Начинать не с письма, а с аккаунта. Откройте claude.ai, набрав адрес руками, и войдите. По одному письму нельзя понять, настоящий ли запрос. Но и поддельным его считать рано: ссылка на проверку возраста, по справке, приходит как раз в письме с уведомлением. Обещания, что любой запрос продублируют внутри аккаунта, мы в справке не нашли, поэтому при сомнении сначала спросите поддержку.</p>
+        <p>На что опереться по официальным страницам:</p>
+        <ul>
+          <li>партнером по проверке личности названа Persona, возраст проверяют Yoti или Persona;</li>
+          <li>адреса для писем о проверке справка отдельно не называет: письма для входа приходят с @mail.anthropic.com, но знакомый адрес отправителя еще не доказывает, что запрос документа настоящий;</li>
+          <li>поддержка отвечает письменно, телефонной поддержки у компании нет.</li>
+        </ul>
+        <p>Точный адрес страницы, на которой снимают документ, справка не приводит. Сомневаетесь в ссылке? Не загружайте ничего и спросите через форму на claude.com.</p>
+        <div class="callout callout-warn"><p>Теперь наш совет, уже не из справки. Никому не отправляйте фото паспорта, селфи с документом, код из СМС и ссылку для входа в мессенджере или ответным письмом. Имя отправителя подделать легко. Звонок «из службы безопасности Claude», оплата за проверку и просьба поторопиться это повод закончить разговор.</p></div>
+
+        <h2 id="otkaz" data-short="Отказ, ошибка, блокировка">Что делать, если не хочется отправлять документ или аккаунт заблокирован?</h2>
+        <p>Решать вам. Политика формулирует проверку как выбор пользователя («если вы решите ее пройти»), но что будет с аккаунтом после отказа, справка о проверке личности не говорит. С возрастом строже: пока его не подтвердите, пользоваться Claude не получится.</p>
+        <p>Пока думаете, сохраните свое. На сайте или в программе для компьютера откройте «Settings», затем «Privacy», и нажмите «Export data». Ссылка придет на почту и проживет 24 часа. Загруженные вами файлы в выгрузку не входят, их сохраняйте отдельно. Если вы собирали под себя <a href="/blog/navyki-skills-claude-chto-eto.html">навыки Claude</a>, держите копии и у себя.</p>
+        <p>Аккаунт заблокировали? Войдите в него на claude.ai: форма апелляции открывается только после входа. По справке, заблокированный пользователь может выгрузить данные и удалить аккаунт сам, хотя выгрузку могут ограничить в зависимости от нарушения. Срок ответа компания не называет и предупреждает, что сейчас отвечает дольше обычного.</p>
+        <div class="hl-frame"><p><b>Пройденная проверка не защищает от блокировки. Справка отдельно отвечает на вопрос, почему аккаунт закрыли уже после нее.</b></p></div>
+
+        <h2 id="rossiya" data-short="Верификация и Россия">Верификация Клод в России: что говорят правила?</h2>
+        <p>России в официальном списке поддерживаемых стран нет. Правила в редакции от 12 ноября 2026 года говорят прямо: любая страна вне списка не поддерживается, и это касается людей, которые физически в ней находятся. Номер телефона для регистрации тоже нужен из поддерживаемой страны.</p>
+        <p>Что из этого следует. Условия разрешают пользоваться сервисом только с соблюдением этого списка, а если компания считает, что условия нарушены, она может приостановить или прекратить доступ без предупреждения. Когда доступ прекращен из-за нарушения, деньги за подписку по условиям не возвращают. Создание аккаунта из неподдерживаемого места названо среди причин блокировки. Обещания, что документ снимет ограничение по стране, на этих страницах нет.</p>
+        <p>Чужой паспорт, купленный аккаунт, посредник, прием СМС на чужой номер, поддельные данные: так делать не стоит. Условия требуют давать верные сведения и запрещают передавать аккаунт другим, а правила использования запрещают обходить регистрацию и блокировку через другой аккаунт. Есть и простая житейская сторона: отдавая паспорт или код посреднику, вы доверяете их человеку, за которого никто не отвечает.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: Claude просит подтвердить личность</h2>
+        <ul class="checklist">
+          <li>Проверьте, есть ли ваша страна в официальном списке.</li>
+          <li>Откройте claude.ai сами, а не по ссылке из сообщения.</li>
+          <li>Найдите запрос внутри аккаунта и поймите, что просят: телефон, возраст или личность.</li>
+          <li>Прочитайте, что собирают и у кого это будет лежать.</li>
+          <li>Выгрузите нужные чаты, файлы сохраните отдельно.</li>
+          <li>Берите только свой документ: оригинал, целый и не просроченный.</li>
+          <li>Код из СМС и фото паспорта никому в переписке не отправляйте.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Сведения справочные, актуальны на 24 декабря 2026 года. Правила сервиса меняются, поэтому перед отправкой документа сверьте их на официальной странице. Это не юридическая консультация.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Верификация в Claude обязательна для всех?</summary><p>Подтверждение телефона обязательно для всех новых пользователей. Документ, по справке, просят в отдельных случаях: при доступе к некоторым возможностям, при плановых проверках и по мерам безопасности. Полного списка случаев компания не публикует.</p></details>
+        <details class="faq"><summary>Можно ли отправить скан или фото паспорта из галереи?</summary><p>Копии, сканы, скриншоты и фото с фотографии справка не принимает, нужен физический документ в руках. Про заранее сделанный снимок самого оригинала там прямо не сказано, поэтому снимайте тогда, когда об этом попросят на экране.</p></details>
+        <details class="faq"><summary>Подходит ли российский паспорт для верификации Claude?</summary><p>Справка этого не уточняет: сказано, что подходят документы большинства стран, без перечня. При этом самой России в списке поддерживаемых стран нет, и это отдельное ограничение.</p></details>
+        <details class="faq"><summary>Как подтвердить номер телефона в Claude, если код не приходит?</summary><p>Подождите пять минут, нажмите «Try again» и проверьте номер. Если снова ошибка, справка советует другой номер. Он должен принимать СМС и относиться к поддерживаемой стране. Чужие номера и сервисы приема СМС не берите.</p></details>
+        <details class="faq"><summary>Сколько хранится документ после проверки?</summary><p>Для проверки личности точный срок в справке не назван, его определяет Anthropic. Для проверки возраста сказано, что партнер удаляет селфи и документ после нее. Запрос об удалении отправляют на privacy@anthropic.com.</p></details>
+        <details class="faq"><summary>Проверку прошел, а аккаунт заблокировали. Почему?</summary><p>Справка объясняет, что причины бывают разные, в том числе повторные нарушения правил или условий. Войдите в заблокированный аккаунт на claude.ai и заполните форму апелляции. Результат никто не гарантирует.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://support.claude.com/en/articles/14328960-identity-verification-on-claude" rel="nofollow noopener" target="_blank">Справка Claude: Identity verification on Claude, 11 августа 2026</a></li>
+          <li><a href="https://support.claude.com/en/articles/15171100-age-assurance-on-claude" rel="nofollow noopener" target="_blank">Справка Claude: Age assurance on Claude, 20 ноября 2026</a></li>
+          <li><a href="https://support.claude.com/en/articles/8287232-verify-your-phone-number" rel="nofollow noopener" target="_blank">Справка Claude: Verify your phone number</a>; <a href="https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account" rel="nofollow noopener" target="_blank">Log in to your Claude account</a></li>
+          <li><a href="https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals" rel="nofollow noopener" target="_blank">Справка Claude: Safeguards warnings and appeals, 30 октября 2026</a>; <a href="https://support.claude.com/en/articles/9450526-export-your-claude-data" rel="nofollow noopener" target="_blank">Export your Claude data</a></li>
+          <li><a href="https://www.anthropic.com/legal/privacy" rel="nofollow noopener" target="_blank">Anthropic: Privacy Policy, действует с 10 декабря 2026</a></li>
+          <li><a href="https://www.anthropic.com/legal/supported-regions" rel="nofollow noopener" target="_blank">Anthropic: Supported Regions Policy, действует с 12 ноября 2026</a>; <a href="https://www.anthropic.com/legal/consumer-terms" rel="nofollow noopener" target="_blank">Consumer Terms of Service</a>; <a href="https://www.anthropic.com/legal/aup" rel="nofollow noopener" target="_blank">Usage Policy</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="verifikaciya-claude" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/brauzer-s-ii-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Браузер с ИИ: что умеет, какой выбрать и что ему нельзя доверять</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-grafikov-i-diagramm.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/kimi-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kimi: что это за нейросеть и как ей пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=verifikaciya-claude" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=verifikaciya-claude" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=verifikaciya-claude" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#kakie-proverki" data-toc="kakie-proverki">2. Почта, телефон, возраст, документ</a></li>
+    <li><a href="#zachem" data-toc="zachem">3. Почему просят документ</a></li>
+    <li><a href="#kak-proyti" data-toc="kak-proyti">4. Документы и порядок</a></li>
+    <li><a href="#dannye" data-toc="dannye">5. Куда уйдет паспорт</a></li>
+    <li><a href="#moshenniki" data-toc="moshenniki">6. Настоящий запрос или подделка</a></li>
+    <li><a href="#otkaz" data-toc="otkaz">7. Отказ, ошибка, блокировка</a></li>
+    <li><a href="#rossiya" data-toc="rossiya">8. Верификация и Россия</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
