@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/nano-banana-3-chto-umeet.png" type="image/png"/>
 </item>
 <item>
+<title>Как сделать мультфильм с помощью нейросети: пошаговая инструкция</title>
+<link>https://khairovmultiverse.com/blog/kak-sdelat-multfilm-neyrosetyu.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-sdelat-multfilm-neyrosetyu.html</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Мультфильм нейросетью собирают из коротких кадров: сценарий, герой, раскадровка картинками, оживление, звук, монтаж. Разбираем, как сохранить одного героя, что дают бесплатно Алиса, ГигаЧат, Шедеврум, Google Flow и Kling, готовые запросы и права.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-sdelat-multfilm-neyrosetyu.png" type="image/png"/>
+</item>
+<item>
 <title>Gemini Live 1: что это, что умеет и как включить</title>
 <link>https://khairovmultiverse.com/blog/gemini-live-1-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-live-1-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Нейросеть для создания песен по тексту делает трек с вокалом по описанию и вашим стихам. Разбираем ACE Music v1, которая 16 декабря 2026 года вышла в Runway: как разметить текст, длина до шести минут, MIDI и ноты, русский язык и что сказано в условиях Runway о правах на результат.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-pesen-ace-music.png" type="image/png"/>
-</item>
-<item>
-<title>Mistral 5: что умеют нейросети Nano и Flash и можно ли их скачать</title>
-<link>https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/mistral-5-nano-flash-chto-umeyut.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Mistral 5 это открытые модели Nano (95 млрд параметров) и Flash (422 млрд), представленные 17 декабря 2026 года: текст и изображения, контекст 1 млн токенов. Разбираем, что они умеют, какие замеры публикует Mistral, какое железо нужно для запуска и что разрешает лицензия.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/mistral-5-nano-flash-chto-umeyut.png" type="image/png"/>
 </item>
 </channel>
 </rss>
