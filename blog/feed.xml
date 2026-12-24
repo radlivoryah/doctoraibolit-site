@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/nano-banana-3-chto-umeet.png" type="image/png"/>
 </item>
 <item>
+<title>Gemini Live 1: что это, что умеет и как включить</title>
+<link>https://khairovmultiverse.com/blog/gemini-live-1-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-live-1-chto-umeet.html</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Gemini Live 1 это голосовая модель Google, на которой теперь работает Gemini Live в телефоне. Чем она отличается от Duplex, как включить разговор, что с русским языком, Россией и записями голоса.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/gemini-live-1-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>Температура видеокарты: какая норма в играх и при работе с нейросетью</title>
 <link>https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/temperatura-videokarty-norma.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Mistral 5 это открытые модели Nano (95 млрд параметров) и Flash (422 млрд), представленные 17 декабря 2026 года: текст и изображения, контекст 1 млн токенов. Разбираем, что они умеют, какие замеры публикует Mistral, какое железо нужно для запуска и что разрешает лицензия.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/mistral-5-nano-flash-chto-umeyut.png" type="image/png"/>
-</item>
-<item>
-<title>Квантование модели нейросети: что это простыми словами</title>
-<link>https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kvantovanie-modeli-chto-eto.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Квантование модели это хранение весов нейросети в меньшем числе бит, чтобы она поместилась в память обычного компьютера. Разбираем, что значат 4 бита, 1 бит и буквы Q4_K в названии файла, сколько теряется в точности и как DeepSeek V4.1 Flash ужали с 515 до 250 ГБ.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kvantovanie-modeli-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
