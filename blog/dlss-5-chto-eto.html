@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DLSS 5: что это, какие видеокарты поддерживают и как включить</title>
+<meta name="description" content="DLSS 5 дорисовывает в играх свет и материалы нейросетью и официально работает на GeForce RTX 50. Разбираем дату выхода, игры, отличия от DLSS 4.5, таблицу видеокарт, включение по шагам и риск файлов «DLSS 5 скачать»." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-25" />
+<meta name="updated" content="2026-12-25" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/dlss-5-chto-eto.html" />
+<meta property="og:title" content="DLSS 5: кому она доступна и почему ее не надо «скачивать»" />
+<meta property="og:description" content="Какие видеокарты поддерживают, в каких играх уже есть, как включить и что скрыто в сноске под графиком NVIDIA." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/dlss-5-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/dlss-5-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-25" />
+<meta property="article:modified_time" content="2026-12-25" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/dlss-5-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/dlss-5-chto-eto.html#article",
+   "headline": "DLSS 5: что это, какие видеокарты поддерживают и как включить",
+   "description": "DLSS 5 дорисовывает в играх свет и материалы нейросетью и официально работает на GeForce RTX 50. Разбираем дату выхода, игры, отличия от DLSS 4.5, таблицу видеокарт, включение по шагам и риск файлов «DLSS 5 скачать».",
+   "image": "https://khairovmultiverse.com/blog/img/dlss-5-chto-eto.png",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/dlss-5-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "DLSS 5: что это, какие видеокарты поддерживают и как включить",
+     "item": "https://khairovmultiverse.com/blog/dlss-5-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Работает ли DLSS 5 на RTX 4060 и других картах RTX 40?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официально нет: в таблице NVIDIA на 25 декабря 2026 года функция отмечена только у RTX 50. В сентябре компания говорила, что планирует поработать над поддержкой RTX 40, но дату не назвала. Super Resolution и обычная генерация кадров на RTX 40 доступны."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "DLSS: что это в играх и надо ли включать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "DLSS это набор функций NVIDIA, где нейросеть помогает рисовать игру. Если кадров не хватает, начните с Super Resolution: NVIDIA рекомендует режим Quality для 1920x1080 и 2560x1440 и Performance для 4K. Если игра и так идет плавно и картинка нравится, включать что-то еще не обязательно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "DLSS 5 увеличивает FPS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сама нейронная отрисовка нет: она добавляет видеокарте работу ради света и материалов. Прибавить кадры могут Super Resolution и генерация кадров, которые можно включить вместе с ней. Поэтому большие числа в новостях NVIDIA относятся к нескольким функциям сразу."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как скачать DLSS 5 для Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Отдельно скачивать ее не нужно. Обновите драйвер через приложение NVIDIA или сайт NVIDIA, обновите игру с поддержкой DLSS 5 и включите Neural Rendering в ее настройках."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Безопасен ли DLSS 5 Swapper?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это сторонняя программа, в инструкциях NVIDIA ее нет, и оценить ее безопасность по открытым источникам статьи нельзя. Отдельная история: под видом установщика DLSS 5 раздавали троян, связь того архива со swapper в сообщении не указана. В сетевой игре подмена файлов может нарушить правила. Официальный путь один: игра с поддержкой и свежий драйвер."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли DLSS 5 на видеокартах AMD?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В таблице совместимости NVIDIA карт AMD нет, там перечислены только серии GeForce RTX. Если у вас Radeon, смотрите, какие способы масштабирования предлагает сама игра в настройках графики."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>16</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>57</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 25 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>DLSS 5: что это, какие видеокарты поддерживают и как включить</h1>
+        <p class="lede">DLSS 5 дорисовывает в играх свет и материалы нейросетью и официально работает на GeForce RTX 50. Разбираем дату выхода, игры, отличия от DLSS 4.5, таблицу видеокарт, включение по шагам и риск файлов «DLSS 5 скачать».</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/dlss-5-chto-eto.png" alt="DLSS 5: что это, какие видеокарты поддерживают и как включить, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это такое в играх</a></li>
+  <li><a href="#data-vyhoda">Дата выхода и игры</a></li>
+  <li><a href="#otlichiya">Что нового: отличия от DLSS 4 и 4.5</a></li>
+  <li><a href="#videokarty">Какие видеокарты поддерживают</a></li>
+  <li><a href="#kak-vklyuchit">Как установить и включить</a></li>
+  <li><a href="#skachat">Скачать, swapper и manager</a></li>
+  <li><a href="#menyat-li">Надо ли менять видеокарту</a></li>
+  <li><a href="#ne-govorit">Чего нет в новостях NVIDIA</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>DLSS 5 это новая часть семейства технологий NVIDIA для игр: нейросеть дорисовывает в готовом кадре свет, тени и вид материалов, например кожи, волос и ткани. Вышла она 3 сентября 2026 года вместе с игрой NBA 2K27. Официально работает на видеокартах GeForce RTX 50, в том числе в ноутбуках, а в части игр еще на компьютерах RTX Spark и в облаке GeForce NOW Ultimate. Скачивать ее на ПК отдельно не нужно: обновляете драйвер и игру, затем включаете в настройках игры пункт Neural Rendering. На RTX 40, 30 и 20 этой функции пока нет, но другие части DLSS там работают.</p></div>
+
+        <p>3 сентября 2026 года NVIDIA выпустила драйвер с поддержкой DLSS 5, и с тех пор вокруг названия выросла приличная путаница. Кто-то ждет прибавки кадров, кто-то ищет «скачать DLSS 5» и находит архив неизвестно от кого. Почти все сведения ниже взяты с официальных страниц NVIDIA и проверены на 25 декабря 2026 года, а где источник другой, он назван. Это разбор документов, а не собственный тест, поэтому впечатлений здесь не будет. Только то, что можно проверить по ссылкам.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>DLSS 5 меняет картинку, а не добавляет кадры. За кадры отвечают другие части DLSS.</li>
+          <li>По таблице NVIDIA функция есть только у серии GeForce RTX 50.</li>
+          <li>В официальном списке игр NVIDIA от 10 декабря 2026 года с ней четыре игры: NBA 2K27, Hogwarts Legacy, War Thunder и Where Winds Meet.</li>
+          <li>Включается она одним переключателем в настройках самой игры.</li>
+          <li>Отдельного установщика DLSS 5 для игроков в инструкциях NVIDIA нет. Под видом такого установщика уже распространяли троян.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>DLSS</dt><dd>Общее имя набора технологий NVIDIA, где нейросеть помогает видеокарте рисовать игру: повышает четкость, добавляет кадры, чистит картинку.</dd>
+          <dt>Neural Rendering</dt><dd>Полностью 3D-Guided Neural Rendering, нейронная отрисовка с опорой на трехмерную сцену. Это и есть новинка DLSS 5. В меню игр ищите короткое название: Neural Rendering или DLSS Neural Rendering.</dd>
+          <dt>Super Resolution</dt><dd>Игра рисует кадр в меньшем разрешении, а нейросеть собирает из него четкий большой. Видеокарте легче, поэтому кадров обычно становится больше.</dd>
+          <dt>Генерация кадров</dt><dd>Нейросеть вставляет свои кадры между теми, что нарисовала игра. Движение выглядит плавнее.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это такое в играх">DLSS 5: что это такое в играх?</h2>
+        <p>Это последний шаг отрисовки: игра уже нарисовала кадр, а нейросеть поверх него уточняет, как свет ложится на предметы. NVIDIA приводит примеры: свет просвечивает через ухо и волосы, под подбородком появляется четкая тень, у кожи возникает естественная глубина.</p>
+        <p>Главный страх понятен: а не перерисует ли нейросеть героя до неузнаваемости. NVIDIA отвечает, что модель привязана к кадру игры, на одинаковый вход дает одинаковый результат, а силу эффекта и участки, где он работает, задают разработчики. Игроку остается переключатель «вкл» и «выкл». Это слова производителя, и проверить их проще всего глазами: включили, посмотрели, выключили.</p>
+        <p>По словам NVIDIA, результат зависит от исходной картинки: чем точнее свет в самой игре (например, с трассировкой лучей), тем точнее итог.</p>
+
+        <h2 id="data-vyhoda" data-short="Дата выхода и игры">Дата выхода DLSS 5 и в каких играх она уже есть</h2>
+        <p>Показали DLSS 5 в марте 2026 года, а игрокам она стала доступна 3 сентября, вместе с NBA 2K27 (большая статья NVIDIA о ней датирована 1 сентября).</p>
+        <table>
+          <thead><tr><th>Игра</th><th>Когда появилась DLSS 5</th></tr></thead>
+          <tbody>
+            <tr><td>NBA 2K27</td><td>3 сентября 2026</td></tr>
+            <tr><td>Portal with RTX и демоверсия Half-Life 2 RTX</td><td>новость от 28 октября 2026</td></tr>
+            <tr><td>Hogwarts Legacy</td><td>5 ноября 2026</td></tr>
+            <tr><td>War Thunder</td><td>новость от 12 ноября 2026</td></tr>
+            <tr><td>Where Winds Meet</td><td>дата в анонсе 23 ноября, новость о выходе 24 ноября 2026</td></tr>
+            <tr><td>Atomic Heart: The CUBE</td><td>объявлена, дата выхода игры не названа</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: новости NVIDIA от 3 сентября, 28 октября, 5, 12 и 24 ноября и 10 декабря 2026 года.</p>
+        <p>Portal и Half-Life 2 получили функцию через RTX Remix, набор NVIDIA для переделки старых игр. В общем списке игр у них эта отметка не стоит, поэтому в разных местах вы встретите разное число.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=dlss-5-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=dlss-5-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="otlichiya" data-short="Что нового: отличия от DLSS 4 и 4.5">DLSS 5: что нового по сравнению с DLSS 4 и 4.5?</h2>
+        <p>Прежние версии в основном добывали кадры и четкость, а DLSS 5 занимается светом и материалами. Она не заменяет DLSS 4.5, а встает рядом: NVIDIA называет ее необязательной и независимой функцией, которую студия может включить вместе с остальными.</p>
+        <table>
+          <thead><tr><th>Версия</th><th>Что принесла</th><th>Для каких карт новинка</th></tr></thead>
+          <tbody>
+            <tr><td>DLSS 4 (представлена в январе 2025)</td><td>До трех дополнительных кадров на один обычный, новая модель для четкости картинки</td><td>Многокадровая генерация: RTX 50. Новая модель: все GeForce RTX</td></tr>
+            <tr><td>DLSS 4.5 (представлена в январе 2026)</td><td>Второе поколение модели для четкости, до пяти дополнительных кадров, автоматический подбор их числа</td><td>Четкость: все GeForce RTX. До пяти кадров и автоподбор: RTX 50</td></tr>
+            <tr><td>DLSS 5 (вышла в сентябре 2026)</td><td>Нейронная отрисовка света и материалов</td><td>RTX 50, RTX Spark, облако GeForce NOW Ultimate</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: статьи NVIDIA о DLSS 4, DLSS 4.5 и DLSS 5.</p>
+        <p>В октябре NVIDIA обновила саму модель. По ее данным, новая вдвое быстрее сентябрьской и в разрешении 4K занимает на 20% меньше видеопамяти.</p>
+
+        <h2 id="videokarty" data-short="Какие видеокарты поддерживают">Какие видеокарты поддерживают DLSS 5?</h2>
+        <p>Официально только GeForce RTX 50, настольные и ноутбучные. Но «нет DLSS 5» не значит «нет DLSS»: повышение четкости работает на всех сериях, начиная с RTX 20.</p>
+        <table>
+          <thead><tr><th>Функция</th><th>RTX 50</th><th>RTX 40</th><th>RTX 30</th><th>RTX 20</th></tr></thead>
+          <tbody>
+            <tr><td>Neural Rendering (DLSS 5)</td><td>да</td><td>нет</td><td>нет</td><td>нет</td></tr>
+            <tr><td>Динамическая многокадровая генерация</td><td>да</td><td>нет</td><td>нет</td><td>нет</td></tr>
+            <tr><td>Генерация кадров</td><td>да</td><td>да</td><td>нет</td><td>нет</td></tr>
+            <tr><td>Ray Reconstruction (чистая картинка при трассировке лучей)</td><td>да</td><td>да</td><td>да</td><td>да</td></tr>
+            <tr><td>Super Resolution (четкость и кадры)</td><td>да</td><td>да</td><td>да</td><td>да</td></tr>
+            <tr><td>DLAA (сглаживание краев)</td><td>да</td><td>да</td><td>да</td><td>да</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: раздел DLSS Supported Hardware на странице технологии NVIDIA, проверено 25 декабря 2026 года.</p>
+        <p>Кроме видеокарт есть еще два пути. RTX Spark это платформа NVIDIA для тонких ноутбуков и небольших компьютеров на Windows, DLSS 5 там появилась в октябре. GeForce NOW это облако: игра идет на чужом сервере, а к вам приходит видео, и для DLSS 5 NVIDIA называет тариф Ultimate.</p>
+        <p>Теперь про RTX 40, потому что об этом спрашивают чаще всего. В сентябре издание Notebookcheck привело заявление NVIDIA: когда RTX 50 будет настроена полнее, компания планирует поработать над официальной поддержкой RTX 40. Даты нет. На 25 декабря в таблице NVIDIA у RTX 40 стоит прочерк, а про RTX 30 и RTX 20 обещаний я не нашел.</p>
+        <p>Не помните, что стоит в компьютере? Как посмотреть модель, описано в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">о характеристиках компьютера</a>.</p>
+
+        <h2 id="kak-vklyuchit" data-short="Как установить и включить">Как установить и включить DLSS 5?</h2>
+        <p>Отдельно устанавливать нечего. Нужны подходящая видеокарта, свежий драйвер (программа, через которую Windows и игры общаются с картой) и обновленная игра. Порядок по инструкциям NVIDIA такой:</p>
+        <ol class="steps">
+          <li>Проверьте, что карта из серии RTX 50, а игра с DLSS 5 уже вышла. Atomic Heart: The CUBE из списка выше пока только объявлена, а у Half-Life 2 RTX есть лишь демоверсия.</li>
+          <li>Установите свежий драйвер Game Ready из приложения NVIDIA или с сайта NVIDIA. Для NBA 2K27 в сентябре NVIDIA назвала версию 616.64, для других игр требования смотрите в новости об их обновлении.</li>
+          <li>Обновите игру там, где вы ее купили.</li>
+          <li>Откройте настройки графики. В NBA 2K27 это Video Settings и пункт DLSS Neural Rendering, в Hogwarts Legacy пункт называется Neural Rendering.</li>
+          <li>Включите его, а Super Resolution и генерацию кадров настройте отдельно, на свой вкус.</li>
+          <li>Сравните. В NBA 2K27 эффект переключается клавишей F9 прямо во время игры.</li>
+        </ol>
+        <div class="callout callout-note"><p>Приложение NVIDIA умеет обновлять DLSS во многих играх через раздел Graphics, пункты DLSS Override. Но в описании этих пунктов речь о четкости, генерации кадров и Ray Reconstruction. Neural Rendering среди них не названа, ее включают в самой игре.</p></div>
+
+        <h2 id="skachat" data-short="Скачать, swapper и manager">Можно ли скачать DLSS 5 отдельно: swapper, manager, GitHub?</h2>
+        <p>Официального «DLSS 5 для любой игры» нет. По описанию издания TechRadar, под словом swapper ходит сторонняя утилита: она подкладывает файлы технологии в игры, куда разработчик ее не добавлял. Что делает программа со словом manager в названии, по одному названию не понять. В инструкциях NVIDIA из списка источников таких программ нет.</p>
+        <p>Рисков здесь два.</p>
+        <p><b>Вместо программы приходит троян.</b> 11 декабря 2026 года издание Anti-Malware.ru со ссылкой на экспертов Solar 4RAYS (группа компаний «Солар») сообщило об архиве с поддельным установщиком DLSS 5. Человек запускает файл, на экране ничего не происходит, а в системе уже работает XWorm: он дает чужому человеку управлять компьютером, перехватывает пароли и снимает экран. По словам исследователей, такое нередко раздают через GitHub и SourceForge, и ссылки попадают прямо в поиск. Знакомое название сайта ничего не гарантирует.</p>
+        <p><b>Можно потерять аккаунт в сетевой игре.</b> Лицензия Gaijin, издателя War Thunder, запрещает программы, которые меняют игру, и прямо называет неразрешенные модификации. За нарушение издатель может прекратить лицензию, а в правилах игры среди санкций названо и удаление аккаунта. Про swapper там отдельно ничего не сказано, и случаев блокировки именно за DLSS 5 найти не удалось. У других игр правила свои.</p>
+        <div class="callout callout-warn"><p>Уже запустили подозрительный «установщик»? Эксперты советуют отключить компьютер от интернета, провести полную проверку антивирусом и сменить важные пароли с другого, заведомо чистого устройства. И не отключайте антивирус по просьбе инструкции к моду.</p></div>
+
+        <h2 id="menyat-li" data-short="Надо ли менять видеокарту">Надо ли менять видеокарту ради DLSS 5?</h2>
+        <p>Сначала посчитайте игры. Функция есть в нескольких играх, и если ни в одну из них вы не играете, сегодня она вам ничего не даст, какая бы карта ни стояла. Дальше три вопроса себе:</p>
+        <ul>
+          <li>Чего не хватает: плавности или красоты? За плавность отвечают Super Resolution и генерация кадров, и часть этого, возможно, уже есть на вашей карте.</li>
+          <li>Видна ли вам разница? На сайте NVIDIA лежат сравнения «до» и «после». Только кадры для них выбирал производитель.</li>
+          <li>Горит ли? Поддержкой RTX 40 NVIDIA, по цитате в Notebookcheck, планирует заняться позже, без даты, так что рассчитывать на нее как на готовую нельзя.</li>
+        </ul>
+        <p>Если карта от AMD или Intel, в таблице совместимости DLSS ее нет: там только GeForce RTX. Другие способы масштабирования зависят от конкретной игры, ищите их в настройках графики. А если карту выбираете не столько для игр, сколько для работы с нейросетями, там другие критерии, и про них есть <a href="/blog/videokarta-dlya-neyrosetey.html">отдельный разбор</a>.</p>
+        <div class="hl-frame"><p><b>Старая карта от выхода DLSS 5 хуже работать не стала. Она просто не получила одну новую функцию.</b></p></div>
+
+        <h2 id="ne-govorit" data-short="Чего нет в новостях NVIDIA">Чего нет в новостях NVIDIA о DLSS 5</h2>
+        <p>Главного для кошелька: сколько кадров забирает сама функция. В новостях есть красивые числа, но это измерения производителя, и сделаны они с несколькими функциями DLSS сразу.</p>
+        <p>Пример. Для NBA 2K27 в разрешении 2560x1440 NVIDIA показывает 594 кадра в секунду на RTX 5090. Внизу графика мелко написано, что включены Super Resolution и генерация кадров 6X, то есть на один кадр игры приходится пять добавленных. Делим на шесть и получаем примерно 99 кадров, которые нарисовала сама игра. Это простая арифметика, а не данные NVIDIA, и сколько из них забирает Neural Rendering, по графику не узнать.</p>
+        <p>Чего еще я не нашел в этих материалах:</p>
+        <ul>
+          <li><b>Цена по скорости.</b> Сравнения «только Neural Rendering включена и выключена» с кадрами в секунду нет. NVIDIA пишет лишь, что октябрьская модель нагружает видеокарту вдвое меньше сентябрьской.</li>
+          <li><b>Видеопамять.</b> Сказано «на 20% меньше в 4K», но не сказано, сколько это в гигабайтах и какой минимум нужен.</li>
+          <li><b>Младшие карты.</b> Обещано, что в NBA 2K27 с DLSS 5, трассировкой лучей и настройками Ultra в разрешении 1920x1080 смогут играть «практически все» владельцы RTX 50. Кто не попал в это «практически», не уточняется.</li>
+          <li><b>Россия.</b> О доступности GeForce NOW Ultimate, драйверов и самих игр в России сведений в этих новостях нет.</li>
+        </ul>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: DLSS 5 без лишних трат и вирусов</h2>
+        <ul class="checklist">
+          <li>Посмотрите модель видеокарты: DLSS 5 официально работает на RTX 50.</li>
+          <li>Проверьте, есть ли в списке игра, в которую вы правда играете.</li>
+          <li>Драйвер берите только в приложении NVIDIA или на сайте NVIDIA.</li>
+          <li>Ищите в настройках игры пункт Neural Rendering и сравните картинку с ним и без него.</li>
+          <li>Архивы «DLSS 5 скачать» с незнакомых страниц не открывайте.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная, сведения проверены на дату выпуска, 25 декабря 2026 года.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Работает ли DLSS 5 на RTX 4060 и других картах RTX 40?</summary><p>Официально нет: в таблице NVIDIA на 25 декабря 2026 года функция отмечена только у RTX 50. В сентябре компания говорила, что планирует поработать над поддержкой RTX 40, но дату не назвала. Super Resolution и обычная генерация кадров на RTX 40 доступны.</p></details>
+        <details class="faq"><summary>DLSS: что это в играх и надо ли включать?</summary><p>DLSS это набор функций NVIDIA, где нейросеть помогает рисовать игру. Если кадров не хватает, начните с Super Resolution: NVIDIA рекомендует режим Quality для 1920x1080 и 2560x1440 и Performance для 4K. Если игра и так идет плавно и картинка нравится, включать что-то еще не обязательно.</p></details>
+        <details class="faq"><summary>DLSS 5 увеличивает FPS?</summary><p>Сама нейронная отрисовка нет: она добавляет видеокарте работу ради света и материалов. Прибавить кадры могут Super Resolution и генерация кадров, которые можно включить вместе с ней. Поэтому большие числа в новостях NVIDIA относятся к нескольким функциям сразу.</p></details>
+        <details class="faq"><summary>Как скачать DLSS 5 для Windows?</summary><p>Отдельно скачивать ее не нужно. Обновите драйвер через приложение NVIDIA или сайт NVIDIA, обновите игру с поддержкой DLSS 5 и включите Neural Rendering в ее настройках.</p></details>
+        <details class="faq"><summary>Безопасен ли DLSS 5 Swapper?</summary><p>Это сторонняя программа, в инструкциях NVIDIA ее нет, и оценить ее безопасность по открытым источникам статьи нельзя. Отдельная история: под видом установщика DLSS 5 раздавали троян, связь того архива со swapper в сообщении не указана. В сетевой игре подмена файлов может нарушить правила. Официальный путь один: игра с поддержкой и свежий драйвер.</p></details>
+        <details class="faq"><summary>Есть ли DLSS 5 на видеокартах AMD?</summary><p>В таблице совместимости NVIDIA карт AMD нет, там перечислены только серии GeForce RTX. Если у вас Radeon, смотрите, какие способы масштабирования предлагает сама игра в настройках графики.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>NVIDIA о DLSS 5: <a href="https://www.nvidia.com/en-us/geforce/news/dlss-5-3d-guided-neural-rendering/" rel="nofollow noopener" target="_blank">главная статья, 1 сентября 2026</a>, <a href="https://www.nvidia.com/en-us/geforce/news/nba-2k27-dlss-5-3d-guided-neural-rendering-geforce-game-ready-driver/" rel="nofollow noopener" target="_blank">драйвер для NBA 2K27, 3 сентября</a>, <a href="https://www.nvidia.com/en-us/geforce/news/dlss-5-faster-ai-model-hogwarts-legacy-rtx-spark-laptops/" rel="nofollow noopener" target="_blank">обновление модели, 13 октября</a></li>
+          <li>NVIDIA, совместимость и игры: <a href="https://www.nvidia.com/en-us/geforce/technologies/dlss/" rel="nofollow noopener" target="_blank">страница технологии DLSS с таблицей видеокарт</a>, <a href="https://www.nvidia.com/en-us/geforce/news/nvidia-rtx-games-engines-apps/" rel="nofollow noopener" target="_blank">список игр, обновлен 10 декабря 2026</a></li>
+          <li>NVIDIA об играх с DLSS 5: <a href="https://www.nvidia.com/en-us/geforce/news/remix-1-6-dlss-5-comfyui-2-0-minecraft-rtx-beta/" rel="nofollow noopener" target="_blank">Portal with RTX и Half-Life 2 RTX</a>, <a href="https://www.nvidia.com/en-us/geforce/news/hogwarts-legacy-war-thunder-dlss-5-3d-guided-neural-rendering/" rel="nofollow noopener" target="_blank">Hogwarts Legacy</a>, <a href="https://www.nvidia.com/en-us/geforce/news/war-thunder-dlss-5-3d-guided-neural-rendering-out-now/" rel="nofollow noopener" target="_blank">War Thunder</a>, <a href="https://www.nvidia.com/en-us/geforce/news/where-winds-meet-dlss-5-3d-guided-neural-rendering-out-now/" rel="nofollow noopener" target="_blank">Where Winds Meet</a>, <a href="https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/" rel="nofollow noopener" target="_blank">Atomic Heart: The CUBE</a></li>
+          <li>NVIDIA о прежних версиях: <a href="https://www.nvidia.com/en-us/geforce/news/dlss4-multi-frame-generation-ai-innovations/" rel="nofollow noopener" target="_blank">DLSS 4</a>, <a href="https://www.nvidia.com/en-us/geforce/news/dlss-4-5-dynamic-multi-frame-gen-6x-2nd-gen-transformer-super-res/" rel="nofollow noopener" target="_blank">DLSS 4.5</a></li>
+          <li>О планах на RTX 40: <a href="https://www.notebookcheck.net/Nvidia-confirms-DLSS-5-is-coming-to-RTX-40-series-GPUs-but-Ada-Lovelace-owners-have-no-release-date-yet.1388828.0.html" rel="nofollow noopener" target="_blank">Notebookcheck с цитатой NVIDIA</a></li>
+          <li>О рисках: <a href="https://www.anti-malware.ru/news/2026-12-11-111332/52362" rel="nofollow noopener" target="_blank">Anti-Malware.ru со ссылкой на Solar 4RAYS, поддельный установщик DLSS 5</a>, <a href="https://legal.gaijin.net/termsofservice" rel="nofollow noopener" target="_blank">условия и лицензия Gaijin</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="dlss-5-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/oplata-neyrosetey-iz-rossii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как оплатить нейросети из России: что работает и где теряют деньги</b></a>
+    <a class="rel" href="/blog/temperatura-videokarty-norma.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Температура видеокарты: какая норма в играх и при работе с нейросетью</b></a>
+    <a class="rel" href="/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</b></a>
+    <a class="rel" href="/blog/kimi-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kimi: что это за нейросеть и как ей пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=dlss-5-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=dlss-5-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=dlss-5-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это такое в играх</a></li>
+    <li><a href="#data-vyhoda" data-toc="data-vyhoda">3. Дата выхода и игры</a></li>
+    <li><a href="#otlichiya" data-toc="otlichiya">4. Что нового: отличия от DLSS 4 и 4.5</a></li>
+    <li><a href="#videokarty" data-toc="videokarty">5. Какие видеокарты поддерживают</a></li>
+    <li><a href="#kak-vklyuchit" data-toc="kak-vklyuchit">6. Как установить и включить</a></li>
+    <li><a href="#skachat" data-toc="skachat">7. Скачать, swapper и manager</a></li>
+    <li><a href="#menyat-li" data-toc="menyat-li">8. Надо ли менять видеокарту</a></li>
+    <li><a href="#ne-govorit" data-toc="ne-govorit">9. Чего нет в новостях NVIDIA</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

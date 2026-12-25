@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/glm-5-4-chto-umeet.png" type="image/png"/>
 </item>
 <item>
+<title>DLSS 5: что это, какие видеокарты поддерживают и как включить</title>
+<link>https://khairovmultiverse.com/blog/dlss-5-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/dlss-5-chto-eto.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>DLSS 5 дорисовывает в играх свет и материалы нейросетью и официально работает на GeForce RTX 50. Разбираем дату выхода, игры, отличия от DLSS 4.5, таблицу видеокарт, включение по шагам и риск файлов «DLSS 5 скачать».</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/dlss-5-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>Заработок на ИИ-мультиках: можно ли заработать и что проверить до старта</title>
 <link>https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Послушать текст бесплатно можно встроенными функциями Edge, iPhone и Android, а аудиофайл дают SpeechKit, SaluteSpeech, ElevenLabs и открытые Silero и Piper. Разбираем, где что бесплатно, как править ударения и почему чужой голос без согласия клонировать нельзя.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-ozvuchki-teksta.png" type="image/png"/>
-</item>
-<item>
-<title>Как включить камеру в ChatGPT: видео и показ экрана в GPT-Live-1.2</title>
-<link>https://khairovmultiverse.com/blog/kak-vklyuchit-kameru-v-chatgpt.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-vklyuchit-kameru-v-chatgpt.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Камера и показ экрана в ChatGPT работают в голосовом режиме на iPhone и Android с новой моделью GPT-Live-1.2, вышла 18.12.2026. Разбираем, на каких тарифах это есть, как включить, где модель ошибается и что не стоит показывать нейросети.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-vklyuchit-kameru-v-chatgpt.png" type="image/png"/>
 </item>
 </channel>
 </rss>
