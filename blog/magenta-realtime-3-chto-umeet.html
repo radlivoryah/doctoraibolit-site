@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать</title>
+<meta name="description" content="Magenta RealTime 3 это открытая модель Google DeepMind: она слушает вашу игру и подыгрывает на ходу. Какой Mac нужен, как попробовать по шагам, что с задержкой, вокалом и правами на музыку." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-25" />
+<meta name="updated" content="2026-12-25" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html" />
+<meta property="og:title" content="Нейросеть, которая не сочиняет за вас, а играет вместе с вами" />
+<meta property="og:description" content="Что умеет Magenta RealTime 3, на каком компьютере пойдет и кому лучше взять Suno или ACE Music." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/magenta-realtime-3-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-25" />
+<meta property="article:modified_time" content="2026-12-25" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/magenta-realtime-3-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html#article",
+   "headline": "Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать",
+   "description": "Magenta RealTime 3 это открытая модель Google DeepMind: она слушает вашу игру и подыгрывает на ходу. Какой Mac нужен, как попробовать по шагам, что с задержкой, вокалом и правами на музыку.",
+   "image": "https://khairovmultiverse.com/blog/img/magenta-realtime-3-chto-umeet.png",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать",
+     "item": "https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Magenta RealTime 3 бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Цены на странице модели нет: приложение, плагин и файлы выложены для скачивания, код и веса открыты. Подходящий компьютер нужен свой, и для живой игры это Mac с чипом Max от M2 или Pro от M3."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли Magenta RealTime 3 онлайн, без установки?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На официальных страницах 25 декабря 2026 года мы нашли приложение, плагин, код и видео, а версии для браузера не увидели. Посмотреть, как модель подыгрывает, можно в роликах на странице Google."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли она на Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Готового приложения для Windows нет, вопрос о нем на GitHub пока без ответа. Инструкция к третьей версии рассчитана на Mac с чипом Apple."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать с ней минусовку?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не в привычном смысле: убирать голос из готовой песни она не предназначена. Она добавляет к вашему звуку бас, барабаны или другие партии. Файл с партией модели приложение, судя по коду, сохраняет отдельно от вашей игры."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Умеет ли она петь по-русски?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Задать ей текст песни нельзя ни на русском, ни на другом языке: такого поля в описании нет. Google отмечает, что голосовые звуки иногда появляются, но обычно без слов. Свои стихи принимают Suno и ACE Music."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем Magenta RealTime 3 отличается от Magenta RealTime 2?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Второй версией управляют через MIDI, текст и примеры звука, третья слушает живой звук и подыгрывает ему. У второй есть малая модель для любого Mac с чипом Apple, третьей для живой игры нужен чип Pro или Max."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>16</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>56</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 25 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать</h1>
+        <p class="lede">Что умеет новая модель Google DeepMind, на каких Mac она успевает за живой игрой, с чего начать новичку и когда проще открыть Suno или ACE Music.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/magenta-realtime-3-chto-umeet.png" alt="Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-umeet">Что умеет</a></li>
+  <li><a href="#suno-ace">Отличие от Suno и ACE Music</a></li>
+  <li><a href="#kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-poprobovat">Как попробовать по шагам</a></li>
+  <li><a href="#zaderzhka">Есть ли задержка</a></li>
+  <li><a href="#prava">Лицензия и права на музыку</a></li>
+  <li><a href="#komu">Ограничения и кому подойдет</a></li>
+  <li><a href="#chek-list">Чек-лист перед загрузкой</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Magenta RealTime 3 это открытая музыкальная модель Google DeepMind, которая вышла 8 декабря 2026 года. Она слушает живой звук, гитару, голос или дорожку из музыкальной программы, и на ходу добавляет свою партию: бас, барабаны или другие инструменты. Песню со словами по запросу она не напишет. Готовое приложение есть для Mac с чипом Apple уровня Pro или Max, для Windows и телефона его на странице Google нет.</p></div>
+
+        <p>Обычная нейросеть для музыки работает как заказ в ателье: описали, подождали, получили трек. Здесь ближе к репетиции. Вы берете аккорд, программа его слышит и отвечает, вы ускорились, и она, по замыслу, тоже. Сведения взяты с официальных страниц 25 декабря 2026 года. Сами мы модель не запускали и о том, насколько хорошо она играет, судить не беремся.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Модель подыгрывает вашему звуку в реальном времени. Стиль задают словами или примером звука.</li>
+          <li>Текста песни и осмысленного пения не ждите: обучали ее в основном на инструментальной музыке.</li>
+          <li>Для живой игры Google указывает чипы Max начиная с M2 и Pro начиная с M3. Обычные чипы от M1 до M5 не подходят.</li>
+          <li>Терминал для первой пробы не нужен: есть приложение HelloA2A и плагин для музыкальных программ.</li>
+          <li>Онлайн-версии для браузера на страницах Google мы не нашли, но там есть видео с примерами.</li>
+          <li>Google пишет, что не претендует на права на вашу музыку, а отвечаете за нее вы.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Аккомпанемент</dt><dd>Сопровождение: то, что звучит вокруг главной партии и поддерживает ее.</dd>
+          <dt>Открытые веса</dt><dd>Файлы обученной модели, которые можно скачать и запускать у себя.</dd>
+          <dt>DAW</dt><dd>Программа для записи и сборки музыки на компьютере, например GarageBand, Logic Pro или Ableton Live.</dd>
+          <dt>Плагин</dt><dd>Дополнение, которое работает внутри такой программы, а не само по себе.</dd>
+          <dt>MIDI</dt><dd>Запись не звука, а нот: какую клавишу нажали, когда и как долго держали.</dd>
+        </dl>
+
+        <h2 id="chto-umeet" data-short="Что умеет">Что умеет Magenta RealTime 3?</h2>
+        <p>Главное умение одно: слушать и играть одновременно. Google называет ее моделью для живого аккомпанемента и пишет, что она подстраивается под изменения гармонии и ритма. На вход идет любой звук: инструмент, напетая мелодия, запись из программы. На выходе стереозвук.</p>
+        <ul>
+          <li><b>Роль.</b> Можно попросить бас, барабаны, «другое» или их сочетание. В приложении есть и вариант Auto, тогда модель решает сама.</li>
+          <li><b>Стиль.</b> Задается коротким описанием вроде flute (флейта) или звуковым примером. Примеры у Google английские, про русский в карточке модели ничего нет.</li>
+          <li><b>Слои.</b> К готовой музыке можно добавлять новые партии.</li>
+          <li><b>Зеркало.</b> Ручка Mirror заставляет модель ближе повторять то, что вы играете, но в выбранном звучании.</li>
+        </ul>
+        <p>Все считается на самом компьютере, поэтому после загрузки файлов можно играть без интернета. С предыдущими версиями проще сравнить в таблице.</p>
+        <table>
+          <thead><tr><th>Версия</th><th>Чем управляют</th><th>На чем работает вживую</th></tr></thead>
+          <tbody>
+            <tr><td>Первая Magenta RealTime</td><td>Текст и примеры звука</td><td>Мощный ускоритель: видеокарта или TPU</td></tr>
+            <tr><td>Magenta RealTime 2, июнь 2026</td><td>Текст, примеры звука и MIDI</td><td>Mac с чипом Apple, малая модель идет и на MacBook Air</td></tr>
+            <tr><td>Magenta RealTime 3, декабрь 2026</td><td>Живой звук, текст и примеры звука</td><td>Mac с чипом Pro или Max, модель одного размера</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По анонсам Magenta RealTime 2 и 3 и документации на GitHub, 25.12.2026.</p>
+        <p>Иными словами, второй версией вы управляли нотами с клавиатуры, а третья слушает сам звук. Тройка в названии не значит, что двойка устарела: для управления по MIDI и для живой игры на MacBook Air нужна она.</p>
+
+        <h2 id="suno-ace" data-short="Отличие от Suno и ACE Music">Чем она отличается от Suno и ACE Music?</h2>
+        <p>Suno и ACE Music выдают готовый трек, а Magenta RealTime 3 играет, пока играете вы. Это разные задачи, поэтому спор «что лучше» тут мало что дает.</p>
+        <table>
+          <thead><tr><th>Что нужно</th><th>Magenta RealTime 3</th><th>Suno и ACE Music</th></tr></thead>
+          <tbody>
+            <tr><td>Песня по описанию</td><td>Одного описания мало, нужен звук: игра, напев или запись</td><td>Да, это их основная работа</td></tr>
+            <tr><td>Вокал с вашим текстом</td><td>Задать слова нельзя, поля для них в описании нет</td><td>Да, оба сервиса принимают свои стихи</td></tr>
+            <tr><td>Ответ прямо во время игры</td><td>Да, ради этого она и сделана</td><td>В описаниях, которые мы открывали, такого режима нет</td></tr>
+            <tr><td>Где работает</td><td>На вашем Mac</td><td>Suno на своем сайте, ACE Music в Runway</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По страницам Google, Suno и Runway, 25.12.2026.</p>
+        <p>С напетой мелодией умеет работать и Suno: компания предлагает напеть мотив или записать рифф, а модель построит вокруг него целую композицию. Разница в том, что там вы сначала записываете, а потом ждете результат. Как делать песню по своим стихам, показано в <a href="/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html">разборе ACE Music</a>.</p>
+        <p>С вокалом есть тонкость. Google пишет, что при некоторых запросах модель издавала голосовые звуки, но обычно без слов. Так что какое-нибудь «а-а-а» услышать можно, а вот задать ей куплет не получится.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=magenta-realtime-3-chto-umeet" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=magenta-realtime-3-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен для Magenta RealTime 3?</h2>
+        <p>Для живой игры нужен Mac с чипом Apple, и далеко не любой. Посмотрите название чипа в меню Apple, пункт «Об этом Mac»: слово Pro или Max там важнее года выпуска.</p>
+        <table>
+          <thead><tr><th>Чип</th><th>Живая игра с третьей версией</th></tr></thead>
+          <tbody>
+            <tr><td>M2 Max и новее в серии Max</td><td>Да</td></tr>
+            <tr><td>M3 Pro и новее в серии Pro</td><td>Да</td></tr>
+            <tr><td>M1 Pro, M2 Pro, M1 Max</td><td>Нет, они ниже указанного порога</td></tr>
+            <tr><td>Обычные M1, M2, M3, M4, M5</td><td>Нет, в том числе в MacBook Air</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Требования со страницы Magenta RealTime 3, 25.12.2026.</p>
+        <p>В файлах приложения указана macOS 14 или новее. Сколько нужно оперативной памяти, Google на открытых страницах не пишет. Место на диске прикинуть можно: само приложение в архиве весит около 59 МБ, основной файл модели 2,7 ГБ, вспомогательные файлы в том же хранилище еще до полутора гигабайт. Вместе около 4,2 ГБ, но это наша сумма по размерам файлов, а не требование Google, и на распаковку нужен запас.</p>
+        <h3>А если Windows или видеокарта NVIDIA?</h3>
+        <p>Готового приложения для Windows нет. На вопрос о поддержке, заданный на GitHub 10 декабря, к 25 декабря никто не ответил. Общая страница проекта говорит, что модели можно запускать на видеокартах NVIDIA не в реальном времени, через библиотеку Python. Но инструкция именно к третьей версии описывает только вариант для чипов Apple, поэтому покупать под нее видеокарту мы бы не стали.</p>
+        <p>На Mac с обычным чипом Apple, в том числе на MacBook Air, остается обработка готовой записи: модель берет файл, не спеша считает и отдает новый. Это уже через терминал. Если выбираете ноутбук под разные нейросети, а не под одну эту, посмотрите <a href="/blog/noutbuk-dlya-raboty-s-ii.html">наш разбор ноутбуков</a>.</p>
+
+        <h2 id="kak-poprobovat" data-short="Как попробовать по шагам">Как попробовать Magenta RealTime 3 новичку?</h2>
+        <p>Самое простое начало вообще без установки: откройте <a href="https://magenta.withgoogle.com/mrt3" rel="nofollow noopener" target="_blank">страницу модели</a> и посмотрите короткие видео с гитарой, сменой ролей и ручкой Mirror. За пару минут станет ясно, ваше это или нет. Поиграть с ней прямо в браузере Google не предлагает.</p>
+        <p>Если Mac подходит, дальше нужно приложение HelloA2A. Терминал и музыкальная программа для него не требуются. Шаги собраны по странице Google, коду приложения и ответам разработчиков, сами мы их не проходили, так что мелочи на экране могут отличаться.</p>
+        <ol class="steps">
+          <li>На странице модели нажмите Download App. Рядом есть Download Plugin, он для тех, кто уже работает в DAW.</li>
+          <li>Распакуйте архив и откройте приложение. Оно предложит скачать модель, папку лучше оставить ту, что стоит по умолчанию.</li>
+          <li>Разрешите доступ к микрофону и наденьте наушники. Без них модель услышит из колонок саму себя.</li>
+          <li>Инструмента под рукой нет? Нажмите одну из кнопок Demo: в приложение вложены готовые записи.</li>
+          <li>Пройдите калибровку, если приложение ее предложит. Она измеряет задержку ваших наушников и микрофона, чтобы партия модели совпадала с игрой.</li>
+          <li>Выберите роль, например Bass, и готовый стиль из списка. Начните с простого: несколько аккордов по кругу в ровном темпе.</li>
+          <li>Дайте модели послушать. В приложении есть обратный отсчет перед ее вступлением, его длину можно менять.</li>
+        </ol>
+        <div class="callout callout-note"><p><b>Если модель не загружается.</b> Одному пользователю приложение написало, что файлы mrt3_base.mlxfn отсутствуют или неполные. Разработчик посоветовал выбрать папку Documents/Magenta/magenta-rt-v3/models, а не ту, что на уровень выше. Помогло.</p></div>
+        <p>Понравившийся кусок можно сохранить кнопкой Save audio. Судя по коду, получается три файла: ваша игра, партия модели и обе вместе, в левом и правом канале.</p>
+
+        <h2 id="zaderzhka" data-short="Есть ли задержка">Есть ли задержка звука?</h2>
+        <p>Есть, но модель пытается ее обогнать. Любому компьютеру нужно время, чтобы принять звук, посчитать и отдать ответ. Поэтому, как объясняет Google, модель учили предсказывать музыку на 320 миллисекунд вперед, это примерно треть секунды. Половина запаса уходит на расчеты, вторая половина остается на микрофон, наушники и звуковую карту.</p>
+        <p>Отсюда понятное следствие. Ровный ритм предсказать проще, чем внезапную остановку, и на резкую смену мгновенной реакции ждать не стоит. Это наш вывод из описания, а не замер. Если партия звучит невпопад, сначала повторите калибровку.</p>
+
+        <h2 id="prava" data-short="Лицензия и права на музыку">Кому принадлежит музыка и что разрешает лицензия?</h2>
+        <p>В карточке модели сказано прямо: Google не заявляет прав на то, что вы сгенерировали. Ответственность за результат и за то, как вы его используете, лежит на вас. Нельзя создавать то, что нарушает чужие права, в том числе авторские.</p>
+        <p>Код открыт по лицензии Apache 2.0, веса по Creative Commons Attribution 4.0. Вторая разрешает копировать и переделывать материал в любых целях, включая коммерческие, если указать автора, дать ссылку на лицензию и отметить изменения. Касается это самой модели, например когда вы выкладываете ее измененную копию. Отдельного требования подписывать готовый трек названием модели мы в карточке не нашли.</p>
+        <div class="hl-frame"><p><b>«Google не претендует» и «права точно ваши» это разные утверждения.</b></p></div>
+        <p>Первое написала компания, второе решает закон. В России автором признают человека, чьим творческим трудом создано произведение, это статья 1228 Гражданского кодекса. Как быть с партией, которую сыграла модель, заявление Google не решает, даже если мелодию сочинили вы. Если подаете в нее чужую песню, права ее автора никуда не исчезают. Это не юридическая консультация: перед продажей трека или работой по договору спросите юриста.</p>
+
+        <h2 id="komu" data-short="Ограничения и кому подойдет">Кому подойдет, а кому лучше взять другое?</h2>
+        <p>Больше всего от нее получит тот, кто уже хоть немного играет: модель отвечает на вашу музыку, а не заменяет ее. Вот о каких слабых местах пишет сам Google:</p>
+        <ul>
+          <li>Стили охвачены неравномерно. Для третьей версии компания ссылается на ограничения первой, а ту обучали в основном на западной инструментальной музыке.</li>
+          <li>Способа заранее задать форму песни, скажем куплет, припев и проигрыш, в анонсе нет. Google пишет, что надеется разработать такие средства.</li>
+          <li>Результатов оценки качества в карточке модели на 25 декабря нет: сказано, что они появятся в будущем техническом отчете.</li>
+        </ul>
+        <p>Теперь по людям:</p>
+        <ul>
+          <li><b>Музыканту</b> с подходящим Mac пробовать есть смысл: искать идеи, репетировать без группы. На сцену без долгих проверок мы бы ее не выпускали, хотя Google показывает выступление со скрипачом Чарльзом Янгом.</li>
+          <li><b>Блогеру</b> она пригодится, если он играет сам. Если нужен просто фон под ролик, это задача для сервисов, которые делают трек по описанию, вроде Suno или ACE Music. Можно ли ставить такой трек в видео, зависит от условий сервиса.</li>
+          <li><b>Родителю</b>, чей ребенок учится играть, это может быть веселой игрой в ансамбль рядом со взрослым. Учителем она не станет: разбора ошибок и уроков в описании нет.</li>
+          <li><b>Тем, кому нужна песня со своим текстом</b>, эта модель не подойдет, тут как раз случай Suno и ACE Music.</li>
+        </ul>
+        <p>И про Россию. На страницах модели, в карточке и на GitHub мы не нашли ни списка стран, ни обещания, что загрузка работает отовсюду. Возможность скачать файлы из России не проверяли.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист перед загрузкой">Чек-лист: что проверить перед загрузкой</h2>
+        <ul class="checklist">
+          <li>В названии чипа есть Max (от M2) или Pro (от M3).</li>
+          <li>Стоит macOS 14 или новее, на диске хватает места: по нашей оценке, скачать придется около 4,2 ГБ, и нужен запас на распаковку.</li>
+          <li>Приложение скачано со страницы magenta.withgoogle.com, а не с похожего сайта.</li>
+          <li>Есть наушники и микрофон, для электрогитары лучше аудиоинтерфейс.</li>
+          <li>Вам нужен партнер для игры, а не готовая песня.</li>
+          <li>Вы не подаете на вход чужую музыку, если собираетесь публиковать результат.</li>
+        </ul>
+        <div class="callout callout-legal"><p>Сведения справочные, актуальны на 25 декабря 2026 года. Требования, файлы и условия меняются, сверяйте их на страницах Google. Раздел о правах не заменяет консультацию юриста.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Magenta RealTime 3 бесплатная?</summary><p>Цены на странице модели нет: приложение, плагин и файлы выложены для скачивания, код и веса открыты. Подходящий компьютер нужен свой, и для живой игры это Mac с чипом Max от M2 или Pro от M3.</p></details>
+        <details class="faq"><summary>Есть ли Magenta RealTime 3 онлайн, без установки?</summary><p>На официальных страницах 25 декабря 2026 года мы нашли приложение, плагин, код и видео, а версии для браузера не увидели. Посмотреть, как модель подыгрывает, можно в роликах на странице Google.</p></details>
+        <details class="faq"><summary>Работает ли она на Windows?</summary><p>Готового приложения для Windows нет, вопрос о нем на GitHub пока без ответа. Инструкция к третьей версии рассчитана на Mac с чипом Apple.</p></details>
+        <details class="faq"><summary>Можно ли сделать с ней минусовку?</summary><p>Не в привычном смысле: убирать голос из готовой песни она не предназначена. Она добавляет к вашему звуку бас, барабаны или другие партии. Файл с партией модели приложение, судя по коду, сохраняет отдельно от вашей игры.</p></details>
+        <details class="faq"><summary>Умеет ли она петь по-русски?</summary><p>Задать ей текст песни нельзя ни на русском, ни на другом языке: такого поля в описании нет. Google отмечает, что голосовые звуки иногда появляются, но обычно без слов. Свои стихи принимают Suno и ACE Music.</p></details>
+        <details class="faq"><summary>Чем Magenta RealTime 3 отличается от Magenta RealTime 2?</summary><p>Второй версией управляют через MIDI, текст и примеры звука, третья слушает живой звук и подыгрывает ему. У второй есть малая модель для любого Mac с чипом Apple, третьей для живой игры нужен чип Pro или Max.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Google Magenta: <a href="https://magenta.withgoogle.com/magenta-realtime-3" rel="nofollow noopener" target="_blank">анонс Magenta RealTime 3, 8 декабря 2026</a>; <a href="https://magenta.withgoogle.com/mrt3" rel="nofollow noopener" target="_blank">приложение, плагин и требования</a>.</li>
+          <li>Hugging Face: <a href="https://huggingface.co/google/magenta-realtime-3" rel="nofollow noopener" target="_blank">карточка модели, условия и ограничения</a>; <a href="https://huggingface.co/google/magenta-realtime" rel="nofollow noopener" target="_blank">карточка первой версии</a>.</li>
+          <li>GitHub: <a href="https://github.com/magenta/magenta-realtime" rel="nofollow noopener" target="_blank">код и таблица устройств</a>; <a href="https://github.com/magenta/magenta-realtime/blob/main/docs/audio_to_audio.md" rel="nofollow noopener" target="_blank">инструкция к третьей версии</a>; <a href="https://github.com/magenta/magenta-realtime/issues/110" rel="nofollow noopener" target="_blank">ответ разработчика о папке</a>; <a href="https://github.com/magenta/magenta-realtime/issues/114" rel="nofollow noopener" target="_blank">вопрос о Windows</a>.</li>
+          <li>Предыдущая версия: <a href="https://magenta.withgoogle.com/magenta-realtime-2" rel="nofollow noopener" target="_blank">анонс Magenta RealTime 2, 4 июня 2026</a>.</li>
+          <li>Для сравнения и лицензии: <a href="https://suno.com/v6.1" rel="nofollow noopener" target="_blank">Suno v6.1</a>; <a href="https://help.suno.com/en/articles/2415873" rel="nofollow noopener" target="_blank">свои стихи в Suno</a>; <a href="https://runway.com/product/ace-music" rel="nofollow noopener" target="_blank">ACE Music в Runway</a>; <a href="https://creativecommons.org/licenses/by/4.0/deed.ru" rel="nofollow noopener" target="_blank">Creative Commons Attribution 4.0</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/61d6709b930465436b5adb0943843ed28ff5dd8e/" rel="nofollow noopener" target="_blank">статья 1228 ГК РФ</a>.</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="magenta-realtime-3-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/embeddingi-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 10 мин</span><b>Эмбеддинги: что это простыми словами и зачем они нейросетям</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=magenta-realtime-3-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=magenta-realtime-3-chto-umeet" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=magenta-realtime-3-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">2. Что умеет</a></li>
+    <li><a href="#suno-ace" data-toc="suno-ace">3. Отличие от Suno и ACE Music</a></li>
+    <li><a href="#kompyuter" data-toc="kompyuter">4. Какой компьютер нужен</a></li>
+    <li><a href="#kak-poprobovat" data-toc="kak-poprobovat">5. Как попробовать по шагам</a></li>
+    <li><a href="#zaderzhka" data-toc="zaderzhka">6. Есть ли задержка</a></li>
+    <li><a href="#prava" data-toc="prava">7. Лицензия и права на музыку</a></li>
+    <li><a href="#komu" data-toc="komu">8. Ограничения и кому подойдет</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист перед загрузкой</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

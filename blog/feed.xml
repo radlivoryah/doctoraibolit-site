@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/oplata-neyrosetey-iz-rossii.png" type="image/png"/>
 </item>
 <item>
+<title>Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать</title>
+<link>https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Magenta RealTime 3 это открытая модель Google DeepMind: она слушает вашу игру и подыгрывает на ходу. Какой Mac нужен, как попробовать по шагам, что с задержкой, вокалом и правами на музыку.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/magenta-realtime-3-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>GLM-5.4: что это за нейросеть и как ей пользоваться</title>
 <link>https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Камера и показ экрана в ChatGPT работают в голосовом режиме на iPhone и Android с новой моделью GPT-Live-1.2, вышла 18.12.2026. Разбираем, на каких тарифах это есть, как включить, где модель ошибается и что не стоит показывать нейросети.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-vklyuchit-kameru-v-chatgpt.png" type="image/png"/>
-</item>
-<item>
-<title>Голосовой ввод текста на компьютере: функция quick write в Claude</title>
-<link>https://khairovmultiverse.com/blog/golosovoy-vvod-teksta-na-kompyutere-claude.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/golosovoy-vvod-teksta-na-kompyutere-claude.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Голосовой ввод на компьютере теперь есть и у Claude: функция quick write (бета с 17.12.2026) печатает твою речь в почте, мессенджере или документе. Разбираем, как включить, какие клавиши, что уходит в облако и чем она отличается от диктовки Windows и Mac.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/golosovoy-vvod-teksta-na-kompyutere-claude.png" type="image/png"/>
 </item>
 </channel>
 </rss>
