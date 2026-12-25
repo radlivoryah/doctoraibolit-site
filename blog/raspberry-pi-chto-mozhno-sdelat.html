@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Raspberry Pi: что это, для чего используется и что можно сделать</title>
+<meta name="description" content="Raspberry Pi это компьютер размером с банковскую карту: на нем учатся, собирают умный дом и пробуют нейросети. Разбираем модели, установку системы по шагам, шесть проектов, платы AI HAT+ и частые проблемы первой недели." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-25" />
+<meta name="updated" content="2026-12-25" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html" />
+<meta property="og:title" content="Подарили Raspberry Pi: с чего начать и что из нее выйдет" />
+<meta property="og:description" content="Какая модель у вас в коробке, как записать систему, какой проект выбрать первым и потянет ли плата нейросеть." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/raspberry-pi-chto-mozhno-sdelat.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-25" />
+<meta property="article:modified_time" content="2026-12-25" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/raspberry-pi-chto-mozhno-sdelat.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html#article",
+   "headline": "Raspberry Pi: что это, для чего используется и что можно сделать",
+   "description": "Raspberry Pi это компьютер размером с банковскую карту: на нем учатся, собирают умный дом и пробуют нейросети. Разбираем модели, установку системы по шагам, шесть проектов, платы AI HAT+ и частые проблемы первой недели.",
+   "image": "https://khairovmultiverse.com/blog/img/raspberry-pi-chto-mozhno-sdelat.png",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Raspberry Pi: что это, для чего используется и что можно сделать",
+     "item": "https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Raspberry Pi 5: что это и для чего?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это компьютер на одной плате с памятью от 1 до 16 ГБ, для рабочего стола, умного дома, камеры и небольших нейросетей. Платы AI HAT+ и AI HAT+ 2 сделаны именно для него."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой блок питания нужен для Raspberry Pi 5?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Разработчик рекомендует свой блок на 27 Вт с USB-C, который дает 5 В и 5 А. От 5 В и 3 А плата тоже работает, но на все USB-устройства остается 600 мА. Некачественный блок, по документации, может повредить данные на карте и вызвать сбои."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Подойдет ли Raspberry Pi 3 для Home Assistant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В инструкции Home Assistant для Raspberry Pi названы Pi 4 и Pi 5, причем с памятью от 2 ГБ. Pi 3 в этом списке нет. О других способах сделать умный дом на Pi 3 эта инструкция не говорит."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужна ли AI HAT+ 2, чтобы запустить нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не обязательно. Небольшие текстовые модели Pi 5 запускает и сама, через программу Ollama. AI HAT+ 2 запускает совместимые модели на себе, примерно до 6 миллиардов параметров, и освобождает процессор и память платы. Обычная AI HAT+ текстовые модели не поддерживает."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Raspberry Pi заменит обычный компьютер?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для сайтов, документов и видео может: разработчик называет ее настоящим компьютером. Но система там на основе Linux, поэтому заранее проверьте, есть ли для нее ваши программы."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>16</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>19</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>59</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 25 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Raspberry Pi: что это, для чего используется и что можно сделать</h1>
+        <p class="lede">Raspberry Pi это компьютер размером с банковскую карту: на нем учатся, собирают умный дом и пробуют нейросети. Разбираем модели, установку системы по шагам, шесть проектов, платы AI HAT+ и частые проблемы первой недели.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/raspberry-pi-chto-mozhno-sdelat.png" alt="Raspberry Pi: что это, для чего используется и что можно сделать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это и для чего</a></li>
+  <li><a href="#modeli">Модели и характеристики</a></li>
+  <li><a href="#ustanovka">Установка и первый запуск</a></li>
+  <li><a href="#proekty">Шесть проектов</a></li>
+  <li><a href="#neyroset">Нейросети: что реально</a></li>
+  <li><a href="#polomki">Поломки и безопасность</a></li>
+  <li><a href="#komu-ne-nuzhna">Кому не нужна</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Raspberry Pi это компьютер на одной плате размером примерно с банковскую карту. К нему подключают экран, клавиатуру и мышь, и он открывает сайты, документы и видео, а еще через контакты на плате включает светодиоды, читает датчики и, через дополнительную плату, управляет моторами. На нем делают учебный компьютер, умный дом, камеру, небольшого текстового ассистента. Сами на плате работают только небольшие нейросети, а в облачный сервис с нее можно зайти через интернет. Raspberry Pi Pico стоит отдельно: это плата с микроконтроллером, обычным компьютером она не станет.</p></div>
+
+        <p>25 декабря 2026 года команда Raspberry Pi опубликовала памятку для тех, кто нашел под елкой маленькую загадочную коробку: что делать в первый час, в первую неделю и дальше. Она короткая, поэтому ниже к ней добавлены официальная документация и инструкции самих проектов. Это разбор документов, а не тест.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Сначала посмотрите название на коробке. Pi 5, Pi 4, Zero 2 W и 500 это компьютеры, Pico 2 нет.</li>
+          <li>Систему записывает на карту бесплатная программа Raspberry Pi Imager. Все, что было на карте, она сотрет.</li>
+          <li>Молния на экране и случайные перезагрузки обычно означают слабое питание.</li>
+          <li>Для разговоров с нейросетью на самой плате разработчик советует Pi 5 с 8 ГБ памяти или больше.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Микроконтроллер</dt><dd>Маленькая микросхема, которая выполняет записанную в нее программу: мигает лампочкой, опрашивает датчик. Рабочего стола и браузера у нее нет.</dd>
+          <dt>GPIO</dt><dd>Ряд контактов на плате. Через них программа получает сигнал от кнопки или датчика и отправляет свой, например светодиоду.</dd>
+          <dt>Raspberry Pi OS</dt><dd>Система разработчика для этих плат. Основана на Debian, одной из версий Linux.</dd>
+          <dt>TOPS</dt><dd>Триллионы операций в секунду. Так измеряют скорость ускорителей для нейросетей.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и для чего">Raspberry Pi: что это и для чего используется?</h2>
+        <p>Это полноценный компьютер, у которого процессор, память и разъемы собраны на одной открытой плате. Pi 5 размером примерно 85 на 56 миллиметров, а подключить к нему можно даже два монитора 4K.</p>
+        <p>От обычного ПК он отличается тремя вещами. Система чаще всего живет на карте microSD. Память выбирают один раз при покупке, потом планку не добавить. И система другая, на основе Linux, а не привычная многим Windows, так что нужные вам программы сначала проверьте. Зато есть контакты GPIO, которых у ноутбука обычно не найти.</p>
+        <p>А вот Raspberry Pi Pico из другой семьи, хоть и с тем же именем. Linux на нем не работает, карту памяти в него не вставить: программу пишут на большом компьютере и загружают по кабелю. Для мигающей гирлянды в самый раз.</p>
+
+        <h2 id="modeli" data-short="Модели и характеристики">Raspberry Pi 5, 4, Zero, 500 и Pico: характеристики и различия</h2>
+        <p>Название модели решает почти все: какой нужен блок питания, какой кабель к экрану и какие проекты плата потянет.</p>
+        <table>
+          <thead><tr><th>Модель</th><th>Для чего подходит</th><th>Память</th><th>Рекомендованное питание</th></tr></thead>
+          <tbody>
+            <tr><td>Raspberry Pi 5</td><td>Рабочий стол, умный дом, камера, нейросети</td><td>1, 2, 4, 8 или 16 ГБ</td><td>5 В, 5 А (блок 27 Вт, USB-C)</td></tr>
+            <tr><td>Raspberry Pi 4 Model B</td><td>Рабочий стол, умный дом, камера</td><td>1, 2, 3, 4 или 8 ГБ</td><td>5 В, 3 А (блок 15 Вт, USB-C)</td></tr>
+            <tr><td>Raspberry Pi Zero 2 W</td><td>Маленькие устройства с Wi-Fi, часто без экрана</td><td>512 МБ</td><td>5 В, 2,5 А (блок 12,5 Вт, micro USB)</td></tr>
+            <tr><td>Raspberry Pi 500 и 500+</td><td>Компьютер в корпусе клавиатуры</td><td>8 ГБ у 500, 16 ГБ у 500+</td><td>5 В, 5 А (блок 27 Вт, USB-C)</td></tr>
+            <tr><td>Raspberry Pi Pico 2</td><td>Датчики, кнопки, светодиоды</td><td>520 КБ оперативной и 4 МБ флеш-памяти для программы</td><td>5 В через micro USB</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Raspberry Pi и описание платы Pico 2. Колонку «для чего» составили мы.</p>
+        <p>Pi 5 запустится и от блока на 3 А, но тогда всем USB-устройствам вместе достанется не больше 600 мА.</p>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=raspberry-pi-chto-mozhno-sdelat" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="ustanovka" data-short="Установка и первый запуск">Raspberry Pi: установка системы и первый запуск</h2>
+        <p>Проще всего с моделью 500+ и готовым набором: там система обычно уже записана. Для голой платы понадобятся карта microSD (для версии с рабочим столом разработчик советует от 32 ГБ), блок питания, клавиатура, мышь, экран и правильный кабель. У Pi 4, 5, 500 и 500+ разъем micro-HDMI, у Zero 2 W mini-HDMI.</p>
+        <ol class="steps">
+          <li>На другом компьютере (Windows, macOS или Linux) установите Raspberry Pi Imager и откройте его.</li>
+          <li>Выберите свою модель, затем систему. Рекомендованная стоит в списке первой.</li>
+          <li>Вставьте карту и выберите ее как место записи. Проверьте дважды: с выбранного диска сотрется все. Галочку «Exclude system drives» не снимайте, она прячет системный диск вашего компьютера.</li>
+          <li>Задайте имя пользователя, надежный пароль и Wi-Fi.</li>
+          <li>Нажмите Write и дождитесь не только записи, но и проверки.</li>
+          <li>Вставьте карту в плату, подключите экран, клавиатуру и мышь. Питание последним: по умолчанию плата включается сразу.</li>
+          <li>Подождите. Первый запуск может занять несколько минут, а обновление программ до получаса.</li>
+        </ol>
+        <p>Не нашли браузер? 30 ноября 2026 года разработчик сообщил, что убирает Chromium и Firefox из образов и предлагает установить один из них при первом запуске или позже. В документации для версии Full по-прежнему указаны оба браузера, а касается ли новость и ее, там не уточнено.</p>
+        <div class="callout callout-note"><p>Другого компьютера нет? Pi 4B, 400 и более новые модели умеют скачать Imager сами и записать систему на карту. Нужны экран, клавиатура и интернет по кабелю: через Wi-Fi этот способ не работает. Иногда сначала приходится обновить загрузчик.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=raspberry-pi-chto-mozhno-sdelat" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="proekty" data-short="Шесть проектов">Что можно сделать на Raspberry Pi 5 и других моделях?</h2>
+        <p>В памятке предлагают закончить до Нового года один проект, и мигающий светодиод засчитывается. Ниже шесть идей от простой к сложной, порядок наш.</p>
+        <table>
+          <thead><tr><th>Проект</th><th>Что понадобится</th><th>Где будет трудно</th></tr></thead>
+          <tbody>
+            <tr><td>1. Компьютер для учебы</td><td>Pi 4, Pi 5 или 500, экран, мышь, клавиатура</td><td>Привыкнуть к другой системе</td></tr>
+            <tr><td>2. Светодиод и кнопка с ребенком</td><td>Плата с контактами, светодиод, резистор, кнопка, провода</td><td>Не перепутать контакты</td></tr>
+            <tr><td>3. Блокировка рекламы, Pi-hole</td><td>От 512 МБ памяти и от 2 ГБ свободного места, для всей сети доступ к роутеру</td><td>Настройка роутера</td></tr>
+            <tr><td>4. Умный дом на Home Assistant</td><td>Pi 4 или Pi 5 от 2 ГБ, карта от 32 ГБ, лучше кабель к роутеру</td><td>Совместимость ламп и датчиков</td></tr>
+            <tr><td>5. Камера</td><td>Модуль камеры и шлейф под вашу модель</td><td>Шлейф, команды в терминале</td></tr>
+            <tr><td>6. Текстовый ассистент</td><td>Pi 5 от 8 ГБ и от 64 ГБ места</td><td>Терминал и скромные способности модели</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Raspberry Pi, Pi-hole и Home Assistant, глава об ассистенте в блоге Raspberry Pi. Колонка «где будет трудно» это наша оценка по инструкциям.</p>
+        <p><b>Светодиод.</b> В документации есть готовый пример на Python, меньше десяти строк. Резистор обязателен, он ограничивает ток. Мотор напрямую к контактам не подключают никогда, для него нужна отдельная схема управления.</p>
+        <p><b>Pi-hole.</b> Программа проверяет запросы адресов сайтов по спискам блокировки и часть рекламы отсекает, в том числе на телевизоре и в приложениях. Работает это для устройств, которые настроены обращаться к ней, а сколько она отсечет, зависит от списков. Если другой такой службы в сети нет, при выключенной плате сайты могут перестать открываться.</p>
+        <p><b>Умный дом.</b> По инструкции на карту записывают отдельную систему Home Assistant, и все прежнее с карты сотрется. На первый запуск советуют отвести около 20 минут, время зависит от интернета.</p>
+        <p><b>Камера.</b> У Pi 5 и Zero 2 W разъем меньше, чем у Pi 4, поэтому шлейф нужен другой. Есть и отдельная AI Camera: предметы в кадре она распознает сама, без дополнительной платы.</p>
+
+        <h2 id="neyroset" data-short="Нейросети: что реально">Нейросеть на Raspberry Pi: что реально, а что нет?</h2>
+        <p>В документации разобраны две задачи: находить в кадре предметы и людей (не узнавать, кто это) и запускать небольшие текстовые модели. В блоге Raspberry Pi написано, что даже Pi 4 с 4 ГБ справится с языковой моделью, «очень маленькой и ограниченной», а Pi 5 с 8 ГБ с моделями до 7 миллиардов параметров. Параметры это числа, в которых хранится все, чему модель научилась.</p>
+        <p>Для Pi 5 есть две платы расширения, ускорители с похожими именами. Умеют они разное.</p>
+        <table>
+          <thead><tr><th></th><th>AI HAT+</th><th>AI HAT+ 2</th></tr></thead>
+          <tbody>
+            <tr><td>Скорость</td><td>13 или 26 TOPS (расчеты INT8)</td><td>40 TOPS (расчеты INT4)</td></tr>
+            <tr><td>Память</td><td>Своей нет, берет у Pi 5</td><td>Своя, 8 ГБ</td></tr>
+            <tr><td>Предметы и люди в кадре</td><td>Да</td><td>Да</td></tr>
+            <tr><td>Текстовые модели</td><td>Не поддерживает</td><td>Да, примерно до 6 миллиардов параметров</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: документация Raspberry Pi, раздел об AI HAT.</p>
+        <p>INT8 и INT4 это запись чисел 8 и 4 битами, то есть показатели сняты в разных режимах. Поэтому 40 против 26 не значит «в полтора раза быстрее на той же задаче». Для распознавания понадобится еще и камера. Подробнее о таких ускорителях: <a href="/blog/npu-chto-eto-v-kompyutere.html">что такое NPU</a>.</p>
+        <p>На большие модели рассчитывать не стоит. ChatGPT в блоге Raspberry Pi назван онлайн-сервисом, а для самой платы там разбирают другие, небольшие модели, которые запускает программа Ollama. Обратиться к облаку с платы можно через браузер, если сам сервис доступен в вашем регионе и поддерживает этот браузер. Только считать будет чужой сервер, и ваш текст уйдет туда же. Как быть с личными файлами, разобрано <a href="/blog/kak-rabotat-s-neyrosetyu-na-svoem-kompyutere.html">в отдельной статье</a>.</p>
+        <p>У локальной модели, по описанию в блоге, свои ограничения: в интернет она не ходит, знает только то, что было до даты обучения, и может выдумывать. Замеров скорости в этих материалах нет.</p>
+
+        <h2 id="polomki" data-short="Поломки и безопасность">Что ломается в первую неделю и как не сжечь плату?</h2>
+        <p>Памятка разработчика описывает три частых случая:</p>
+        <ul>
+          <li><b>Молния на экране или случайные перезагрузки.</b> Обычно не хватает питания. Зарядка от телефона, скорее всего, не подойдет.</li>
+          <li><b>Нет картинки.</b> Если видеоразъемов два, возьмите ближний к питанию и дожмите кабель до конца.</li>
+          <li><b>Не загружается совсем.</b> Помогает заново записать систему через Imager, но программа сотрет с карты все. Если на ней есть нужные файлы без копии, сначала попробуйте другую, пустую карту.</li>
+        </ul>
+        <p>Теперь безопасность. Пароль придумайте надежный. Обновления разработчик советует ставить каждый день или хотя бы раз в неделю, в системе для этого есть значок. Рабочий стол по умолчанию открывается без пароля, и если к плате подходят чужие, автоматический вход лучше выключить. И не открывайте плату в интернет через настройки роутера: для удаленного входа у разработчика есть сервис Raspberry Pi Connect.</p>
+        <p>Сама плата боится статического электричества, влаги и металла под собой. Включенную не трогайте или держите только за края, на металлическую поверхность не кладите. Перед подключением камеры, платы расширения или проводов завершите работу системы и отсоедините кабель питания. Сигнальные контакты рассчитаны на 3,3 вольта. Рядом есть отдельные контакты питания на 5 вольт, и если подать эти 5 вольт на сигнальный контакт, плату можно испортить навсегда.</p>
+        <div class="callout callout-warn"><p>Самодельную схему сами к электросети не подключайте. Напряжение в розетке опасно для жизни, такую работу доверьте специалисту.</p></div>
+
+        <h2 id="komu-ne-nuzhna" data-short="Кому не нужна">Кому Raspberry Pi не нужна?</h2>
+        <p>Тем, кому нужен просто компьютер. У старого ноутбука уже есть экран, клавиатура и батарея, и если он справляется с документами и браузером, плата ничего не добавит. Для облачной нейросети хватит и телефона.</p>
+        <p>Даже для домашних проектов плата не единственный путь. Pi-hole, вопреки названию, работает на любом устройстве с поддерживаемой системой, а Home Assistant можно поставить в виртуальную машину. Если же цель серьезные модели дома, смотрите в сторону <a href="/blog/svoy-ii-server-doma.html">своего сервера</a>.</p>
+        <p>О продаже и доставке в Россию сведений в этих источниках нет.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первый вечер с Raspberry Pi</h2>
+        <ul class="checklist">
+          <li>Найдите точное название модели. Pico настраивают иначе.</li>
+          <li>Сверьте блок питания с таблицей, а кабель с разъемом на плате.</li>
+          <li>Система уже есть на карте или на встроенном SSD, как у 500+? Запись пропустите. Нет: сохраните с карты нужные файлы, проверьте в Imager, что выбрана именно она, и запишите систему, прежнее содержимое сотрется.</li>
+          <li>Проверьте, что задан надежный пароль, а после первого запуска установите обновления.</li>
+          <li>Перед тем как вынуть питание, выключите плату через меню Shutdown.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная, сведения проверены на дату выпуска, 25 декабря 2026 года.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Raspberry Pi 5: что это и для чего?</summary><p>Это компьютер на одной плате с памятью от 1 до 16 ГБ, для рабочего стола, умного дома, камеры и небольших нейросетей. Платы AI HAT+ и AI HAT+ 2 сделаны именно для него.</p></details>
+        <details class="faq"><summary>Какой блок питания нужен для Raspberry Pi 5?</summary><p>Разработчик рекомендует свой блок на 27 Вт с USB-C, который дает 5 В и 5 А. От 5 В и 3 А плата тоже работает, но на все USB-устройства остается 600 мА. Некачественный блок, по документации, может повредить данные на карте и вызвать сбои.</p></details>
+        <details class="faq"><summary>Подойдет ли Raspberry Pi 3 для Home Assistant?</summary><p>В инструкции Home Assistant для Raspberry Pi названы Pi 4 и Pi 5, причем с памятью от 2 ГБ. Pi 3 в этом списке нет. О других способах сделать умный дом на Pi 3 эта инструкция не говорит.</p></details>
+        <details class="faq"><summary>Нужна ли AI HAT+ 2, чтобы запустить нейросеть?</summary><p>Не обязательно. Небольшие текстовые модели Pi 5 запускает и сама, через программу Ollama. AI HAT+ 2 запускает совместимые модели на себе, примерно до 6 миллиардов параметров, и освобождает процессор и память платы. Обычная AI HAT+ текстовые модели не поддерживает.</p></details>
+        <details class="faq"><summary>Raspberry Pi заменит обычный компьютер?</summary><p>Для сайтов, документов и видео может: разработчик называет ее настоящим компьютером. Но система там на основе Linux, поэтому заранее проверьте, есть ли для нее ваши программы.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Raspberry Pi, <a href="https://www.raspberrypi.com/news/feed/" rel="nofollow noopener" target="_blank">лента новостей</a>: памятка <a href="https://www.raspberrypi.com/news/unwrapped-a-raspberry-pi-heres-what-to-do-in-your-first-hour-week-and-beyond/" rel="nofollow noopener" target="_blank">«Unwrapped a Raspberry Pi? Here's what to do in your first hour, week, and beyond»</a> от 25 декабря 2026, <a href="https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/" rel="nofollow noopener" target="_blank">«Run a local LLM»</a> от 9 декабря, <a href="https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/" rel="nofollow noopener" target="_blank">«A new approach to Raspberry Pi OS releases»</a> от 30 ноября</li>
+          <li>Документация Raspberry Pi, первый запуск: <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/getting-started/setting-up.adoc" rel="nofollow noopener" target="_blank">что нужно и какое питание</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/getting-started/install.adoc" rel="nofollow noopener" target="_blank">установка системы</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/getting-started/configuring.adoc" rel="nofollow noopener" target="_blank">первая настройка</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/imager/network-install.adoc" rel="nofollow noopener" target="_blank">установка без второго компьютера</a></li>
+          <li>Документация Raspberry Pi, модели: <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/sbcs/sbc-models.adoc" rel="nofollow noopener" target="_blank">Pi 5 и Pi 4</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/zero/zero-models.adoc" rel="nofollow noopener" target="_blank">Zero 2 W</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/keyboard-computers/intro.adoc" rel="nofollow noopener" target="_blank">500 и 500+</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/microcontrollers/pico-series/about_pico.adoc" rel="nofollow noopener" target="_blank">Pico 2</a>, <a href="https://pip.raspberrypi.com/documents/RP-008299-DS" rel="nofollow noopener" target="_blank">описание платы Pico 2 (PDF)</a></li>
+          <li>Документация Raspberry Pi, нейросети и камера: <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/accessories/ai-hat-plus/about.adoc" rel="nofollow noopener" target="_blank">AI HAT+ и AI HAT+ 2</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/ai/getting-started.adoc" rel="nofollow noopener" target="_blank">запуск моделей</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/accessories/camera/ai-camera.adoc" rel="nofollow noopener" target="_blank">AI Camera</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/accessories/camera/install.adoc" rel="nofollow noopener" target="_blank">подключение камеры</a></li>
+          <li>Документация Raspberry Pi, безопасность: <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc" rel="nofollow noopener" target="_blank">питание</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc" rel="nofollow noopener" target="_blank">контакты GPIO</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/os/using-gpio.adoc" rel="nofollow noopener" target="_blank">пример со светодиодом</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/os/updating.adoc" rel="nofollow noopener" target="_blank">обновления</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/imager/os-customisation.adoc" rel="nofollow noopener" target="_blank">пароль</a>, <a href="https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/remote-access/raspberry-pi-connect.adoc" rel="nofollow noopener" target="_blank">Raspberry Pi Connect</a>, <a href="https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf" rel="nofollow noopener" target="_blank">паспорт Pi 5 с предупреждениями (PDF)</a></li>
+          <li>Проекты: <a href="https://www.home-assistant.io/installation/raspberrypi/" rel="nofollow noopener" target="_blank">Home Assistant на Raspberry Pi</a>, Pi-hole: <a href="https://docs.pi-hole.net/" rel="nofollow noopener" target="_blank">обзор</a>, <a href="https://docs.pi-hole.net/main/prerequisites/" rel="nofollow noopener" target="_blank">требования</a> и <a href="https://docs.pi-hole.net/main/post-install/" rel="nofollow noopener" target="_blank">настройка роутера</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="raspberry-pi-chto-mozhno-sdelat" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/kak-sdelat-multfilm-neyrosetyu.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Как сделать мультфильм с помощью нейросети: пошаговая инструкция</b></a>
+    <a class="rel" href="/blog/cuda-chto-eto-v-videokarte.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое CUDA в видеокарте и нужна ли она для нейросетей</b></a>
+    <a class="rel" href="/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=raspberry-pi-chto-mozhno-sdelat" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=raspberry-pi-chto-mozhno-sdelat" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=raspberry-pi-chto-mozhno-sdelat" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и для чего</a></li>
+    <li><a href="#modeli" data-toc="modeli">3. Модели и характеристики</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">4. Установка и первый запуск</a></li>
+    <li><a href="#proekty" data-toc="proekty">5. Шесть проектов</a></li>
+    <li><a href="#neyroset" data-toc="neyroset">6. Нейросети: что реально</a></li>
+    <li><a href="#polomki" data-toc="polomki">7. Поломки и безопасность</a></li>
+    <li><a href="#komu-ne-nuzhna" data-toc="komu-ne-nuzhna">8. Кому не нужна</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

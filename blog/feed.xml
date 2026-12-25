@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Fri, 25 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Raspberry Pi: что это, для чего используется и что можно сделать</title>
+<link>https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Raspberry Pi это компьютер размером с банковскую карту: на нем учатся, собирают умный дом и пробуют нейросети. Разбираем модели, установку системы по шагам, шесть проектов, платы AI HAT+ и частые проблемы первой недели.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/raspberry-pi-chto-mozhno-sdelat.png" type="image/png"/>
+</item>
+<item>
 <title>Как оплатить нейросети из России: что работает и где теряют деньги</title>
 <link>https://khairovmultiverse.com/blog/oplata-neyrosetey-iz-rossii.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/oplata-neyrosetey-iz-rossii.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Популярные игры и LM Studio рекомендуют 16 ГБ оперативной памяти, поэтому это ориентир для нового компьютера в 2026 году. Разбираем требования Windows 11 и игр, как прикинуть память под модель нейросети и при чем тут видеопамять.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/skolko-operativnoy-pamyati-nuzhno-2026.png" type="image/png"/>
-</item>
-<item>
-<title>Промпт-инъекция: что это такое и как защититься, если пользуетесь ИИ-агентом</title>
-<link>https://khairovmultiverse.com/blog/prompt-inekciya-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/prompt-inekciya-chto-eto.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Промпт-инъекция это скрытая команда в письме, на сайте или в документе, которую нейросеть принимает за вашу. Разбираем по OWASP, NCSC, OpenAI и Anthropic, чем она опасна для ИИ-агентов, почему ее пока нельзя полностью закрыть и как снизить риск.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/prompt-inekciya-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
