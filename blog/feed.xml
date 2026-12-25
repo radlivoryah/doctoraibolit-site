@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/oplata-neyrosetey-iz-rossii.png" type="image/png"/>
 </item>
 <item>
+<title>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</title>
+<link>https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Muse Glimmer 1.5 это открытая нейросеть на 30 миллиардов параметров для работы без облака. Разработчик называет 24 ГБ видеопамяти или Mac с 32 ГБ. Размеры файлов, запуск, русский язык и слабые места.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/muse-glimmer-1-5-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать</title>
 <link>https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/magenta-realtime-3-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Для облачных нейросетей мощный ноутбук не нужен: считают серверы компании. Железо важно, если запускать модели у себя. Разбираем требования LM Studio и Ollama, видеокарту, Mac или Windows, зачем NPU и как проверить ноутбук перед покупкой.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/noutbuk-dlya-raboty-s-ii.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для озвучки текста: как озвучить текст на русском бесплатно</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-ozvuchki-teksta.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-ozvuchki-teksta.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Послушать текст бесплатно можно встроенными функциями Edge, iPhone и Android, а аудиофайл дают SpeechKit, SaluteSpeech, ElevenLabs и открытые Silero и Piper. Разбираем, где что бесплатно, как править ударения и почему чужой голос без согласия клонировать нельзя.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-ozvuchki-teksta.png" type="image/png"/>
 </item>
 </channel>
 </rss>

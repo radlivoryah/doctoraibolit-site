@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</title>
+<meta name="description" content="Muse Glimmer 1.5 это открытая нейросеть на 30 миллиардов параметров для работы без облака. Разработчик называет 24 ГБ видеопамяти или Mac с 32 ГБ. Размеры файлов, запуск, русский язык и слабые места." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-25" />
+<meta name="updated" content="2026-12-25" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html" />
+<meta property="og:title" content="Muse Glimmer 1.5: поместится ли она в ваш компьютер" />
+<meta property="og:description" content="Сколько весят файлы, хватит ли 24 ГБ, как поставить без терминала и где модель выдумывает." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/muse-glimmer-1-5-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-25" />
+<meta property="article:modified_time" content="2026-12-25" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/muse-glimmer-1-5-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html#article",
+   "headline": "Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен",
+   "description": "Muse Glimmer 1.5 это открытая нейросеть на 30 миллиардов параметров для работы без облака. Разработчик называет 24 ГБ видеопамяти или Mac с 32 ГБ. Размеры файлов, запуск, русский язык и слабые места.",
+   "image": "https://khairovmultiverse.com/blog/img/muse-glimmer-1-5-chto-umeet.png",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен",
+     "item": "https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Muse Glimmer 1.5 бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, файлы на Hugging Face открыты для скачивания без оплаты, лицензия Apache 2.0 при соблюдении ее условий разрешает и коммерческое использование. Облачные сервисы, которые запускают ее на своих серверах, могут брать деньги отдельно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пойдет ли Muse Glimmer 1.5 на ноутбуке с 16 ГБ памяти?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если 16 ГБ это вся память и отдельной видеокарты нет, скорее всего, нет: сжатая версия с модулем картинок весит 17,4 ГБ, без него около 15,7 ГБ, а память нужна еще системе и разговору. Это расчет, замеров на таком ноутбуке в источниках нет. Разработчик рассчитывает на видеокарту с 24 ГБ или Mac с 32 ГБ. Для 16 ГБ есть модели меньше."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить ее на Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, через LM Studio или Ollama: обе программы работают на Windows, и модель есть в обоих каталогах. Официальная muse-inference рассчитана на Mac с чипом Apple и Linux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Понимает ли Muse Glimmer 1.5 русский язык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Отдельной оценки русского разработчик не дает. В тесте с поручениями результат на других языках ниже, чем на английском, а карточка предупреждает, что проверены не все языки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли интернет для работы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для скачивания и обновлений нужен, дальше модель работает и без сети. Агенту с поиском в интернете сеть тоже нужна."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Умеет ли она рисовать картинки или делать видео?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. На вход она принимает текст, картинки и видео, а отвечает только текстом. Разбор видео работает не везде: в LM Studio он зависит от среды запуска, а у сборки в Ollama заявлены текст и картинки."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>16</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>58</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 25 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</h1>
+        <p class="lede">Muse Glimmer 1.5 это открытая нейросеть на 30 миллиардов параметров для работы без облака. Разработчик называет 24 ГБ видеопамяти или Mac с 32 ГБ. Размеры файлов, запуск, русский язык и слабые места.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/muse-glimmer-1-5-chto-umeet.png" alt="Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что это и чем отличается от 1.0</a></li>
+  <li><a href="#chto-umeet">Что умеет</a></li>
+  <li><a href="#kakoy-kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-zapustit">Как запустить</a></li>
+  <li><a href="#russkiy-dannye">Русский язык, цена и данные</a></li>
+  <li><a href="#slabye-mesta">Слабые места и замены</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Muse Glimmer 1.5 это нейросеть компании Meta*, которую можно скачать и запустить у себя, без облака и подписки. Сделана она прежде всего для программирования и многошаговых поручений, отвечает текстом, а принимает текст, картинки и видео (что из этого доступно, зависит от программы запуска). Разработчик рассчитывает сжатую версию на видеокарту с 24 ГБ памяти или на Mac с 32 ГБ. Ноутбука с 16 ГБ общей памяти, скорее всего, не хватит: файлы с модулем картинок занимают 17-19 ГБ.</p></div>
+
+        <p>Модель вышла 18 декабря 2026 года: этим днем датирован <a href="https://research.meta.ai/blog/muse-glimmer-1-5" rel="nofollow noopener" target="_blank">анонс разработчика</a>, и тогда же в репозитории на Hugging Face появилась запись о выпуске. Обещание работать на своем компьютере без облака звучит просто, но ноутбук ноутбуку рознь: все решают объем памяти и выбранная версия файла. Это разбор документов на 25 декабря 2026 года, а не тест, и там, где расчет наш, так и написано.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Файлы на Hugging Face открыты для скачивания без оплаты, лицензия Apache 2.0, коммерческое использование разрешено.</li>
+          <li>Сжатая версия вместе с модулем картинок весит 17,4 ГБ, полная 59,6 ГБ.</li>
+          <li>Модель есть в LM Studio (там можно без терминала) и в Ollama.</li>
+          <li>Русский язык в документах разработчика отдельно не упомянут.</li>
+          <li>В тесте на знание фактов у модели минус: неверных ответов больше, чем верных.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Параметры</dt><dd>Числа, из которых состоит обученная нейросеть. Здесь их около 29,6 миллиарда.</dd>
+          <dt>Токен</dt><dd>Кусочек текста: слово или его часть. Токенами меряют и длину разговора, и скорость ответа.</dd>
+          <dt>Контекст</dt><dd>Сколько токенов модель держит в поле зрения за раз: ваш вопрос, файлы, ее ответы.</dd>
+          <dt>Сжатие, или квантование</dt><dd>Числа модели записывают с меньшей точностью. Файл становится меньше, а ответы могут стать чуть хуже. Подробнее в статье <a href="/blog/kvantovanie-modeli-chto-eto.html">что такое квантование</a>.</dd>
+          <dt>Агент</dt><dd>Программа, где нейросеть не только отвечает, а сама делает шаги: открывает файлы, запускает команды, проверяет результат.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и чем отличается от 1.0">Что такое Muse Glimmer 30B и чем версия 1.5 отличается от первой?</h2>
+        <p>Это обновление августовской Muse Glimmer: размер и устройство прежние, а справляется она, по измерениям, заметно лучше.</p>
+        <table>
+          <thead><tr><th>Что сравниваем</th><th>Muse Glimmer 1.0</th><th>Muse Glimmer 1.5</th></tr></thead>
+          <tbody>
+            <tr><td>Выпуск</td><td>Август 2026</td><td>Декабрь 2026</td></tr>
+            <tr><td>Что принимает</td><td>Текст и картинки</td><td>Текст, картинки и видео</td></tr>
+            <tr><td>Контекст</td><td>От 131 тысячи токенов</td><td>Больше 1 миллиона токенов</td></tr>
+            <tr><td>Знания до</td><td>4 января 2026</td><td>28 февраля 2026</td></tr>
+            <tr><td>Общий индекс Artificial Analysis v5.0.2</td><td>6</td><td>34</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник таблицы: карточки обеих моделей на Hugging Face. Индекс измерен у 1.0 в режиме размышления high, у 1.5 в более глубоком xhigh.</p>
+        <p>Artificial Analysis это сторонняя компания, которая сравнивает нейросети, и цифру 34 разработчик взял у нее 4 декабря. На <a href="https://artificialanalysis.ai/models/muse-glimmer-1-5" rel="nofollow noopener" target="_blank">ее собственной странице</a> 25 декабря стоит уже 31: индекс обновили до версии 5.1.1, и напрямую эти два числа не сравнить. Медиана у открытых моделей размером от 4 до 40 миллиардов параметров там 17.</p>
+
+        <h2 id="chto-umeet" data-short="Что умеет">Что умеет локальная нейросеть для кодинга и поручений?</h2>
+        <p>Писать и чинить код, выполнять задачи из многих шагов, разбирать скриншоты, графики и документы. Пример разработчика: из таблицы на 271 строку модель собирает страницу личных финансов с учетом подписок.</p>
+        <p>Самый заметный скачок в таблице разработчика в программировании. В DeepSWE, где нужно внести правку в настоящий проект и ничего в нем не сломать, у 1.5 стоит 74,1 против 4,4 у первой версии и 63,0 у Qwen4-35B-A3B. Это внутренние прогоны самого разработчика. В OSWorld, где нейросеть работает с программами на экране, полностью выполнены 32,1% заданий. Лучше соседей по таблице, но две трети не доведены до конца.</p>
+        <p>Звук модель не понимает и не создает, картинок тоже не рисует. А если дать ей доступ к файлам и командам, карточка советует, чтобы необратимые действия подтверждал человек.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=muse-glimmer-1-5-chto-umeet" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=muse-glimmer-1-5-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kakoy-kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен для Muse Glimmer 1.5?</h2>
+        <p>Видеокарта с 24 ГБ памяти или Mac с 32 ГБ. Среди карт на 24 ГБ <a href="https://research.meta.ai/blog/muse-glimmer-1-5" rel="nofollow noopener" target="_blank">анонс</a> называет RTX 4090, RX 7900 XTX и Arc Pro B60, среди устройств на 32 ГБ RTX 5090 и Mac на M4 и M5.</p>
+        <table>
+          <thead><tr><th>Вариант</th><th>Размер файлов</th><th>Для чего, по словам разработчика</th><th>Что это значит дома (наш вывод)</th></tr></thead>
+          <tbody>
+            <tr><td>GGUF, сжатие INT4</td><td>17,4 ГБ с модулем картинок, еще 1,9 ГБ ускоритель</td><td>Mac на чипах Apple, видеокарты AMD, Intel и NVIDIA до серии RTX 50, процессоры</td><td>Основной вариант для домашнего ПК и Mac</td></tr>
+            <tr><td>NVFP4</td><td>17,4 ГБ, еще 1,9 ГБ ускоритель</td><td>Видеокарты NVIDIA Blackwell, например RTX 50</td><td>В RTX 5090 с 32 ГБ входит, в карту на 16 ГБ целиком нет</td></tr>
+            <tr><td>Полная, BF16</td><td>59,6 ГБ, еще 5,5 ГБ ускоритель</td><td>Исследования, дообучение, наилучшее качество</td><td>Не для обычного домашнего компьютера</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Размеры: списки файлов на Hugging Face и руководство по запуску, 25 декабря 2026 года. Ускоритель это маленькая модель-черновик, которая угадывает следующие токены, а большая их проверяет.</p>
+        <p>За сжатие платят точностью. По измерениям разработчика, в среднем 2,0% у INT4 и 1,3% у NVFP4.</p>
+        <p>К файлам прибавьте память на разговор. Для полного миллиона токенов разработчик называет около 22 ГиБ (гибибайт чуть больше гигабайта) вместе с самой моделью, если память разговора тоже сжата до 4 бит, и отдельно 2,5-3,5 ГиБ на вычисления. По нашему сложению это 24,3-25,6 ГиБ, больше, чем у карты на 24. Поэтому для таких карт в анонсе оговорка: 512 тысяч токенов или миллион, но с переносом модуля картинок на процессор.</p>
+        <p><strong>Обычный ноутбук.</strong> Если 16 ГБ это вся память и отдельной видеокарты нет, модели, по нашему расчету, скорее всего, не хватит места: файлы с модулем картинок больше всей памяти, а в ней еще система и браузер. Если памяти 32 ГБ, но видеокарта маленькая, часть модели может лежать в оперативной, однако документация Ollama для скорости советует этого избегать. Замеров для такого ноутбука в источниках нет.</p>
+        <div class="hl-frame"><p><b>«Помещается» не значит «работает быстро». Первое решает объем памяти, второе ее скорость и сам чип.</b></p></div>
+        <p>Скорость разработчик приводит только для мощного железа и с ускорителем: от 46 до 56 токенов в секунду на Apple M5 Max и примерно от 160 до 270 на RTX 5090, на длинном разговоре медленнее. Условный пример: в тестах Artificial Analysis модель тратила в среднем 66,2 тысячи токенов на задание вместе с размышлениями. При постоянных 50 токенах в секунду, а это округленная скорость M5 Max из другого теста, на такой ответ ушло бы около 22 минут, не считая чтения самого задания.</p>
+
+        <h2 id="kak-zapustit" data-short="Как запустить">Как запустить нейросеть на своем ПК: по шагам и без терминала</h2>
+        <p>Без терминала проще всего через LM Studio, обычную программу с окном для Windows, Mac на чипах Apple и Linux. Модель есть в <a href="https://lmstudio.ai/models/muse-glimmer-1.5" rel="nofollow noopener" target="_blank">ее каталоге</a>, загрузка 17,4 ГБ. Требования к памяти на самой странице расходятся: в одном месте минимум 17 ГБ, в другом 19 ГБ. Миллион токенов при таком минимуме не обещан.</p>
+        <ol class="steps">
+          <li>Проверьте память компьютера и установите последнюю версию LM Studio.</li>
+          <li>Откройте вкладку Discover, найдите Muse Glimmer 1.5 и скачайте.</li>
+          <li>На вкладке Chat выберите модель и дождитесь загрузки в память.</li>
+          <li>Начните с короткого вопроса. Если ответа ждать долго, снизьте глубину размышления (reasoning effort): по умолчанию стоит самая высокая, xhigh.</li>
+        </ol>
+        <p>В Ollama модель тоже есть, сборка на 19 ГБ принимает текст и картинки, запускает ее команда <code>ollama run muse-glimmer-1.5</code> (<a href="/blog/ollama-kak-polzovatsya-komandy.html">остальные команды Ollama</a>). Одна ловушка: по умолчанию контекст может оказаться коротким. На странице о контексте сказано, что при видеопамяти меньше 24 ГиБ это 4 тысячи токенов, от 24 ГиБ 32 тысячи, от 48 ГиБ 256 тысяч, а в ответах на частые вопросы названы 4096 без оговорок. Проверьте размер в своей установке. Для агентов и кода документация советует хотя бы 64 тысячи, и памяти на это уйдет больше.</p>
+        <p>Официальный путь разработчика идет через терминал и его программу <a href="https://github.com/meta-models/muse-inference" rel="nofollow noopener" target="_blank">muse-inference</a>. Нужен Mac на чипе Apple с macOS 26.2 или новее либо Linux с видеокартой NVIDIA или подходящей AMD, плюс Python от 3.11. Windows в требованиях не названа. Сначала готовят окружение по инструкции там же, потом три команды:</p>
+        <ol class="steps">
+          <li><code>uv pip install muse-inference</code> ставит программу (для AMD порядок другой, он описан там же).</li>
+          <li><code>muse-inference pull glimmer_1_5</code> скачивает модель. На Mac и NVIDIA это по умолчанию версия только для текста, для картинок нужен другой вариант.</li>
+          <li><code>muse-inference serve</code> запускает ее на вашем компьютере, дальше к ней подключают чат или агента.</li>
+        </ol>
+        <div class="callout callout-note"><p>Руководство по запуску в сторонних программах названо временным: их поддержку еще дорабатывают, и до этого разработчик просит не ждать лучшей скорости. Сама muse-inference тоже пока в предварительных выпусках.</p></div>
+
+        <h2 id="russkiy-dannye" data-short="Русский язык, цена и данные">Русский язык, цена и данные: что сказано в документах?</h2>
+        <p><strong>Русский.</strong> Отдельной оценки нет. Есть два общих многоязычных теста, оба прогнал сам разработчик. В первом, где агент выполняет поручения, на английском 84,0, а на десяти других языках вместе 73,0. Во втором, на 31 языке и с поиском в интернете, средний результат 74,9, а разрыв между лучшим и худшим языком 46,4. Результат по русскому не приведен. Карточка предупреждает, что проверены не все языки и вне основного набора качество может падать.</p>
+        <p><strong>Цена.</strong> Файлы открыты для скачивания без оплаты и заявки, лицензия Apache 2.0 при соблюдении ее условий допускает и коммерческую работу. По правилам использования модель не предназначена для людей младше 18 лет, запрещены, среди прочего, обман, спам и вредоносный код. Открывается ли страница модели из России, в этих документах не сказано, сведений нет.</p>
+        <p><strong>Ваши данные.</strong> Скачанная модель работает и без интернета. LM Studio пишет, что введенное в чат не покидает устройство, а сеть нужна для поиска моделей, загрузок и обновлений. Ollama заявляет, что при локальном запуске не видит запросов, но у нее есть и облачные модели, там запрос обрабатывает сервер. А если подключить агенту поиск в интернете, поисковые запросы уйдут наружу.</p>
+        <p><strong>На чем училась.</strong> По словам разработчика, на общедоступных данных, данных сторонних поставщиков и сведениях из продуктов и сервисов самой компании. Каких именно, карточка не раскрывает.</p>
+
+        <h2 id="slabye-mesta" data-short="Слабые места и замены">Где Muse Glimmer 1.5 ошибается и кому хватит другой модели?</h2>
+        <p>Слабое место: память на факты. В тесте AA-Omniscience у нее минус 5,9. Шкала там от -100 до 100: за верный ответ балл прибавляют, за выдуманный снимают, за честное «не знаю» не наказывают. Ноль значит, что верных и неверных поровну, то есть здесь неверных больше. У первой версии было -32,0, у Qwen4-35B-A3B 2,0. Измеряла Artificial Analysis. Даты, имена и цитаты за моделью проверяйте.</p>
+        <p>Еще три оговорки:</p>
+        <ul>
+          <li>В тесте Screenspot Pro, где надо найти элемент на экране, она уступает Inkling 2 Mini: 72,6 против 76,5, а с помощью Python 83,9 против 87,7.</li>
+          <li>Токенов на задание она тратит меньше соседей по таблице, но больше первой версии: 66,2 тысячи против 26,1 тысячи.</li>
+          <li>Часть тестов прогнал сам разработчик и признает, что чужие модели специально не настраивал.</li>
+        </ul>
+        <p>Если памяти 16 ГБ, смотрите на модели поменьше: в каталоге Ollama Gemma 4 12B занимает около 8 ГБ, Qwen 3.5 9B от 6,6 до 7,6 ГБ. Если памяти с запасом, сравните с <a href="/blog/qwen-4-chto-eto.html">Qwen 4</a>, но ее сборка qwen4:35b-a3b в том же каталоге весит 37 ГБ. А ради редких писем менять компьютер, на наш взгляд, незачем.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: до скачивания и после запуска</h2>
+        <ul class="checklist">
+          <li>До скачивания: сравните компьютер с примерами разработчика, это видеокарта с 24 ГБ или Mac с 32 ГБ.</li>
+          <li>Проверьте диск: сжатая версия с модулем картинок и ускорителем занимает около 19,2 ГБ, оставьте запас.</li>
+          <li>Выберите файл под свое железо: GGUF или NVFP4.</li>
+          <li>После запуска: проверьте русский на своих задачах, а факты сверьте с источниками.</li>
+          <li>Прежде чем пускать агента к файлам и командам, убедитесь, что необратимые действия он выполняет только с вашего подтверждения.</li>
+        </ul>
+
+        <p>* Компания Meta Platforms Inc. признана в России экстремистской организацией. Решением Тверского районного суда Москвы от 21 марта 2022 года запрещена ее деятельность по реализации социальных сетей Facebook и Instagram на территории России.</p>
+        <div class="callout callout-legal"><p>Статья справочная, сведения проверены на дату выпуска, 25 декабря 2026 года.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Muse Glimmer 1.5 бесплатная?</summary><p>Да, файлы на Hugging Face открыты для скачивания без оплаты, лицензия Apache 2.0 при соблюдении ее условий разрешает и коммерческое использование. Облачные сервисы, которые запускают ее на своих серверах, могут брать деньги отдельно.</p></details>
+        <details class="faq"><summary>Пойдет ли Muse Glimmer 1.5 на ноутбуке с 16 ГБ памяти?</summary><p>Если 16 ГБ это вся память и отдельной видеокарты нет, скорее всего, нет: сжатая версия с модулем картинок весит 17,4 ГБ, без него около 15,7 ГБ, а память нужна еще системе и разговору. Это расчет, замеров на таком ноутбуке в источниках нет. Разработчик рассчитывает на видеокарту с 24 ГБ или Mac с 32 ГБ. Для 16 ГБ есть модели меньше.</p></details>
+        <details class="faq"><summary>Можно ли запустить ее на Windows?</summary><p>Да, через LM Studio или Ollama: обе программы работают на Windows, и модель есть в обоих каталогах. Официальная muse-inference рассчитана на Mac с чипом Apple и Linux.</p></details>
+        <details class="faq"><summary>Понимает ли Muse Glimmer 1.5 русский язык?</summary><p>Отдельной оценки русского разработчик не дает. В тесте с поручениями результат на других языках ниже, чем на английском, а карточка предупреждает, что проверены не все языки.</p></details>
+        <details class="faq"><summary>Нужен ли интернет для работы?</summary><p>Для скачивания и обновлений нужен, дальше модель работает и без сети. Агенту с поиском в интернете сеть тоже нужна.</p></details>
+        <details class="faq"><summary>Умеет ли она рисовать картинки или делать видео?</summary><p>Нет. На вход она принимает текст, картинки и видео, а отвечает только текстом. Разбор видео работает не везде: в LM Studio он зависит от среды запуска, а у сборки в Ollama заявлены текст и картинки.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" rel="nofollow noopener" target="_blank">Muse Glimmer 1.5 30B: карточка модели, руководство по запуску, правила использования и списки файлов. Hugging Face, декабрь 2026</a></li>
+          <li><a href="https://research.meta.ai/blog/muse-glimmer-1-5" rel="nofollow noopener" target="_blank">Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models. Анонс разработчика, 18 декабря 2026</a></li>
+          <li><a href="https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology" rel="nofollow noopener" target="_blank">Muse Glimmer 1.5 Evaluation Methodology. Методика тестов разработчика, PDF, декабрь 2026</a></li>
+          <li><a href="https://github.com/meta-models/muse-inference" rel="nofollow noopener" target="_blank">muse-inference: требования и команды запуска. GitHub</a></li>
+          <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-30B" rel="nofollow noopener" target="_blank">Muse Glimmer 30B: карточка первой версии. Hugging Face, август 2026</a></li>
+          <li><a href="https://artificialanalysis.ai/evaluations/omniscience" rel="nofollow noopener" target="_blank">AA-Omniscience v1.1: описание теста. Artificial Analysis</a></li>
+          <li><a href="https://artificialanalysis.ai/models/muse-glimmer-1-5" rel="nofollow noopener" target="_blank">Muse Glimmer 1.5: страница модели. Artificial Analysis</a></li>
+          <li><a href="https://lmstudio.ai/models/muse-glimmer-1.5" rel="nofollow noopener" target="_blank">Muse Glimmer 1.5 в каталоге LM Studio</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/offline" rel="nofollow noopener" target="_blank">LM Studio: работа без интернета</a> (<a href="https://lmstudio.ai/docs/app/basics" rel="nofollow noopener" target="_blank">первые шаги</a>, <a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">требования к системе</a>)</li>
+          <li><a href="https://ollama.com/library/muse-glimmer-1.5" rel="nofollow noopener" target="_blank">Muse Glimmer 1.5 в каталоге Ollama</a> (<a href="https://ollama.com/library/qwen4/tags" rel="nofollow noopener" target="_blank">сборки Qwen 4</a>, <a href="https://ollama.com/library/qwen3.5/tags" rel="nofollow noopener" target="_blank">Qwen 3.5</a>, <a href="https://ollama.com/library/gemma4/tags" rel="nofollow noopener" target="_blank">Gemma 4</a>)</li>
+          <li><a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">Ollama: размер контекста</a></li>
+          <li><a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama: ответы о данных и облачных функциях</a> (<a href="https://docs.ollama.com/windows" rel="nofollow noopener" target="_blank">работа на Windows</a>)</li>
+          <li><a href="https://pravo.ru/news/239896/" rel="nofollow noopener" target="_blank">Новость о решении Тверского районного суда Москвы от 21 марта 2022 года. Право.ru</a> (<a href="https://habr.com/ru/articles/656645/" rel="nofollow noopener" target="_blank">цитата решения</a>)</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="muse-glimmer-1-5-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/magenta-realtime-3-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Magenta RealTime 3: что это за нейросеть для музыки и как ее попробовать</b></a>
+    <a class="rel" href="/blog/kak-uznat-harakteristiki-kompyutera.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как узнать характеристики компьютера в Windows 10 и 11 и потянет ли он нейросеть</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=muse-glimmer-1-5-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=muse-glimmer-1-5-chto-umeet" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=muse-glimmer-1-5-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и чем отличается от 1.0</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">3. Что умеет</a></li>
+    <li><a href="#kakoy-kompyuter" data-toc="kakoy-kompyuter">4. Какой компьютер нужен</a></li>
+    <li><a href="#kak-zapustit" data-toc="kak-zapustit">5. Как запустить</a></li>
+    <li><a href="#russkiy-dannye" data-toc="russkiy-dannye">6. Русский язык, цена и данные</a></li>
+    <li><a href="#slabye-mesta" data-toc="slabye-mesta">7. Слабые места и замены</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
