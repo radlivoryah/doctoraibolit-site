@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Как оплатить нейросети из России: что работает и где теряют деньги</title>
+<link>https://khairovmultiverse.com/blog/oplata-neyrosetey-iz-rossii.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/oplata-neyrosetey-iz-rossii.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Российской картой официально оплачиваются российские нейросети, а ChatGPT, Claude и Google AI Pro Россию не поддерживают. Разбираем, что есть бесплатно, почему карта не проходит, чем опасны посредники и общие аккаунты и как отменить подписку.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/oplata-neyrosetey-iz-rossii.png" type="image/png"/>
+</item>
 <item>
 <title>Заработок на ИИ-мультиках: можно ли заработать и что проверить до старта</title>
 <link>https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Gemini Helium это новая быстрая модель Google, вышла 18.12.2026 и уже работает в приложении Gemini, AI Studio и API. Разбираем, чем она отличается от Hydrogen и больших моделей, сколько стоит, кому доступна бесплатно и о чем Google молчит.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/gemini-helium-chto-umeet.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть управляет компьютером: что такое computer use и как этим пользоваться</title>
-<link>https://khairovmultiverse.com/blog/neyroset-upravlyaet-kompyuterom-computer-use.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-upravlyaet-kompyuterom-computer-use.html</guid>
-<pubDate>Sat, 19 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Computer use: нейросеть сама кликает, печатает и заполняет формы в программах компьютера. С 15.12.2026 Google начала бесплатно открывать эту функцию в Gemini для Mac. Что это такое, кому доступно, что умеют Claude и ChatGPT, с чего начать и что агенту не доверять.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-upravlyaet-kompyuterom-computer-use.png" type="image/png"/>
 </item>
 </channel>
 </rss>
