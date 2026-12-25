@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/oplata-neyrosetey-iz-rossii.png" type="image/png"/>
 </item>
 <item>
+<title>Нейросеть для дизайна интерьера: как бесплатно примерить новый стиль комнаты по фото</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-dizayna-interera.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-dizayna-interera.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Нейросети в жизни</category>
+<description>Загрузите фото комнаты, попросите сменить стиль, цвет или мебель и получите картинку-идею. Размеры, проводку и смету она не заменит. Пять сервисов на русском, шаги, готовые запросы, проверка рулеткой и правила перепланировки.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-dizayna-interera.png" type="image/png"/>
+</item>
+<item>
 <title>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</title>
 <link>https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Промпт-инъекция это скрытая команда в письме, на сайте или в документе, которую нейросеть принимает за вашу. Разбираем по OWASP, NCSC, OpenAI и Anthropic, чем она опасна для ИИ-агентов, почему ее пока нельзя полностью закрыть и как снизить риск.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/prompt-inekciya-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</title>
-<link>https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/noutbuk-dlya-raboty-s-ii.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Для облачных нейросетей мощный ноутбук не нужен: считают серверы компании. Железо важно, если запускать модели у себя. Разбираем требования LM Studio и Ollama, видеокарту, Mac или Windows, зачем NPU и как проверить ноутбук перед покупкой.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/noutbuk-dlya-raboty-s-ii.png" type="image/png"/>
 </item>
 </channel>
 </rss>
