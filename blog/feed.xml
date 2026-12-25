@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/oplata-neyrosetey-iz-rossii.png" type="image/png"/>
 </item>
 <item>
+<title>GLM-5.4: что это за нейросеть и как ей пользоваться</title>
+<link>https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>GLM-5.4 это нейросеть китайской Z.ai для сложных задач и кода. Где найти ее в чате, сколько стоит доступ, почему она не поместится в обычный ПК и что туда не загружать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/glm-5-4-chto-umeet.png" type="image/png"/>
+</item>
+<item>
 <title>Заработок на ИИ-мультиках: можно ли заработать и что проверить до старта</title>
 <link>https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/zarabotok-na-ii-multikah.html</guid>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Голосовой ввод на компьютере теперь есть и у Claude: функция quick write (бета с 17.12.2026) печатает твою речь в почте, мессенджере или документе. Разбираем, как включить, какие клавиши, что уходит в облако и чем она отличается от диктовки Windows и Mac.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/golosovoy-vvod-teksta-na-kompyutere-claude.png" type="image/png"/>
-</item>
-<item>
-<title>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</title>
-<link>https://khairovmultiverse.com/blog/gemini-helium-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-helium-chto-umeet.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Gemini Helium это новая быстрая модель Google, вышла 18.12.2026 и уже работает в приложении Gemini, AI Studio и API. Разбираем, чем она отличается от Hydrogen и больших моделей, сколько стоит, кому доступна бесплатно и о чем Google молчит.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/gemini-helium-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>

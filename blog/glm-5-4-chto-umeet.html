@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GLM-5.4: что это за нейросеть и как ей пользоваться</title>
+<meta name="description" content="GLM-5.4 это нейросеть китайской Z.ai для сложных задач и кода. Где найти ее в чате, сколько стоит доступ, почему она не поместится в обычный ПК и что туда не загружать." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-25" />
+<meta name="updated" content="2026-12-25" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html" />
+<meta property="og:title" content="GLM-5.4: 780 гигабайт, которые лучше не качать" />
+<meta property="og:description" content="Где попробовать новую модель Z.ai без установки, что в ней за петля и какие файлы туда не отправлять." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/glm-5-4-chto-umeet.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-25" />
+<meta property="article:modified_time" content="2026-12-25" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/glm-5-4-chto-umeet.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html#article",
+   "headline": "GLM-5.4: что это за нейросеть и как ей пользоваться",
+   "description": "GLM-5.4 это нейросеть китайской Z.ai для сложных задач и кода. Где найти ее в чате, сколько стоит доступ, почему она не поместится в обычный ПК и что туда не загружать.",
+   "image": "https://khairovmultiverse.com/blog/img/glm-5-4-chto-umeet.png",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "GLM-5.4: что это за нейросеть и как ей пользоваться",
+     "item": "https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "GLM нейросеть: где официальный сайт?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чат находится на chat.z.ai, цены и подписка на z.ai, документация на docs.z.ai. Файлы модели лежат на Hugging Face в аккаунте zai-org."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "GLM-5.4 бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Файлы модели бесплатны, регистрация в чате тоже. Открывается ли GLM-5.4 в чате без оплаты и на сколько запросов, на открытых страницах Z.ai не указано. API и подписка GLM Coding Plan платные."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться GLM-5.4 без регистрации?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В чате Z.ai нет: 25 декабря 2026 года гостю была доступна только GLM-5.3-Flash. GLM-5.4 в списке моделей показана серым, рядом предложение войти."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Понимает ли GLM-5.4 русский язык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В карточке модели указаны английский и китайский, про русский Z.ai там ничего не обещает. Меню чата тоже без русского. Как она отвечает по-русски, мы не проверяли: начните с темы, которую хорошо знаете."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем GLM-5.4 отличается от GLM-5.3 и GLM-5.3-Flash?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Z.ai называет GLM-5.4 первой своей флагманской моделью, в которой часть слоев работает дважды. В API она стоит столько же, сколько GLM-5.3. GLM-5.3-Flash заметно дешевле, 0,15 доллара за миллион токенов на входе, и именно она отвечает гостям в чате."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой компьютер нужен для GLM-5.4?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Веса основного набора занимают 780 ГБ, целиком в память домашнего ПК они не поместятся. Точных требований для запуска мы не нашли. Даже сторонняя сборка в четыре бита весит 428 ГБ. Для дома смотрите модели поменьше."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>3</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>16</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>18</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>55</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 25 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>GLM-5.4: что это за нейросеть и как ей пользоваться</h1>
+        <p class="lede">Что умеет новая модель Z.ai, как не перепутать ее в чате с младшей, сколько стоит доступ и почему скачать ее можно, а дома от этого мало толку.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/glm-5-4-chto-umeet.png" alt="GLM-5.4: что это за нейросеть и как ей пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chya">Чья она и что умеет</a></li>
+  <li><a href="#kak-polzovatsya">Как попробовать в чате</a></li>
+  <li><a href="#cena">Сколько стоит, оплата и Россия</a></li>
+  <li><a href="#skachat">Можно ли скачать на ПК</a></li>
+  <li><a href="#loop-transformer">Что такое Loop Transformer</a></li>
+  <li><a href="#dannye">Что нельзя загружать</a></li>
+  <li><a href="#komu">Кому нужна, а кому хватит другой</a></li>
+  <li><a href="#chek-list">Чек-лист перед первым запросом</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>GLM-5.4 это большая нейросеть китайской компании Z.ai, раньше известной как Zhipu AI. Анонс вышел 23 ноября 2026 года, страница с файлами модели создана 1 декабря. Упор компания делает на код и длинные задачи. Искать модель в браузере нужно на <a href="https://chat.z.ai/" rel="nofollow noopener" target="_blank">chat.z.ai</a>, но сначала войдите: гостю чат включает другую модель, GLM-5.3-Flash. Файлы весят 780 ГБ и в память домашнего компьютера не поместятся.</p></div>
+
+        <p>Главная путаница случается в первую же минуту. Человек слышит про GLM-5.4, открывает чат, задает вопрос и делает вывод о новинке, хотя отвечала ему младшая модель. Поэтому начнем с того, где ее искать, а потом разберем цены, память и личные данные. Сведения взяты с официальных страниц 25 декабря 2026 года. Чат мы открывали только гостем, аккаунт не заводили и саму GLM-5.4 не испытывали, так что о качестве ее ответов судить не беремся.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>GLM-5.4 принимает текст, картинки, видео и файлы, а отвечает только текстом.</li>
+          <li>Без входа в чате доступна GLM-5.3-Flash. GLM-5.4 в списке есть, но она серая.</li>
+          <li>Дают ли GLM-5.4 после входа без оплаты и сколько сообщений, в открытых документах мы не нашли.</li>
+          <li>Подписка для программистов стоит от 18 долларов при оплате помесячно, доступ для своих программ оплачивается отдельно.</li>
+          <li>Скачивать и менять модель можно бесплатно, в том числе для бизнеса, если соблюдать лицензию. Особое условие касается очень крупных компаний.</li>
+          <li>Переписку в чате могут взять для обучения. Это отключается в настройках.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Модель</dt><dd>Сама обученная нейросеть. Z.ai это компания и сайт, GLM-5.4 одна из моделей на нем.</dd>
+          <dt>Токен</dt><dd>Кусочек текста, которым нейросеть меряет вопрос и ответ. Подробнее в статье <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>.</dd>
+          <dt>Контекст</dt><dd>Сколько текста модель держит в работе за один раз. У GLM-5.4 заявлен 1 миллион токенов.</dd>
+          <dt>API</dt><dd>Доступ для программ: ваша программа отправляет запрос на сервер, а вы платите за объем.</dd>
+          <dt>Веса</dt><dd>Файлы модели, в которых хранится все, чему она научилась.</dd>
+        </dl>
+
+        <h2 id="chya" data-short="Чья она и что умеет">GLM нейросеть: чья она и что умеет?</h2>
+        <p>Это разработка китайской Z.ai с офисом в Пекине. На Hugging Face она подписана двойным именем: Zhipu AI (Z.ai). Сервис для пользователей ведет сингапурская JINGSHENG HENGXING TECHNOLOGY PTE.LTD, она указана в политике конфиденциальности. А название GLM носит целое семейство, поэтому рядом живут GLM-5.2, GLM-5.3 и GLM-5.3-Flash, и это разные модели.</p>
+        <table>
+          <thead><tr><th>Возможность</th><th>Что сказано у Z.ai</th><th>О чем помнить</th></tr></thead>
+          <tbody>
+            <tr><td>Картинки, видео, файлы</td><td>Модель принимает их на вход</td><td>В чате для разбора файлов нужен вход в аккаунт</td></tr>
+            <tr><td>Рисование</td><td>На выходе только текст</td><td>Для картинок у Z.ai отдельная модель, GLM-Image</td></tr>
+            <tr><td>Код</td><td>Пишет игры, 3D-сцены и видео через программный код</td><td>Это примеры самой компании</td></tr>
+            <tr><td>Поиск в интернете</td><td>В API это отдельный платный инструмент</td><td>Как поиск работает с GLM-5.4 в чате, мы не проверяли</td></tr>
+            <tr><td>Русский язык</td><td>В карточке модели указаны английский и китайский</td><td>Обещаний про русский не нашли, качество проверяйте сами</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По документации, прайс-листу и карточке модели, 25.12.2026.</p>
+        <p>Есть и слабое место, о котором компания пишет сама: модель склонна застревать в слишком долгих размышлениях, там это называют «марафонским мышлением». По словам Z.ai, точность от этого растет. Но ради письма на три строки такой марафон вряд ли нужен.</p>
+
+        <h2 id="kak-polzovatsya" data-short="Как попробовать в чате">Как пользоваться GLM-5.4 в чате и бесплатно ли это?</h2>
+        <p>Устанавливать ничего не нужно, хватит браузера. Регистрация бесплатная, и окно выбора модели обещает после входа доступ к продвинутым моделям. Откроется ли GLM-5.4 без оплаты и на сколько запросов, Z.ai на открытых страницах не пишет. Мы были в чате только гостем, шаги после входа восстановлены по коду сайта, поэтому у вас что-то может выглядеть иначе.</p>
+        <ol class="steps">
+          <li>Откройте <a href="https://chat.z.ai/" rel="nofollow noopener" target="_blank">chat.z.ai</a>. Адрес лучше набрать руками, а не искать по рекламе.</li>
+          <li>Нажмите Sign in. Нам предложили вход через Google, почту и GitHub. Кнопка Skip for now оставит вас гостем.</li>
+          <li>Справа под полем ввода нажмите на название модели и проверьте, можно ли выбрать GLM-5.4. Если осталась GLM-5.3-Flash, отвечать будет она, а это другая модель.</li>
+          <li>В том же окне есть ползунок Effort, то есть усердие. У гостя с GLM-5.3-Flash он стоял на Max. В API у GLM-5.4 похожая настройка задает глубину раздумий, от легких до самых глубоких.</li>
+          <li>До первого вопроса зайдите в Settings, раздел Data &amp; Privacy, и выключите Improve Model, если не хотите отдавать переписку на обучение.</li>
+          <li>Задайте вопрос на русском, ответ на который вы знаете сами. Так быстрее всего видно, где нейросеть привирает.</li>
+        </ol>
+        <p>Русского языка в меню нет, в коде сайта мы нашли только английский и китайский. Писать запросы по-русски это не мешает, но кнопки придется узнавать в лицо.</p>
+        <div class="callout callout-note"><p><b>Запрос для первой пробы.</b> «Объясни простыми словами [тема, в которой я разбираюсь]. До 150 слов, на русском. Отдельно перечисли, в чем ты не уверен. Источники не выдумывай: если их нет, так и напиши». Сами мы его в GLM-5.4 не прогоняли, это заготовка. Как ее доработать, рассказано в <a href="/blog/kak-pisat-prompty.html">правилах промптов</a>.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=glm-5-4-chto-umeet" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=glm-5-4-chto-umeet" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="cena" data-short="Сколько стоит, оплата и Россия">Сколько стоит GLM-5.4 и можно ли платить из России?</h2>
+        <p>Платных дорог две, и обе скорее для тех, кто работает с кодом. Подписка GLM Coding Plan подключает модели Z.ai к программам вроде Claude Code и Cursor, и GLM-5.4 входит во все ее тарифы. API нужен, если вы встраиваете нейросеть в свою программу или бота: квоту подписки использовать для этого нельзя, так написано в условиях.</p>
+        <table>
+          <thead><tr><th>Доступ</th><th>Цена</th><th>Что внутри</th></tr></thead>
+          <tbody>
+            <tr><td>Подписка Lite</td><td>18 долларов в месяц, при оплате за год 12,6</td><td>10 000 кредитов в неделю</td></tr>
+            <tr><td>Подписка Pro</td><td>80 долларов в месяц, при оплате за год 56</td><td>60 000 кредитов в неделю</td></tr>
+            <tr><td>Подписка Max</td><td>168 долларов в месяц, при оплате за год 117,6</td><td>140 000 кредитов в неделю</td></tr>
+            <tr><td>API</td><td>1,4 доллара за миллион токенов на входе и 4,4 на выходе</td><td>Оплата за объем, подписка не нужна</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Личные тарифы и прайс-лист Z.ai, 25.12.2026, без налогов. Цена за год показана в пересчете на месяц.</p>
+        <p>Кроме недельного запаса, у подписки есть предел на каждые пять часов. Продлевается она автоматически, отключать продление надо хотя бы за сутки до конца срока. Деньги, как правило, не возвращают, поэтому год вперед ради любопытства мы бы не брали.</p>
+        <p>Теперь про Россию. Обещания, что сервис здесь работает, мы не нашли, прямого запрета для всей страны тоже. В условиях от 5 декабря 2026 года есть перечень стран и территорий, откуда сервисом пользоваться нельзя: сверьте свой регион по этому списку до оплаты. Еще пользователь подтверждает, что его нет в санкционных списках. Среди способов оплаты справка для примера называет банковскую карту и PayPal. Примут ли карту российского банка, там не сказано. Как обстоят дела с картами у других сервисов, есть в статье про <a href="/blog/oplata-neyrosetey-iz-rossii.html">оплату нейросетей из России</a>.</p>
+
+        <h2 id="skachat" data-short="Можно ли скачать на ПК">Можно ли скачать GLM-5.4 и запустить на своем компьютере?</h2>
+        <p>Скачать можно, а вот на обычный ПК модель не рассчитана. Веса в официальном наборе на Hugging Face это 282 файла, вместе 780 ГБ. Обычно их держат в памяти, оперативной или видеопамяти, и еще нужен запас на сам разговор. Запуск мы не проверяли, поэтому ниже только размеры и арифметика.</p>
+        <table>
+          <thead><tr><th>Вариант</th><th>Вес файлов</th><th>Какая часть поместится в 128 ГБ памяти</th></tr></thead>
+          <tbody>
+            <tr><td>Основной набор Z.ai</td><td>780 ГБ</td><td>Примерно шестая часть</td></tr>
+            <tr><td>Набор Z.ai с большей точностью, BF16</td><td>1508 ГБ</td><td>Меньше десятой части</td></tr>
+            <tr><td>Сжатая до 4 бит, сторонняя сборка Xylolabs</td><td>428 ГБ</td><td>Меньше трети</td></tr>
+            <tr><td>Сильно сжатая, сторонняя сборка Xylolabs IQ1_M</td><td>184 ГБ</td><td>Около 70%</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Размеры со страниц Hugging Face, 25.12.2026. Последний столбец: наш расчет, место под систему и разговор не вычитали. Сборки не запускали.</p>
+        <p>128 ГБ в таблице уже щедрое допущение. Если у вас 32 ГБ, основной набор больше вашей памяти в 24 раза. И качать его при скорости 100 Мбит/с пришлось бы больше 17 часов. Сжатие уменьшает файлы, но платят за него частью точности, как это устроено, есть в <a href="/blog/kvantovanie-modeli-chto-eto.html">разборе квантования</a>. Некоторые программы умеют читать часть модели с диска, так что совсем невозможным запуск сжатой сборки мы не назовем. Насколько умно и быстро она при этом отвечает, не проверяли.</p>
+        <div class="hl-frame"><p><b>«GLM-5.4 одним файлом на 5 гигабайт» это не та модель, которую выложила Z.ai.</b></p></div>
+        <h3>Что разрешает лицензия</h3>
+        <p>Почти все: использовать, менять, распространять и продавать, если сохранить текст лицензии. Исключение касается тех, кто сам или через связанную фирму дает другим доступ к моделям как услугу, если общая выручка группы больше миллиарда долларов за любые 12 месяцев подряд. Им перед коммерческим использованием нужно пройти проверку безопасности у Z.ai. Гарантий на модель и ее ответы компания не дает.</p>
+
+        <h2 id="loop-transformer" data-short="Что такое Loop Transformer">Что такое Loop Transformer простыми словами?</h2>
+        <p>Это способ заставить нейросеть подумать дважды, не делая ее тяжелее. Обычная модель пропускает текст через свои слои по одному разу, как конвейер. В GLM-5.4 28 слоев срабатывают два раза подряд: второй проход берет то, что получилось у первого, и уточняет.</p>
+        <p>Похоже на то, как вы перечитываете сложный договор. Человек тот же, знаний не прибавилось, а со второго раза замечаешь больше. Идея не новая, Z.ai сама ссылается на работу 2018 года. Новость в масштабе: компания применила ее к модели примерно на 750 миллиардов параметров.</p>
+        <p>Дальше начинаются слова производителя. Z.ai утверждает, что по уровню GLM-5.4 сравнима с моделями на 2-3 триллиона параметров. На ее собственном опыте с моделью поменьше, на 30 миллиардов, ответы в большинстве тестов стали короче на 10-14%. Независимой проверки этих цифр мы не искали, поэтому относитесь к ним как к заявлению компании.</p>
+
+        <h2 id="dannye" data-short="Что нельзя загружать">Какие данные нельзя загружать в чат Z.ai?</h2>
+        <p>Все, что вы не готовы показать постороннему: паспорт, пароли, договоры с именами, чужую переписку, медицинские документы. Вот что написано в политике конфиденциальности от 5 декабря 2026 года и в условиях:</p>
+        <ul>
+          <li><b>Обучение.</b> Запросы, ответы и файлы из чата компания может использовать для улучшения моделей. Перед этим она обещает обработать данные так, чтобы снизить риск узнать человека. Снизить, а не убрать совсем.</li>
+          <li><b>Отказ.</b> В настройках или письмом на user_feedback@z.ai. Гостю раздел настроек, судя по коду сайта, не открывается, так что без входа остается письмо.</li>
+          <li><b>Срок хранения.</b> Точного числа дней нет. Данные держат столько, сколько нужно для работы сервиса и других целей из политики.</li>
+          <li><b>Где.</b> Обычно в Сингапуре, но данные могут передаваться и в другие страны.</li>
+          <li><b>Удаление.</b> Отдельный разговор сразу пропадает из истории, а с серверов, по словам компании, удаляется автоматически. За какой срок, не указано.</li>
+          <li><b>API.</b> Правила другие: на таких запросах модели не обучают, кроме случаев, связанных с безопасностью, злоупотреблениями и вашими обращениями в поддержку.</li>
+        </ul>
+        <div class="callout callout-warn"><p>Врачу: снимки, выписки и переписку пациентов сюда не загружайте, даже без фамилии. Условия Z.ai запрещают передавать чужие личные данные без разрешения и использовать сервис вместо профессиональной медицинской помощи. По каким еще деталям узнают человека, разобрано в статье <a href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html">про обезличивание</a>.</p></div>
+
+        <h2 id="komu" data-short="Кому нужна, а кому хватит другой">Кому нужна GLM-5.4, а кому хватит Kimi, Qwen 4 или DeepSeek?</h2>
+        <p>Смотреть на нее стоит тем, кто пишет код, собирает агентов или разбирает длинные документы и готов терпеть долгие раздумья. Для бытовых вопросов начните с того, что проще открыть. Выбор ниже наш, по обзорам, которые мы сверяли 24 декабря 2026 года, а не по замерам.</p>
+        <ul>
+          <li><b>Нужны русские кнопки, презентации и таблицы.</b> Посмотрите <a href="/blog/kimi-kak-polzovatsya.html">Kimi</a>: у нее есть интерфейс на русском.</li>
+          <li><b>Хочется нейросеть на своем компьютере.</b> Это к <a href="/blog/qwen-4-chto-eto.html">Qwen 4</a>: сборка Qwen4-35B-A3B на четыре бита из каталога LM Studio весит около 36 ГБ, а не 428. Какой нужен компьютер, посчитано там же.</li>
+          <li><b>Нужен простой бесплатный чат.</b> Есть <a href="/blog/deepseek-kak-polzovatsya-besplatno.html">DeepSeek</a>, компания прямо называет его бесплатным.</li>
+          <li><b>Еще не решили.</b> Начните с <a href="/blog/besplatnye-neyroseti.html">обзора бесплатных нейросетей</a>.</li>
+        </ul>
+
+        <h2 id="chek-list" data-short="Чек-лист перед первым запросом">Чек-лист: что проверить перед первым запросом</h2>
+        <ul class="checklist">
+          <li>В адресной строке chat.z.ai, а не похожий сайт.</li>
+          <li>Вы вошли, и под полем ввода написано GLM-5.4.</li>
+          <li>Improve Model выключен, если вы против обучения на вашей переписке.</li>
+          <li>В запросе и файлах нет имен, документов и данных пациентов.</li>
+          <li>Вы готовы сверить важные цифры из ответа с первоисточником.</li>
+          <li>Вы посмотрели, что открывается без оплаты, прежде чем брать подписку.</li>
+        </ul>
+        <div class="callout callout-legal"><p>Сведения справочные, актуальны на 25 декабря 2026 года. Цены, модели и правила меняются, сверяйте их на сайте Z.ai. Ответ нейросети не заменяет осмотр врача, диагноз и лечение определяет врач.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>GLM нейросеть: где официальный сайт?</summary><p>Чат находится на chat.z.ai, цены и подписка на z.ai, документация на docs.z.ai. Файлы модели лежат на Hugging Face в аккаунте zai-org.</p></details>
+        <details class="faq"><summary>GLM-5.4 бесплатная?</summary><p>Файлы модели бесплатны, регистрация в чате тоже. Открывается ли GLM-5.4 в чате без оплаты и на сколько запросов, на открытых страницах Z.ai не указано. API и подписка GLM Coding Plan платные.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться GLM-5.4 без регистрации?</summary><p>В чате Z.ai нет: 25 декабря 2026 года гостю была доступна только GLM-5.3-Flash. GLM-5.4 в списке моделей показана серым, рядом предложение войти.</p></details>
+        <details class="faq"><summary>Понимает ли GLM-5.4 русский язык?</summary><p>В карточке модели указаны английский и китайский, про русский Z.ai там ничего не обещает. Меню чата тоже без русского. Как она отвечает по-русски, мы не проверяли: начните с темы, которую хорошо знаете.</p></details>
+        <details class="faq"><summary>Чем GLM-5.4 отличается от GLM-5.3 и GLM-5.3-Flash?</summary><p>Z.ai называет GLM-5.4 первой своей флагманской моделью, в которой часть слоев работает дважды. В API она стоит столько же, сколько GLM-5.3. GLM-5.3-Flash заметно дешевле, 0,15 доллара за миллион токенов на входе, и именно она отвечает гостям в чате.</p></details>
+        <details class="faq"><summary>Какой компьютер нужен для GLM-5.4?</summary><p>Веса основного набора занимают 780 ГБ, целиком в память домашнего ПК они не поместятся. Точных требований для запуска мы не нашли. Даже сторонняя сборка в четыре бита весит 428 ГБ. Для дома смотрите модели поменьше.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Z.ai: <a href="https://z.ai/blog/glm-5.4" rel="nofollow noopener" target="_blank">анонс GLM-5.4, 23 ноября 2026</a>; <a href="https://docs.z.ai/guides/llm/glm-5.4" rel="nofollow noopener" target="_blank">документация модели</a>; <a href="https://docs.z.ai/guides/overview/migrate-to-glm-new" rel="nofollow noopener" target="_blank">настройка глубины раздумий</a>; <a href="https://www.zhipuai.cn/en/about" rel="nofollow noopener" target="_blank">о компании</a>.</li>
+          <li>Hugging Face: <a href="https://huggingface.co/zai-org/GLM-5.4" rel="nofollow noopener" target="_blank">карточка GLM-5.4</a>; <a href="https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE" rel="nofollow noopener" target="_blank">лицензия</a>; <a href="https://huggingface.co/zai-org/GLM-5.4-BF16" rel="nofollow noopener" target="_blank">набор BF16</a>; <a href="https://huggingface.co/Xylolabs/GLM-5.4-GGUF" rel="nofollow noopener" target="_blank">сжатые сборки Xylolabs</a>.</li>
+          <li>Цены: <a href="https://docs.z.ai/guides/overview/pricing" rel="nofollow noopener" target="_blank">прайс-лист API</a>; <a href="https://z.ai/subscribe" rel="nofollow noopener" target="_blank">тарифы GLM Coding Plan</a>; <a href="https://docs.z.ai/devpack/overview" rel="nofollow noopener" target="_blank">лимиты подписки</a>.</li>
+          <li>Оплата: <a href="https://docs.z.ai/legal-agreement/subscription-terms" rel="nofollow noopener" target="_blank">условия подписки</a>; <a href="https://docs.z.ai/devpack/faq" rel="nofollow noopener" target="_blank">вопросы о GLM Coding Plan</a>.</li>
+          <li>Правила: <a href="https://docs.z.ai/legal-agreement/terms-of-use" rel="nofollow noopener" target="_blank">условия использования</a> и <a href="https://docs.z.ai/legal-agreement/privacy-policy" rel="nofollow noopener" target="_blank">политика конфиденциальности</a>, обе редакции от 5 декабря 2026.</li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="glm-5-4-chto-umeet" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/nano-banana-3-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Nano Banana 3: что умеет нейросеть Google для картинок и как пользоваться</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/deepseek-kak-polzovatsya-besplatno.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>DeepSeek: как пользоваться бесплатно и какие лимиты</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=glm-5-4-chto-umeet" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=glm-5-4-chto-umeet" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=glm-5-4-chto-umeet" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chya" data-toc="chya">2. Чья она и что умеет</a></li>
+    <li><a href="#kak-polzovatsya" data-toc="kak-polzovatsya">3. Как попробовать в чате</a></li>
+    <li><a href="#cena" data-toc="cena">4. Сколько стоит, оплата и Россия</a></li>
+    <li><a href="#skachat" data-toc="skachat">5. Можно ли скачать на ПК</a></li>
+    <li><a href="#loop-transformer" data-toc="loop-transformer">6. Что такое Loop Transformer</a></li>
+    <li><a href="#dannye" data-toc="dannye">7. Что нельзя загружать</a></li>
+    <li><a href="#komu" data-toc="komu">8. Кому нужна, а кому хватит другой</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист перед первым запросом</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
