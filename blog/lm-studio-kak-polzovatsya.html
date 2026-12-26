@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LM Studio: как пользоваться, установка и выбор модели</title>
+<meta name="description" content="LM Studio скачивает открытые нейросети и запускает их на вашем компьютере в обычном окне чата. Разбираем требования, установку, выбор модели под память, документы, локальный сервер, приватность и частые сбои." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-26" />
+<meta name="updated" content="2026-12-26" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html" />
+<meta property="og:title" content="LM Studio: своя нейросеть на компьютере без командной строки" />
+<meta property="og:description" content="Как установить, какую модель выбрать под свою память и что не открывать в сеть." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/lm-studio-kak-polzovatsya.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-26" />
+<meta property="article:modified_time" content="2026-12-26" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/lm-studio-kak-polzovatsya.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html#article",
+   "headline": "LM Studio: как пользоваться, установка и выбор модели",
+   "description": "LM Studio скачивает открытые нейросети и запускает их на вашем компьютере в обычном окне чата. Разбираем требования, установку, выбор модели под память, документы, локальный сервер, приватность и частые сбои.",
+   "image": "https://khairovmultiverse.com/blog/img/lm-studio-kak-polzovatsya.png",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "LM Studio: как пользоваться, установка и выбор модели",
+     "item": "https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "LM Studio бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, с 8 июля 2025 года и дома, и на работе. Условия разрешают личное и внутреннее деловое использование. Облачные функции могут быть платными, для локального чата они не нужны. Лицензию модели проверяйте отдельно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какую модель выбрать в LM Studio новичку?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Небольшую, с минимумом памяти заметно ниже вашего объема, в 4-битном варианте или выше. Например, у Gemma 4 E4B в каталоге указан минимум 6 ГБ, у Qwen3.5 9B 7 ГБ. Это нижняя граница, на контекст и другие программы нужен запас."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что лучше: Ollama или LM Studio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Обе запускают открытые модели локально. Если терминал не для вас, мы бы начали с LM Studio, где поиск, загрузка и чат в одном окне. Если привыкли к командам, подойдет Ollama. Скорость и качество мы не сравнивали."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли LM Studio на русском?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Русский есть в списке языков интерфейса: Settings, затем Preferences > Language, для этого может понадобиться режим разработчика. Отдельную русскую сборку искать не нужно. На каком языке и насколько грамотно отвечает нейросеть, зависит от выбранной модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли LM Studio без интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, если заранее скачаны модель и движок для нее: тогда чат, документы и локальный сервер сети не требуют. Интернет нужен для поиска и загрузки моделей, движков и обновлений. Облачным функциям он нужен тоже."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему LM Studio не загружает модель?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Первым делом мы бы проверили память: программа сама оценивает, хватит ли ее, и предупреждает. Закройте лишнее, уменьшите контекст или возьмите модель меньше. Обходить предупреждение мы не советуем."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>19</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>66</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 26 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>LM Studio: как пользоваться, установка и выбор модели</h1>
+        <p class="lede">Программа с окном чата, где нейросеть работает на вашем компьютере, а не на чужом сервере. Разбираем, потянет ли ее ваш компьютер, какую модель скачать первой и какие переключатели лучше не трогать.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/lm-studio-kak-polzovatsya.png" alt="LM Studio: как пользоваться, установка и выбор модели, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">LM Studio или Ollama</a></li>
+  <li><a href="#trebovaniya">Системные требования</a></li>
+  <li><a href="#ustanovka">Установка и первый чат</a></li>
+  <li><a href="#vybor-modeli">Какую модель выбрать</a></li>
+  <li><a href="#nastroyki">Настройки и русский язык</a></li>
+  <li><a href="#dokumenty">Документы и MCP</a></li>
+  <li><a href="#server">Локальный сервер</a></li>
+  <li><a href="#privatnost">Приватность и лицензия</a></li>
+  <li><a href="#ne-rabotaet">Если не работает</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>LM Studio это программа для Windows, macOS и Linux, которая скачивает открытые нейросети и запускает их прямо на компьютере. Порядок такой: проверить требования, скачать установщик с lmstudio.ai/download, выбрать в поиске модель под свою память, загрузить ее и задать вопрос. Для Windows и Mac разработчик рекомендует от 16 ГБ оперативной памяти. Если модель и движок для нее уже скачаны, чат работает без интернета. Программа бесплатна для личного и внутреннего рабочего использования, а лицензия у каждой модели своя.</p></div>
+
+        <p>Сами мы программу для этой статьи не запускали. Мы опирались на документацию, журнал версий и условия LM Studio, карточки моделей и тексты законов на 26 декабря 2026 года и добавили свои советы. На эту дату на странице загрузки стоит версия 0.4.32.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>На странице загрузки две программы. Для простого чата нужна LM Studio, а Bionic это отдельный агент, который умеет работать и с облачными моделями.</li>
+          <li>Модель берите в 4-битном варианте или выше, если компьютер тянет: так советует документация.</li>
+          <li>Размер файла это еще не вся память. Добавьте контекст, систему и открытые программы.</li>
+          <li>Локальный сервер для обычного чата не нужен. По умолчанию он не спрашивает ключ доступа.</li>
+          <li>«Локально» не значит «законно»: чужие персональные данные без основания не загружаем и сюда.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Модель</dt><dd>Файл или несколько файлов с весами нейросети. Программа без модели отвечать не умеет.</dd>
+          <dt>Квантование</dt><dd>Сжатие модели: файл меньше, но часть качества теряется. В названиях это Q4, Q6, Q8.</dd>
+          <dt>Контекст</dt><dd>Рабочая память разговора: сколько текста модель учитывает сразу. Измеряется в токенах, то есть кусочках слов.</dd>
+          <dt>Выгрузка на видеокарту</dt><dd>GPU offload, настройка, которая решает, какую часть модели считает видеокарта.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="LM Studio или Ollama">Что такое LM Studio и чем она отличается от Ollama?</h2>
+        <p>LM Studio построена вокруг окна: поиск моделей, загрузка, чат и настройки в одном месте. У Ollama приложение тоже есть, но многое в ней делают командами, они собраны в статье <a href="/blog/ollama-kak-polzovatsya-komandy.html">про команды Ollama</a>. Обе запускают открытые модели на вашем компьютере и обе умеют отвечать другим программам через локальный сервер.</p>
+        <p>Не хотите трогать терминал? Мы бы начали с LM Studio. Привыкли к командам, смотрите Ollama. У LM Studio, впрочем, команды тоже есть, утилита называется lms.</p>
+
+        <h2 id="trebovaniya" data-short="Системные требования">Какие системные требования у LM Studio?</h2>
+        <p>До загрузки сверьте процессор, систему и память с требованиями для вашей платформы.</p>
+        <table>
+          <thead><tr><th>Система</th><th>Что нужно</th><th>Что рекомендуют</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Процессор x64 с поддержкой AVX2 или ARM (Snapdragon X Elite)</td><td>От 16 ГБ памяти, видеокарта от 4 ГБ собственной памяти</td></tr>
+            <tr><td>macOS</td><td>Чип Apple серии M, macOS 14 или новее. Маки на Intel не поддерживаются</td><td>От 16 ГБ. На 8 ГБ запуск возможен с маленькими моделями и умеренным контекстом</td></tr>
+            <tr><td>Linux</td><td>x64 или ARM64, Ubuntu 20.04 или новее</td><td>Объем памяти не указан. Версии Ubuntu новее 22 проверены слабо</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: LM Studio, System Requirements, 26.12.2026.</p>
+        <p>Сколько видеопамяти занимают модели разного размера, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">про видеокарту для нейросетей</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=lm-studio-kak-polzovatsya" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=lm-studio-kak-polzovatsya" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="ustanovka" data-short="Установка и первый чат">Как установить LM Studio и начать первый чат?</h2>
+        <ol class="steps">
+          <li><b>Откройте lmstudio.ai/download.</b> Наберите адрес сами, а не берите установщик с сайтов-каталогов: это наш совет.</li>
+          <li><b>Найдите блок Download LM Studio.</b> Он стоит ниже блока Bionic. Скачайте файл для своей системы. Рядом есть Show checksums, контрольные суммы для сверки файла.</li>
+          <li><b>Установите и откройте программу.</b> Новичкам документация советует обычный режим User: в нем виден только чат, а остальное настраивается само.</li>
+          <li><b>Скачайте модель.</b> Поиск открывается кнопкой с лупой. Есть и сочетание Ctrl+Shift+M, на Mac Cmd+Shift+M, но в режиме User оно может не работать. В документации раздел назван Discover, в журнале версий Model Search. Как выбирать, ниже.</li>
+          <li><b>Загрузите ее в память.</b> На вкладке Chat откройте список моделей и выберите скачанную.</li>
+          <li><b>Задайте вопрос, ответ на который знаете.</b> Так сразу видно, как модель ошибается и как пишет по-русски. Это тоже наш совет.</li>
+        </ol>
+
+        <h2 id="vybor-modeli" data-short="Какую модель выбрать">Какую модель выбрать в LM Studio под свою память?</h2>
+        <p>Начните с небольшой, у которой минимум памяти заметно ниже, чем есть у вас. В каталоге на странице модели он подписан Minimum system memory, а в поиске программы есть фильтр по железу. Вот три модели, которые сегодня есть в каталоге:</p>
+        <table>
+          <thead><tr><th>Модель</th><th>Размер файла на диске</th><th>Минимум памяти по каталогу</th><th>Лицензия</th></tr></thead>
+          <tbody>
+            <tr><td>Gemma 4 E4B, Google</td><td>5,34 ГБ (Q4_K_M), 8,03 ГБ (Q8_0)</td><td>6 ГБ</td><td>Apache 2.0</td></tr>
+            <tr><td>Qwen3.5 9B, Qwen</td><td>5,63 ГБ (Q4_K_M), 9,53 ГБ (Q8_0)</td><td>7 ГБ</td><td>Apache 2.0</td></tr>
+            <tr><td>gpt-oss 20B, OpenAI</td><td>12,1 ГБ (MXFP4)</td><td>12 ГБ</td><td>Apache 2.0</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: каталог LM Studio, файлы GGUF от lmstudio-community и карточки разработчиков на Hugging Face, 26.12.2026. К первым двум для работы с картинками идет еще файл почти на 1 ГБ. Качество ответов мы не сравнивали.</p>
+        <p>Минимум дан для модели в целом, а не для каждого файла: у Qwen3.5 9B это 7 ГБ, хотя один только файл Q8_0 занимает 9,53 ГБ. Поэтому мы читаем его как нижнюю границу и перед загрузкой смотрим оценку программы для выбранного файла. Сама OpenAI пишет, что gpt-oss 20B работает в пределах 16 ГБ памяти.</p>
+        <div class="hl-frame"><p><b>Прикидка памяти:</b> размер файла, плюс контекст, плюс система и все, что у вас открыто. Сколько уйдет на контекст, по размеру файла точно не сказать. Сколько нужно самой модели при выбранных настройках, оценит программа, а запас на систему и другие программы оставьте сами.</p></div>
+        <p>Когда вы двигаете ползунки длины контекста и выгрузки на видеокарту, LM Studio пересчитывает нужную память и предупреждает, если ее, скорее всего, не хватит. Предупреждение можно обойти, но мы бы на первых порах этого не делали: проще взять модель меньше.</p>
+        <p>Из вариантов одной модели документация советует 4-битный или выше, если хватает мощности. Что теряется при сжатии, разобрано в статье <a href="/blog/kvantovanie-modeli-chto-eto.html">про квантование</a>.</p>
+
+        <h2 id="nastroyki" data-short="Настройки и русский язык">Какие настройки LM Studio понадобятся новичку и есть ли русский язык?</h2>
+        <p>Поначалу никакие: параметры программа подбирает сама. Если захочется больше, включите режим разработчика в Settings > Developer. Пригодятся три настройки:</p>
+        <ul>
+          <li><b>Длина контекста.</b> Больше контекст, больше помнит разговор, но и памяти уходит больше. Увеличивайте, когда длинный текст не помещается.</li>
+          <li><b>Выгрузка на видеокарту (GPU offload).</b> Без ручной настройки LM Studio определяет ее сама. Если видеопамяти мало, уменьшите долю или возьмите модель поменьше.</li>
+          <li><b>Температура.</b> Ниже: ответы предсказуемее. Выше: разнообразнее. Точность фактов она не гарантирует. С версии 0.4.32 программа умеет брать для файлов GGUF значения, которые рекомендует сама модель, поэтому мы бы начали с них.</li>
+        </ul>
+        <p>Русский интерфейс есть, его перевели добровольцы: Settings, затем Preferences > Language. По документации, для этой страницы нужен расширенный режим, сейчас это режим разработчика. Язык ответов от этого не зависит, он зависит от модели. Google и Qwen пишут, что Gemma 4 и Qwen3.5 знают много языков, но русский в этих карточках отдельно не назван. Качество русских ответов мы не проверяли, попробуйте на своих задачах.</p>
+
+        <h2 id="dokumenty" data-short="Документы и MCP">Как работать с документами и подключать инструменты?</h2>
+        <p>К чату можно прикрепить файлы .docx, .pdf и .txt. Короткий документ программа добавит в разговор целиком, из очень длинного достанет подходящие куски. Второй способ называется RAG, и разработчик пишет, что иногда он работает отлично, а иногда требует подстройки. Он советует упоминать в вопросе слова, которые должны быть в нужном месте. А мы добавим: попросите дословную цитату и найдите ее в файле сами.</p>
+        <p>Через <a href="/blog/mcp-prostymi-slovami.html">MCP</a> модели дают инструменты: поиск, доступ к файлам, другим сервисам. Для обычного чата они не нужны.</p>
+        <div class="callout callout-warn"><p><b>Сначала проверьте, кто автор MCP-сервера.</b> LM Studio предупреждает: некоторые серверы могут выполнять произвольный код, читать ваши файлы и пользоваться сетью, поэтому из недоверенных источников их не ставят. Перед вызовом инструмента программа показывает окно подтверждения. Читайте его и не выбирайте «разрешать всегда»: для этого инструмента окно больше не появится. И не включайте инструменты в чате, где открыт чужой файл, это уже наш совет.</p></div>
+
+        <h2 id="server" data-short="Локальный сервер">Что такое локальный сервер LM Studio и безопасно ли его включать?</h2>
+        <p>Это способ дать модель другим программам на вашем компьютере: редактору кода, скрипту, боту. Включается на вкладке Developer переключателем Start server, адрес в примерах документации http://localhost:1234. По умолчанию сервер слушает только этот компьютер, но и ключа не требует.</p>
+        <div class="callout callout-warn"><p><b>Оставьте Serve on Local Network выключенным.</b> Если его включить, к серверу смогут обращаться другие устройства сети, и на этот случай разработчик рекомендует проверку доступа. Если доступ из домашней сети правда нужен, сначала включите Require Authentication и создайте токен, и только потом открывайте сеть. Учтите, что по http и токен, и сами запросы даже дома идут без шифрования. Порт на роутере в интернет не пробрасывайте совсем, это наше правило. CORS и вызов серверов из mcp.json без нужды тоже не включайте.</p></div>
+
+        <h2 id="privatnost" data-short="Приватность и лицензия">Что LM Studio отправляет в сеть и можно ли использовать ее на работе?</h2>
+        <p>Если модель и движок скачаны, чат, работа с документами и локальный сервер, по документации, обходятся без интернета, и введенное в чат не покидает устройство. Это верно, пока вы не подключили облачные функции и MCP-серверы: они могут передавать данные наружу. А если к серверу подключено другое устройство, запросы и ответы идут по сети. Самой программе сеть нужна для другого:</p>
+        <ul>
+          <li>поиск, каталог и загрузка моделей, в том числе с huggingface.co;</li>
+          <li>загрузка движков, на которых модели работают;</li>
+          <li>проверка обновлений: уходят версия программы, данные о системе и IP-адрес.</li>
+        </ul>
+        <p>Облачные модели и веб-поиск политика от 19 октября 2026 года описывает отдельно: там запрос обрабатывают на серверах. Какие из этих функций есть в самой LM Studio, а какие только в Bionic, мы не проверяли. История чатов лежит на диске файлами JSON, и прочитать ее может любой, у кого есть доступ к этим файлам.</p>
+        <p><b>Лицензия программы.</b> С 8 июля 2025 года LM Studio бесплатна и для работы. Условия от 23 августа 2026 года разрешают личное и внутреннее деловое использование, но не перепродажу и не предоставление программы другим как сервиса. Есть там и раздел о санкциях и экспортном контроле, организации стоит его прочитать.</p>
+        <p><b>Лицензия модели.</b> У каждой модели свои условия. До рабочего использования проверьте в карточке, какая лицензия у вашей версии и разрешает ли она ваши задачи.</p>
+        <div class="callout callout-note"><p><b>Чужие данные.</b> Если вы храните или используете чужие персональные данные по работе, это обработка (статья 3 закона 152-ФЗ), и для нее нужно законное основание (статья 6), даже когда интернет выключен. Для сведений о здоровье условия строже (статья 10), а сам факт обращения за медицинской помощью относится к врачебной тайне (статья 13 закона 323-ФЗ). Наш совет простой и осторожный: данные пациентов, клиентов и коллег на личный компьютер и в модель не переносите, пробуйте на вымышленных.</p></div>
+
+        <h2 id="ne-rabotaet" data-short="Если не работает">Что делать, если LM Studio не запускается, не видит видеокарту или тормозит?</h2>
+        <ul>
+          <li><b>Не запускается.</b> Сверьте требования: на Windows x64 нужен процессор с AVX2, для Windows на ARM указан Snapdragon X Elite, на Mac чип Apple серии M и macOS 14 или новее.</li>
+          <li><b>Не загружает модель.</b> Посмотрите оценку памяти. Закройте лишние программы, уменьшите контекст, потом возьмите модель или вариант меньше.</li>
+          <li><b>Не видит видеокарту.</b> Откройте настройки видеокарт: Ctrl+Shift+H, на Mac Cmd+Shift+H. Затем проверьте движки: Ctrl+Shift+R или Cmd+Shift+R. В терминале сведения о видеокартах покажет lms runtime survey. Если сочетания клавиш не сработали, включите режим разработчика: документация относит их к нему.</li>
+          <li><b>Отвечает медленно.</b> Одна из причин по блогу LM Studio: модель или разросшийся контекст не помещается в память видеокарты. Начните новый чат, уменьшите контекст или модель.</li>
+          <li><b>Не ищет и не скачивает модели.</b> Для этого нужен интернет и доступ к huggingface.co. Если загрузка зависает, проверьте версию программы: по журналу версий, в 0.4.32 появилось автоматическое переподключение.</li>
+        </ul>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первый запуск LM Studio</h2>
+        <ul class="checklist">
+          <li>Процессор, система и память подходят под требования.</li>
+          <li>Установщик скачан с lmstudio.ai, и это LM Studio, а не Bionic.</li>
+          <li>Модель небольшая, запас памяти на контекст есть.</li>
+          <li>Лицензия модели прочитана, если она нужна для работы.</li>
+          <li>Доступ из сети выключен, лишних MCP-серверов нет.</li>
+          <li>Чужих персональных данных в чате и файлах нет.</li>
+          <li>Важные ответы сверены с источником.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по официальным страницам на 26 декабря 2026 года, программу мы для нее не запускали. Названия кнопок, требования и каталог меняются. Ответ нейросети не заменяет врача, юриста и другого специалиста.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>LM Studio бесплатная?</summary><p>Да, с 8 июля 2025 года и дома, и на работе. Условия разрешают личное и внутреннее деловое использование. Облачные функции могут быть платными, для локального чата они не нужны. Лицензию модели проверяйте отдельно.</p></details>
+        <details class="faq"><summary>Какую модель выбрать в LM Studio новичку?</summary><p>Небольшую, с минимумом памяти заметно ниже вашего объема, в 4-битном варианте или выше. Например, у Gemma 4 E4B в каталоге указан минимум 6 ГБ, у Qwen3.5 9B 7 ГБ. Это нижняя граница, на контекст и другие программы нужен запас.</p></details>
+        <details class="faq"><summary>Что лучше: Ollama или LM Studio?</summary><p>Обе запускают открытые модели локально. Если терминал не для вас, мы бы начали с LM Studio, где поиск, загрузка и чат в одном окне. Если привыкли к командам, подойдет Ollama. Скорость и качество мы не сравнивали.</p></details>
+        <details class="faq"><summary>Есть ли LM Studio на русском?</summary><p>Русский есть в списке языков интерфейса: Settings, затем Preferences > Language, для этого может понадобиться режим разработчика. Отдельную русскую сборку искать не нужно. На каком языке и насколько грамотно отвечает нейросеть, зависит от выбранной модели.</p></details>
+        <details class="faq"><summary>Работает ли LM Studio без интернета?</summary><p>Да, если заранее скачаны модель и движок для нее: тогда чат, документы и локальный сервер сети не требуют. Интернет нужен для поиска и загрузки моделей, движков и обновлений. Облачным функциям он нужен тоже.</p></details>
+        <details class="faq"><summary>Почему LM Studio не загружает модель?</summary><p>Первым делом мы бы проверили память: программа сама оценивает, хватит ли ее, и предупреждает. Закройте лишнее, уменьшите контекст или возьмите модель меньше. Обходить предупреждение мы не советуем.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://lmstudio.ai/docs/app/system-requirements" rel="nofollow noopener" target="_blank">LM Studio. Системные требования</a>; <a href="https://lmstudio.ai/download" rel="nofollow noopener" target="_blank">страница загрузки</a>; <a href="https://lmstudio.ai/changelog/lmstudio" rel="nofollow noopener" target="_blank">журнал версий</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/basics" rel="nofollow noopener" target="_blank">LM Studio. Первые шаги</a>; <a href="https://lmstudio.ai/docs/app/basics/download-model" rel="nofollow noopener" target="_blank">загрузка модели</a>; <a href="https://lmstudio.ai/docs/app/basics/chat" rel="nofollow noopener" target="_blank">чаты и где они хранятся</a>; <a href="https://lmstudio.ai/docs/app/basics/rag" rel="nofollow noopener" target="_blank">документы</a></li>
+          <li><a href="https://lmstudio.ai/docs/app" rel="nofollow noopener" target="_blank">LM Studio. Обзор документации</a>; <a href="https://lmstudio.ai/docs/app/user-interface/modes" rel="nofollow noopener" target="_blank">режимы</a>; <a href="https://lmstudio.ai/docs/app/user-interface/languages" rel="nofollow noopener" target="_blank">языки</a>; <a href="https://lmstudio.ai/docs/cli/local-models/load" rel="nofollow noopener" target="_blank">параметры загрузки модели</a>; <a href="https://lmstudio.ai/docs/app/basics/lmstudio-vs-llmster-vs-lms" rel="nofollow noopener" target="_blank">программа и утилита lms</a></li>
+          <li><a href="https://lmstudio.ai/blog/0.4.0" rel="nofollow noopener" target="_blank">LM Studio. Версия 0.4.0, 28.01.2026</a>; <a href="https://lmstudio.ai/blog/lmstudio-v0.3.27" rel="nofollow noopener" target="_blank">оценка памяти, 24.09.2025</a>; <a href="https://lmstudio.ai/blog/lmstudio-v0.3.14" rel="nofollow noopener" target="_blank">настройки видеокарт, 27.03.2025</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/mcp" rel="nofollow noopener" target="_blank">LM Studio. MCP-серверы</a>; <a href="https://lmstudio.ai/blog/lmstudio-v0.3.17" rel="nofollow noopener" target="_blank">подтверждение вызова инструментов, 25.06.2025</a></li>
+          <li><a href="https://lmstudio.ai/docs/developer/core/server" rel="nofollow noopener" target="_blank">LM Studio. Локальный сервер</a>; <a href="https://lmstudio.ai/docs/developer/core/server/settings" rel="nofollow noopener" target="_blank">его настройки</a>; <a href="https://lmstudio.ai/docs/developer/core/server/serve-on-network" rel="nofollow noopener" target="_blank">доступ из сети</a>; <a href="https://lmstudio.ai/docs/developer/core/authentication" rel="nofollow noopener" target="_blank">токены</a>; <a href="https://lmstudio.ai/docs/cli/serve/server-start" rel="nofollow noopener" target="_blank">адрес по умолчанию и CORS</a></li>
+          <li><a href="https://lmstudio.ai/docs/app/offline" rel="nofollow noopener" target="_blank">LM Studio. Работа без интернета</a>; <a href="https://lmstudio.ai/app-privacy" rel="nofollow noopener" target="_blank">политика приватности, 19.10.2026</a>; <a href="https://lmstudio.ai/app-terms" rel="nofollow noopener" target="_blank">условия, 23.08.2026</a>; <a href="https://lmstudio.ai/blog/free-for-work" rel="nofollow noopener" target="_blank">бесплатно для работы, 08.07.2025</a>; <a href="https://lmstudio.ai/docs/bionic" rel="nofollow noopener" target="_blank">что такое Bionic</a></li>
+          <li>Каталог LM Studio: <a href="https://lmstudio.ai/models/google/gemma-4-e4b" rel="nofollow noopener" target="_blank">Gemma 4 E4B</a>, <a href="https://lmstudio.ai/models/qwen/qwen3.5-9b" rel="nofollow noopener" target="_blank">Qwen3.5 9B</a>, <a href="https://lmstudio.ai/models/openai/gpt-oss-20b" rel="nofollow noopener" target="_blank">gpt-oss 20B</a></li>
+          <li>Размеры файлов на Hugging Face: <a href="https://huggingface.co/lmstudio-community/gemma-4-E4B-it-GGUF/tree/main" rel="nofollow noopener" target="_blank">Gemma 4 E4B</a>, <a href="https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF/tree/main" rel="nofollow noopener" target="_blank">Qwen3.5 9B</a>, <a href="https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF/tree/main" rel="nofollow noopener" target="_blank">gpt-oss 20B</a></li>
+          <li>Карточки разработчиков: <a href="https://huggingface.co/google/gemma-4-E4B-it" rel="nofollow noopener" target="_blank">Google</a>, <a href="https://huggingface.co/Qwen/Qwen3.5-9B" rel="nofollow noopener" target="_blank">Qwen</a>, <a href="https://huggingface.co/openai/gpt-oss-20b" rel="nofollow noopener" target="_blank">OpenAI</a></li>
+          <li>llama.cpp: <a href="https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/completion/README.md" rel="nofollow noopener" target="_blank">контекст и температура</a>, <a href="https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md" rel="nofollow noopener" target="_blank">размер файла и память</a>; <a href="https://docs.ollama.com/quickstart" rel="nofollow noopener" target="_blank">Ollama. Первый запуск</a>, <a href="https://docs.ollama.com/windows" rel="nofollow noopener" target="_blank">приложение и локальный API</a></li>
+          <li>Закон 152-ФЗ: <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/4f41fe599ce341751e4e34dc50a4b676674c1416/" rel="nofollow noopener" target="_blank">статья 3</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/315f051396c88f1e4f827ba3f2ae313d999a1873/" rel="nofollow noopener" target="_blank">статья 6</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10</a>; закон 323-ФЗ: <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">статья 13</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 26.12.2026.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="lm-studio-kak-polzovatsya" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/raspberry-pi-chto-mozhno-sdelat.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Raspberry Pi: что это, для чего используется и что можно сделать</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=lm-studio-kak-polzovatsya" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=lm-studio-kak-polzovatsya" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=lm-studio-kak-polzovatsya" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. LM Studio или Ollama</a></li>
+    <li><a href="#trebovaniya" data-toc="trebovaniya">3. Системные требования</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">4. Установка и первый чат</a></li>
+    <li><a href="#vybor-modeli" data-toc="vybor-modeli">5. Какую модель выбрать</a></li>
+    <li><a href="#nastroyki" data-toc="nastroyki">6. Настройки и русский язык</a></li>
+    <li><a href="#dokumenty" data-toc="dokumenty">7. Документы и MCP</a></li>
+    <li><a href="#server" data-toc="server">8. Локальный сервер</a></li>
+    <li><a href="#privatnost" data-toc="privatnost">9. Приватность и лицензия</a></li>
+    <li><a href="#ne-rabotaet" data-toc="ne-rabotaet">10. Если не работает</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">11. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">12. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

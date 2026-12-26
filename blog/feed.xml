@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.png" type="image/png"/>
 </item>
 <item>
+<title>LM Studio: как пользоваться, установка и выбор модели</title>
+<link>https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/lm-studio-kak-polzovatsya.html</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>LM Studio скачивает открытые нейросети и запускает их на вашем компьютере в обычном окне чата. Разбираем требования, установку, выбор модели под память, документы, локальный сервер, приватность и частые сбои.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/lm-studio-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить</title>
 <link>https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Stable Diffusion на ПК проще всего поставить через Comfy Desktop: установщик ComfyUI для Windows, Mac на Apple Silicon и Linux, потом скачать модель в папку checkpoints. Разбираем системные требования, установку, первую картинку, лицензии моделей и безопасность дополнений.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" type="image/png"/>
-</item>
-<item>
-<title>RAG что это простыми словами: как нейросеть отвечает по вашим документам</title>
-<link>https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/rag-chto-eto-prostymi-slovami.html</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>RAG это схема, в которой нейросеть сначала ищет нужные куски в ваших документах, а потом отвечает по ним, без переобучения модели. Разбираем, как работает RAG по шагам, чем отличается от дообучения и длинного контекста, где встречается и почему ответ со ссылкой нужно проверять.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/rag-chto-eto-prostymi-slovami.png" type="image/png"/>
 </item>
 </channel>
 </rss>
