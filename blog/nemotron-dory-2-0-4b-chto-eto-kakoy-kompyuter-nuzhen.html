@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</title>
+<meta name="description" content="Dory 2.0 это небольшая открытая нейросеть NVIDIA: файл на 8,2 ГБ, английский язык и запуск пока через терминал. Разбираем по карточке, сколько нужно видеопамяти, понимает ли она русский, как ее запустить и можно ли брать в работу." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-26" />
+<meta name="updated" content="2026-12-26" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html" />
+<meta property="og:title" content="Новая нейросеть NVIDIA на 8 ГБ: качать или подождать" />
+<meta property="og:description" content="Dory 2.0: какой нужен компьютер, что с русским языком и почему запуск пока через терминал." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-26" />
+<meta property="article:modified_time" content="2026-12-26" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html#article",
+   "headline": "NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен",
+   "description": "Dory 2.0 это небольшая открытая нейросеть NVIDIA: файл на 8,2 ГБ, английский язык и запуск пока через терминал. Разбираем по карточке, сколько нужно видеопамяти, понимает ли она русский, как ее запустить и можно ли брать в работу.",
+   "image": "https://khairovmultiverse.com/blog/img/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.png",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен",
+     "item": "https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое NVIDIA Nemotron-Labs-Dory2.0-4B?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это открытая текстовая нейросеть NVIDIA на 4 миллиарда параметров, вышла 22 декабря 2026 года. Она умеет прогонять текст через общие слои от одного до четырех раз: с каждым кругом вычислений больше, а главный прирост точности, по словам NVIDIA, дает второй."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dory 2.0 понимает русский язык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официально нет: в карточке указан только английский. В списке еще 11 языков, которые были в обучающих текстах, русского тоже нет. Как она отвечает на русском на деле, мы не проверяли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько видеопамяти нужно для Dory 2.0?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Файл GGUF от NVIDIA весит 8,24 ГБ. По нашему расчету, с контекстом на 32 тысячи токенов получается около 9,5 ГБ без служебных расходов, поэтому ориентир это видеокарта от 12 ГБ, запуском мы его не проверяли. Официальных требований к домашнему компьютеру в карточке нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить Dory 2.0 в Ollama или LM Studio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На 26 декабря 2026 года подтверждения нет. Один из пользователей сообщил разработчикам Ollama, что в версии 0.40.x модель не загрузилась, а LM Studio в карточке не упомянута. Официальный путь для GGUF: сборка llama.cpp из ветки, на которую ссылается NVIDIA."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пойдет ли Dory 2.0 на Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Готовой инструкции для Windows в карточке нет, там описаны Mac на чипах Apple и Linux с CUDA. Если ты не собираешь программы сам, разумнее дождаться поддержки в обычной llama.cpp."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dory 2.0 бесплатная? Можно ли использовать ее в работе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, лицензия OpenMDW-1.1 разрешает бесплатное использование, в том числе коммерческое. При передаче модели дальше нужно приложить текст лицензии и сохранить уведомления об авторских правах и происхождении. Гарантий лицензия не дает."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>19</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>63</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 26 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</h1>
+        <p class="lede">Разбираем по карточке NVIDIA, что умеет маленькая модель с «кругами», хватит ли ей твоей видеокарты и почему новичку лучше подождать.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.png" alt="NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что такое Dory 2.0</a></li>
+  <li><a href="#russkiy">Понимает ли русский</a></li>
+  <li><a href="#kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-zapustit">Как запустить</a></li>
+  <li><a href="#sravnenie">Насколько она сильная</a></li>
+  <li><a href="#licenziya">Лицензия и работа</a></li>
+  <li><a href="#komu">Кому стоит, а кому нет</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Dory 2.0 это небольшая текстовая нейросеть NVIDIA, которую можно бесплатно скачать и запустить у себя. В ней 4 миллиарда параметров, а официальный файл GGUF весит 8,2 ГБ. Наш предварительный расчет: видеокарты на 8 ГБ, скорее всего, мало, ориентир это 12 ГБ видеопамяти, но запуском мы его не проверяли. Поддерживаемый язык в карточке один, английский. И запуск пока не для новичка: программу под нее нужно собирать из исходного кода через терминал.</p></div>
+
+        <p>NVIDIA выложила модель 22 декабря 2026 года. Имя у видеокарт громкое, цифра в названии маленькая, и рука сама тянется нажать «скачать»: вдруг это та самая нейросеть, которая наконец пойдет на обычном домашнем компьютере. По размеру, может, и пойдет. А вот дальше начинаются мелочи, из-за которых вечер легко уходит на терминал вместо разговора с нейросетью. Сами мы модель не запускали, это разбор документов на 26 декабря 2026 года, и там, где расчет наш, так и написано.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Модель принимает текст и отвечает текстом. Картинки и звук в карточке не заявлены.</li>
+          <li>Русский не поддерживается официально: в карточке указан только английский.</li>
+          <li>Официальный GGUF один, без сжатия, 8,2 ГБ. Меньшая версия NVIDIA на 3,5 ГБ сделана для другой программы, vLLM.</li>
+          <li>Готовые инструкции есть для Mac на чипах Apple и для Linux с видеокартой NVIDIA. Для Windows в карточке инструкции нет.</li>
+          <li>Лицензия OpenMDW-1.1 разрешает и рабочее использование.</li>
+          <li>Сама NVIDIA называет ее исследовательской моделью для разработчиков.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Параметры</dt><dd>Числа, из которых состоит обученная нейросеть. «4B» в названии значит 4 миллиарда.</dd>
+          <dt>GGUF</dt><dd>Формат файла, в котором модели запускают на своем компьютере, прежде всего через llama.cpp.</dd>
+          <dt>llama.cpp</dt><dd>Открытая программа, которая загружает такой файл и отвечает на вопросы.</dd>
+          <dt>Контекст</dt><dd>Сколько текста модель держит в поле зрения за раз. Измеряется в токенах, это слова и части слов.</dd>
+          <dt>Круг, или loop</dt><dd>Повторный проход через одни и те же слои модели перед тем, как она выдаст следующий токен.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что такое Dory 2.0">Что такое Nemotron-Labs-Dory2.0-4B простыми словами?</h2>
+        <p>Это нейросеть, которой можно сказать, насколько старательно думать, и файл при этом останется тем же. Обычно, чтобы получить ответы сильнее, берут модель крупнее, а ей нужно больше памяти. Здесь NVIDIA пошла другой дорогой: часть слоев внутри модели общая, и текст можно прогнать через них от одного до четырех раз.</p>
+        <p>Представь, что ты перечитываешь сложное письмо перед ответом. Письмо то же, голова та же, но со второго раза замечаешь больше. Примерно так и тут: каждый круг добавляет вычислений, а новых параметров не добавляет. NVIDIA советует начинать с двух кругов, потому что основной прирост точности дает именно второй. Четыре круга она предлагает там, где точность важнее.</p>
+        <p>Назначение в <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" rel="nofollow noopener" target="_blank">карточке модели</a> описано так: исследовательская модель для рассуждений общего характера, для английского языка и кода. Адресована разработчикам, которые строят чат-ботов, агентов и поиск по документам, и ученым. То есть это деталь для сборки, а не готовый помощник с кнопкой.</p>
+
+        <h2 id="russkiy" data-short="Понимает ли русский">Понимает ли Dory 2.0 русский язык?</h2>
+        <p>Рассчитывать на это не стоит: в графе поддерживаемых языков стоит только английский. При обучении модель видела тексты еще на 11 языках, это около 5% от объема предварительного обучения, и все они перечислены: арабский, китайский, французский, немецкий, иврит, хинди, итальянский, японский, корейский, португальский и испанский. Русского в списке нет.</p>
+        <p>Что она ответит, если все-таки написать по-русски, мы не проверяли. NVIDIA в <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/blob/main/bias.md" rel="nofollow noopener" target="_blank">приложении к карточке</a> тоже ничего не обещает: одинаковое качество на разных языках не заявлено и не гарантировано. Если тебе нужен собеседник на русском, это, пожалуй, главный повод пройти мимо.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен: сколько видеопамяти занимает Dory 2.0?</h2>
+        <p>Для официального GGUF мы бы смотрели на видеокарту NVIDIA от 12 ГБ или Mac на чипе Apple с общей памятью от 16 ГБ. Это наш расчет: минимальных требований к домашнему компьютеру в карточке нет, а тестовое железо там серверное (H100, B200, B300) и мини-компьютер DGX Spark.</p>
+        <p>Сначала сами файлы, которые выложила NVIDIA.</p>
+        <table>
+          <thead><tr><th>Версия</th><th>Размер файлов модели</th><th>Для какой программы</th></tr></thead>
+          <tbody>
+            <tr><td>GGUF, BF16 (без сжатия)</td><td>8,24 ГБ</td><td>llama.cpp</td></tr>
+            <tr><td>NVFP4 (сжатая)</td><td>около 3,5 ГБ</td><td>vLLM</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: списки файлов <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/tree/main" rel="nofollow noopener" target="_blank">GGUF</a> и <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4/tree/main" rel="nofollow noopener" target="_blank">NVFP4</a> на Hugging Face, 26 декабря 2026 года.</p>
+        <p>Привычных GGUF в 8 или 4 бита у NVIDIA нет. На Hugging Face уже лежат сжатые копии от других пользователей, но это не версии NVIDIA, и мы их не оценивали. Почему сжатый файл меньше и чем за это платят, читай в статье <a href="/blog/kvantovanie-modeli-chto-eto.html">«Квантование модели нейросети»</a>.</p>
+        <p>К файлу прибавляется память на контекст. Для оценки мы приняли, что сама модель занимает столько же, сколько ее файл, и посчитали кэш внимания для двух кругов, как в примере NVIDIA. Это главная часть, которая растет с длиной разговора.</p>
+        <table>
+          <thead><tr><th>Размер контекста</th><th>Кэш внимания при двух кругах</th><th>Файл плюс кэш</th></tr></thead>
+          <tbody>
+            <tr><td>4 096 токенов (пример NVIDIA для Mac)</td><td>около 0,15 ГБ</td><td>около 8,4 ГБ</td></tr>
+            <tr><td>32 768 токенов (пример для Linux)</td><td>около 1,2 ГБ</td><td>около 9,5 ГБ</td></tr>
+            <tr><td>262 144 токена (предел модели)</td><td>около 9,7 ГБ</td><td>около 17,9 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Это расчет, а не замер: по <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/main/config.json" rel="nofollow noopener" target="_blank">файлу настроек модели</a>, 6 слоев внимания, из них 3 в повторяемом блоке, память в 16 битах, отдельная для каждого круга. Состояние других слоев, служебные расходы программы, системы и экрана сюда не входят.</p>
+        <p>Что это значит дома, тоже по расчету. Карты с надписью «8 ГБ» и «12 ГБ» мы приняли за 8 и 12 ГиБ, в единицах таблицы это 8,59 и 12,88 ГБ.</p>
+        <ul>
+          <li><strong>Видеокарта на 8 ГБ.</strong> После файла и контекста на 4 тысячи токенов остается около 0,2 ГБ, а нужны еще рабочая память программы и место под экран. На запуск целиком в видеокарте мы бы не рассчитывали.</li>
+          <li><strong>Видеокарта на 12 ГБ.</strong> При контексте на 32 тысячи токенов остается около 3,4 ГБ на прочие расходы. Хватит ли этого на деле, мы не проверяли.</li>
+          <li><strong>Mac с 16 ГБ.</strong> Место под небольшой контекст по расчету есть, но память общая с системой и браузером, поэтому лишнее лучше закрыть.</li>
+          <li><strong>Ноутбук на Windows или Linux без видеокарты NVIDIA.</strong> Инструкции для такого случая в карточке нет, обещать ничего не будем.</li>
+        </ul>
+        <p>Для длинных текстов есть режим last_loop: кэш внимания при любом числе кругов занимает столько же, сколько при одном. Точность при четырех кругах, по замерам NVIDIA, снизилась в среднем на 1,4 пункта по десяти тестам. Как посмотреть объем своей видеопамяти, написано в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">«Как узнать характеристики компьютера в Windows»</a>, а о выборе карты есть статья <a href="/blog/videokarta-dlya-neyrosetey.html">«Какая видеокарта нужна для нейросетей»</a>.</p>
+
+        <h2 id="kak-zapustit" data-short="Как запустить">Как запустить Dory 2.0 на своем ПК и работает ли она в Ollama?</h2>
+        <p>Официальный путь для GGUF один: собрать особую версию llama.cpp из исходного кода. В обычную программу поддержка еще не вошла: <a href="https://github.com/ggml-org/llama.cpp/pull/32766" rel="nofollow noopener" target="_blank">заявка на ее добавление</a> на 26 декабря открыта и помечена как черновик.</p>
+        <p>Про Ollama есть сообщение пользователя: в <a href="https://github.com/ollama/ollama/issues/20873" rel="nofollow noopener" target="_blank">обращении к разработчикам</a> от 24 декабря он пишет, что в версии 0.40.x модель у него не загрузилась с ошибкой «unknown model architecture», то есть программа не узнала устройство модели. На 26 декабря обращение открыто. LM Studio в карточке не упомянута, подтверждения поддержки мы не нашли.</p>
+        <p>Если терминал тебя не пугает, порядок такой:</p>
+        <ol class="steps">
+          <li>Проверь систему. Инструкции NVIDIA написаны для Mac на чипе Apple и для Linux с видеокартой NVIDIA и набором CUDA.</li>
+          <li>Открой <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" rel="nofollow noopener" target="_blank">карточку модели</a>, раздел llama.cpp, и поставь перечисленные там инструменты для сборки.</li>
+          <li>Скопируй команды для своей системы. Они скачают ветку с поддержкой Dory и соберут программу. Код лежит не в основном репозитории llama.cpp, а в копии, на которую ссылается NVIDIA.</li>
+          <li>Скачай файл на 8,24 ГБ и положи в папку, которую называет инструкция.</li>
+          <li>Запусти сервер командой из карточки. В примере уже стоят два круга.</li>
+          <li>Открой в браузере на том же компьютере адрес http://127.0.0.1:8080, там будет окно чата.</li>
+        </ol>
+        <div class="callout callout-warn"><p>Сервер из этого примера работает без пароля и доступен только с твоего компьютера. Не меняй адрес 127.0.0.1 на другой, если не понимаешь, кто тогда сможет к нему подключиться.</p></div>
+        <p>Хочется просто попробовать нейросеть у себя, без сборки и команд? Тогда начни с моделей, которые уже есть в готовых программах: <a href="/blog/svoya-neyroset-na-kompyutere-bez-oblaka.html">«Своя нейросеть на компьютере без облака»</a>.</p>
+
+        <h2 id="sravnenie" data-short="Насколько она сильная">Насколько Dory 2.0 сильная и где уступает?</h2>
+        <p>По таблице NVIDIA, на четырех кругах она лучше всего держится в математике, а в знаниях и части задач по коду уступает другим моделям. Важная оговорка: измеряла сама NVIDIA, каждый результат получен за один прогон. Независимых тестов в этих документах нет.</p>
+        <table>
+          <thead><tr><th>Тест</th><th>Dory 2.0, 1 круг</th><th>2 круга</th><th>4 круга</th><th>Qwen3.5 4B</th><th>Qwen3.6 35B-A3B</th></tr></thead>
+          <tbody>
+            <tr><td>AIME26, олимпиадная математика</td><td>72,8</td><td>89,6</td><td>93,4</td><td>80,9</td><td>92,1</td></tr>
+            <tr><td>GPQA, вопросы по наукам</td><td>65,7</td><td>72,5</td><td>75,6</td><td>77,7</td><td>85,4</td></tr>
+            <tr><td>SWE-bench Verified, правки в коде</td><td>47,1</td><td>61,5</td><td>65,5</td><td>54,7</td><td>69,9</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: таблица тестов в <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" rel="nofollow noopener" target="_blank">карточке модели</a>, мы взяли три строки из тринадцати. Больше значит лучше.</p>
+        <p>Видно две вещи. Переход с одного круга на два дает больше, чем переход с двух на четыре. И модель того же размера, Qwen3.5 4B, в вопросах по наукам все равно впереди, даже когда Dory делает четыре круга. Так что «маленькая обогнала больших» верно для отдельных тестов, но не для всех.</p>
+        <p>За круги платишь вычислениями на каждый токен. Зато в тестах NVIDIA модель тратила на ответ меньше токенов, чем при одном круге: в среднем на 34% при двух кругах и на 44% при четырех. Как это выглядит в обычном разговоре, мы не измеряли. Что из этого перевесит на твоем компьютере, без замера не скажешь, скорости на домашних видеокартах в карточке нет.</p>
+
+        <h2 id="licenziya" data-short="Лицензия и работа">Можно ли использовать Dory 2.0 бесплатно и в работе?</h2>
+        <p>Да, лицензия это разрешает: NVIDIA прямо пишет, что модель готова и для коммерческого, и для некоммерческого использования. По тексту <a href="https://openmdw.ai/license/1-1/" rel="nofollow noopener" target="_blank">OpenMDW-1.1</a>, пользоваться моделью можно бесплатно при соблюдении условий лицензии, а на использование ее ответов сама лицензия ограничений не накладывает.</p>
+        <p>Обязанности тоже есть. Передаешь модель дальше, приложи текст лицензии и сохрани все уведомления об авторских правах и происхождении. Если подать иск о том, что материалы модели нарушают патент или авторское право, права по этой лицензии прекращаются; исключение сделано для иска в ответ на такой же иск против тебя. Гарантий лицензия не дает, а права третьих лиц оставляет проверять тебе.</p>
+        <p>«Можно» по лицензии еще не значит «пора». В <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/blob/main/explainability.md" rel="nofollow noopener" target="_blank">описании рисков</a> NVIDIA предупреждает: модель может ответить неточно или упустить главное, а еще она податлива к чужим командам, спрятанным, например, на странице сайта. Поэтому давать ей доступ к файлам и программам без дополнительной защиты не стоит.</p>
+
+        <h2 id="komu" data-short="Кому стоит, а кому нет">Кому стоит скачивать Dory 2.0, а кому лучше подождать?</h2>
+        <p>Скачивать есть смысл, если ты сам собираешь программы, работаешь на английском и хочешь пощупать новую идею с кругами. Остальным мы бы советовали подождать.</p>
+        <table>
+          <thead><tr><th>Твоя ситуация</th><th>Наш вывод</th></tr></thead>
+          <tbody>
+            <tr><td>Пишешь код, есть Linux с картой NVIDIA от 12 ГБ или Mac на чипе Apple с памятью от 16 ГБ</td><td>Можно пробовать, память указана как ориентир</td></tr>
+            <tr><td>Нужны ответы на русском</td><td>Возьми другую модель</td></tr>
+            <tr><td>Windows и никакого терминала</td><td>Жди поддержки в готовых программах</td></tr>
+            <tr><td>Видеокарта на 8 ГБ</td><td>Официальный файл, скорее всего, великоват, жди проверенных сжатых версий</td></tr>
+            <tr><td>Нужен надежный помощник для работы</td><td>Не она: это исследовательская модель</td></tr>
+          </tbody>
+        </table>
+        <div class="hl-frame"><p>Маленький файл еще не значит простой запуск. Сначала проверь язык и программу, потом память.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: проверь до скачивания</h2>
+        <ul class="checklist">
+          <li>Английского для моих задач достаточно.</li>
+          <li>У меня Mac на чипе Apple или Linux с видеокартой NVIDIA.</li>
+          <li>Видеопамяти от 12 ГБ, а на Mac общей памяти от 16 ГБ.</li>
+          <li>На диске есть место под файл на 8,24 ГБ и саму программу.</li>
+          <li>Я открыл карточку NVIDIA и посмотрел, не вошла ли поддержка в обычную llama.cpp.</li>
+          <li>Файл скачиваю со страницы nvidia на Hugging Face, а не с копии.</li>
+          <li>Важные ответы перепроверю по другому источнику.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная, это не реклама и не юридическая консультация. Возможности описаны по документам NVIDIA на 26 декабря 2026 года, сами мы модель не запускали. Поддержка в программах может появиться в любой день, перед установкой сверься с карточкой.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое NVIDIA Nemotron-Labs-Dory2.0-4B?</summary><p>Это открытая текстовая нейросеть NVIDIA на 4 миллиарда параметров, вышла 22 декабря 2026 года. Она умеет прогонять текст через общие слои от одного до четырех раз: с каждым кругом вычислений больше, а главный прирост точности, по словам NVIDIA, дает второй.</p></details>
+        <details class="faq"><summary>Dory 2.0 понимает русский язык?</summary><p>Официально нет: в карточке указан только английский. В списке еще 11 языков, которые были в обучающих текстах, русского тоже нет. Как она отвечает на русском на деле, мы не проверяли.</p></details>
+        <details class="faq"><summary>Сколько видеопамяти нужно для Dory 2.0?</summary><p>Файл GGUF от NVIDIA весит 8,24 ГБ. По нашему расчету, с контекстом на 32 тысячи токенов получается около 9,5 ГБ без служебных расходов, поэтому ориентир это видеокарта от 12 ГБ, запуском мы его не проверяли. Официальных требований к домашнему компьютеру в карточке нет.</p></details>
+        <details class="faq"><summary>Можно ли запустить Dory 2.0 в Ollama или LM Studio?</summary><p>На 26 декабря 2026 года подтверждения нет. Один из пользователей сообщил разработчикам Ollama, что в версии 0.40.x модель не загрузилась, а LM Studio в карточке не упомянута. Официальный путь для GGUF: сборка llama.cpp из ветки, на которую ссылается NVIDIA.</p></details>
+        <details class="faq"><summary>Пойдет ли Dory 2.0 на Windows?</summary><p>Готовой инструкции для Windows в карточке нет, там описаны Mac на чипах Apple и Linux с CUDA. Если ты не собираешь программы сам, разумнее дождаться поддержки в обычной llama.cpp.</p></details>
+        <details class="faq"><summary>Dory 2.0 бесплатная? Можно ли использовать ее в работе?</summary><p>Да, лицензия OpenMDW-1.1 разрешает бесплатное использование, в том числе коммерческое. При передаче модели дальше нужно приложить текст лицензии и сохранить уведомления об авторских правах и происхождении. Гарантий лицензия не дает.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>NVIDIA: <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" rel="nofollow noopener" target="_blank">карточка NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</a>, <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/tree/main" rel="nofollow noopener" target="_blank">список файлов</a>, приложения <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/blob/main/explainability.md" rel="nofollow noopener" target="_blank">о рисках</a> и <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/blob/main/bias.md" rel="nofollow noopener" target="_blank">о языках и предвзятости</a></li>
+          <li>NVIDIA: <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4/tree/main" rel="nofollow noopener" target="_blank">файлы версии NVFP4</a> и <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/main/config.json" rel="nofollow noopener" target="_blank">файл настроек версии BF16</a></li>
+          <li>NVIDIA Research: <a href="https://research.nvidia.com/labs/nemotron/dory2.0/" rel="nofollow noopener" target="_blank">Dory2.0 4B: A Looped Language Model That Teaches Itself, 22 декабря 2026</a></li>
+          <li>GitHub: <a href="https://github.com/ggml-org/llama.cpp/pull/32766" rel="nofollow noopener" target="_blank">заявка на поддержку Dory 2.0 в llama.cpp</a> и <a href="https://github.com/ollama/ollama/issues/20873" rel="nofollow noopener" target="_blank">обращение о поддержке в Ollama</a></li>
+          <li>Linux Foundation: <a href="https://openmdw.ai/license/1-1/" rel="nofollow noopener" target="_blank">текст лицензии OpenMDW-1.1</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/muse-glimmer-1-5-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/qwen-4-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Qwen 4: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/cuda-chto-eto-v-videokarte.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое CUDA в видеокарте и нужна ли она для нейросетей</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что такое Dory 2.0</a></li>
+    <li><a href="#russkiy" data-toc="russkiy">3. Понимает ли русский</a></li>
+    <li><a href="#kompyuter" data-toc="kompyuter">4. Какой компьютер нужен</a></li>
+    <li><a href="#kak-zapustit" data-toc="kak-zapustit">5. Как запустить</a></li>
+    <li><a href="#sravnenie" data-toc="sravnenie">6. Насколько она сильная</a></li>
+    <li><a href="#licenziya" data-toc="licenziya">7. Лицензия и работа</a></li>
+    <li><a href="#komu" data-toc="komu">8. Кому стоит, а кому нет</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
