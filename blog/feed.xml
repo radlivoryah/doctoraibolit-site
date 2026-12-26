@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Fri, 25 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>ЧатГПТ не открывается с КВН: почему так и что проверить</title>
+<link>https://khairovmultiverse.com/blog/chatgpt-ne-otkryvaetsya-kvn.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/chatgpt-ne-otkryvaetsya-kvn.html</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Причин четыре: страны нет в списке сервиса, у него сбой, ему не понравился общий адрес подключения или мешает браузер. Как отличить их по сообщению на экране, чем рискует аккаунт и что говорит закон.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/chatgpt-ne-otkryvaetsya-kvn.png" type="image/png"/>
+</item>
 <item>
 <title>Raspberry Pi: что это, для чего используется и что можно сделать</title>
 <link>https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Детектор нейросети показывает сходство со сгенерированным текстом, а не доказывает авторство: он пропускает правленый текст и принимает за ИИ тексты людей с простым языком. Разбираем, насколько точны детекторы, почему ошибаются, что дают водяные знаки и как проверить текст без ложного обвинения.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-proverit-tekst-na-neyroset.png" type="image/png"/>
-</item>
-<item>
-<title>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</title>
-<link>https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-operativnoy-pamyati-nuzhno-2026.html</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Популярные игры и LM Studio рекомендуют 16 ГБ оперативной памяти, поэтому это ориентир для нового компьютера в 2026 году. Разбираем требования Windows 11 и игр, как прикинуть память под модель нейросети и при чем тут видеопамять.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/skolko-operativnoy-pamyati-nuzhno-2026.png" type="image/png"/>
 </item>
 </channel>
 </rss>
