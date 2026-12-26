@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NotebookLM: что это и как пользоваться</title>
+<meta name="description" content="NotebookLM, который Google переименовала в Gemini Notebook, отвечает по вашим файлам и ссылкам и показывает цитату. Разбираем первый блокнот по шагам, лимиты, русский язык, приватность и доступность в России." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-26" />
+<meta name="updated" content="2026-12-26" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html" />
+<meta property="og:title" content="NotebookLM: нейросеть, которая отвечает по вашим файлам" />
+<meta property="og:description" content="Как завести первый блокнот, проверить цитату и что туда не загружать." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/notebooklm-kak-polzovatsya.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-26" />
+<meta property="article:modified_time" content="2026-12-26" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/notebooklm-kak-polzovatsya.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html#article",
+   "headline": "NotebookLM: что это и как пользоваться",
+   "description": "NotebookLM, который Google переименовала в Gemini Notebook, отвечает по вашим файлам и ссылкам и показывает цитату. Разбираем первый блокнот по шагам, лимиты, русский язык, приватность и доступность в России.",
+   "image": "https://khairovmultiverse.com/blog/img/notebooklm-kak-polzovatsya.png",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT15M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "NotebookLM: что это и как пользоваться",
+     "item": "https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "NotebookLM и Gemini Notebook это одно и то же?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Google объявила о переименовании NotebookLM в Gemini Notebook 16 июля 2026 года и пишет, что это тот же отдельный сервис. Старые ссылки на блокноты, по ее словам, перенаправляются автоматически. В приложении Gemini блокноты тоже видны, но правила для чатов там другие."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "NotebookLM бесплатный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Есть бесплатная версия, для нее нужен аккаунт Google. На 26 декабря 2026 года в ней до 100 блокнотов и до 50 источников в каждом. Вопросы и генерации ограничены отдельно: квота обновляется каждые 5 часов, пока не исчерпан недельный лимит."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли NotebookLM на русском языке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, русский есть в списках языков для ответов, аудиопересказа, подробного и короткого видео. Видео с киноэффектом и живой разговор с ведущими аудиопересказа доступны только на английском. Качество русской речи мы не проверяли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться NotebookLM в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официально Россия не поддерживается: на 26 декабря 2026 года ее нет в списках стран ни для браузера, ни для мобильного приложения. Список может измениться, актуальный есть в справке Google. Русский язык в настройках не означает, что сервис доступен в стране."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Обучается ли Google на моих файлах из NotebookLM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google пишет, что не использует содержимое блокнотов для прямого обучения базовых моделей, если вы не отправили отзыв. С оценкой «Нравится» или «Не нравится» уходят и связанные с ней запросы и источники, их просматривают люди. Для аккаунтов Google Workspace обещано, что люди материалы не смотрят и модели на них не обучают даже после оценки, но условия зависят от лицензии, уточните у администратора."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли NotebookLM выдумывать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, ошибки возможны, об этом предупреждает сама Google. Ответ строится по вашим источникам, но сервис может упустить оговорку или неверно пересказать найденное. Поэтому откройте цитату и прочитайте текст вокруг нее."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>19</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>65</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 15 мин · обновлено 26 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>NotebookLM: что это и как пользоваться</h1>
+        <p class="lede">Загружаете свои файлы, спрашиваете и по ссылке в ответе открываете место, откуда он взят. Разбираем, как завести первый блокнот, где сервис ошибается и что в него лучше не класть.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/notebooklm-kak-polzovatsya.png" alt="NotebookLM: что это и как пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Чем отличается от чата</a></li>
+  <li><a href="#istochniki-limity">Источники и лимиты</a></li>
+  <li><a href="#pervyy-bloknot">Первый блокнот по шагам</a></li>
+  <li><a href="#chto-umeet">Аудио, видео, карточки</a></li>
+  <li><a href="#zaprosy">Шесть готовых запросов</a></li>
+  <li><a href="#oshibki">Где ошибается</a></li>
+  <li><a href="#privatnost">Приватность</a></li>
+  <li><a href="#rossiya">Доступность в России</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>NotebookLM, который с 16 июля 2026 года называется Gemini Notebook, отвечает на вопросы по загруженным вами источникам: PDF, документам, сайтам, видео с YouTube, аудио. В ответах он ставит ссылки на эти источники. Это отдельный сервис Google, сменилось только имя. Чтобы начать, создайте блокнот, добавьте источники, задайте вопрос и откройте цитату, чтобы сверить ответ. Есть бесплатная версия, до 50 источников в блокноте. России в официальном списке стран сервиса на 26 декабря 2026 года нет.</p></div>
+
+        <p>Удобен он там, где у вас уже есть стопка материалов и нужно в ней разобраться: лекции, инструкции, отчеты, длинное интервью. Если материалов нет и вопрос общий, скорее всего, хватит обычного чата или поиска. Сами мы сервис для этой статьи не тестировали: описание взято из справки и блога Google, а там, где совет наш, так и сказано.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>NotebookLM и Gemini Notebook это один сервис. Новое имя объявили 16 июля 2026 года.</li>
+          <li>Без подписки: до 100 блокнотов и до 50 источников в каждом. Вопросы и генерации ограничены отдельно, по нагрузке.</li>
+          <li>Русский есть в списках языков для ответов, аудиопересказа и двух видов видео из трех.</li>
+          <li>Ссылка в ответе помогает его проверить, но не доказывает, что он верный. Ее надо открыть.</li>
+          <li>Google пишет, что не обучает свои базовые модели напрямую на ваших материалах, пока вы не отправили отзыв. Оценка под ответом это уже отзыв.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Блокнот</dt><dd>Набор источников под одну тему. Блокноты не связаны: работая в одном, сервис не видит другие.</dd>
+          <dt>Источник</dt><dd>Файл, ссылка или текст, которые вы добавили в блокнот.</dd>
+          <dt>Цитата</dt><dd>Ссылка в ответе, которая ведет к месту в источнике, а если текст совсем короткий, ко всему документу.</dd>
+          <dt>Студия</dt><dd>Панель, где из источников делают аудио, видео, карточки, тесты и отчеты.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Чем отличается от чата">Что такое NotebookLM и чем он отличается от обычного чата?</h2>
+        <p>Главное отличие в том, откуда берется ответ. Чат без ваших файлов опирается на то, что модель усвоила при обучении, и на поиск в интернете, если он есть. NotebookLM опирается на источники из вашего блокнота. По справке Google, если ответа в них нет, сервис отвечать не должен. Но ошибки возможны и здесь, о них ниже.</p>
+        <p>Когда источников много, он сначала отбирает самые подходящие сведения под ваш вопрос, потом собирает из них ответ. Такой подход называют RAG, как он устроен внутри, читайте в статье <a href="/blog/rag-chto-eto-prostymi-slovami.html">RAG простыми словами</a>.</p>
+        <p>Есть оговорка. Сейчас чат умеет еще искать в интернете, запускать код и создавать файлы. В блоге от 9 декабря 2026 года Google пишет, что в интернет он идет, только если прямо попросить, и что этот поиск теперь можно полностью выключить, причем переключатель доступен всем. Нужны ответы строго по своим файлам? Выключите его.</p>
+
+        <h2 id="istochniki-limity" data-short="Источники и лимиты">Какие файлы принимает NotebookLM и какие лимиты у бесплатной версии?</h2>
+        <p>Он принимает PDF, Word (docx), PowerPoint (pptx), txt, Markdown, CSV, ePub, картинки, аудио, Google Документы, Таблицы и Презентации, ссылки на сайты и видео YouTube, а еще просто вставленный текст. В одном источнике может быть до 500 000 слов, загруженный файл до 200 МБ.</p>
+        <table>
+          <thead><tr><th>Тариф</th><th>Блокнотов</th><th>Источников в блокноте</th><th>Лимит использования</th></tr></thead>
+          <tbody>
+            <tr><td>Без подписки</td><td>100</td><td>50</td><td>Стандартный</td></tr>
+            <tr><td>AI Plus</td><td>200</td><td>100</td><td>В 2 раза выше стандартного</td></tr>
+            <tr><td>AI Pro</td><td>500</td><td>300</td><td>В 4 раза выше стандартного</td></tr>
+            <tr><td>AI Ultra</td><td>500</td><td>500 или 600, смотря какая подписка</td><td>В 5 или 20 раз выше, чем у Pro</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: справка Google, открыта 26.12.2026. Заметки, добавленные как источники, считаются отдельно: до 500 на блокнот, на AI Ultra до 600. Google предупреждает, что лимиты могут измениться.</p>
+        <p>Числа вопросов в день на этих страницах нет. Расход зависит от сложности запроса, модели, длины чата и выбранной функции, а квота обновляется каждые 5 часов, пока не исчерпан недельный лимит. Свой остаток смотрите в «Настройках», раздел «Использование».</p>
+        <p>И несколько ограничений, о которые легко споткнуться:</p>
+        <ul>
+          <li><b>YouTube.</b> Берется только текст речи, причем из открытых видео с субтитрами. То, что показано на экране без слов, в источник не попадет. Видео моложе 72 часов может не загрузиться.</li>
+          <li><b>Сайт.</b> Берется текст самой страницы, без картинок, встроенных видео и вложенных страниц. Страницы за платной подпиской не поддерживаются.</li>
+          <li><b>Google Документы.</b> Сноски и комментарии не переносятся. Если важная оговорка стоит в сноске, сервис ее не увидит.</li>
+          <li><b>PDF.</b> Файл с защитой от копирования не загрузится.</li>
+        </ul>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=notebooklm-kak-polzovatsya" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=notebooklm-kak-polzovatsya" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="pervyy-bloknot" data-short="Первый блокнот по шагам">Как пользоваться NotebookLM: первый блокнот по шагам</h2>
+        <p>Для начала хватит одного блокнота и двух-трех файлов, которые вы хорошо знаете: так легче заметить ошибку. Это наш совет, как и проверка файлов в первом шаге и чтение соседних абзацев в шестом. Кнопки и порядок взяты из справки Google для компьютера. Нужен аккаунт Google с подтвержденным возрастом.</p>
+        <ol class="steps">
+          <li><b>Проверьте файлы до загрузки.</b> Нет ли в них чужих персональных данных, паролей, рабочих документов без разрешения. Подробный список ниже, в разделе о приватности.</li>
+          <li><b>Создайте блокнот.</b> Откройте notebook.google.com, войдите и нажмите «Создать блокнот». На каждую тему лучше завести свой.</li>
+          <li><b>Добавьте источники.</b> В новом блокноте это «Загрузить источник», позже «Добавить источники» слева. На панели «Чат» появится краткий пересказ загруженного.</li>
+          <li><b>Проверьте язык.</b> «Настройки», затем «Язык результатов». По умолчанию берется язык из аккаунта Google.</li>
+          <li><b>Задайте узкий вопрос.</b> Не «перескажи», а «какие сроки возврата указаны в договоре». Если файлов несколько, назовите нужный в вопросе или отметьте только его на панели источников.</li>
+          <li><b>Откройте цитату.</b> Наведите курсор на ссылку, чтобы увидеть полный текст цитаты. Нажмите, чтобы перейти к ней в источнике. Прочитайте абзац до и после.</li>
+          <li><b>Сохраните проверенное.</b> Кнопка «Сохранить в заметке» оставит ответ вместе с рабочими ссылками. Удаленную заметку вернуть нельзя.</li>
+        </ol>
+        <div class="hl-frame"><p><b>Сверяйте смысл, а не наличие ссылки.</b> Представим: в ответе написано «библиотека открыта ежедневно», а в расписании следом стоит «кроме последней пятницы месяца». Ссылка настоящая, а вывод неполный.</p></div>
+
+        <h2 id="chto-umeet" data-short="Аудио, видео, карточки">Что NotebookLM делает из источников и работает ли это на русском?</h2>
+        <p>Из одного набора файлов можно получить аудиопересказ, видео, ментальную карту, карточки, тест, отчет, таблицу, презентацию, инфографику, комикс и даже интерактивный сайт. Сервис поддерживает больше 80 языков, русский среди них, но разные функции могут поддерживать разные языки.</p>
+        <table>
+          <thead><tr><th>Что получится</th><th>Что это</th><th>Русский язык</th></tr></thead>
+          <tbody>
+            <tr><td>Аудиопересказ</td><td>Разговор двух ведущих или выжимка до двух минут</td><td>Есть. Вступить голосом в разговор ведущих можно только на английском</td></tr>
+            <tr><td>Видеообзор</td><td>Подробный, короткий (около 60 секунд) или с киноэффектом</td><td>Есть у подробного и короткого. С киноэффектом только английский</td></tr>
+            <tr><td>Ментальная карта</td><td>Темы и связи в виде схемы</td><td>Отдельного списка на странице функции нет</td></tr>
+            <tr><td>Карточки и тесты</td><td>Вопросы для самопроверки, сложность можно выбрать</td><td>Отдельного списка на странице функции нет</td></tr>
+            <tr><td>Отчет</td><td>Краткий обзор, методичка, частые вопросы</td><td>Методички и документы следуют настройке «Язык результатов»</td></tr>
+            <tr><td>Презентация и инфографика</td><td>Слайды в PDF, картинка в PNG</td><td>Язык выбирают при создании, списка на странице нет</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: справка Google, 26.12.2026. Как звучит русский голос и нет ли ошибок в русских подписях на картинках, мы не проверяли.</p>
+        <p>Презентации, инфографика и сайты доступны только с 18 лет. А мобильное приложение умеет меньше сайта: ментальных карт в нем, например, пока нет.</p>
+        <p>Если готовитесь к экзамену, попробуйте начать с теста, а не с пересказа, и посмотрите, где провал. Это наш совет, а больше приемов есть в статье <a href="/blog/neyroset-dlya-ucheby.html">про нейросеть для учебы</a>.</p>
+        <div class="callout callout-note"><p>Обновили или удалили источник? Все, что уже создано по нему в студии, останется прежним, об этом пишет Google. После правки файла аудио, карточки и отчеты придется сделать заново.</p></div>
+
+        <h2 id="zaprosy" data-short="Шесть готовых запросов">Какие запросы задать NotebookLM: шесть готовых</h2>
+        <p>Скопируйте и замените то, что в квадратных скобках. Запросы составили мы и на самом сервисе их не прогоняли. Смысл в том, чтобы ответ было легко проверить, но саму проверку они не отменяют.</p>
+        <ul>
+          <li><b>Понять, что внутри.</b> «Составь список главных тем в источнике [название]. Для каждой: одно предложение сути и цитата, на которой оно держится».</li>
+          <li><b>Найти условие.</b> «Что в источнике [название] сказано про [срок, штраф, гарантию]? Приведи формулировку дословно, со всеми исключениями. Если этого нет, так и напиши».</li>
+          <li><b>Сравнить документы.</b> «Сравни [источник 1] и [источник 2] по пунктам: [список]. Сделай таблицу. Если данных нет, поставь прочерк, не додумывай».</li>
+          <li><b>Найти противоречия.</b> «Где источники расходятся в цифрах, датах или выводах о [тема]? Покажи обе формулировки рядом и не решай, кто прав».</li>
+          <li><b>Проверить себя.</b> «Задай мне 10 вопросов по [раздел], по одному, и жди ответа. После каждого скажи, что я упустил, и дай ссылку на место в тексте».</li>
+          <li><b>Найти пробелы.</b> «На какие вопросы о [тема] эти источники не отвечают? Каких документов не хватает, чтобы ответить?»</li>
+        </ul>
+
+        <h2 id="oshibki" data-short="Где ошибается">Где NotebookLM ошибается и почему ссылку все равно надо открыть?</h2>
+        <p>Он может ошибиться и тогда, когда отвечает по вашим файлам. Google сама пишет, что сервис допускает ошибки, а по медицинским, юридическим и финансовым вопросам советует обращаться к специалисту. О возможных неточностях она предупреждает и на страницах про аудио, видео, отчеты, слайды и инфографику.</p>
+        <p>В том же декабрьском блоге Google сообщила: в ее собственном тесте NotebookBench у Gemini 4 галлюцинаций, то есть выдумок, было на 93% меньше, чем у Gemini 3. Обновление начали выкатывать платным подписчикам. Как часто сервис ошибется на ваших документах, этот тест не говорит. Откуда выдумки вообще берутся, читайте в статье <a href="/blog/gallyucinacii-neyroseti.html">про галлюцинации нейросетей</a>.</p>
+        <p>На что смотреть, когда открыли цитату. Первые три пункта это наши выводы из того, как сервис устроен, а не замеры:</p>
+        <ul>
+          <li><b>Упущенное.</b> В большом блокноте сервис отбирает часть сведений, и нужный абзац может в нее не попасть. Поэтому «в источниках этого нет» еще не доказательство. Важное поищите по слову в самом файле.</li>
+          <li><b>Потерянная оговорка.</b> Исключение, срок или «только для» могут стоять в соседнем абзаце.</li>
+          <li><b>Ошибка в самом источнике.</b> По устаревшей инструкции и ответ выйдет устаревшим.</li>
+          <li><b>Короткий источник.</b> А это уже из справки: если текста совсем мало, ссылка ведет на весь документ, а не на место в нем.</li>
+        </ul>
+        <p>Внутри есть и Deep Research: он сам просматривает сайты, пишет отчет и предлагает найденные источники для блокнота. Такие страницы вы еще не читали, поэтому просмотрите их до того, как добавлять. Как проверять подобные отчеты, показано в статье <a href="/blog/deep-research-chto-eto.html">про Deep Research</a>.</p>
+
+        <h2 id="privatnost" data-short="Приватность">Безопасно ли загружать документы в NotebookLM?</h2>
+        <p>Зависит от документа. Для начала возьмите учебник или открытый отчет. Чужие персональные данные, в том числе данные пациентов, мы загружать не советуем, а про рабочие документы сначала узнайте, разрешает ли это организация. Вот что пишет Google:</p>
+        <ul>
+          <li><b>Обучение.</b> Содержимое не используют, чтобы напрямую обучать базовые модели, если вы сами не отправили отзыв. Обрабатывать данные для защиты от мошенничества и сбоев Google при этом может.</li>
+          <li><b>Отзыв.</b> Нажали «Нравится» или «Не нравится», и вместе с оценкой Google получает связанные с ней запросы, источники и ответы. Их просматривают люди. До просмотра отзыв отвязывают от аккаунта, хранят такие данные до 3 лет.</li>
+          <li><b>Приложение Gemini.</b> Блокноты видны и там, но для чатов в нем действуют другие правила: часть переписок просматривают люди, и Google просит не вводить ничего конфиденциального.</li>
+          <li><b>Аккаунты Google Workspace, рабочие и учебные.</b> Для них Google обещает, что загруженное не будут смотреть люди и на нем не будут обучать модели, даже если поставить оценку. Обращение с данными зависит от лицензии, поэтому уточните у администратора.</li>
+        </ul>
+        <div class="callout callout-warn"><p><b>Что не загружать, наш совет.</b> Паспорта и чужие персональные данные. Данные пациентов: выписки, снимки, переписку. Пароли и ключи доступа. Рабочие документы и договоры, если организация этого не разрешила. Убрать одну фамилию мало: человека можно узнать по дате, адресу и редким деталям. И не ставьте оценку под ответом, если в блокноте есть что-то личное.</p></div>
+        <p>Отдельно проверьте доступ. При отправке ссылки можно выбрать вид, где показан только чат, но Google предупреждает: добраться до скрытых источников зритель все равно может. А полностью публичный блокнот может появиться в результатах поиска.</p>
+
+        <h2 id="rossiya" data-short="Доступность в России">Работает ли NotebookLM в России?</h2>
+        <p>Официально Россия не поддерживается. На 26 декабря 2026 года ее нет в списке стран для браузерной версии и в списках приложения для Android и iPhone. Что будет при входе из России, Google на этих страницах не описывает, а мы не проверяли. Из соседних стран в списке для браузера есть, например, Казахстан, Азербайджан и Грузия.</p>
+        <p>Русский язык в настройках этого не меняет: языки и страны у Google в разных списках. Список стран может измениться, поэтому сверяйтесь со справкой, ссылка есть в источниках.</p>
+        <p>Если сервис вам недоступен, пригодится сам прием, и это снова наш совет. Возьмите нейросеть, которая принимает файлы и официально работает в вашей стране, дайте ей документ и попросите к каждому выводу дословную цитату. Потом найдите эту цитату в файле обычным поиском. Не нашлась слово в слово, значит, выводу пока не верим.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: работа с NotebookLM</h2>
+        <ul class="checklist">
+          <li>Моя страна есть в официальном списке Google.</li>
+          <li>В файлах нет чужих персональных данных, данных пациентов и паролей, а на рабочие документы есть разрешение.</li>
+          <li>Один блокнот под одну тему, источники не устарели.</li>
+          <li>Поиск в интернете выключен, если нужны ответы только по моим файлам.</li>
+          <li>Вопрос узкий, источник назван.</li>
+          <li>Открыл цитату и прочитал соседние абзацы.</li>
+          <li>После правки источника заново сделал аудио, карточки и отчеты.</li>
+          <li>Проверил, кому открыт блокнот.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по справке и блогу Google на 26 декабря 2026 года. Сами мы сервис для нее не тестировали. Названия кнопок взяты из русской справки и могут отличаться от того, что вы увидите на экране. Лимиты, функции и список стран меняются. Ответ нейросети не заменяет врача, юриста и другого специалиста.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>NotebookLM и Gemini Notebook это одно и то же?</summary><p>Да. Google объявила о переименовании NotebookLM в Gemini Notebook 16 июля 2026 года и пишет, что это тот же отдельный сервис. Старые ссылки на блокноты, по ее словам, перенаправляются автоматически. В приложении Gemini блокноты тоже видны, но правила для чатов там другие.</p></details>
+        <details class="faq"><summary>NotebookLM бесплатный?</summary><p>Есть бесплатная версия, для нее нужен аккаунт Google. На 26 декабря 2026 года в ней до 100 блокнотов и до 50 источников в каждом. Вопросы и генерации ограничены отдельно: квота обновляется каждые 5 часов, пока не исчерпан недельный лимит.</p></details>
+        <details class="faq"><summary>Работает ли NotebookLM на русском языке?</summary><p>Да, русский есть в списках языков для ответов, аудиопересказа, подробного и короткого видео. Видео с киноэффектом и живой разговор с ведущими аудиопересказа доступны только на английском. Качество русской речи мы не проверяли.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться NotebookLM в России?</summary><p>Официально Россия не поддерживается: на 26 декабря 2026 года ее нет в списках стран ни для браузера, ни для мобильного приложения. Список может измениться, актуальный есть в справке Google. Русский язык в настройках не означает, что сервис доступен в стране.</p></details>
+        <details class="faq"><summary>Обучается ли Google на моих файлах из NotebookLM?</summary><p>Google пишет, что не использует содержимое блокнотов для прямого обучения базовых моделей, если вы не отправили отзыв. С оценкой «Нравится» или «Не нравится» уходят и связанные с ней запросы и источники, их просматривают люди. Для аккаунтов Google Workspace обещано, что люди материалы не смотрят и модели на них не обучают даже после оценки, но условия зависят от лицензии, уточните у администратора.</p></details>
+        <details class="faq"><summary>Может ли NotebookLM выдумывать?</summary><p>Да, ошибки возможны, об этом предупреждает сама Google. Ответ строится по вашим источникам, но сервис может упустить оговорку или неверно пересказать найденное. Поэтому откройте цитату и прочитайте текст вокруг нее.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/" rel="nofollow noopener" target="_blank">Google. NotebookLM is now Gemini Notebook, 16.07.2026</a></li>
+          <li><a href="https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html" rel="nofollow noopener" target="_blank">Google Workspace Updates. Переименование и старые ссылки, 16.07.2026</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/" rel="nofollow noopener" target="_blank">Google. Обновление чата на Gemini 4 и отключение поиска в интернете, 09.12.2026</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16164461?hl=en" rel="nofollow noopener" target="_blank">Справка Google. О сервисе: список стран, предупреждение об ошибках</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16213268?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Тарифы, число блокнотов и источников</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/17670842?hl=ru" rel="nofollow noopener" target="_blank">Справка Google. Лимиты использования, на русском</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16215270?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Виды источников и ограничения, Deep Research</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16206563?hl=ru" rel="nofollow noopener" target="_blank">Справка Google. Как создать блокнот, на русском</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16179559?hl=ru" rel="nofollow noopener" target="_blank">Справка Google. Чат и цитаты, на русском</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16261963?hl=ru" rel="nofollow noopener" target="_blank">Справка Google. Язык результатов, на русском</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16212820?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Аудиопересказы и их языки</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16454555?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Видеообзоры и их языки</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16212283?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Ментальные карты</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16958963?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Карточки и тесты</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/18323649?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Отчеты</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16757456?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Презентации</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16758265?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Инфографика</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/19048732?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Комиксы</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/18945748?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Интерактивные сайты</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16269187?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Частые вопросы: почему нет ответа, ссылки или загрузки</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/17004255?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Приватность и условия</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16337734?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Рабочие и учебные аккаунты</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/17003757?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Блокноты в приложении Gemini</a></li>
+          <li><a href="https://support.google.com/gemini/answer/13594961?hl=en" rel="nofollow noopener" target="_blank">Google. Центр приватности Gemini: просмотр чатов людьми</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16322204?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Публичные блокноты</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16296687?hl=en" rel="nofollow noopener" target="_blank">Справка Google. Мобильное приложение: страны</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 26.12.2026.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="notebooklm-kak-polzovatsya" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kimi-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kimi: что это за нейросеть и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/rag-chto-eto-prostymi-slovami.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>RAG что это простыми словами: как нейросеть отвечает по вашим документам</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-sozdaniya-pesen-ace-music.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 9 мин</span><b>Нейросеть для создания песен по тексту: что умеет ACE Music в Runway</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=notebooklm-kak-polzovatsya" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=notebooklm-kak-polzovatsya" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=notebooklm-kak-polzovatsya" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Чем отличается от чата</a></li>
+    <li><a href="#istochniki-limity" data-toc="istochniki-limity">3. Источники и лимиты</a></li>
+    <li><a href="#pervyy-bloknot" data-toc="pervyy-bloknot">4. Первый блокнот по шагам</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">5. Аудио, видео, карточки</a></li>
+    <li><a href="#zaprosy" data-toc="zaprosy">6. Шесть готовых запросов</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">7. Где ошибается</a></li>
+    <li><a href="#privatnost" data-toc="privatnost">8. Приватность</a></li>
+    <li><a href="#rossiya" data-toc="rossiya">9. Доступность в России</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/nvme-ili-sata-ssd-chto-vybrat.png" type="image/png"/>
 </item>
 <item>
+<title>NotebookLM: что это и как пользоваться</title>
+<link>https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>NotebookLM, который Google переименовала в Gemini Notebook, отвечает по вашим файлам и ссылкам и показывает цитату. Разбираем первый блокнот по шагам, лимиты, русский язык, приватность и доступность в России.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/notebooklm-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</title>
 <link>https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>RAG это схема, в которой нейросеть сначала ищет нужные куски в ваших документах, а потом отвечает по ним, без переобучения модели. Разбираем, как работает RAG по шагам, чем отличается от дообучения и длинного контекста, где встречается и почему ответ со ссылкой нужно проверять.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/rag-chto-eto-prostymi-slovami.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-grafikov-i-diagramm.html</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>С 7 октября 2026 года в ChatGPT есть функция Intelligent UI: модель может сама встроить в ответ график, схему, калькулятор или сравнение. Разбираем, как это работает, как попросить нужный формат, кому функция доступна, где код ответа изолирован и почему цифры на красивом графике все равно надо проверять.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png" type="image/png"/>
 </item>
 </channel>
 </rss>
