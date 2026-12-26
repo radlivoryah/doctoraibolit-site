@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sat, 26 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>SSD NVMe или SATA: в чем разница и какой выбрать</title>
+<link>https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Для документов, браузера и старого компьютера хватит SATA, для новой сборки, больших файлов, игр и нейросетей берите NVMe, если его поддерживает разъем. Разбираем M.2, ключи, скорости и проверку перед покупкой.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/nvme-ili-sata-ssd-chto-vybrat.png" type="image/png"/>
+</item>
+<item>
 <title>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</title>
 <link>https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>С 7 октября 2026 года в ChatGPT есть функция Intelligent UI: модель может сама встроить в ответ график, схему, калькулятор или сравнение. Разбираем, как это работает, как попросить нужный формат, кому функция доступна, где код ответа изолирован и почему цифры на красивом графике все равно надо проверять.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-grafikov-i-diagramm.png" type="image/png"/>
-</item>
-<item>
-<title>Как узнать, какая нейросеть отвечает на самом деле: подмена модели и FlashProve</title>
-<link>https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-uznat-kakaya-neyroset-otvechaet.html</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Узнать по ответу, какая модель вам отвечает, сейчас нельзя: ни вопрос «кто ты», ни качество текста этого не доказывают. Разбираем, как подменяют модели, что за проверка FlashProve от Anthropic (обновление 17.12.2026), что она умеет и чего пока не умеет, и что делать пользователю уже сегодня.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-uznat-kakaya-neyroset-otvechaet.png" type="image/png"/>
 </item>
 </channel>
 </rss>

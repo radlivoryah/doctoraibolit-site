@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SSD NVMe или SATA: в чем разница и какой выбрать</title>
+<meta name="description" content="Для документов, браузера и старого компьютера хватит SATA, для новой сборки, больших файлов, игр и нейросетей берите NVMe, если его поддерживает разъем. Разбираем M.2, ключи, скорости и проверку перед покупкой." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-26" />
+<meta name="updated" content="2026-12-26" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html" />
+<meta property="og:title" content="NVMe или SATA: какой SSD подойдет вашему компьютеру" />
+<meta property="og:description" content="Почему M.2 не значит быстрый, где разницу видно и что посмотреть в инструкции до покупки." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/nvme-ili-sata-ssd-chto-vybrat.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-26" />
+<meta property="article:modified_time" content="2026-12-26" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/nvme-ili-sata-ssd-chto-vybrat.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html#article",
+   "headline": "SSD NVMe или SATA: в чем разница и какой выбрать",
+   "description": "Для документов, браузера и старого компьютера хватит SATA, для новой сборки, больших файлов, игр и нейросетей берите NVMe, если его поддерживает разъем. Разбираем M.2, ключи, скорости и проверку перед покупкой.",
+   "image": "https://khairovmultiverse.com/blog/img/nvme-ili-sata-ssd-chto-vybrat.png",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT18M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "SSD NVMe или SATA: в чем разница и какой выбрать",
+     "item": "https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что лучше, SSD NVMe или SATA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NVMe быстрее, и для новой сборки, игр, видео и нейросетей лучше взять его. Для документов и браузера хватит SATA: в таких задачах разница почти не видна, но проверьте, что для него есть место и разъем. Решает не только скорость, но и то, что поддерживает ваша плата или ноутбук."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем отличается M.2 SATA от M.2 NVMe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Форма у них одна, а подключение разное. M.2 SATA работает через SATA с пределом 600 МБ/с, M.2 NVMe через PCIe, где предел у четырех линий от 4000 до 16 000 МБ/с. Диски M.2 SATA обычно с двумя вырезами на контактах, NVMe с одним, но точнее смотреть в паспорте."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как определить, SSD у меня NVMe или SATA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Windows откройте PowerShell и введите Get-PhysicalDisk | Select-Object FriendlyName, BusType. Посмотрите столбец BusType: там обычно NVMe или SATA. Если стоит USB или что-то другое, найдите модель диска на сайте производителя и посмотрите строку «Интерфейс»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли поставить NVMe вместо SATA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Можно, если на плате есть разъем M.2 с поддержкой PCIe. В порт для обычного кабеля SATA диск NVMe не подключить, а в разъеме M.2 только для SATA он не заработает. На старой плате заранее проверьте в инструкции, умеет ли она загружаться с NVMe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли радиатор для SSD M.2?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для документов и браузера обычно можно обойтись без него. При долгой нагрузке NVMe может перегреться и снизить скорость, тогда радиатор помогает. Если радиатор есть на материнской плате, используйте его, но не ставьте поверх радиатора самого диска. Для ноутбука сначала проверьте высоту."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое TBW у SSD?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это объем записи, на который производитель дает гарантию. Например, 600 TBW значит примерно 600 терабайт записанных данных. Гарантия заканчивается по сроку или по TBW, смотря что наступит раньше. Чтобы прикинуть свой запас, разделите TBW на объем, который записываете за день."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>19</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>64</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 18 мин · обновлено 26 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>SSD NVMe или SATA: в чем разница и какой выбрать</h1>
+        <p class="lede">Два диска выглядят одинаково, а скорость отличается в разы, и один из них может не заработать в вашем компьютере. Разбираем слова на коробке, заявленные скорости и проверку перед покупкой.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/nvme-ili-sata-ssd-chto-vybrat.png" alt="SSD NVMe или SATA: в чем разница и какой выбрать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#raznica">NVMe, SATA и M.2: разница</a></li>
+  <li><a href="#skorost">Скорости SATA и PCIe</a></li>
+  <li><a href="#gde-zametno">Где разница заметна</a></li>
+  <li><a href="#neyroseti">Диск для нейросетей</a></li>
+  <li><a href="#kak-uznat">Как узнать, что подойдет</a></li>
+  <li><a href="#na-chto-smotret">TBW, DRAM и гарантия</a></li>
+  <li><a href="#perenos">Перенос системы и ошибки</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Если в компьютере есть разъем M.2 с поддержкой NVMe, для новой сборки, игр, монтажа видео и нейросетей берите NVMe. Для документов, браузера и почты хватит SATA: в обычной офисной работе разницу между ними почти не заметить. Для него нужно место под диск 2,5 дюйма с кабелем или разъем M.2 с поддержкой SATA. По пределу интерфейса SATA дает до 600 МБ/с, а NVMe на четырех линиях PCIe от 4000 до 16 000 МБ/с, смотря какое поколение. Но сначала проверьте разъем: диск M.2 может войти в него и не заработать.</p></div>
+
+        <p>Путаница начинается уже в магазине. На одной коробке написано «SSD M.2», на другой «SSD NVMe», на третьей «SSD M.2 SATA», а выглядят две из трех почти одинаково. Если SSD у вас еще нет вообще и система живет на жестком диске, то заметно быстрее станет с любым из двух.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>M.2 говорит о форме диска, а не о скорости. Диск M.2 бывает и SATA, и NVMe.</li>
+          <li>Предел SATA 600 МБ/с, у дисков в паспорте около 530-560 МБ/с.</li>
+          <li>NVMe выигрывает на больших файлах, видео и загрузке игр. Частоту кадров он не поднимает.</li>
+          <li>Для нейросетей на своем компьютере быстрый диск сокращает чтение файла модели при запуске. Ждать от него более быстрых ответов не стоит, если модель целиком помещается в память.</li>
+          <li>До покупки посмотрите в инструкции к плате или ноутбуку три вещи: SATA или PCIe, длину диска и поколение PCIe.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>SATA</dt><dd>Интерфейс, то есть дорога, по которой диск обменивается данными с компьютером. Его придумали еще для жестких дисков.</dd>
+          <dt>PCIe</dt><dd>Более быстрая дорога, к ней же подключают видеокарты. Запись «PCIe 4.0 x4» значит четвертое поколение и четыре линии.</dd>
+          <dt>NVMe</dt><dd>Протокол, язык команд для твердотельных дисков, которые работают через PCIe.</dd>
+          <dt>M.2</dt><dd>Форма: узкая плата, которая вставляется в разъем на материнской плате без кабелей.</dd>
+          <dt>TBW</dt><dd>Сколько терабайт можно записать на диск, прежде чем закончится гарантия по объему записи.</dd>
+        </dl>
+
+        <h2 id="raznica" data-short="NVMe, SATA и M.2: разница">Чем отличается NVMe от SATA и при чем тут M.2?</h2>
+        <p>SATA это интерфейс, NVMe это протокол поверх PCIe, а M.2 это форма диска и разъема. Поэтому вопрос «M.2 или NVMe» поставлен неверно: диск M.2 может быть и тем и другим. Организация SATA-IO, которая отвечает за стандарт SATA, прямо пишет, что M.2 поддерживает и PCIe, и SATA, и даже модули Wi-Fi.</p>
+        <table>
+          <thead><tr><th>Что написано на коробке</th><th>Что это на самом деле</th><th>Куда ставят</th></tr></thead>
+          <tbody>
+            <tr><td>SSD 2.5" SATA</td><td>Диск в корпусе размером с ноутбучный жесткий диск</td><td>На место старого жесткого диска, кабелем SATA в компьютере</td></tr>
+            <tr><td>SSD M.2 SATA</td><td>Узкая плата, но скорость SATA</td><td>Только в разъем M.2, который поддерживает SATA</td></tr>
+            <tr><td>SSD M.2 NVMe (или M.2 PCIe)</td><td>Узкая плата и скорость PCIe</td><td>Только в разъем M.2, который поддерживает PCIe</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: SATA-IO, Sandisk, инструкции к материнским платам MSI и ASRock.</p>
+        <p>Теперь ключи. Так называют вырезы на контактах диска и перемычки в разъеме, из-за которых не каждый диск входит в каждое гнездо:</p>
+        <ul>
+          <li><b>Ключ M.</b> По таблице Samsung, это до четырех линий PCIe и SATA. Диски NVMe обычно с ним, вырез один.</li>
+          <li><b>Ключ B.</b> До двух линий PCIe и SATA.</li>
+          <li><b>B+M.</b> Два выреза, поэтому диск рассчитан на разъемы обоих видов. Заработает ли он, зависит от того, поддерживает ли разъем его интерфейс. Обычно так сделаны диски M.2 SATA.</li>
+        </ul>
+        <div class="callout callout-warn"><p>По ключу нельзя определить, заработает ли диск. У одной и той же платы ASRock оба разъема с ключом M, но первый принимает только PCIe, а второй и SATA, и PCIe. Диск M.2 SATA в разъеме только для PCIe компьютер не увидит, об этом предупреждает и ASUS в своей справке.</p></div>
+
+        <h2 id="skorost" data-short="Скорости SATA и PCIe">Насколько NVMe быстрее SATA?</h2>
+        <p>По паспорту в 6-26 раз при чтении больших файлов, если взять четыре диска из таблицы ниже. У SATA 6 Гбит/с потолок 600 МБ/с, и часть его уходит на служебный обмен, поэтому хорошие диски SATA обещают около 560 МБ/с на чтение и 530 МБ/с на запись. То, что в магазинах называют «SATA III», это он и есть. У PCIe каждое поколение примерно удваивает скорость одной линии.</p>
+        <table>
+          <thead><tr><th>Интерфейс</th><th>Теоретический предел</th><th>Заявленная скорость чтения, пример</th></tr></thead>
+          <tbody>
+            <tr><td>SATA 6 Гбит/с</td><td>600 МБ/с</td><td>до 560 МБ/с</td></tr>
+            <tr><td>PCIe 3.0 x4</td><td>около 4000 МБ/с</td><td>до 3500 МБ/с</td></tr>
+            <tr><td>PCIe 4.0 x4</td><td>около 8000 МБ/с</td><td>до 7450 МБ/с</td></tr>
+            <tr><td>PCIe 5.0 x4</td><td>около 16 000 МБ/с</td><td>до 14 700 МБ/с</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Пределы: SATA-IO и таблица Sandisk со ссылкой на спецификации PCI-SIG. Примеры: документы Samsung на четыре диска, взяты только ради цифр.</p>
+        <p>Все паспортные числа идут с оговоркой «до»: это последовательное чтение на тестовом стенде производителя. Мелкие файлы читаются медленнее. Скорость записи обычно указана для быстрого буфера, и на долгой записи она может упасть: у одного из дисков SATA в этой таблице производитель сам пишет, что после буфера младшие версии на 250 и 500 ГБ пишут уже 300 МБ/с вместо 530.</p>
+        <p>Поколения совместимы: диск PCIe 4.0 заработает в разъеме 3.0, но со скоростью 3.0. Поэтому переплачивать за PCIe 5.0 для платы, где его нет, смысла мало.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=nvme-ili-sata-ssd-chto-vybrat" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=nvme-ili-sata-ssd-chto-vybrat" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="gde-zametno" data-short="Где разница заметна">Где разница между NVMe и SATA заметна, а где нет?</h2>
+        <p>Заметна там, где читаются или пишутся большие объемы: копирование, монтаж видео, установка и загрузка тяжелых игр. В браузере, почте и документах Sandisk, который сам продает оба вида дисков, называет их практически неразличимыми.</p>
+        <table>
+          <thead><tr><th>Задача</th><th>Что даст NVMe вместо SATA</th></tr></thead>
+          <tbody>
+            <tr><td>Документы, браузер, почта</td><td>Почти ничего, разницы не почувствуете</td></tr>
+            <tr><td>Включение компьютера и запуск программ</td><td>Заметно быстрее становится уже при переходе с жесткого диска на SATA SSD. Замеров, сколько к этому добавит NVMe, в наших источниках нет</td></tr>
+            <tr><td>Игры</td><td>Быстрее установка и загрузка уровней, кадров в секунду не прибавится</td></tr>
+            <tr><td>Копирование больших файлов</td><td>Быстрее, если второй диск успевает принимать данные с той же скоростью</td></tr>
+            <tr><td>Монтаж видео 4K и 8K</td><td>Плавнее перемотка, быстрее перенос материала</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: руководства Sandisk по выбору SSD.</p>
+        <p>Прикинем на папке в 100 ГБ. Прочитать ее на 560 МБ/с займет около трех минут, на 7450 МБ/с около 13 секунд. Это расчет по паспорту, в жизни выйдет дольше, особенно если внутри тысячи мелких файлов. И если копируете с NVMe на старый жесткий диск, ждать будете жесткий диск.</p>
+        <p>Отдельная история с играми и DirectStorage. Это технология Microsoft, с которой игра быстрее забирает данные с диска. В 2022 году компания писала, что у игр с ее поддержкой на дисках NVMe время загрузки может стать меньше максимум на 40%. Это оценка самой технологии, а не сравнение NVMe с SATA. Такие игры запускаются и на других дисках, но для существенного выигрыша, по словам Microsoft, нужен NVMe. И поддержка должна быть в самой игре: в остальных эта технология ничего не изменит.</p>
+
+        <h2 id="neyroseti" data-short="Диск для нейросетей">Какой SSD нужен для нейросетей на своем компьютере?</h2>
+        <p>Лучше NVMe, но ждать от него быстрых ответов не надо. Диск нужен, чтобы прочитать файл модели и загрузить его в память. Дальше, пока модель целиком помещается в оперативную память или видеопамять, ответ считают процессор и видеокарта, а диск почти не участвует.</p>
+        <p>Посчитаем на двух моделях из каталога Ollama: Llama 3.1 на 8 миллиардов параметров занимает 4,9 ГБ, на 70 миллиардов 43 ГБ.</p>
+        <table>
+          <thead><tr><th>Диск, паспортная скорость чтения</th><th>Файл 4,9 ГБ</th><th>Файл 43 ГБ</th></tr></thead>
+          <tbody>
+            <tr><td>SATA, 560 МБ/с</td><td>около 8,8 с</td><td>около 77 с</td></tr>
+            <tr><td>PCIe 3.0, 3500 МБ/с</td><td>около 1,4 с</td><td>около 12 с</td></tr>
+            <tr><td>PCIe 4.0, 7450 МБ/с</td><td>меньше секунды</td><td>около 5,8 с</td></tr>
+            <tr><td>PCIe 5.0, 14 700 МБ/с</td><td>меньше секунды</td><td>около 2,9 с</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Наш расчет: размер файла делим на паспортную скорость, 1 ГБ = 1000 МБ. Это время чтения всего файла по паспорту, а не замер запуска: программе еще нужно подготовить модель к работе.</p>
+        <p>Для маленькой модели разница в чтении файла несколько секунд. Для большой по расчету около 77 секунд на SATA и от 3 до 12 секунд на NVMe, и если часто переключаться между моделями, это заметно. Ollama по умолчанию держит модель в памяти 5 минут после последнего запроса, так что при живом разговоре она каждый раз с диска не читается. Как это настроить, есть в статье <a href="/blog/ollama-kak-polzovatsya-komandy.html">про команды Ollama</a>.</p>
+        <p>А если модель в память не помещается? Программа llama.cpp по умолчанию отображает файл модели в память (это называется mmap), и система подгружает его части с диска по мере надобности. В ее документации сказано, что без mmap модель больше оперативной памяти вообще не загрузится. С mmap запуск возможен, но там же предупреждают: когда модель больше памяти, части файла могут вытесняться из нее, и работа замедляется. Так что быстрый диск нехватку памяти не заменит.</p>
+        <div class="hl-frame"><p><b>Сначала память, потом диск.</b> Если выбираете между быстрым SSD и лишними гигабайтами памяти под модель, начните с памяти: модель должна в нее помещаться. Сколько ее нужно, мы считали <a href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html">в отдельной статье</a>.</p></div>
+
+        <h2 id="kak-uznat" data-short="Как узнать, что подойдет">Как узнать, какой SSD подойдет: NVMe или SATA?</h2>
+        <p>Надежнее всего открыть инструкцию к материнской плате или ноутбуку на сайте производителя и найти раздел про M.2 и накопители. Windows покажет, какой диск стоит сейчас, но не скажет, что умеет пустой разъем.</p>
+        <ol class="steps">
+          <li>Узнайте модель. У ноутбука она обычно на наклейке снизу, у настольного компьютера модель платы покажет команда PowerShell <code>Get-CimInstance Win32_BaseBoard</code>, строки Manufacturer и Product. Остальное железо поможет посмотреть статья <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">про характеристики компьютера</a>.</li>
+          <li>Посмотрите, какой диск стоит. Откройте PowerShell и введите <code>Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType</code>. В столбце BusType обычно стоит SATA или NVMe, а у диска в USB-корпусе может стоять USB.</li>
+          <li>В инструкции найдите строку про нужный разъем M.2. «PCIe 4.0 x4» говорит о разъеме для дисков NVMe; если диск будет системным, проверьте и строку о загрузке с NVMe. «SATA 6Gb/s» значит, что подойдет M.2 SATA. Бывает и то и другое.</li>
+          <li>Там же проверьте длину. Код 2280 это 22 мм в ширину и 80 в длину, 2242 и 2230 короче: 42 и 30 мм. В компактных ноутбуках и игровых приставках часто стоят короткие.</li>
+          <li>Прочитайте сноски под таблицей. Разъем M.2 нередко делит линии с портами SATA, и после установки диска один или два порта отключаются.</li>
+        </ol>
+        <p>Теперь о нагреве. Быстрые NVMe греются сильнее, чем SATA, и при перегреве сами снижают скорость, чтобы себя защитить. На обычных задачах это можно и не заметить, а при долгом копировании помогает радиатор. Если он уже есть на плате, снимите защитную пленку с термопрокладки. Если радиатор есть и на диске, и на плате, второй поверх первого не ставят. В ноутбук диск с высоким радиатором, скорее всего, не влезет: по данным Sandisk, над диском там часто всего 2-3 мм.</p>
+        <p>Старый M.2 не обязательно убирать в ящик: в USB-корпусе он станет внешним диском. Только корпус тоже смотрите по протоколу. Проверьте в его паспорте, принимает ли он ваш вид диска и длину. Скорость ограничит USB: например, для корпуса StarTech с USB 10 Гбит/с производитель заявляет до 1 ГБ в секунду.</p>
+
+        <h2 id="na-chto-smotret" data-short="TBW, DRAM и гарантия">На что смотреть перед покупкой: TBW, DRAM или HMB, гарантия</h2>
+        <p>Когда с разъемом все ясно, откройте паспорт диска на сайте производителя, а не карточку в магазине.</p>
+        <ul>
+          <li><b>TBW.</b> Это ресурс записи, на который дают гарантию. В паспортах, которые мы открыли, у дисков на 1 ТБ стоит от 320 до 600 ТБ. При 600 ТБ и записи 50 ГБ в день этот объем набрался бы примерно за 33 года. Это пример расчета, а не срок службы: гарантия у диска все равно ограничена годами. Прикиньте так же свою запись, особенно если каждый день пишете много видео.</li>
+          <li><b>Гарантия.</b> Смотрите оба предела. Например, у одного из дисков SATA на 1 ТБ это 5 лет или 600 ТБ записи, что наступит раньше.</li>
+          <li><b>DRAM или HMB.</b> DRAM это собственная быстрая память диска. У дисков без нее бывает HMB: диск занимает немного оперативной памяти компьютера. Одной этой строки для выбора мало, поэтому посмотрите тесты конкретной модели нужного вам объема.</li>
+          <li><b>Скорость именно вашего объема.</b> У версий на 500 ГБ и 2 ТБ она может отличаться, а в рекламе обычно стоит лучшая.</li>
+        </ul>
+        <p>Цен здесь нет намеренно, они меняются слишком быстро. Почему так вышло, есть в статье <a href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html">про рынок железа</a>.</p>
+
+        <h2 id="perenos" data-short="Перенос системы и ошибки">Как перенести систему на новый SSD и где ошибаются?</h2>
+        <p>Есть два пути: скопировать старый диск на новый целиком программой для клонирования или поставить Windows заново и вернуть свои файлы. Первый обычно переносит систему вместе с программами и настройками, второй дает чистую систему. Перед любым из них нужна копия важных файлов на третьем носителе, не на старом и не на новом диске.</p>
+        <ol class="steps">
+          <li>Скопируйте документы, фото и рабочие папки на внешний диск или в облако и откройте оттуда пару файлов для проверки. Встроенная программа архивации Windows складывает папки в OneDrive, бесплатно там 5 ГБ, поэтому проверьте, что все поместилось и загрузилось. Рабочие документы в личное облако не кладите, если это не разрешено.</li>
+          <li>Найдите ключ восстановления BitLocker, если диск зашифрован. Microsoft предупреждает, что после замены железа Windows может его запросить, а восстановить потерянный ключ поддержка не сможет.</li>
+          <li>Подключите новый диск. Внутрь ставьте только при выключенном компьютере, отсоединенном от питания, по инструкции к нему. Через USB-корпус можно подключить и на ходу.</li>
+          <li>Запустите программу переноса. У некоторых производителей дисков есть своя. Внимательно проверьте, где источник, а где новый диск: все данные на новом будут стерты без возврата.</li>
+          <li>Выключите компьютер, поставьте новый диск на место и загрузитесь с него. Если стартует старая система, найдите в инструкции к компьютеру, как выбрать диск для загрузки.</li>
+          <li>Старый диск не очищайте, пока не проверите три вещи: компьютер загружается с нового SSD, когда старый диск отключен, нужные файлы открываются, и у вас есть проверенная резервная копия.</li>
+        </ol>
+        <p>Чаще всего деньги теряют на простых вещах:</p>
+        <ul>
+          <li>купили M.2 SATA для разъема, где только PCIe, или наоборот;</li>
+          <li>заплатили за PCIe 5.0, а плата поддерживает 3.0;</li>
+          <li>не прочитали сноску, и после установки пропал диск на SATA;</li>
+          <li>взяли длинный диск в ноутбук, где есть место только под короткий.</li>
+        </ul>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: выбираем SSD</h2>
+        <ul class="checklist">
+          <li>Знаю модель платы или ноутбука и открыл инструкцию.</li>
+          <li>Нужный разъем поддерживает именно тот вид диска: SATA, PCIe (NVMe) или оба.</li>
+          <li>Размер диска (например, 2280) есть в инструкции в списке для этого разъема.</li>
+          <li>Знаю поколение PCIe у разъема и не переплачиваю за более новое.</li>
+          <li>Проверил сноски: какие порты SATA отключатся.</li>
+          <li>Посмотрел TBW, срок гарантии и строку про DRAM или HMB.</li>
+          <li>Сделал копию важных файлов и нашел ключ BitLocker.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по документам SATA-IO, NVM Express, Microsoft, llama.cpp, Ollama и производителей дисков и плат на 26 декабря 2026 года. Сами мы диски не тестировали, время чтения посчитано по паспортной скорости. Характеристики одной и той же модели могут меняться, поэтому перед покупкой сверяйте паспорт диска и инструкцию к своему устройству. Если ноутбук на гарантии, уточните у производителя, можно ли вскрывать его самостоятельно.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что лучше, SSD NVMe или SATA?</summary><p>NVMe быстрее, и для новой сборки, игр, видео и нейросетей лучше взять его. Для документов и браузера хватит SATA: в таких задачах разница почти не видна, но проверьте, что для него есть место и разъем. Решает не только скорость, но и то, что поддерживает ваша плата или ноутбук.</p></details>
+        <details class="faq"><summary>Чем отличается M.2 SATA от M.2 NVMe?</summary><p>Форма у них одна, а подключение разное. M.2 SATA работает через SATA с пределом 600 МБ/с, M.2 NVMe через PCIe, где предел у четырех линий от 4000 до 16 000 МБ/с. Диски M.2 SATA обычно с двумя вырезами на контактах, NVMe с одним, но точнее смотреть в паспорте.</p></details>
+        <details class="faq"><summary>Как определить, SSD у меня NVMe или SATA?</summary><p>В Windows откройте PowerShell и введите Get-PhysicalDisk | Select-Object FriendlyName, BusType. Посмотрите столбец BusType: там обычно NVMe или SATA. Если стоит USB или что-то другое, найдите модель диска на сайте производителя и посмотрите строку «Интерфейс».</p></details>
+        <details class="faq"><summary>Можно ли поставить NVMe вместо SATA?</summary><p>Можно, если на плате есть разъем M.2 с поддержкой PCIe. В порт для обычного кабеля SATA диск NVMe не подключить, а в разъеме M.2 только для SATA он не заработает. На старой плате заранее проверьте в инструкции, умеет ли она загружаться с NVMe.</p></details>
+        <details class="faq"><summary>Нужен ли радиатор для SSD M.2?</summary><p>Для документов и браузера обычно можно обойтись без него. При долгой нагрузке NVMe может перегреться и снизить скорость, тогда радиатор помогает. Если радиатор есть на материнской плате, используйте его, но не ставьте поверх радиатора самого диска. Для ноутбука сначала проверьте высоту.</p></details>
+        <details class="faq"><summary>Что такое TBW у SSD?</summary><p>Это объем записи, на который производитель дает гарантию. Например, 600 TBW значит примерно 600 терабайт записанных данных. Гарантия заканчивается по сроку или по TBW, смотря что наступит раньше. Чтобы прикинуть свой запас, разделите TBW на объем, который записываете за день.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://sata-io.org/sites/default/files/documents/SATA-Revision-3.0-FAQ-FINAL.pdf" rel="nofollow noopener" target="_blank">SATA-IO. Serial ATA Revision 3.0, Frequently Asked Questions</a></li>
+          <li><a href="https://sata-io.org/sata-m2-card" rel="nofollow noopener" target="_blank">SATA-IO. SATA M.2 Card</a></li>
+          <li><a href="https://nvmexpress.org/about/" rel="nofollow noopener" target="_blank">NVM Express. About: что такое NVMe и какие стандарты в него входят</a></li>
+          <li><a href="https://www.sandisk.com/topics/ssd/types-of-ssds" rel="nofollow noopener" target="_blank">Sandisk. Types of SSDs Explained: пределы PCIe 3.0, 4.0 и 5.0, ключи, TBW</a></li>
+          <li><a href="https://www.sandisk.com/topics/nvme-vs-sata-ssds" rel="nofollow noopener" target="_blank">Sandisk. NVMe vs SATA SSDs: где разница заметна, нагрев</a></li>
+          <li><a href="https://download.semiconductor.samsung.com/resources/white-paper/White_Paper_M2_SSDs_Aligned_for_Speed.pdf" rel="nofollow noopener" target="_blank">Samsung. M.2 SSDs: Aligned for Speed, таблица ключей (2015)</a></li>
+          <li><a href="https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_SSD_870_EVO_Data_Sheet_Rev1.1.pdf" rel="nofollow noopener" target="_blank">Паспорт диска SATA: 560 и 530 МБ/с, TBW, гарантия</a></li>
+          <li><a href="https://news.samsung.com/global/samsungs-980-nvme-ssd-combines-speed-and-affordability-to-set-a-new-standard-in-consumer-ssd-performance" rel="nofollow noopener" target="_blank">Диск PCIe 3.0: 3500 МБ/с, что такое HMB</a></li>
+          <li><a href="https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0.pdf" rel="nofollow noopener" target="_blank">Паспорт диска PCIe 4.0: 7450 МБ/с</a></li>
+          <li><a href="https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_9100_PRO_Datasheet_Rev.1.0.pdf" rel="nofollow noopener" target="_blank">Паспорт диска PCIe 5.0: 14 700 МБ/с</a></li>
+          <li><a href="https://www.kingston.com/datasheets/snv3s_us.pdf" rel="nofollow noopener" target="_blank">Паспорт диска M.2 2230 и 2280: TBW 320 ТБ на 1 ТБ, скорость по объемам</a></li>
+          <li><a href="https://devblogs.microsoft.com/directx/directstorage-1-1-coming-soon/" rel="nofollow noopener" target="_blank">Microsoft. DirectStorage 1.1 Coming Soon, 2022</a></li>
+          <li><a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md" rel="nofollow noopener" target="_blank">llama.cpp. Документация, раздел Model Loading Mode</a></li>
+          <li><a href="https://docs.ollama.com/faq" rel="nofollow noopener" target="_blank">Ollama. FAQ: сколько модель остается в памяти</a></li>
+          <li><a href="https://ollama.com/library/llama3.1/tags" rel="nofollow noopener" target="_blank">Ollama. Llama 3.1, размеры файлов</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/enable-nvme-remote-faqs" rel="nofollow noopener" target="_blank">Microsoft Learn. Команда Get-PhysicalDisk со столбцом BusType</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-baseboard" rel="nofollow noopener" target="_blank">Microsoft Learn. Win32_BaseBoard: производитель и модель платы</a></li>
+          <li><a href="https://download.asrock.com/Manual/B550M-C.pdf" rel="nofollow noopener" target="_blank">ASRock. Инструкция к плате B550M-C: два разъема M.2 с разной поддержкой</a></li>
+          <li><a href="https://download-2.msi.com/archive/mnu_exe/mb/B760MGAMINGPLUSWIFI_EN.pdf" rel="nofollow noopener" target="_blank">MSI. Инструкция к плате B760M: длина дисков, отключение порта SATA, радиатор</a></li>
+          <li><a href="https://www.asus.com/support/faq/1044083/" rel="nofollow noopener" target="_blank">ASUS. Что делать, если компьютер не видит диск M.2</a></li>
+          <li><a href="https://media.startech.com/cms/pdfs/m2-usb-c-nvme-sata_datasheet.pdf" rel="nofollow noopener" target="_blank">StarTech. Паспорт USB-корпуса для M.2 NVMe и SATA</a></li>
+          <li><a href="https://semiconductor.samsung.com/consumer-storage/support/tools/" rel="nofollow noopener" target="_blank">Samsung. Программа переноса данных и ее ограничения</a></li>
+          <li><a href="https://support.microsoft.com/en-us/windows/back-up-and-restore-with-windows-backup-87a81f8a-78fa-456e-b521-ac0560e32338" rel="nofollow noopener" target="_blank">Microsoft. Архивация Windows</a></li>
+          <li><a href="https://support.microsoft.com/en-us/windows/find-your-bitlocker-recovery-key-6b71ad27-0b89-ea08-f143-056f5ab347d6" rel="nofollow noopener" target="_blank">Microsoft. Как найти ключ восстановления BitLocker</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 26.12.2026.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="nvme-ili-sata-ssd-chto-vybrat" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</b></a>
+    <a class="rel" href="/blog/rag-chto-eto-prostymi-slovami.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>RAG что это простыми словами: как нейросеть отвечает по вашим документам</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=nvme-ili-sata-ssd-chto-vybrat" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=nvme-ili-sata-ssd-chto-vybrat" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=nvme-ili-sata-ssd-chto-vybrat" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#raznica" data-toc="raznica">2. NVMe, SATA и M.2: разница</a></li>
+    <li><a href="#skorost" data-toc="skorost">3. Скорости SATA и PCIe</a></li>
+    <li><a href="#gde-zametno" data-toc="gde-zametno">4. Где разница заметна</a></li>
+    <li><a href="#neyroseti" data-toc="neyroseti">5. Диск для нейросетей</a></li>
+    <li><a href="#kak-uznat" data-toc="kak-uznat">6. Как узнать, что подойдет</a></li>
+    <li><a href="#na-chto-smotret" data-toc="na-chto-smotret">7. TBW, DRAM и гарантия</a></li>
+    <li><a href="#perenos" data-toc="perenos">8. Перенос системы и ошибки</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
