@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить</title>
+<meta name="description" content="Агент Алисы AI сам переходит по сайтам, нажимает кнопки и заполняет формы в твоем Яндекс Браузере. Разбираем по документам Яндекса, как его включить, что будет после 15 января, где он ждет подтверждения и что ему не поручать." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-26" />
+<meta name="updated" content="2026-12-26" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html" />
+<meta property="og:title" content="Агент Алисы теперь нажимает кнопки в твоем браузере" />
+<meta property="og:description" content="Как включить «Действуй на сайтах», где он ждет подтверждения и какую задачу дать первой." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/ii-agent-yandex-brauzer-deystvuy-na-saytah.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-26" />
+<meta property="article:modified_time" content="2026-12-26" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/ii-agent-yandex-brauzer-deystvuy-na-saytah.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html#article",
+   "headline": "ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить",
+   "description": "Агент Алисы AI сам переходит по сайтам, нажимает кнопки и заполняет формы в твоем Яндекс Браузере. Разбираем по документам Яндекса, как его включить, что будет после 15 января, где он ждет подтверждения и что ему не поручать.",
+   "image": "https://khairovmultiverse.com/blog/img/ii-agent-yandex-brauzer-deystvuy-na-saytah.png",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить",
+     "item": "https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Есть ли ИИ-агент в Яндекс Браузере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. 24 декабря 2026 года Яндекс объявил, что агент «Действуй на сайтах» в Алисе AI может управлять Яндекс Браузером на компьютере: переходить на сайты, нажимать кнопки и заполнять формы по просьбе пользователя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как включить агента Алисы в Яндекс Браузере?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Обнови Яндекс Браузер на компьютере до последней версии, открой в нем alice.yandex.ru, войди в Яндекс ID и выбери в левом меню режим «Действуй!». Затем опиши задачу обычными словами."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли «Действуй на сайтах» на телефоне?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В релизе Яндекса речь только о браузере на компьютере. Режим «Действуй!» есть и в мобильном приложении Алисы AI, но сообщения о том, что он управляет Яндекс Браузером на телефоне, мы не нашли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться агентом без «Алисы Плюс»?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "До 15 января 2027 года включительно можно, в пределах подарочных квантов. Акция для совершеннолетних без этой опции, чей Яндекс ID относится к России, и Яндекс вправе закончить ее раньше. Вне акции, по справке Яндекса на 26 декабря 2026 года, агент «Действуй!» доступен только с опцией «Алиса Плюс»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли агент сам оплатить покупку?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По описанию Яндекса, перед оплатой он просит подтверждение. В справке есть оговорка, что доступность подтверждения зависит от работы сайта, поэтому за задачей с деньгами нужно следить, а сумму и получателя проверять самому."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Видит ли агент мои пароли?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Из описания Яндекса это до конца не ясно. При входе управление переходит к тебе, и логин с паролем ты вводишь сам. Соглашение допускает, что агент «Оператор» сохраняет логины и пароли, но относится ли это к работе в твоем браузере, там не уточнено. В текст задачи пароль не пиши."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>4</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>19</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>62</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 26 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить</h1>
+        <p class="lede">Разбираем по документам Яндекса, как включить агента Алисы AI, что будет после 15 января, где он ждет подтверждения и что ему не поручать.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/ii-agent-yandex-brauzer-deystvuy-na-saytah.png" alt="ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это и чем отличается от чата</a></li>
+  <li><a href="#kak-vklyuchit">Как включить</a></li>
+  <li><a href="#chto-umeet">Что можно поручить</a></li>
+  <li><a href="#podtverzhdenie">Где агент ждет человека</a></li>
+  <li><a href="#besplatno">Бесплатно и после 15 января</a></li>
+  <li><a href="#riski">Чем рискуешь</a></li>
+  <li><a href="#ne-poruchat">Что не поручать</a></li>
+  <li><a href="#pervaya-zadacha">Первая задача</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>«Действуй на сайтах» это агент Алисы AI, который по твоей просьбе сам открывает страницы в Яндекс Браузере, нажимает кнопки и заполняет формы. Чтобы его включить, обнови Яндекс Браузер на компьютере, зайди на alice.yandex.ru и выбери режим «Действуй!». До 15 января 2027 года включительно его можно попробовать без опции «Алиса Плюс» по правилам акции, объем работы ограничен. По описанию Яндекса, логин и пароль ты вводишь сам, а перед оплатой и отправкой важных документов агент просит подтверждение. Но возможность подтвердить оплату зависит от сайта.</p></div>
+
+        <p>«Алиса, проверь, нет ли долга за свет». С такой фразы Яндекс 24 декабря 2026 года начал <a href="https://t.me/s/yandex/6256" rel="nofollow noopener" target="_blank">пост о новом режиме</a>: в ролике агент проверяет счет в Мосэнергосбыте и оформляет на Госуслугах заявление на самозапрет на кредиты. Звучит удобно, особенно если личный кабинет ты открываешь раз в месяц и каждый раз заново ищешь там нужную кнопку. Только вот кабинет твой, и нажатая в нем кнопка, по условиям Яндекса, считается нажатой тобой. Сами мы этот режим не проверяли: все возможности ниже даны со слов Яндекса, по релизу, справке и условиям, какими они были 26 декабря 2026 года. Советы об осторожности там, где нет ссылки на документ, наши.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Чат отвечает словами. Агент действует: ходит по сайтам, нажимает, заполняет.</li>
+          <li>Нужны компьютер, свежая версия Яндекс Браузера и вход в Яндекс ID.</li>
+          <li>Бесплатная проба по правилам акции идет до 15 января 2027 года включительно, ограничена квантами и может закончиться раньше.</li>
+          <li>По условиям Яндекса, действия агента считаются твоими действиями.</li>
+          <li>Яндекс сам предупреждает: агент может ошибиться, а на сайте может прятаться чужая команда для него.</li>
+          <li>Первую задачу дай безобидную, а результат проверь своими глазами на самом сайте.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>ИИ-агент</dt><dd>Нейросеть, которая получает цель и сама выполняет шаги к ней. Подробнее в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">«ИИ-агент простыми словами»</a>.</dd>
+          <dt>«Действуй!»</dt><dd>Режим Алисы AI, в котором ей поручают дело, а не задают вопрос. «Действуй на сайтах» это его работа прямо в твоем Яндекс Браузере.</dd>
+          <dt>Квант</dt><dd>Единица, в которой Яндекс измеряет объем работы агента. Чем больше шагов в задаче, тем больше квантов она расходует.</dd>
+          <dt>Промпт-инъекция</dt><dd>Посторонняя команда для нейросети, спрятанная в тексте сайта, письма или файла.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и чем отличается от чата">Что такое ИИ-агент в Яндекс Браузере и чем он отличается от чата?</h2>
+        <p>Это помощник, которому можно отдать не вопрос, а действие на сайте. В чате Алиса AI расскажет, где искать неоплаченный счет. Агент, по описанию Яндекса, сам перейдет на сайт, найдет раздел со счетами и вернется с ответом.</p>
+        <p>Тут легко запутаться, потому что «Действуй!» появился раньше, в ноябре, и тогда работал с сайтами иначе: через облачный браузер на сервере Яндекса. Новое в декабре то, что агент работает в твоем собственном браузере, где ты уже вошел в свои аккаунты.</p>
+        <table>
+          <thead><tr><th>Режим</th><th>Что делает</th><th>Где работает с сайтами</th></tr></thead>
+          <tbody>
+            <tr><td>Чат с Алисой AI</td><td>Отвечает и помогает разобраться</td><td>Действия на сайтах в описании чата не названы</td></tr>
+            <tr><td>«Действуй!», описание от 12 ноября</td><td>Выполняет поручения: сайты, звонки, сервисы</td><td>В облачном браузере на удаленном сервере</td></tr>
+            <tr><td>«Действуй на сайтах», описание от 24 декабря</td><td>Переходит по сайтам, нажимает кнопки, заполняет формы</td><td>В твоем Яндекс Браузере на компьютере</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: новости Яндекса от <a href="https://yandex.ru/company/news/12-11-2026-01" rel="nofollow noopener" target="_blank">12 ноября</a> и <a href="https://yandex.ru/company/news/24-12-2026-01" rel="nofollow noopener" target="_blank">24 декабря 2026 года</a>, <a href="https://alice.yandex.ru/support/ru/assistant/chat/agent-act" rel="nofollow noopener" target="_blank">справка об агенте «Действуй!»</a>.</p>
+        <p>Про звонки есть отдельная статья <a href="/blog/ii-agent-alisa-zvonit-za-vas.html">«ИИ-агент Алиса "Действуй!": как поручить звонок»</a>. Сравнение с другими браузерами: <a href="/blog/brauzer-s-ii-chto-umeet.html">«Браузер с ИИ: что умеет»</a>.</p>
+
+        <h2 id="kak-vklyuchit" data-short="Как включить">Как включить «Действуй на сайтах» в Яндекс Браузере?</h2>
+        <p>Обновить браузер на компьютере, открыть сайт Алисы AI и переключиться из чата в «Действуй!». Отдельной страницы справки именно про «Действуй на сайтах» мы не нашли, поэтому шаги собраны из релиза, справки об агенте «Действуй!» и справки Браузера.</p>
+        <ol class="steps">
+          <li>Обнови Яндекс Браузер до последней версии. В Windows <a href="https://yandex.ru/support/browser/ru/about/install" rel="nofollow noopener" target="_blank">справка</a> предлагает путь: меню настроек, «Помощь», «О Браузере», кнопка «Обновить». Если кнопки нет, стоит последняя версия.</li>
+          <li>Открой в этом браузере alice.yandex.ru и войди в Яндекс ID.</li>
+          <li>В левом меню переключись в «Действуй!».</li>
+          <li>Опиши простыми словами, какой результат нужен, и сразу добавь условия: какой сайт, какой период, чего не делать.</li>
+          <li>Отвечай на уточнения и читай, что именно агент просит подтвердить.</li>
+        </ol>
+        <p>Номер нужной версии Яндекс в релизе не называет, пишет просто «последняя». Про телефон в релизе тоже ничего нет, речь только о браузере на компьютере. Сам режим «Действуй!» в приложении Алисы AI есть, но это не значит, что он управляет браузером на телефоне. И еще: по справке, агент «Действуй!» доступен только в России.</p>
+        <div class="callout callout-note"><p>Если после обновления режим выглядит иначе, чем здесь, верь справке Яндекса, а не статье: функция совсем новая, и кнопки могут переехать.</p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=ii-agent-yandex-brauzer-deystvuy-na-saytah" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=ii-agent-yandex-brauzer-deystvuy-na-saytah" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="chto-umeet" data-short="Что можно поручить">Что умеет агент: какие задачи называет сам Яндекс?</h2>
+        <p>В основном бытовые, где есть понятная цель и результат, который легко проверить. В релизе и посте о «Действуй на сайтах» названы такие примеры:</p>
+        <ul>
+          <li>проверить на сайте поставщика коммунальных услуг, какие счета оплачены, где подключен автоплатеж и что еще нужно оплатить;</li>
+          <li>узнать, нет ли долга за свет, в кабинете Мосэнергосбыта;</li>
+          <li>открыть на Госуслугах страницу самозапрета на кредиты и заполнить заявление, а перед отправкой попросить подтверждение.</li>
+        </ul>
+        <p>На <a href="https://alice.yandex.ru/act" rel="nofollow noopener" target="_blank">странице режима «Действуй!»</a> список шире: собрать корзину продуктов, подобрать билеты и отель, выбрать киносеанс, заказать цветы. Но это описание всего режима вместе с сервисами и плагинами, а что из этого агент делает именно в твоем браузере, там не уточнено.</p>
+        <h3>Пара слов про самозапрет на кредиты</h3>
+        <p>Это отметка в кредитной истории о том, что ты запрещаешь банкам и микрофинансовым организациям заключать с тобой договоры потребительского кредита или займа. По <a href="https://www.consultant.ru/document/cons_doc_LAW_51043/cf5a86880d89967607bdc7c1c2db873beb4162db/" rel="nofollow noopener" target="_blank">статье 5.1 закона о кредитных историях</a>, заявление бесплатно подают через Госуслуги или МФЦ, а запрет можно поставить на все такие договоры или только на те, что заключают без личной явки. Ипотеки, договоров под залог транспортного средства и основного образовательного кредита с господдержкой он не касается.</p>
+        <p>Поставить проще, чем снять. Для снятия закон оставляет два пути: прийти в МФЦ или подать заявление на Госуслугах с усиленной квалифицированной электронной подписью. Поэтому, хотя Яндекс показывает такое заявление как пример работы агента, мы бы заполнили и отправили его сами.</p>
+
+        <h2 id="podtverzhdenie" data-short="Где агент ждет человека">Где агент останавливается и ждет человека?</h2>
+        <p>Яндекс называет три такие точки: вход в аккаунт, оплата и отправка важного документа или персональных данных.</p>
+        <table>
+          <thead><tr><th>Момент</th><th>Что обещает Яндекс</th></tr></thead>
+          <tbody>
+            <tr><td>Нужно войти в аккаунт</td><td>Управление переходит к тебе, логин и пароль ты вводишь сам</td></tr>
+            <tr><td>Включена двухфакторная защита</td><td>Агент попросит ввести одноразовый код</td></tr>
+            <tr><td>Оплата</td><td>Попросит подтвердить действие. По справке, это зависит от работы сайта</td></tr>
+            <tr><td>Важный документ или персональные данные</td><td>Попросит подтверждение перед отправкой</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: <a href="https://yandex.ru/company/news/24-12-2026-01" rel="nofollow noopener" target="_blank">новость Яндекса от 24 декабря 2026 года</a>, об оплате также <a href="https://alice.yandex.ru/support/ru/assistant/chat/agent-act" rel="nofollow noopener" target="_blank">справка</a>.</p>
+        <p>Остановить работу или уточнить задачу можно в любой момент. А теперь мелкий шрифт. В справке на вопрос, может ли браузер потратить деньги без разрешения, Яндекс отвечает «нет», но следом добавляет: доступность подтверждения зависит от работы сайта. А если на сайте ты уже авторизован, шага со входом может и не быть, ведь агент работает там, где ты вошел раньше. Поэтому на подтверждения надейся, но от экрана во время задачи не уходи.</p>
+        <div class="callout callout-warn"><p>Пароль и одноразовый код вводи только в форму на самом сайте и сначала проверь адрес. В переписку с агентом их не пиши. Код из СМС, который пришел, когда ты ничего не запускал, не вводи нигде.</p></div>
+
+        <h2 id="besplatno" data-short="Бесплатно и после 15 января">ИИ-агент Яндекса бесплатный? Что будет после 15 января?</h2>
+        <p>Сейчас попробовать можно бесплатно, но не без границ. По <a href="https://yandex.ru/legal/promo_qwants/ru/" rel="nofollow noopener" target="_blank">правилам акции</a>, она идет с 15 декабря 2026 года по 15 января 2027 года включительно, участвуют совершеннолетние пользователи без действующей опции «Алиса Плюс», чей Яндекс ID относится к России. Им начисляют подарочные кванты, остаток виден в интерфейсе.</p>
+        <p>Сколько задач на них получится, правила заранее не обещают: расход зависит от объема вычислений, и если квантов не хватит посреди работы, результата можно не получить. Яндекс также вправе закончить акцию раньше.</p>
+        <p>Когда акция закончится, неиспользованные подарочные кванты сгорят, а раздел для ее участников станет недоступен. По справке на 26 декабря 2026 года, вне акции агенту нужна <a href="https://alice.yandex.ru/option_alice_plus" rel="nofollow noopener" target="_blank">опция «Алиса Плюс»</a>. Про обычный чат читай в статье <a href="/blog/alisa-ai-chto-umeet.html">«Алиса AI: что умеет»</a>.</p>
+
+        <h2 id="riski" data-short="Чем рискуешь">Чем рискуешь, когда пускаешь агента в личный кабинет?</h2>
+        <p>Прежде всего ошибкой, сделанной от твоего имени. В <a href="https://yandex.ru/legal/tasks_beta/ru/" rel="nofollow noopener" target="_blank">лицензионном соглашении раздела «Действуй!»</a> (редакция от 2 декабря 2026 года) прямо сказано: действия, которые раздел выполнил по твоему запросу, считаются совершенными тобой и влекут для тебя соответствующие последствия (пункт 2.7.3). Кто ответит за ущерб в конкретном споре, по одному пункту не скажешь. Документ вышел раньше декабрьского релиза, но правила акции отсылают именно к нему.</p>
+        <ul>
+          <li><b>Ошибки.</b> Там же написано, что раздел работает в режиме бета-тестирования, может ошибаться и совершать непредвиденные действия (пункты 7.1 и 7.8).</li>
+          <li><b>Скрытые команды.</b> Текст на сайте может содержать инструкцию, которая уводит агента от твоей просьбы. Яндекс пишет, что агент отличает твои команды от посторонних и это снижает риск, но в соглашении не гарантирует, что поймает все такие случаи (пункт 7.10). Подробнее: <a href="/blog/prompt-inekciya-chto-eto.html">«Промпт-инъекция: что это»</a>.</li>
+          <li><b>Данные.</b> Имя, номер телефона и почтовый адрес из Яндекс ID могут использоваться для заполнения форм на сайтах (пункт 8.1), а запросы и данные, к которым ты дал доступ, Яндекс может использовать для улучшения своих сервисов (пункт 8.3).</li>
+          <li><b>Сохраненный вход.</b> В соглашении есть оговорка, что агент «Оператор», одна из частей раздела, может сохранять логины и пароли для следующих обращений к сайтам. Удалить их можно запросом или в настройках (пункт 2.9.2). Относится ли это к работе в твоем браузере, Яндекс отдельно не объясняет.</li>
+          <li><b>Поддельные сайты.</b> <a href="https://yandex.ru/support/common/ru/security/phishing.html" rel="nofollow noopener" target="_blank">Фишинговый сайт</a> маскируется под настоящий, и адрес у него обычно похож, но не совпадает в точности. Проверяет ли агент подлинность сайта, в релизе не сказано. Надежнее самому открыть нужный кабинет по знакомому адресу и только потом давать задачу.</li>
+        </ul>
+        <div class="hl-frame"><p><b>Кнопку нажимает агент, а действие по условиям считается твоим.</b></p></div>
+
+        <h2 id="ne-poruchat" data-short="Что не поручать">Что не стоит поручать агенту в браузере?</h2>
+        <p>Все, где одну ошибку трудно или невозможно отменить. По соглашению ты обязуешься не давать разделу доступ к аккаунтам и данным, утечка, изменение или удаление которых может причинить существенный вред (пункт 2.5.12), и не использовать его для юридически значимых действий без твоего участия (пункт 2.5.3).</p>
+        <p>Под такое описание, на наш взгляд, подходит и аккаунт Госуслуг, хотя Яндекс сам показывает его в примере. Мы бы заявления там заполняли и отправляли своими руками. Вот что еще лучше оставить себе:</p>
+        <ul>
+          <li>переводы, кредиты, инвестиции и вход в банк;</li>
+          <li>договоры, заявления и согласия, которые ты сам не прочитал;</li>
+          <li>удаление писем, файлов, аккаунтов;</li>
+          <li>медицинские кабинеты и любые данные пациентов;</li>
+          <li>рабочие системы и чужие персональные данные;</li>
+          <li>пароли, коды из СМС и данные карты в тексте задачи.</li>
+        </ul>
+
+        <h2 id="pervaya-zadacha" data-short="Первая задача">С какой задачи начать, чтобы ничего не испортить?</h2>
+        <p>С такой, где не нужен вход в аккаунт и нечего оплачивать. Например, попросить найти на официальном сайте музея часы работы и цену билета на субботу. Если ошибется, потеряешь, скорее всего, пару минут.</p>
+        <p>Если все сошлось, можно попросить только посмотреть. Сначала прикинь, чем грозит утечка или изменение данных в этом кабинете: вред был бы серьезным, значит, туда агента не пускай. Пример формулировки, наш, на агенте не проверенный:</p>
+        <div class="callout callout-note"><p>На открытой вкладке личного кабинета посмотри, есть ли неоплаченные счета за декабрь. Ничего не оплачивай, не меняй и не отправляй. Назови сумму, дату и раздел, где это видно.</p></div>
+        <p>А потом открой этот раздел сам и сверь сумму. Запрет в тексте задачи тоже не замок: он говорит агенту, чего ты хочешь, но не гарантирует, что ошибки не будет. Другие способы проверки собраны в статье <a href="/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html">о том, как проверять работу агента</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первая задача для агента в браузере</h2>
+        <ul class="checklist">
+          <li>Яндекс Браузер на компьютере обновлен до последней версии.</li>
+          <li>Задача безобидная: без оплаты, заявлений и удаления.</li>
+          <li>Нужный сайт открыт самостоятельно, адрес проверен.</li>
+          <li>В просьбе есть сайт, период, нужный результат и то, чего делать нельзя.</li>
+          <li>Паролей, кодов и данных карты в тексте нет.</li>
+          <li>Ты у экрана и знаешь, что работу можно остановить.</li>
+          <li>Перед подтверждением прочитаны сумма, получатель и содержание формы.</li>
+          <li>Результат сверен в самом кабинете, а не только в чате.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная. Это не реклама сервиса и не финансовая или юридическая консультация. Возможности описаны по документам Яндекса на 26 декабря 2026 года, сами мы агента не проверяли. Условия могут измениться, перед использованием сверься со справкой и соглашением.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Есть ли ИИ-агент в Яндекс Браузере?</summary><p>Да. 24 декабря 2026 года Яндекс объявил, что агент «Действуй на сайтах» в Алисе AI может управлять Яндекс Браузером на компьютере: переходить на сайты, нажимать кнопки и заполнять формы по просьбе пользователя.</p></details>
+        <details class="faq"><summary>Как включить агента Алисы в Яндекс Браузере?</summary><p>Обнови Яндекс Браузер на компьютере до последней версии, открой в нем alice.yandex.ru, войди в Яндекс ID и выбери в левом меню режим «Действуй!». Затем опиши задачу обычными словами.</p></details>
+        <details class="faq"><summary>Работает ли «Действуй на сайтах» на телефоне?</summary><p>В релизе Яндекса речь только о браузере на компьютере. Режим «Действуй!» есть и в мобильном приложении Алисы AI, но сообщения о том, что он управляет Яндекс Браузером на телефоне, мы не нашли.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться агентом без «Алисы Плюс»?</summary><p>До 15 января 2027 года включительно можно, в пределах подарочных квантов. Акция для совершеннолетних без этой опции, чей Яндекс ID относится к России, и Яндекс вправе закончить ее раньше. Вне акции, по справке Яндекса на 26 декабря 2026 года, агент «Действуй!» доступен только с опцией «Алиса Плюс».</p></details>
+        <details class="faq"><summary>Может ли агент сам оплатить покупку?</summary><p>По описанию Яндекса, перед оплатой он просит подтверждение. В справке есть оговорка, что доступность подтверждения зависит от работы сайта, поэтому за задачей с деньгами нужно следить, а сумму и получателя проверять самому.</p></details>
+        <details class="faq"><summary>Видит ли агент мои пароли?</summary><p>Из описания Яндекса это до конца не ясно. При входе управление переходит к тебе, и логин с паролем ты вводишь сам. Соглашение допускает, что агент «Оператор» сохраняет логины и пароли, но относится ли это к работе в твоем браузере, там не уточнено. В текст задачи пароль не пиши.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Яндекс: <a href="https://yandex.ru/company/news/24-12-2026-01" rel="nofollow noopener" target="_blank">«Алиса AI научилась управлять Яндекс Браузером», 24 декабря 2026</a>; <a href="https://t.me/s/yandex/6256" rel="nofollow noopener" target="_blank">пост в канале компании</a>; <a href="https://yandex.ru/company/news/12-11-2026-01" rel="nofollow noopener" target="_blank">новость о запуске «Действуй!», 12 ноября 2026</a></li>
+          <li>Справка: <a href="https://alice.yandex.ru/support/ru/assistant/chat/agent-act" rel="nofollow noopener" target="_blank">ИИ-агент «Действуй!» в Алисе AI</a>; <a href="https://yandex.ru/support/browser/ru/about/install" rel="nofollow noopener" target="_blank">установка и обновление Браузера</a>; <a href="https://yandex.ru/support/common/ru/security/phishing.html" rel="nofollow noopener" target="_blank">как распознать фишинговый сайт</a></li>
+          <li>Документы: <a href="https://yandex.ru/legal/tasks_beta/ru/" rel="nofollow noopener" target="_blank">лицензионное соглашение раздела «Действуй!», редакция от 2 декабря 2026</a>; <a href="https://yandex.ru/legal/promo_qwants/ru/" rel="nofollow noopener" target="_blank">правила акции «Подарочные кванты», 15 декабря 2026</a></li>
+          <li>Страницы сервиса: <a href="https://alice.yandex.ru/act" rel="nofollow noopener" target="_blank">режим «Действуй!»</a>; <a href="https://alice.yandex.ru/option_alice_plus" rel="nofollow noopener" target="_blank">опция «Алиса Плюс»</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/cf5a86880d89967607bdc7c1c2db873beb4162db/" rel="nofollow noopener" target="_blank">Закон N 218-ФЗ «О кредитных историях», статья 5.1, КонсультантПлюс</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="ii-agent-yandex-brauzer-deystvuy-na-saytah" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/brauzer-s-ii-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Браузер с ИИ: что умеет, какой выбрать и что ему нельзя доверять</b></a>
+    <a class="rel" href="/blog/alisa-ai-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Алиса AI: что умеет и как включить режим «Эксперт»</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/nano-banana-3-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Nano Banana 3: что умеет нейросеть Google для картинок и как пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=ii-agent-yandex-brauzer-deystvuy-na-saytah" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=ii-agent-yandex-brauzer-deystvuy-na-saytah" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=ii-agent-yandex-brauzer-deystvuy-na-saytah" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и чем отличается от чата</a></li>
+    <li><a href="#kak-vklyuchit" data-toc="kak-vklyuchit">3. Как включить</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">4. Что можно поручить</a></li>
+    <li><a href="#podtverzhdenie" data-toc="podtverzhdenie">5. Где агент ждет человека</a></li>
+    <li><a href="#besplatno" data-toc="besplatno">6. Бесплатно и после 15 января</a></li>
+    <li><a href="#riski" data-toc="riski">7. Чем рискуешь</a></li>
+    <li><a href="#ne-poruchat" data-toc="ne-poruchat">8. Что не поручать</a></li>
+    <li><a href="#pervaya-zadacha" data-toc="pervaya-zadacha">9. Первая задача</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sat, 26 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>ИИ-агент в Яндекс Браузере: что умеет «Действуй на сайтах» и как включить</title>
+<link>https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/ii-agent-yandex-brauzer-deystvuy-na-saytah.html</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Агент Алисы AI сам переходит по сайтам, нажимает кнопки и заполняет формы в твоем Яндекс Браузере. Разбираем по документам Яндекса, как его включить, что будет после 15 января, где он ждет подтверждения и что ему не поручать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-yandex-brauzer-deystvuy-na-saytah.png" type="image/png"/>
+</item>
+<item>
 <title>ЧатГПТ не открывается с КВН: почему так и что проверить</title>
 <link>https://khairovmultiverse.com/blog/chatgpt-ne-otkryvaetsya-kvn.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/chatgpt-ne-otkryvaetsya-kvn.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Процессор, оперативная память и разрядность Windows видны в «Параметры», «Система», «О системе», видеопамять в диспетчере задач. Разбираем, где смотреть характеристики в Windows 10, 11 и на Mac и с какими требованиями LM Studio и Ollama их сравнить, чтобы понять, потянет ли компьютер нейросеть.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-uznat-harakteristiki-kompyutera.png" type="image/png"/>
-</item>
-<item>
-<title>Как проверить текст на нейросеть: работают ли детекторы ИИ</title>
-<link>https://khairovmultiverse.com/blog/kak-proverit-tekst-na-neyroset.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-proverit-tekst-na-neyroset.html</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Детектор нейросети показывает сходство со сгенерированным текстом, а не доказывает авторство: он пропускает правленый текст и принимает за ИИ тексты людей с простым языком. Разбираем, насколько точны детекторы, почему ошибаются, что дают водяные знаки и как проверить текст без ложного обвинения.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kak-proverit-tekst-na-neyroset.png" type="image/png"/>
 </item>
 </channel>
 </rss>
