@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен</title>
+<meta name="description" content="Cascade 3 это открытая нейросеть NVIDIA для программирования. Исходные файлы весят 63 ГБ, сжатые от 9,7 ГБ, ориентир по расчету: видеокарта на 24 ГБ. Разбираем по карточке, что значит 30B-A3B, есть ли русский, в чем запускать и можно ли брать в работу." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-27" />
+<meta name="updated" content="2026-12-27" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html" />
+<meta property="og:title" content="Нейросеть NVIDIA для кода: 3B в названии, а памяти на все 30" />
+<meta property="og:description" content="Cascade 3: какой нужен компьютер, что с русским языком и какие готовые файлы собраны с ошибкой." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-27" />
+<meta property="article:modified_time" content="2026-12-27" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html#article",
+   "headline": "NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен",
+   "description": "Cascade 3 это открытая нейросеть NVIDIA для программирования. Исходные файлы весят 63 ГБ, сжатые от 9,7 ГБ, ориентир по расчету: видеокарта на 24 ГБ. Разбираем по карточке, что значит 30B-A3B, есть ли русский, в чем запускать и можно ли брать в работу.",
+   "image": "https://khairovmultiverse.com/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png",
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT15M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен",
+     "item": "https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое NVIDIA Nemotron-Labs-Cascade-3-30B-A3B?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это открытая текстовая нейросеть NVIDIA, вышла 18 декабря 2026 года. Она сделана прежде всего для программирования в роли агента: пишет код, работает с терминалом и инструментами. Всего в ней около 30 миллиардов параметров, активных на каждый токен около 3 миллиардов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что значит 30B-A3B в названии модели?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "30B это общее число параметров, около 30 миллиардов, A3B это примерно 3 миллиарда активных на каждый токен. Вычислений нужно меньше, чем у обычной модели на 30 миллиардов, но в память загружаются все параметры."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько видеопамяти нужно для Nemotron Cascade 3?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По нашему расчету, для сжатой версии LayerFit-Q4_K_XL на 22,8 ГБ нужно около 24,2 ГБ, это видеокарта на 24 ГБ почти без запаса. Самый маленький файл из тех, что мы смотрели, весит 9,7 ГБ, но сжат сильнее всего. Запуском мы это не проверяли, официальных требований к домашнему ПК нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Nemotron Cascade 3 понимает русский язык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В карточке самой модели языки не указаны, а у базовой модели русский есть в списке поддерживаемых. В небольшом стороннем тесте сжатой версии чужие слова или знаки попали в 3 русских ответа из 12. Одинакового качества на разных языках NVIDIA не обещает."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить Cascade 3 в Ollama или LM Studio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На 27 декабря 2026 года LM Studio указана как подходящая программа в карточке сжатых файлов bartowski, это слова автора файлов. В официальной библиотеке Ollama страницы Cascade 3 мы не нашли, там есть загрузки пользователей. Сама NVIDIA описывает запуск через vLLM."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>20</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>68</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 15 мин · обновлено 27 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен</h1>
+        <p class="lede">Разбираем по документам NVIDIA, почему «3 миллиарда активных» не значит «пойдет на ноутбуке», какой файл выбрать под свою память и где в готовых копиях спряталась ошибка.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png" alt="NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что это за модель</a></li>
+  <li><a href="#dlya-chego">Для чего и для чего нет</a></li>
+  <li><a href="#russkiy">Понимает ли русский</a></li>
+  <li><a href="#kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-zapustit">В чем запустить</a></li>
+  <li><a href="#testy">Что показали тесты</a></li>
+  <li><a href="#licenziya">Лицензия и работа</a></li>
+  <li><a href="#komu">Кому стоит, а кому нет</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Cascade 3 это открытая текстовая нейросеть NVIDIA для программирования: она пишет и правит код, пользуясь терминалом и другими инструментами. Параметров в ней около 30 миллиардов, а на каждый токен работает примерно 3 миллиарда. Памяти при этом нужно на все 30: исходные файлы весят 63,2 ГБ, сжатые копии от пользователей от 9,7 до 33,6 ГБ. Наш ориентир по расчету: видеокарта на 24 ГБ или Mac с общей памятью от 32 ГБ. Модель мы не запускали.</p></div>
+
+        <p>NVIDIA выложила модель 18 декабря 2026 года, и цифра «3B» в названии легко сбивает с толку. Кажется, что это малышка, которая пойдет на любом ноутбуке. Не пойдет. Тройка здесь про объем вычислений, а не про место в памяти, и на этом можно потерять вечер и несколько десятков гигабайт трафика. Дальше разбор карточки, файлов и обсуждений на 27 декабря 2026 года. Где расчет наш, там так и написано.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Сделана прежде всего для кода и работы с инструментами. Принимает текст и отвечает текстом.</li>
+          <li>Языки в карточке не названы. Русский указан у базовой модели, на которой ее обучали дальше.</li>
+          <li>Официальных сжатых версий мы не нашли, есть копии от пользователей Hugging Face.</li>
+          <li>Официальная инструкция по запуску одна, для программы vLLM. Тестовое железо у NVIDIA серверное.</li>
+          <li>У части готовых файлов GGUF ошибка в настройках, NVIDIA исправила ее у себя 23 декабря. Как обойти, написано ниже.</li>
+          <li>Лицензия OpenMDW-1.1 разрешает бесплатно использовать модель, в том числе в работе.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Параметры</dt><dd>Числа, из которых состоит обученная нейросеть. «30B» значит 30 миллиардов.</dd>
+          <dt>MoE, смесь экспертов</dt><dd>Устройство модели, при котором часть слоев поделена на блоки-«эксперты», и на каждый токен включаются только некоторые.</dd>
+          <dt>Токен</dt><dd>Слово или кусочек слова. Модель читает и пишет токенами.</dd>
+          <dt>GGUF</dt><dd>Формат файла, в котором модели запускают на своем компьютере через llama.cpp и программы на ее основе.</dd>
+          <dt>Агент</dt><dd>Программа, где нейросеть сама делает шаги: открывает файлы, запускает команды, смотрит на результат и продолжает.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это за модель">Что такое Nemotron-Labs-Cascade-3-30B-A3B простыми словами?</h2>
+        <p>Это большая модель, которая включается по частям. В <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="nofollow noopener" target="_blank">карточке</a> указано 31,6 миллиарда параметров всего и примерно 3 миллиарда активных. В слоях с экспертами их 128, и на каждый токен модель выбирает шесть, плюс один общий работает всегда.</p>
+        <p>Представь большую клинику, где в штате 128 врачей, а конкретного пациента смотрят шестеро. Прием идет быстрее, чем если бы собрались все. Но кабинеты нужны всем 128, потому что следующему пациенту понадобятся другие. С памятью та же история: загрузить надо всю модель целиком, а считать придется меньше, чем у обычной модели того же размера, где на каждый токен работают все параметры.</p>
+        <p>Второе отличие в слоях. Из 52 только шесть классические слои внимания, еще 23 это слои Mamba и 23 с экспертами. Кэш внимания растет с длиной разговора, а таких слоев здесь мало, поэтому длинный текст обходится по памяти сравнительно дешево. Предел контекста в настройках около миллиона токенов (1 048 576).</p>
+
+        <h2 id="dlya-chego" data-short="Для чего и для чего нет">Для чего сделана Cascade 3 и для чего не подходит?</h2>
+        <p>Главная задача это программирование в роли агента. NVIDIA пишет, что собрала для обучения почти миллион сред и заданий: разработка программ, терминал, верстка сайтов, кибербезопасность, 3D. В <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/main/safety.md" rel="nofollow noopener" target="_blank">приложении к карточке</a> среди областей применения есть и чат, и рассуждения, и поддержка клиентов.</p>
+        <p>Картинки, фото и голос она не принимает: вход и выход только текстовые. И доверять ей доступ к компьютеру без защиты не стоит. NVIDIA <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/main/explainability.md" rel="nofollow noopener" target="_blank">сама предупреждает</a>, что на модель могут повлиять чужие команды, спрятанные во входных данных, а в некоторых агентских системах без защиты дело может дойти до выполнения постороннего кода. Подробнее в статье <a href="/blog/prompt-inekciya-chto-eto.html">про промпт-инъекции</a>.</p>
+        <p>Еще одна деталь из обсуждений. По умолчанию модель сначала рассуждает, потом отвечает, и у части пользователей рассуждение затягивается. <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/discussions/10" rel="nofollow noopener" target="_blank">Один из них описал</a> запуск несжатой версии в llama.cpp: 41 минута, 65 536 токенов и ни одного видимого ответа. Это единичный запуск на одном задании, но знать о таком до скачивания полезно.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="russkiy" data-short="Понимает ли русский">Понимает ли Cascade 3 русский язык?</h2>
+        <p>Русский заявлен у базовой модели, а для самой Cascade 3 NVIDIA его не обещает. В карточке Cascade 3 языки не перечислены, а в <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/main/bias.md" rel="nofollow noopener" target="_blank">приложении</a> сказано, что одинаковое качество на разных языках не заявлено и не гарантировано. При этом в карточке <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16" rel="nofollow noopener" target="_blank">базовой модели</a>, из которой ее сделали, русский есть в списке поддерживаемых.</p>
+        <p>Есть и маленькая проверка со стороны. Автор теста langleak-bench <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/discussions/11" rel="nofollow noopener" target="_blank">смотрел</a>, как часто в ответ пролезают слова и знаки из других языков. На русском это случилось в 3 ответах из 12. Условия: сжатая 4-битная копия, рассуждение выключено, настройки теста, а не NVIDIA. Двенадцать ответов это мало, чтобы судить о языке в целом, поэтому попробуй на своих задачах.</p>
+
+        <h2 id="kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен: сколько памяти занимает Cascade 3?</h2>
+        <p>Для сжатой версии мы бы смотрели на видеокарту с 24 ГБ памяти или Mac на чипе Apple от 32 ГБ. Требований к домашнему компьютеру в карточке нет, в списке тестового железа только серверные H100, H200 и GB200.</p>
+        <p>Почему столько, видно из простой формулы: число параметров умножить на размер одного параметра. Исходная версия хранит каждый в 16 битах, это 2 байта: 31,58 млрд × 2 = 63,2 ГБ. Столько же весят файлы у NVIDIA. При 8 битах теоретически выходит 31,6 ГБ, при 4 битах 15,8 ГБ. Готовые 4-битные файлы тяжелее, потому что часть чисел в них сжата слабее. Подробнее об этом в статье <a href="/blog/kvantovanie-modeli-chto-eto.html">«Квантование модели нейросети»</a>.</p>
+        <p>Вот настоящие размеры. Сжатые копии сделали пользователи, а не NVIDIA, и качество их ответов мы не проверяли.</p>
+        <table>
+          <thead><tr><th>Версия</th><th>Кто выложил</th><th>Размер файлов</th></tr></thead>
+          <tbody>
+            <tr><td>Исходная, 16 бит</td><td>NVIDIA</td><td>63,2 ГБ</td></tr>
+            <tr><td>GGUF Q8_0</td><td>netprojects</td><td>33,6 ГБ</td></tr>
+            <tr><td>GGUF Q4_K_M</td><td>bartowski</td><td>24,7 ГБ</td></tr>
+            <tr><td>GGUF LayerFit-Q4_K_XL</td><td>netprojects</td><td>22,8 ГБ</td></tr>
+            <tr><td>GGUF LayerFit-IQ4_NL</td><td>netprojects</td><td>18,0 ГБ</td></tr>
+            <tr><td>MLX 4 бита, для Mac</td><td>mlx-community</td><td>17,8 ГБ</td></tr>
+            <tr><td>GGUF LayerFit-Q2_0_M</td><td>netprojects</td><td>13,8 ГБ</td></tr>
+            <tr><td>GGUF LayerFit-Q2_0</td><td>netprojects</td><td>9,7 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: списки файлов на Hugging Face, 27 декабря 2026 года: <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/tree/main" rel="nofollow noopener" target="_blank">NVIDIA</a>, <a href="https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/tree/main" rel="nofollow noopener" target="_blank">netprojects</a>, <a href="https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/tree/main" rel="nofollow noopener" target="_blank">bartowski</a>, <a href="https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit/tree/main" rel="nofollow noopener" target="_blank">mlx-community</a>. 1 ГБ это миллиард байт.</p>
+        <p>К файлу прибавь кэш внимания и рабочую память программы. Кэш мы посчитали по <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/main/config.json" rel="nofollow noopener" target="_blank">файлу настроек</a>: 6 слоев × 2 (ключи и значения) × 2 головы × 128 чисел × 2 байта = 6 144 байта на токен. На 65 536 токенов это около 0,4 ГБ, на весь миллион около 6,4 ГБ. На рабочую память взяли условный 1 ГБ, как в подсказке netprojects.</p>
+        <table>
+          <thead><tr><th>Твой компьютер</th><th>Что может поместиться</th><th>Нужно памяти, расчет</th><th>Статус</th></tr></thead>
+          <tbody>
+            <tr><td>Видеокарта 8 ГБ</td><td>Целиком ничего из таблицы выше</td><td>от 11,1 ГБ</td><td>Расчет</td></tr>
+            <tr><td>Видеокарта 12 ГБ</td><td>LayerFit-Q2_0, самое сильное сжатие</td><td>около 11,1 ГБ</td><td>Расчет, запас мал</td></tr>
+            <tr><td>Видеокарта 16 ГБ</td><td>LayerFit-Q2_0_M</td><td>около 15,2 ГБ</td><td>Расчет</td></tr>
+            <tr><td>Видеокарта 24 ГБ</td><td>LayerFit-Q4_K_XL</td><td>около 24,2 ГБ из 25,8</td><td>Расчет, запас мал</td></tr>
+            <tr><td>Mac с общей памятью 32 ГБ</td><td>LayerFit-IQ4_NL</td><td>около 19,4 ГБ плюс система</td><td>Расчет</td></tr>
+            <tr><td>48 ГБ видеопамяти</td><td>Q8_0</td><td>около 35 ГБ</td><td>Расчет</td></tr>
+            <tr><td>Сервер с H100 или H200</td><td>Исходная версия</td><td>около 64,6 ГБ</td><td>Железо из списка NVIDIA, память наш расчет</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Расчет: файл + 0,4 ГБ кэша на 65 536 токенов + 1 ГБ. Память карт пересчитана в те же единицы: мы считаем, что 24 ГБ на коробке это 24 ГиБ, то есть около 25,8 млрд байт. Часть памяти обычно занята системой и экраном, поэтому сравнивай с тем, что свободно у тебя. Память под состояние слоев Mamba отдельно не считали, на длинном контексте расход вырастет. Запуском мы ничего не проверяли. Подбор версий совпадает с <a href="https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF" rel="nofollow noopener" target="_blank">таблицей netprojects</a>, там это тоже оценка, а не замер.</p>
+        <p>Не хватает видеопамяти? Часть модели можно держать в обычной оперативной, тогда файл примеряют к сумме двух видов памяти, но работать будет медленнее. Насколько, без замера не скажем. Как посмотреть свои цифры, написано в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">«Как узнать характеристики компьютера»</a>, а про выбор карты есть <a href="/blog/videokarta-dlya-neyrosetey.html">отдельный разбор</a>.</p>
+
+        <h2 id="kak-zapustit" data-short="В чем запустить">В чем запустить Cascade 3: vLLM, llama.cpp, LM Studio или Ollama?</h2>
+        <p>NVIDIA дает команду только для vLLM версии 0.25.1 и новее, это серверная программа для тех, кто дружит с терминалом. Дома реалистичнее файлы GGUF. На 27 декабря 2026 года картина такая:</p>
+        <ul>
+          <li><strong>llama.cpp.</strong> Это семейство моделей (nemotron_h_moe) <a href="https://github.com/ggml-org/llama.cpp/blob/master/src/llama-arch.cpp" rel="nofollow noopener" target="_blank">в ее коде есть</a>, авторы сжатых копий указывают ее как основную программу.</li>
+          <li><strong>LM Studio.</strong> Названа среди подходящих программ в <a href="https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF" rel="nofollow noopener" target="_blank">карточке bartowski</a>. Подтверждения от самой LM Studio мы не нашли.</li>
+          <li><strong>MLX на Mac.</strong> Автор 4-битной копии <a href="https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit" rel="nofollow noopener" target="_blank">пишет</a>, что загрузил и проверил ее в MLX-LM 0.32.2.</li>
+          <li><strong>Ollama.</strong> Официальной страницы Cascade 3 в библиотеке мы не нашли, есть только <a href="https://ollama.com/search?q=cascade-3" rel="nofollow noopener" target="_blank">загрузки пользователей</a>.</li>
+        </ul>
+        <p>Если решил пробовать, порядок для новичка такой:</p>
+        <ol class="steps">
+          <li>Посмотри, сколько у тебя видеопамяти и оперативной, и выбери файл по таблице выше.</li>
+          <li>Проверь, какую программу называет автор файла. У bartowski это в том числе LM Studio (<a href="/blog/lm-studio-kak-polzovatsya.html">как поставить</a>), у netprojects llama.cpp и программы на ее основе, у копии для Mac MLX-LM. Файлы LayerFit в LM Studio мы не проверяли.</li>
+          <li>Найди модель по полному названию и проверь, кто автор файла и когда он обновлен.</li>
+          <li>Начни с короткого контекста и простой задачи, потом увеличивай.</li>
+          <li>Если модель долго рассуждает и не отвечает, попробуй выключить режим рассуждения. В шаблоне NVIDIA за него отвечает настройка enable_thinking.</li>
+        </ol>
+        <div class="callout callout-warn"><p>Проверь дату файла GGUF. Из-за ошибки в исходных настройках многие копии добавляют в начало каждого запроса лишний служебный знак. NVIDIA <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/discussions/17" rel="nofollow noopener" target="_blank">подтвердила это</a>, исправила у себя 23 декабря и написала, что старые GGUF нужно пересобрать. У netprojects исправление отмечено 24 декабря, а файлы bartowski на 27 декабря датированы 21-м. Для старых файлов в llama.cpp NVIDIA подтвердила обходной параметр: <code style="overflow-wrap:anywhere">--override-kv tokenizer.ggml.add_bos_token=bool:false</code></p></div>
+        <p><strong>А без своего ПК?</strong> Официального способа попробовать именно Cascade 3 в браузере мы не нашли. В карточке такой ссылки нет, в <a href="https://integrate.api.nvidia.com/v1/models" rel="nofollow noopener" target="_blank">списке моделей API NVIDIA</a> на 27 декабря ее тоже нет, есть другие Nemotron.</p>
+
+        <h2 id="testy" data-short="Что показали тесты">Насколько Cascade 3 сильная по тестам NVIDIA?</h2>
+        <p>В тестах на терминал и код у нее, по данным NVIDIA, результаты в приведенных строках рядом с Qwen4 или ниже, а в вопросах по наукам она уступает Qwen3.6. Баллы разных тестов между собой не сравнивай: у каждого своя шкала. Вот пять строк из восемнадцати, больше значит лучше.</p>
+        <table>
+          <thead><tr><th>Тест</th><th>Cascade 3</th><th>Qwen3.6 35B-A3B</th><th>Qwen4 35B-A3B</th></tr></thead>
+          <tbody>
+            <tr><td>Terminal Bench 2.1, работа в терминале</td><td>85,3</td><td>44,9</td><td>85,7</td></tr>
+            <tr><td>SWE Verified, правки в коде</td><td>75,7</td><td>73,4</td><td>нет данных</td></tr>
+            <tr><td>DeepSWE v1.1, задачи по коду</td><td>55,4</td><td>нет данных</td><td>61,8</td></tr>
+            <tr><td>GPQA-Diamond, вопросы по наукам</td><td>84,8</td><td>86,0</td><td>нет данных</td></tr>
+            <tr><td>HLE без инструментов, трудные вопросы</td><td>15,4</td><td>21,4</td><td>нет данных</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: таблица в <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="nofollow noopener" target="_blank">карточке модели</a>. Судя по примечанию, пропуски означают, что цифры нет в отчете разработчика. Одинаковы ли условия у всех моделей, карточка не говорит, так что это не рейтинг.</p>
+        <p>NVIDIA называет свои результаты в агентском программировании лучшими в классе, но в ее же таблице Qwen4 стоит выше и в Terminal Bench 2.1, и в DeepSWE. И осторожнее с красивой цифрой 95,3: она из теста SWE Pro V2, а в SWE Pro V1 у этой же модели 59,4. Это разные версии теста, сравнивать их между собой нельзя. Подробный технический отчет NVIDIA пока только <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="nofollow noopener" target="_blank">обещает</a>. О соседке по таблице у нас есть статья <a href="/blog/qwen-4-chto-eto.html">«Qwen 4: что это за нейросеть»</a>.</p>
+
+        <h2 id="licenziya" data-short="Лицензия и работа">Можно ли использовать Cascade 3 бесплатно и в работе?</h2>
+        <p>Да. <a href="https://openmdw.ai/license/1-1/" rel="nofollow noopener" target="_blank">Лицензия OpenMDW-1.1</a> бесплатно разрешает пользоваться материалами модели без ограничений, если соблюдать ее условия, и ничего не требует от тебя по поводу полученных ответов. Отдельного запрета на коммерческое использование в тексте нет.</p>
+        <p>Условий немного. Раздаешь модель дальше, приложи текст лицензии и сохрани указания об авторских правах и происхождении. Подашь на кого-то в суд с заявлением, что модель нарушает патент или авторское право, потеряешь права по лицензии, если только это не ответ на такой же иск к тебе. Гарантий лицензия не дает.</p>
+
+        <h2 id="komu" data-short="Кому стоит, а кому нет">Кому стоит качать Cascade 3, а кому нет?</h2>
+        <p>Она для тех, кто пишет код, хочет держать помощника у себя и уже имеет подходящее железо. Покупать видеокарту ради нее мы бы не стали, пока не попробуешь на своих задачах.</p>
+        <table>
+          <thead><tr><th>Твоя ситуация</th><th>Наш вывод</th></tr></thead>
+          <tbody>
+            <tr><td>Программируешь, есть карта на 24 ГБ или Mac от 32 ГБ</td><td>Можно пробовать сжатую версию</td></tr>
+            <tr><td>Карта на 12 или 16 ГБ</td><td>Только сильно сжатые файлы или часть в оперативной памяти, качество и скорость проверяй сам</td></tr>
+            <tr><td>Карта на 8 ГБ или обычный офисный ноутбук</td><td>Возьми модель меньше</td></tr>
+            <tr><td>Нужен собеседник на русском для быта</td><td>Не первый выбор: модель делали для кода</td></tr>
+            <tr><td>Нужно разбирать фото и документы-картинки</td><td>Не подойдет, вход только текстовый</td></tr>
+          </tbody>
+        </table>
+        <div class="hl-frame"><p>В названии «30B-A3B» память смотри по первой цифре, а не по второй.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: проверь до скачивания</h2>
+        <ul class="checklist">
+          <li>Мне нужна модель для кода, а не для картинок и голоса.</li>
+          <li>Я знаю, сколько у меня видеопамяти и оперативной памяти.</li>
+          <li>Файл плюс примерно 1,5 ГБ помещается в свободную память при контексте до 65 536 токенов. Для миллиона токенов прибавляй уже около 7,5 ГБ.</li>
+          <li>Автор GGUF пишет, что лишний служебный знак убран, или я знаю про обходной параметр.</li>
+          <li>Агенту не открыт доступ к паролям, важным папкам и рабочим данным.</li>
+          <li>Код от модели я проверю, прежде чем запускать.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная, это не реклама и не юридическая консультация. Сведения взяты из документов NVIDIA и открытых страниц на 27 декабря 2026 года, сами мы модель не запускали. Файлы и поддержка в программах меняются быстро, перед скачиванием сверься с карточкой.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое NVIDIA Nemotron-Labs-Cascade-3-30B-A3B?</summary><p>Это открытая текстовая нейросеть NVIDIA, вышла 18 декабря 2026 года. Она сделана прежде всего для программирования в роли агента: пишет код, работает с терминалом и инструментами. Всего в ней около 30 миллиардов параметров, активных на каждый токен около 3 миллиардов.</p></details>
+        <details class="faq"><summary>Что значит 30B-A3B в названии модели?</summary><p>30B это общее число параметров, около 30 миллиардов, A3B это примерно 3 миллиарда активных на каждый токен. Вычислений нужно меньше, чем у обычной модели на 30 миллиардов, но в память загружаются все параметры.</p></details>
+        <details class="faq"><summary>Сколько видеопамяти нужно для Nemotron Cascade 3?</summary><p>По нашему расчету, для сжатой версии LayerFit-Q4_K_XL на 22,8 ГБ нужно около 24,2 ГБ, это видеокарта на 24 ГБ почти без запаса. Самый маленький файл из тех, что мы смотрели, весит 9,7 ГБ, но сжат сильнее всего. Запуском мы это не проверяли, официальных требований к домашнему ПК нет.</p></details>
+        <details class="faq"><summary>Nemotron Cascade 3 понимает русский язык?</summary><p>В карточке самой модели языки не указаны, а у базовой модели русский есть в списке поддерживаемых. В небольшом стороннем тесте сжатой версии чужие слова или знаки попали в 3 русских ответа из 12. Одинакового качества на разных языках NVIDIA не обещает.</p></details>
+        <details class="faq"><summary>Можно ли запустить Cascade 3 в Ollama или LM Studio?</summary><p>На 27 декабря 2026 года LM Studio указана как подходящая программа в карточке сжатых файлов bartowski, это слова автора файлов. В официальной библиотеке Ollama страницы Cascade 3 мы не нашли, там есть загрузки пользователей. Сама NVIDIA описывает запуск через vLLM.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>NVIDIA: <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="nofollow noopener" target="_blank">карточка Nemotron-Labs-Cascade-3-30B-A3B</a>, <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/tree/main" rel="nofollow noopener" target="_blank">список файлов</a> и <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/main/config.json" rel="nofollow noopener" target="_blank">файл настроек</a></li>
+          <li>NVIDIA Research: <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="nofollow noopener" target="_blank">Nemotron-Labs Cascade-3, 18 декабря 2026</a></li>
+          <li>NVIDIA: <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16" rel="nofollow noopener" target="_blank">карточка базовой модели Nemotron 3 Nano 30B-A3B</a></li>
+          <li>Сжатые версии от пользователей: <a href="https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF" rel="nofollow noopener" target="_blank">netprojects</a>, <a href="https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF" rel="nofollow noopener" target="_blank">bartowski</a>, <a href="https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit" rel="nofollow noopener" target="_blank">mlx-community</a></li>
+          <li>Linux Foundation: <a href="https://openmdw.ai/license/1-1/" rel="nofollow noopener" target="_blank">текст лицензии OpenMDW-1.1</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/muse-glimmer-1-5-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/qwen-4-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Qwen 4: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/cuda-chto-eto-v-videokarte.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Что такое CUDA в видеокарте и нужна ли она для нейросетей</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это за модель</a></li>
+    <li><a href="#dlya-chego" data-toc="dlya-chego">3. Для чего и для чего нет</a></li>
+    <li><a href="#russkiy" data-toc="russkiy">4. Понимает ли русский</a></li>
+    <li><a href="#kompyuter" data-toc="kompyuter">5. Какой компьютер нужен</a></li>
+    <li><a href="#kak-zapustit" data-toc="kak-zapustit">6. В чем запустить</a></li>
+    <li><a href="#testy" data-toc="testy">7. Что показали тесты</a></li>
+    <li><a href="#licenziya" data-toc="licenziya">8. Лицензия и работа</a></li>
+    <li><a href="#komu" data-toc="komu">9. Кому стоит, а кому нет</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
