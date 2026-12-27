@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png" type="image/png"/>
 </item>
 <item>
+<title>Hugging Face: что это и как пользоваться нейросетями с сайта</title>
+<link>https://khairovmultiverse.com/blog/hugging-face-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/hugging-face-kak-polzovatsya.html</guid>
+<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Hugging Face это сайт, где разработчики выкладывают нейросети, наборы данных и готовые демо. Часть демо работает прямо в браузере. Разбираем, как читать страницу модели, что скачать для своего компьютера, как проверить лицензию и файлы.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/hugging-face-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>SSD NVMe или SATA: в чем разница и какой выбрать</title>
 <link>https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Бесплатны только веса модели. Для MiniMax H3 нужно скачать от 35 ГБ файлов, иметь видеокарту и запас оперативной памяти. Разбираем требования, лицензию и как проверить свой компьютер до загрузки.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png" type="image/png"/>
-</item>
-<item>
-<title>Субагенты: что это такое и как ИИ-агент делит работу между помощниками</title>
-<link>https://khairovmultiverse.com/blog/subagenty-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/subagenty-chto-eto.html</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Свой ИИ-ассистент</category>
-<description>Субагент это помощник, которого главный нейросетевой агент запускает под отдельную задачу в своем контексте и с отчетом в виде сводки. Разбираем, зачем они нужны, как устроены в Claude Code, Codex и ChatGPT, сколько токенов тратят и когда лучше без них.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/subagenty-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
