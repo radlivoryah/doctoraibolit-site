@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Сколько видеопамяти нужно в 2026 году: для игр, монтажа и нейросетей</title>
+<link>https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</guid>
+<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Для новых игр ориентир по требованиям разработчиков: 8 ГБ видеопамяти для Full HD и 12 ГБ для 2К. Разбираем таблицу из восьми игр, данные опроса Steam, монтаж и 3D, нейросети и показываем, как узнать свою видеопамять в Windows.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/skolko-videopamyati-nuzhno-2026.png" type="image/png"/>
+</item>
+<item>
 <title>NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен</title>
 <link>https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Помощник в браузере пересказывает и переводит страницу, агент сам нажимает кнопки. Сравниваем шесть вариантов по официальным страницам, разбираем, какие данные уходят на сервер и чего браузеру с ИИ не доверять.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/brauzer-s-ii-chto-umeet.png" type="image/png"/>
-</item>
-<item>
-<title>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</title>
-<link>https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Бесплатны только веса модели. Для MiniMax H3 нужно скачать от 35 ГБ файлов, иметь видеокарту и запас оперативной памяти. Разбираем требования, лицензию и как проверить свой компьютер до загрузки.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/besplatnaya-neyroset-dlya-video-trebovaniya.png" type="image/png"/>
 </item>
 </channel>
 </rss>
