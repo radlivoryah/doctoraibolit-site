@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GigaDoc от Сбера: что это, что измеряет по видео лица и насколько этому верить</title>
+<meta name="description" content="GigaDoc оценивает пульс, давление и другие показатели по видео лица. Разбираем, что измеряет сервис, какую ошибку называет разработчик, что нашли исследования похожих программ и что проверить в согласии." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-27" />
+<meta name="updated" content="2026-12-27" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html" />
+<meta property="og:title" content="GigaDoc смотрит на лицо и называет давление. Верить?" />
+<meta property="og:description" content="Что камера видит на самом деле, какую ошибку называет разработчик и что нашли исследования похожих программ." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/gigadoc-chto-eto-puls-po-video-lica.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-27" />
+<meta property="article:modified_time" content="2026-12-27" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/gigadoc-chto-eto-puls-po-video-lica.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html#article",
+   "headline": "GigaDoc от Сбера: что это, что измеряет по видео лица и насколько этому верить",
+   "description": "GigaDoc оценивает пульс, давление и другие показатели по видео лица. Разбираем, что измеряет сервис, какую ошибку называет разработчик, что нашли исследования похожих программ и что проверить в согласии.",
+   "image": "https://khairovmultiverse.com/blog/img/gigadoc-chto-eto-puls-po-video-lica.png",
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT16M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "GigaDoc от Сбера: что это, что измеряет по видео лица и насколько этому верить",
+     "item": "https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое GigaDoc?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это сервис СберМедИИ и Сбера, который по короткому видео лица оценивает пульс, давление, индекс массы тела и другие показатели. Он встроен в разные устройства: телефон, зеркало, стойку, банкомат. Компания пишет, что результат не заменяет медицинскую диагностику."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли скачать GigaDoc на телефон?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Отдельное приложение с таким названием от Сбера мы не нашли. В ноябре 2025 года Сбер сообщил, что оценка по камере появилась внутри приложения «СберЗдоровье». Доступна ли она там сегодня, проверь в самом приложении: подтвердить это на 27 декабря 2026 года мы не смогли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что умеет умное зеркало GigaDoc?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По сообщениям о показе в сентябре 2026 года, зеркало за 15 секунд оценивает 17 показателей, среди них давление, пульс, уровень стресса и риск диабета 2 типа. Большую часть из них камера не измеряет напрямую, а рассчитывает по модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Насколько точно GigaDoc определяет давление?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На сайте продукта указана средняя ошибка 8,6 мм рт. ст. для верхнего давления и 6,1 для нижнего. На каких людях и с каким прибором это проверяли, там не написано. Независимой проверки именно GigaDoc мы не нашли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Заменяет ли GigaDoc тонометр или анализы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Сам разработчик называет это экспресс-оценкой и пишет, что она не заменяет диагностику. Показатели, похожие на лабораторные, вроде холестерина, сервис оценивает без крови, и это не результат анализа."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Зарегистрирован ли GigaDoc как медицинское изделие?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Подтверждения мы не нашли. На странице документов СберМедИИ его нет среди регистрационных удостоверений, но по одной этой странице судить нельзя. О записи в реестре российского ПО сообщает сам разработчик, но это другой реестр. Точный ответ дает государственный реестр медицинских изделий, по нему мы поиск не делали."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>17</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>20</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>67</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 16 мин · обновлено 27 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>GigaDoc от Сбера: что это, что измеряет по видео лица и насколько этому верить</h1>
+        <p class="lede">Разбираем, где он доступен, какую ошибку называет сам разработчик, что показали исследования похожих программ и что проверить в согласии до того, как смотреть в камеру.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/gigadoc-chto-eto-puls-po-video-lica.png" alt="GigaDoc от Сбера: что это, что измеряет по видео лица и насколько этому верить, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это и где доступен</a></li>
+  <li><a href="#kak-vidit-puls">Как камера видит пульс</a></li>
+  <li><a href="#tochnost">Точность по словам компании</a></li>
+  <li><a href="#issledovaniya">Что говорят исследования</a></li>
+  <li><a href="#chto-meshaet">Что мешает измерению</a></li>
+  <li><a href="#tonometr">Чем отличается от тонометра</a></li>
+  <li><a href="#dannye">Что с видео лица</a></li>
+  <li><a href="#vrachu">Коротко для врача</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>GigaDoc это сервис СберМедИИ и Сбера, который за несколько секунд оценивает показатели здоровья по видео лица. Камера записывает слабые изменения цвета кожи, а программа выделяет из них пульсовую волну и по ней оценивает частоту пульса, вариабельность ритма и давление. Как именно она получает индекс массы тела и риски, разработчик в своем описании не раскрывает. В исследованиях похожих программ пульс в покое обычно был близок к показаниям приборов, данных о давлении меньше и в отдельных работах расхождения с тонометром были большими, а холестерин и гликированный гемоглобин по лицу это оценка модели, а не анализ. Независимой проверки именно GigaDoc мы не нашли.</p></div>
+
+        <p>25 декабря 2026 года команда Сбера выложила на Хабре <a href="https://habr.com/ru/companies/sberbank/articles/1125160/" rel="nofollow noopener" target="_blank">статью о том, как GigaDoc видит пульс</a>. Статья честная: в конце авторы сами пишут, что движение, слабый свет и перенос между камерами остаются «не до конца решенными» задачами. А теперь представь обычного человека, который подошел к зеркалу на выставке, постоял 15 секунд и увидел на экране «давление» и «риск диабета» такими же уверенными цифрами, как в бланке из лаборатории. Сами мы GigaDoc не проверяли, разбираем по документам и публикациям на 27 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Камера записывает видео, а программа выделяет из него пульсовую волну и рассчитывает показатели.</li>
+          <li>Разработчик называет среднюю ошибку: 1,9 удара в минуту для пульса и 8,6 мм рт. ст. для верхнего давления.</li>
+          <li>На ком и как это проверяли, на сайте продукта не сказано.</li>
+          <li>У похожих программ пульс в покое обычно близок к показаниям приборов, а расхождения с тонометром в отдельных работах большие.</li>
+          <li>Подтверждения, что GigaDoc зарегистрирован как медицинское изделие, мы не нашли.</li>
+          <li>Результат на экране это повод для разговора с врачом, а не диагноз и не справка о здоровье.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>rPPG</dt><dd>Дистанционная фотоплетизмография: способ получить пульсовую волну из обычного видео, без датчика на теле.</dd>
+          <dt>Пульсовая волна</dt><dd>Кривая, которая показывает, как с каждым ударом сердца меняется наполнение сосудов кровью.</dd>
+          <dt>Средняя абсолютная ошибка (MAE)</dt><dd>На сколько в среднем цифра программы расходится с цифрой прибора, в любую сторону. Знак разницы отбрасывают, поэтому завышения и занижения не гасят друг друга. У конкретного человека расхождение бывает и меньше, и намного больше.</dd>
+          <dt>Чувствительность</dt><dd>Какую долю людей с отклонением проверка действительно замечает.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и где доступен">GigaDoc от Сбера: что это и где он доступен?</h2>
+        <p>Это программа, а не один прибор: ее ставят в телефон, зеркало, стойку или банкомат. На <a href="https://gigadoc-scan.sbermed.ai/ru" rel="nofollow noopener" target="_blank">сайте продукта</a> СберМедИИ предлагает ее компаниям и клиникам, поэтому и встретить ее можно в разных местах, причем с разным набором показателей.</p>
+        <table>
+          <thead><tr><th>Где</th><th>Что сообщалось</th><th>Когда</th></tr></thead>
+          <tbody>
+            <tr><td>Приложение «СберЗдоровье»</td><td><a href="https://habr.com/ru/articles/970430/" rel="nofollow noopener" target="_blank">9 показателей</a> по камере телефона</td><td>Ноябрь 2025</td></tr>
+            <tr><td>Банкомат Сбера с экспресс-оценкой</td><td><a href="https://habr.com/ru/articles/970430/" rel="nofollow noopener" target="_blank">10 параметров</a>, для клиентов старше 18 лет</td><td>Ноябрь 2025</td></tr>
+            <tr><td>Центральная поликлиника Владимира</td><td><a href="https://www.comnews.ru/content/241134/2025-09-08/2025-w37/1011/medicinskiy-assistent-gigadoc-pomozhet-vladimirskim-pacientam-pervichnoy-diagnostike-zdorovya" rel="nofollow noopener" target="_blank">12 показателей</a>, устройство в общем доступе</td><td>Сентябрь 2025</td></tr>
+            <tr><td>Умное зеркало GigaDoc</td><td><a href="https://hi-tech.mail.ru/news/155243-sber-predstavil-umnoe-zerkalo-gigadoc/" rel="nofollow noopener" target="_blank">17 показателей за 15 секунд</a>, показ на выставке в Индии</td><td>Сентябрь 2026</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Это сообщения на указанные даты. Работает ли каждая точка сегодня, мы проверить не смогли.</p>
+        <p>Если ты искал «GigaDoc скачать»: отдельного приложения Сбера с таким названием мы не нашли. По <a href="https://www.ixbt.com/news/2025/11/25/besplatno-i-cherez-kameru-v-sberzdorove-pojavilas-jekspressocenka-zdorovja-s-pomoshju-gigachat.html" rel="nofollow noopener" target="_blank">сообщению о запуске</a>, на Android оценка открывалась в «СберЗдоровье», а на iPhone в приложении «Здоровье Плюс», через баннер на главном экране. И еще: на 27 декабря 2026 года в российском App Store есть похожее по имени приложение Gigadocs, но его издатель другой, Gigadocs Softtech Private Limited.</p>
+        <p>Осенью 2025 года Сбер показал и версию с цифровым аватаром врача, она называла <a href="https://medvestnik.ru/content/news/sber-obnovil-tehnologiu-gigadoc-dlya-vyyavleniya-riskov-zabolevanii.html" rel="nofollow noopener" target="_blank">20 показателей</a>. Говорит с тобой аватар, а не врач, его ответы формирует языковая модель <a href="/blog/gigachat-chto-umeet-i-sravnenie-s-chatgpt.html">ГигаЧат</a>. Языковые модели иногда <a href="/blog/gallyucinacii-neyroseti.html">уверенно ошибаются</a>.</p>
+
+        <h2 id="kak-vidit-puls" data-short="Как камера видит пульс">Как камера видит пульс по лицу?</h2>
+        <p>По цвету кожи, который чуть меняется с каждым ударом сердца. Крови в сосудах становится то больше, то меньше, гемоглобин поглощает свет, и кожа отражает его по-разному. Глаз этого не замечает, а камера записывает. На том же принципе работают пульсоксиметр и многие умные часы, только у них датчик прижат к коже и светит сам.</p>
+        <p>Насколько слабый это сигнал, видно из условного расчета в <a href="https://habr.com/ru/companies/sberbank/articles/1125160/" rel="nofollow noopener" target="_blank">статье Сбера</a>: пульс меняет яркость пикселя меньше чем на одно деление шкалы, а шум бывает в несколько делений. Поэтому программа усредняет тысячи пикселей со лба, щек и носа. Случайный шум при этом частично гасится, а общее для всех колебание остается. Из него получается пульсовая волна.</p>
+        <p>Дальше начинается другая работа. Частота пульса видна в самой волне: достаточно посчитать удары. А давление модель вычисляет по форме кривой, потому что училась на людях, у которых одновременно записывали видео и показания приборов.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=gigadoc-chto-eto-puls-po-video-lica" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=gigadoc-chto-eto-puls-po-video-lica" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="tochnost" data-short="Точность по словам компании">Что измеряет GigaDoc и какую точность называет Сбер?</h2>
+        <p>Для шести показателей на <a href="https://gigadoc-scan.sbermed.ai/ru" rel="nofollow noopener" target="_blank">сайте продукта</a> указана средняя ошибка. Это слова разработчика, а не независимая проверка.</p>
+        <table>
+          <thead><tr><th>Показатель</th><th>Средняя абсолютная ошибка, данные СберМедИИ на 27 декабря 2026 года</th></tr></thead>
+          <tbody>
+            <tr><td>Пульс</td><td>1,9 удара в минуту</td></tr>
+            <tr><td>Верхнее давление</td><td>8,6 мм рт. ст.</td></tr>
+            <tr><td>Нижнее давление</td><td>6,1 мм рт. ст.</td></tr>
+            <tr><td>Индекс массы тела</td><td>2,3 кг/м²</td></tr>
+            <tr><td>Вариабельность ритма (HRV)</td><td>8,6 мс</td></tr>
+            <tr><td>«Возраст сердца»</td><td>2,9 года</td></tr>
+          </tbody>
+        </table>
+        <p>Рядом нет главного: сколько было людей, какого возраста, были ли среди них люди с высоким и низким давлением, с каким прибором сравнивали и каким был разброс. Это еще не значит, что проверка была плохой, но по одной средней цифре о ней не судят. Сам Сбер на Хабре объясняет почему: если почти у всех в выборке давление обычное, модель может научиться угадывать среднее, и на бумаге ошибка будет небольшой.</p>
+        <p>Для уровня стресса, усталости, жесткости сосудов и гликированного гемоглобина ошибка на той же странице не указана совсем. Холестерин и риск диабета называли <a href="https://hi-tech.mail.ru/news/155243-sber-predstavil-umnoe-zerkalo-gigadoc/" rel="nofollow noopener" target="_blank">в новостях о сервисе</a>, их точности мы тоже не нашли.</p>
+        <div class="hl-frame"><p><b>Камера записывает видео. Все цифры на экране рассчитывает модель.</b></p></div>
+
+        <h2 id="issledovaniya" data-short="Что говорят исследования">Можно ли верить пульсу и давлению по видео: что говорят исследования?</h2>
+        <p>В обзоре 2022 года пульс по видео обычно был близок к показаниям приборов, причем чаще всего людей снимали в покое. О давлении данных было мало, а в более поздних работах из таблицы расхождения с тонометром местами большие. Все работы ниже о других программах с тем же принципом: они показывают возможности метода, но точность самого GigaDoc из них узнать нельзя.</p>
+        <table>
+          <thead><tr><th>Работа</th><th>Что проверяли</th><th>Что вышло</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8266631/" rel="nofollow noopener" target="_blank">Обзор 26 исследований</a>, 2022</td><td>Обычные камеры и веб-камеры, лицо</td><td>Пульс совпадал с приборами хорошо. Давление изучали только в трех работах, большинство исследований маленькие и лабораторные</td></tr>
+            <tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12707054/" rel="nofollow noopener" target="_blank">Саудовская Аравия</a>, 2025, 579 человек</td><td>Программа iSelfie с калибровкой</td><td>Средняя ошибка 4,4 удара в минуту для пульса, 8,9 мм рт. ст. для верхнего давления и 7,5 для нижнего. Среди организаций авторов указан разработчик iSelfie</td></tr>
+            <tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13498526/" rel="nofollow noopener" target="_blank">Малайзия</a>, 2026, 499 пациентов</td><td>Бесконтактная оценка в стоматологии</td><td>Границы расхождения с прибором около ±30 мм рт. ст. по верхнему давлению и ±20 по нижнему. Вывод авторов: расчет давления нужно серьезно дорабатывать. По пульсу отличия от автоматического прибора тоже нашлись</td></tr>
+            <tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13288978/" rel="nofollow noopener" target="_blank">Нигерия</a>, 2026, 306 человек</td><td>Программа Lifelight, люди с темной кожей</td><td>Результат получили 249 человек. Средняя ошибка 15,4 мм рт. ст. по верхнему давлению. Чувствительность 0,04</td></tr>
+          </tbody>
+        </table>
+        <p>Последняя цифра самая неприятная. Среди тех, кому программа выдала результат, а манжета показала повышенное верхнее давление, она выявила повышение примерно в 4% случаев. Остальных пропустила. И это посчитано только по успешным измерениям: в анализ вошли 249 человек из 306. Авторы осторожны: людей с повышенным давлением в работе было мало, группы со светлой кожей для сравнения не было, поэтому винить один только тон кожи нельзя.</p>
+        <p>С «анализами по лицу» данных еще меньше. В <a href="https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1978726/full" rel="nofollow noopener" target="_blank">сингапурской работе 2026 года</a> с 254 участниками модель оценивала гликированный гемоглобин со средней ошибкой 1,08 процентного пункта. Если просто назвать всем одно и то же число, медиану группы, ошибка была 1,23. Выигрыш есть, но скромный. А в одной из групп, где снимали на смартфон, модель, обученная на записях с веб-камеры, ошибалась на 1,48 пункта. Оценка вообще без видео, только по данным о самом человеке вроде возраста и пола, ошибалась на 1,21. Один из авторов работает у разработчика программы.</p>
+        <h3>Что говорят кардиологи и регуляторы</h3>
+        <p>Общества врачей обсуждают такие приборы осторожно. Американская кардиологическая ассоциация в <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13335599/" rel="nofollow noopener" target="_blank">научном заявлении</a> напоминает: рекомендации 2025 года не советуют использовать их для диагностики и ведения гипертонии, пока они не покажут большую точность и надежность. Рабочая группа <a href="https://pubmed.ncbi.nlm.nih.gov/35708294/" rel="nofollow noopener" target="_blank">Европейского общества по гипертонии</a> в 2022 году писала, что сначала нужно решить принципиальные вопросы к их точности. А американский регулятор FDA в сентябре 2025 года <a href="https://www.fda.gov/medical-devices/safety-communications/do-not-use-unauthorized-devices-measuring-blood-pressure-fda-safety-communication" rel="nofollow noopener" target="_blank">предупредил</a>, что не стоит пользоваться устройствами для измерения давления, которые не прошли его разрешительную процедуру в США. Ни один из этих документов не оценивает GigaDoc.</p>
+
+        <h2 id="chto-meshaet" data-short="Что мешает измерению">Что мешает измерению: свет, движение, макияж, тон кожи?</h2>
+        <p>Все перечисленное, и этот список приводит сам Сбер в <a href="https://habr.com/ru/companies/sberbank/articles/1125160/" rel="nofollow noopener" target="_blank">статье на Хабре</a>:</p>
+        <ul>
+          <li><b>Движение.</b> Повернул голову, и свет упал иначе. Такие изменения бывают заметно больше пульсовых.</li>
+          <li><b>Свет.</b> Мешают мерцающие лампы, отсвет монитора, смена освещения за окном.</li>
+          <li><b>Камера.</b> Сжатие видео, автоматическая яркость и скачущая частота кадров портят сигнал.</li>
+          <li><b>Борода и плотный макияж.</b> Они закрывают кожу, с которой снимают сигнал.</li>
+          <li><b>Тон кожи.</b> Меланин поглощает часть света, и сигнал становится слабее.</li>
+        </ul>
+        <p>Про последний пункт директор Центра индустрии здоровья Сбербанка Сергей Жданов говорил <a href="https://1prime.ru/20260910/sbermedii-873179759.html" rel="nofollow noopener" target="_blank">в сентябре 2026 года</a>, когда речь шла об Индии: для повышения точности модель нужно дообучать с учетом типов кожи в конкретном регионе. В умных зеркалах, по словам команды, автоматическую яркость и сглаживание отключают.</p>
+
+        <h2 id="tonometr" data-short="Чем отличается от тонометра">Чем оценка по видео отличается от тонометра и осмотра?</h2>
+        <p>Тонометр с манжетой измеряет давление на руке. GigaDoc руки не касается и рассчитывает давление по пульсовой волне с лица. У тонометра тоже есть погрешность, но для нее есть устоявшийся стандарт проверки. Один из его критериев, который приводит Сбер, допускает среднюю разницу с эталоном до 5 мм рт. ст. при стандартном отклонении до 8. Там разницу считают со знаком, поэтому завышения и занижения гасят друг друга. На сайте GigaDoc указана средняя абсолютная ошибка, в ней знак отбрасывают, так что по цифре 8,6 нельзя судить, проходит ли сервис этот критерий.</p>
+        <p>Осмотр отличается еще сильнее: врач расспрашивает, смотрит и решает, что проверить дальше, а программа, по описанию Сбера, анализирует видео лица. Нужны ли ей другие данные для индекса массы тела и рисков, из описания неясно. И сам Сбер подает GigaDoc как <a href="https://hi-tech.mail.ru/news/155243-sber-predstavil-umnoe-zerkalo-gigadoc/" rel="nofollow noopener" target="_blank">экспресс-оценку</a>, которая не заменяет полноценную диагностику.</p>
+        <h3>Как пользоваться разумно</h3>
+        <ol class="steps">
+          <li>Относись к результату как к любопытной подсказке, а не как к измерению.</li>
+          <li>Сиди спокойно, лицом к ровному свету: так меньше помех для камеры.</li>
+        </ol>
+        <div class="callout callout-warn"><p>GigaDoc дает предварительную оценку. Исследования, которые мы нашли, не подтверждают, что по ней можно поставить диагноз, исключить болезнь или понять срочность. С вопросами о своем здоровье обращайся к лечащему врачу.</p></div>
+
+        <h2 id="dannye" data-short="Что с видео лица">Что происходит с видео лица и что проверить в согласии?</h2>
+        <p>Зависит от того, где ты сканируешься: в приложении, банкомате и клинике за данные могут отвечать разные организации. На сайте продукта сказано, что GigaDoc работает в облаке, в закрытом контуре или без интернета, а данные «остаются под контролем заказчика». Проверь в согласии и политике конкретного сервиса, кто обрабатывает видео и результат: этому оператору и можно задать вопросы.</p>
+        <p>В <a href="https://sbermed.ai/uploads/Politika_brabotki_personalnyh_dannyh_dlya_publikaczii_07_10_2026_750e077630.pdf" rel="nofollow noopener" target="_blank">политике СберМедИИ</a> с изменениями от 7 октября 2026 года в разделе о здравоохранении названы фото и видео лица и сведения о здоровье. Для пациентов указано, что исходные данные и результат в обычном потоке живут около 30 секунд и после выдачи удаляются автоматически. Но рядом есть исключение: отдельные массивы данных пациентов для обучения моделей хранят до достижения цели или пока есть правовое основание, конкретной даты нет. GigaDoc в политике по имени не назван, поэтому относятся ли эти сроки к нему, из нее неясно. При запуске в приложении в ноябре 2025 года Сбер <a href="https://habr.com/ru/articles/970430/" rel="nofollow noopener" target="_blank">писал</a>, что результаты и расшифровка сохраняются в личном кабинете. Действующий срок хранения мы не нашли.</p>
+        <p>Текст согласия «СберЗдоровья» нам открыть не удалось, поэтому прочитай его сам. Ищи ответы на пять вопросов:</p>
+        <ul>
+          <li>кто оператор данных и кому он их передает;</li>
+          <li>хранят ли само видео или только результат, и как долго;</li>
+          <li>можно ли использовать запись для обучения нейросети и есть ли отдельная галочка для отказа;</li>
+          <li>связывают ли результат с твоим именем, счетом, страховкой или работодателем;</li>
+          <li>как отозвать согласие и удалить данные.</li>
+        </ul>
+        <p>По закону о персональных данных согласие должно быть конкретным и информированным, и его можно отозвать (<a href="https://www.consultant.ru/document/cons_doc_LAW_61801/6c94959bc017ac80140621762d2ac59f6006b08c/" rel="nofollow noopener" target="_blank">статья 9</a>), хотя в некоторых случаях оператор вправе продолжить обработку. Сведения о здоровье относятся к специальной категории (<a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10</a>), а узнать, что именно о тебе обрабатывают, можно по запросу (<a href="https://www.consultant.ru/document/cons_doc_LAW_61801/34585db685164ddd73440bf08348903bff6715aa/" rel="nofollow noopener" target="_blank">статья 14</a>).</p>
+
+        <h2 id="vrachu" data-short="Коротко для врача">Для врача: зарегистрирован ли GigaDoc как медицинское изделие?</h2>
+        <p>Подтверждения мы не нашли. На <a href="https://sbermed.ai/documentation/certificates" rel="nofollow noopener" target="_blank">странице документов СберМедИИ</a> опубликованы два регистрационных удостоверения, на программу подсказки диагнозов и на анализ КТ при инсульте. GigaDoc там нет. Нет его и в <a href="https://webiomed.ru/blog/zaregistrirovannye-meditsinskie-izdeliia-ai/" rel="nofollow noopener" target="_blank">обзоре компании Webiomed</a> от 9 декабря 2026 года, где собраны 63 зарегистрированных изделия с искусственным интеллектом. Ни страница компании, ни чужой обзор статус GigaDoc не доказывают. Окончательный ответ дает только <a href="https://roszdravnadzor.gov.ru/services/misearch" rel="nofollow noopener" target="_blank">государственный реестр Росздравнадзора</a>, но выполнить поиск в нем нам не удалось. Поэтому вопрос о регистрации остается открытым.</p>
+        <p>В статье на Хабре команда описывает общий порядок регистрации медицинских программ, но ни номера удостоверения GigaDoc, ни класса риска не называет. А запись в реестре российского ПО, о которой пишет сайт продукта, это другой реестр: регистрацию медицинского изделия и клиническую точность она не подтверждает.</p>
+        <p>Насколько результаты GigaDoc полезны врачу на приеме, в найденных исследованиях не оценивали. Что еще можно доверить нейросети на приеме, разобрано в статье <a href="/blog/ii-assistent-dlya-vracha.html">«ИИ-ассистент для врача»</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как смотреть в камеру GigaDoc</h2>
+        <ul class="checklist">
+          <li>Понятно, кто отвечает за данные, согласие прочитано.</li>
+          <li>Лицо освещено ровно, ты сидишь или стоишь спокойно.</li>
+          <li>Холестерин и гликированный гемоглобин на экране не считаешь анализом крови.</li>
+          <li>Помнишь, что ни тревожный, ни спокойный экран не заменяет разговора с врачом.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья рассказывает о программе и не заменяет консультацию, осмотр и диагностику: их проводит врач. Это не реклама сервиса. Данные собраны по открытым источникам на 27 декабря 2026 года, сам GigaDoc мы не проверяли.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое GigaDoc?</summary><p>Это сервис СберМедИИ и Сбера, который по короткому видео лица оценивает пульс, давление, индекс массы тела и другие показатели. Он встроен в разные устройства: телефон, зеркало, стойку, банкомат. Компания пишет, что результат не заменяет медицинскую диагностику.</p></details>
+        <details class="faq"><summary>Можно ли скачать GigaDoc на телефон?</summary><p>Отдельное приложение с таким названием от Сбера мы не нашли. В ноябре 2025 года Сбер сообщил, что оценка по камере появилась внутри приложения «СберЗдоровье». Доступна ли она там сегодня, проверь в самом приложении: подтвердить это на 27 декабря 2026 года мы не смогли.</p></details>
+        <details class="faq"><summary>Что умеет умное зеркало GigaDoc?</summary><p>По сообщениям о показе в сентябре 2026 года, зеркало за 15 секунд оценивает 17 показателей, среди них давление, пульс, уровень стресса и риск диабета 2 типа. Большую часть из них камера не измеряет напрямую, а рассчитывает по модели.</p></details>
+        <details class="faq"><summary>Насколько точно GigaDoc определяет давление?</summary><p>На сайте продукта указана средняя ошибка 8,6 мм рт. ст. для верхнего давления и 6,1 для нижнего. На каких людях и с каким прибором это проверяли, там не написано. Независимой проверки именно GigaDoc мы не нашли.</p></details>
+        <details class="faq"><summary>Заменяет ли GigaDoc тонометр или анализы?</summary><p>Нет. Сам разработчик называет это экспресс-оценкой и пишет, что она не заменяет диагностику. Показатели, похожие на лабораторные, вроде холестерина, сервис оценивает без крови, и это не результат анализа.</p></details>
+        <details class="faq"><summary>Зарегистрирован ли GigaDoc как медицинское изделие?</summary><p>Подтверждения мы не нашли. На странице документов СберМедИИ его нет среди регистрационных удостоверений, но по одной этой странице судить нельзя. О записи в реестре российского ПО сообщает сам разработчик, но это другой реестр. Точный ответ дает государственный реестр медицинских изделий, по нему мы поиск не делали.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Сбер и СберМедИИ: <a href="https://habr.com/ru/companies/sberbank/articles/1125160/" rel="nofollow noopener" target="_blank">«rPPG в GigaDoc», Хабр, 25 декабря 2026</a>; <a href="https://gigadoc-scan.sbermed.ai/ru" rel="nofollow noopener" target="_blank">сайт продукта GigaDoc</a>; <a href="https://sbermed.ai/documentation/certificates" rel="nofollow noopener" target="_blank">регистрационные удостоверения и сертификаты</a>; <a href="https://sbermed.ai/uploads/Politika_brabotki_personalnyh_dannyh_dlya_publikaczii_07_10_2026_750e077630.pdf" rel="nofollow noopener" target="_blank">политика обработки персональных данных, PDF</a></li>
+          <li>Новости со слов Сбера: <a href="https://habr.com/ru/articles/970430/" rel="nofollow noopener" target="_blank">запуск в «СберЗдоровье», Хабр</a>; <a href="https://www.ixbt.com/news/2025/11/25/besplatno-i-cherez-kameru-v-sberzdorove-pojavilas-jekspressocenka-zdorovja-s-pomoshju-gigachat.html" rel="nofollow noopener" target="_blank">то же, iXBT</a>; <a href="https://hi-tech.mail.ru/news/155243-sber-predstavil-umnoe-zerkalo-gigadoc/" rel="nofollow noopener" target="_blank">умное зеркало, Hi-Tech Mail</a>; <a href="https://medvestnik.ru/content/news/sber-obnovil-tehnologiu-gigadoc-dlya-vyyavleniya-riskov-zabolevanii.html" rel="nofollow noopener" target="_blank">версия с аватаром, «Медвестник»</a>; <a href="https://www.comnews.ru/content/241134/2025-09-08/2025-w37/1011/medicinskiy-assistent-gigadoc-pomozhet-vladimirskim-pacientam-pervichnoy-diagnostike-zdorovya" rel="nofollow noopener" target="_blank">поликлиника Владимира, ComNews</a>; <a href="https://1prime.ru/20260910/sbermedii-873179759.html" rel="nofollow noopener" target="_blank">адаптация для Индии, «Прайм»</a></li>
+          <li>Исследования: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8266631/" rel="nofollow noopener" target="_blank">Pham C. и соавт., J Clin Monit Comput, 2022, PMID 34240262</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13288978/" rel="nofollow noopener" target="_blank">Dasa D., Davies P., BMJ Open, 2026, PMID 42331583</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13498526/" rel="nofollow noopener" target="_blank">Ab Malik N. и соавт., Saudi Dent J, 2026, PMID 42627590</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12707054/" rel="nofollow noopener" target="_blank">Alhomod A.S. и соавт., Saudi Med J, 2025, PMID 41402088</a>; <a href="https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1978726/full" rel="nofollow noopener" target="_blank">Abdullah H.R. и соавт., Front Digit Health, 2026, PMID 43061261</a></li>
+          <li>О приборах без манжеты: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13335599/" rel="nofollow noopener" target="_blank">научное заявление Американской кардиологической ассоциации, Hypertension, 2026, PMID 41376592</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35708294/" rel="nofollow noopener" target="_blank">заявление рабочей группы Европейского общества по гипертонии, J Hypertens, 2022, PMID 35708294</a>; <a href="https://www.fda.gov/medical-devices/safety-communications/do-not-use-unauthorized-devices-measuring-blood-pressure-fda-safety-communication" rel="nofollow noopener" target="_blank">предупреждение FDA, 16 сентября 2025</a></li>
+          <li>Закон и реестры: <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/" rel="nofollow noopener" target="_blank">закон N 152-ФЗ «О персональных данных», КонсультантПлюс</a>; <a href="https://roszdravnadzor.gov.ru/services/misearch" rel="nofollow noopener" target="_blank">реестр медицинских изделий Росздравнадзора</a>; <a href="https://webiomed.ru/blog/zaregistrirovannye-meditsinskie-izdeliia-ai/" rel="nofollow noopener" target="_blank">обзор зарегистрированных изделий с ИИ, Webiomed, 9 декабря 2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="gigadoc-chto-eto-puls-po-video-lica" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/hydra-1-flash-perplexity-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 9 мин</span><b>Hydra 1 Flash: что умеет открытая исследовательская модель Perplexity</b></a>
+    <a class="rel" href="/blog/gallyucinacii-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Галлюцинации нейросети: что это такое и как с ними бороться</b></a>
+    <a class="rel" href="/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</b></a>
+    <a class="rel" href="/blog/kak-proverit-tekst-na-neyroset.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как проверить текст на нейросеть: работают ли детекторы ИИ</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=gigadoc-chto-eto-puls-po-video-lica" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=gigadoc-chto-eto-puls-po-video-lica" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=gigadoc-chto-eto-puls-po-video-lica" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и где доступен</a></li>
+    <li><a href="#kak-vidit-puls" data-toc="kak-vidit-puls">3. Как камера видит пульс</a></li>
+    <li><a href="#tochnost" data-toc="tochnost">4. Точность по словам компании</a></li>
+    <li><a href="#issledovaniya" data-toc="issledovaniya">5. Что говорят исследования</a></li>
+    <li><a href="#chto-meshaet" data-toc="chto-meshaet">6. Что мешает измерению</a></li>
+    <li><a href="#tonometr" data-toc="tonometr">7. Чем отличается от тонометра</a></li>
+    <li><a href="#dannye" data-toc="dannye">8. Что с видео лица</a></li>
+    <li><a href="#vrachu" data-toc="vrachu">9. Коротко для врача</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

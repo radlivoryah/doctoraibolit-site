@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>GigaDoc от Сбера: что это, что измеряет по видео лица и насколько этому верить</title>
+<link>https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/gigadoc-chto-eto-puls-po-video-lica.html</guid>
+<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>GigaDoc оценивает пульс, давление и другие показатели по видео лица. Разбираем, что измеряет сервис, какую ошибку называет разработчик, что нашли исследования похожих программ и что проверить в согласии.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/gigadoc-chto-eto-puls-po-video-lica.png" type="image/png"/>
+</item>
 <item>
 <title>SSD NVMe или SATA: в чем разница и какой выбрать</title>
 <link>https://khairovmultiverse.com/blog/nvme-ili-sata-ssd-chto-vybrat.html</link>
@@ -295,16 +305,6 @@
 <category>Свой ИИ-ассистент</category>
 <description>Субагент это помощник, которого главный нейросетевой агент запускает под отдельную задачу в своем контексте и с отчетом в виде сводки. Разбираем, зачем они нужны, как устроены в Claude Code, Codex и ChatGPT, сколько токенов тратят и когда лучше без них.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/subagenty-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер</title>
-<link>https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/stable-diffusion-na-pk-kak-ustanovit.html</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Stable Diffusion на ПК проще всего поставить через Comfy Desktop: установщик ComfyUI для Windows, Mac на Apple Silicon и Linux, потом скачать модель в папку checkpoints. Разбираем системные требования, установку, первую картинку, лицензии моделей и безопасность дополнений.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/stable-diffusion-na-pk-kak-ustanovit.png" type="image/png"/>
 </item>
 </channel>
 </rss>
