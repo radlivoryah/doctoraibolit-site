@@ -95,7 +95,65 @@
     return parts.join(' ');
   }
 
-  root.KartaCore = { buildMap: buildMap, mapText: mapText, MAX_NEED: MAX_NEED, NOTE_MAX: NOTE_MAX };
+  /**
+   * The map as an ordered list of printable lines: one source for the PDF and the copied text.
+   * @param {Object} m map from buildMap
+   * @return {{k:string, t:string}[]} k: title, h (heading), b (bold line), p (paragraph)
+   */
+  function mapLines(m) {
+    var out = [];
+    function add(k, t) { if (t) out.push({ k: k, t: t }); }
+    add('title', m.title); add('p', m.phrase); add('b', m.goalLine);
+    add('b', L.sumH);
+    m.summary.forEach(function (t, i) { add('p', (i + 1) + '. ' + t); });
+    if (m.note) { add('b', 'Твоя заметка'); add('p', '«' + m.note + '»'); }
+    add('h', L.s1); add('p', m.hoursText);
+    m.tasks.forEach(function (t, i) {
+      add('b', (i + 1) + '. ' + t.title); add('p', L.was + ' ' + t.bylo); add('p', L.now + ' ' + t.stalo);
+    });
+    add('h', L.s2); add('p', m.expText); add('b', 'Задача: ' + m.stepsFor + '.');
+    m.steps.forEach(function (t, i) { add('p', (i + 1) + '. ' + t); });
+    add('b', L.promptH); add('p', m.prompt); add('p', m.rule); add('b', L.next);
+    m.nextSteps.forEach(function (t) { add('p', '• ' + t.task + ': ' + t.step); });
+    add('h', L.s3);
+    m.traps.forEach(function (t) { add('p', '• ' + t.t + ' ' + t.f); });
+    add('b', L.more);
+    m.extraTraps.forEach(function (t) { add('p', '• ' + t.task + ': ' + t.t + ' ' + t.f); });
+    add('h', L.s4);
+    m.dont.forEach(function (t) { add('p', '• ' + t); });
+    add('h', L.s5); add('p', m.month); add('p', m.goalText); add('p', m.agentText);
+    add('p', 'Материалы носят информационный характер и не являются медицинской услугой. khairovmultiverse.com/karta/');
+    return out;
+  }
+
+  /**
+   * Wraps JPEG pages into a minimal PDF (one image per A4 page).
+   * @param {string[]} pages binary JPEG strings
+   * @param {number} w image width, px
+   * @param {number} h image height, px
+   * @return {Uint8Array}
+   */
+  function jpegPdf(pages, w, h) {
+    var body = '%PDF-1.4\n', offs = [], n = pages.length;
+    function obj(t) { offs.push(body.length); body += offs.length + ' 0 obj\n' + t + '\nendobj\n'; }
+    obj('<</Type/Catalog/Pages 2 0 R>>');
+    obj('<</Type/Pages/Count ' + n + '/Kids[' + pages.map(function (_, i) { return (3 + i * 3) + ' 0 R'; }).join(' ') + ']>>');
+    pages.forEach(function (jpg, i) {
+      var id = 3 + i * 3, draw = 'q 595 0 0 842 0 0 cm /I Do Q';
+      obj('<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I ' + (id + 1) + ' 0 R>>>>/Contents ' + (id + 2) + ' 0 R>>');
+      obj('<</Type/XObject/Subtype/Image/Width ' + w + '/Height ' + h + '/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ' + jpg.length + '>>\nstream\n' + jpg + '\nendstream');
+      obj('<</Length ' + draw.length + '>>\nstream\n' + draw + '\nendstream');
+    });
+    var xref = body.length;
+    body += 'xref\n0 ' + (offs.length + 1) + '\n0000000000 65535 f \n' + offs.map(function (o) {
+      return ('0000000000' + o).slice(-10) + ' 00000 n \n';
+    }).join('') + 'trailer\n<</Size ' + (offs.length + 1) + '/Root 1 0 R>>\nstartxref\n' + xref + '\n%%EOF';
+    var bytes = new Uint8Array(body.length);
+    for (var i = 0; i < body.length; i++) bytes[i] = body.charCodeAt(i) & 255;
+    return bytes;
+  }
+
+  root.KartaCore = { buildMap: buildMap, mapText: mapText, mapLines: mapLines, jpegPdf: jpegPdf, MAX_NEED: MAX_NEED, NOTE_MAX: NOTE_MAX };
   if (typeof module !== 'undefined') module.exports = root.KartaCore;
   if (typeof document === 'undefined') return;
 
@@ -111,6 +169,68 @@
     items.forEach(function (it) { var li = el('li'); fill(li, it); l.appendChild(li); });
     return l;
   }
+  /** Draws the map on A4 canvases and returns the PDF bytes. Synchronous: keeps the tap alive for share(). */
+  function drawPdf(m) {
+    var W = 1240, H = 1754, M = 100, FONT = 'px Inter, -apple-system, Arial, sans-serif';
+    var style = {
+      title: { f: '800 54' + FONT, lh: 66, top: 0, c: '#0B7F5E' }, h: { f: '800 38' + FONT, lh: 50, top: 40, c: '#0B7F5E' },
+      b: { f: '700 28' + FONT, lh: 40, top: 20, c: '#111' }, p: { f: '400 27' + FONT, lh: 39, top: 8, c: '#222' }
+    };
+    var cv = el('canvas'); cv.width = W; cv.height = H;
+    var g = cv.getContext('2d'), pages = [], y = M;
+    function clear() { g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); y = M; }
+    function flush() { pages.push(atob(cv.toDataURL('image/jpeg', 0.85).split(',')[1])); }
+    clear();
+    mapLines(m).forEach(function (r) {
+      var st = style[r.k], rows = [], cur = '';
+      g.font = st.f;
+      r.t.split(' ').forEach(function (w) {
+        var next = cur ? cur + ' ' + w : w;
+        if (cur && g.measureText(next).width > W - 2 * M) { rows.push(cur); cur = w; } else cur = next;
+      });
+      rows.push(cur);
+      // Headings and bold lines stay together with at least two lines of what follows.
+      var keep = r.k === 'p' ? Math.min(rows.length, 2) * st.lh : rows.length * st.lh + 100;
+      if (y + st.top + keep > H - M) { flush(); clear(); } else if (y > M) y += st.top;
+      rows.forEach(function (t) {
+        if (y + st.lh > H - M) { flush(); clear(); }
+        g.font = st.f; g.fillStyle = st.c; g.textBaseline = 'top';
+        g.fillText(t, M, y); y += st.lh;
+      });
+    });
+    flush();
+    return jpegPdf(pages, W, H);
+  }
+
+  /** Copies text; falls back to execCommand for in-app browsers without the clipboard API. */
+  function copyText(text, done, fail) {
+    function old() {
+      var t = el('textarea'); t.value = text; t.readOnly = true;
+      t.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(t); t.select(); t.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      t.remove();
+      (ok ? done : fail)();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, old); else old();
+  }
+
+  /**
+   * Phones: in-app browsers (Telegram, Threads, Instagram) ignore window.print(), so the button
+   * builds a real PDF and opens the system share sheet. Computers keep the print dialog.
+   */
+  function savePdf(m, say) {
+    var phone = root.matchMedia && root.matchMedia('(hover: none) and (pointer: coarse)').matches;
+    if (!phone) { window.print(); return; }
+    var hint = 'Этот браузер не дает сохранить файл. Нажми «Скопировать карту» и вставь ее в заметки или открой страницу в Safari или Chrome.';
+    var file = null;
+    try { file = new File([drawPdf(m)], 'karta-vselennoy.pdf', { type: 'application/pdf' }); } catch (e) {}
+    if (!file || !navigator.canShare || !navigator.canShare({ files: [file] })) { say(hint); return; }
+    say('');
+    navigator.share({ files: [file] }).catch(function (e) { if (!e || e.name !== 'AbortError') say(hint); });
+  }
+
   function section(h, kick) {
     var s = el('div', 'k-sec');
     if (kick) s.appendChild(el('p', 'kick', kick));
@@ -148,12 +268,22 @@
     var act = el('div', 'cta k-act');
     var pdf = el('button', 'btn', 'Сохранить PDF');
     pdf.type = 'button';
-    pdf.addEventListener('click', function () { window.print(); });
+    var msg = el('p', 'k-hint k-save');
+    msg.setAttribute('role', 'status');
+    pdf.addEventListener('click', function () { savePdf(m, function (t) { msg.textContent = t; }); });
+    var all = el('button', 'btn ghost', 'Скопировать карту');
+    all.type = 'button';
+    all.addEventListener('click', function () {
+      copyText(mapLines(m).map(function (r) { return (r.k === 'p' ? '' : '\n') + r.t; }).join('\n').trim(),
+        function () { all.textContent = 'Скопировано, вставь в заметки'; },
+        function () { all.textContent = 'Не скопировалось'; });
+    });
     var again = el('button', 'btn ghost', 'Пройти заново');
     again.type = 'button';
     again.addEventListener('click', ui.restart);
-    act.appendChild(pdf); act.appendChild(again);
+    act.appendChild(pdf); act.appendChild(all); act.appendChild(again);
     head.appendChild(act);
+    head.appendChild(msg);
     box.appendChild(head);
 
     if (m.note) {
@@ -189,7 +319,7 @@
     copy.addEventListener('click', function () {
       var done = function () { copy.textContent = 'Скопировано'; };
       var fail = function () { copy.textContent = 'Не скопировалось, выдели текст вручную'; };
-      if (navigator.clipboard) navigator.clipboard.writeText(m.prompt).then(done, fail); else fail();
+      copyText(m.prompt, done, fail);
     });
     pr.appendChild(copy);
     s2.appendChild(pr);
