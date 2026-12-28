@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/openrouter-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>n8n: что это простыми словами и как начать</title>
+<link>https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>n8n это конструктор автоматизаций: событие, шаги, результат. Разбираем простыми словами, чем он отличается от нейросети и агента, сколько стоит облако, что бесплатно на своем сервере, как собрать первый процесс и что туда не отправлять.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/n8n-chto-eto-prostymi-slovami.png" type="image/png"/>
+</item>
+<item>
 <title>Microsoft Copilot: что это за программа и как ей пользоваться</title>
 <link>https://khairovmultiverse.com/blog/microsoft-copilot-chto-eto.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/microsoft-copilot-chto-eto.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Мультфильм нейросетью собирают из коротких кадров: сценарий, герой, раскадровка картинками, оживление, звук, монтаж. Разбираем, как сохранить одного героя, что дают бесплатно Алиса, ГигаЧат, Шедеврум, Google Flow и Kling, готовые запросы и права.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-sdelat-multfilm-neyrosetyu.png" type="image/png"/>
-</item>
-<item>
-<title>Gemini Live 1: что это, что умеет и как включить</title>
-<link>https://khairovmultiverse.com/blog/gemini-live-1-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/gemini-live-1-chto-umeet.html</guid>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Gemini Live 1 это голосовая модель Google, на которой теперь работает Gemini Live в телефоне. Чем она отличается от Duplex, как включить разговор, что с русским языком, Россией и записями голоса.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/gemini-live-1-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>n8n: что это простыми словами и как начать</title>
+<meta name="description" content="n8n это конструктор автоматизаций: событие, шаги, результат. Разбираем простыми словами, чем он отличается от нейросети и агента, сколько стоит облако, что бесплатно на своем сервере, как собрать первый процесс и что туда не отправлять." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-28" />
+<meta name="updated" content="2026-12-28" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html" />
+<meta property="og:title" content="n8n простыми словами: надо ли тебе это" />
+<meta property="og:description" content="Что умеет, сколько стоит, что бесплатно, первый процесс за семь шагов и правила безопасности." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/n8n-chto-eto-prostymi-slovami.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:modified_time" content="2026-12-28" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/n8n-chto-eto-prostymi-slovami.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html#article",
+   "headline": "n8n: что это простыми словами и как начать",
+   "description": "n8n это конструктор автоматизаций: событие, шаги, результат. Разбираем простыми словами, чем он отличается от нейросети и агента, сколько стоит облако, что бесплатно на своем сервере, как собрать первый процесс и что туда не отправлять.",
+   "image": "https://khairovmultiverse.com/blog/img/n8n-chto-eto-prostymi-slovami.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "n8n: что это простыми словами и как начать",
+     "item": "https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "n8n: что это такое простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это конструктор, в котором из готовых блоков собирают автоматизации: событие, шаги, результат. Учебный процесс из документации собирают без кода, но разобраться с сервисами и доступами придется."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "n8n бесплатно или нет?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Community-версия для своего сервера бесплатна, сам сервер оплачиваешь отдельно, если арендуешь его. Облако платное: Starter стоит 20 € в месяц при оплате за год или 24 € помесячно, на 28 декабря 2026 года. Есть пробный период облака на 14 дней без карты."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где скачать n8n на компьютер?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Инструкция лежит в официальной документации, docs.n8n.io, раздел Install options. Для быстрого способа нужен Docker, а на Windows еще и WSL. Этот набор документация просит ставить на отдельный компьютер или виртуальную машину."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "n8n это нейросеть?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, это программа для автоматизации. Нейросеть в ней может быть одним из шагов, например для черновика письма."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое n8n AI Agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это узел, который добавляет в процесс агента: к нему подключают модель и хотя бы один инструмент, а агент сам решает, какой инструмент вызвать. Отдельно в n8n есть самостоятельные Agents, на день статьи они в предварительной версии и могут меняться."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "n8n Cloud: что это и чем отличается от своего сервера?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это n8n на серверах компании: ставить ничего не нужно, обновления приходят не реже раза в две недели. За это платят подписку, и число запусков в месяц ограничено планом."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>18</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>22</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>77</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 28 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>n8n: что это простыми словами и как начать</h1>
+        <p class="lede">Тебе сказали «да сделай автоматизацию в n8n», ты открыл сайт, увидел квадратики со стрелками и закрыл? Рассказываем без программистского языка: что это, сколько стоит, как поставить, с чего начать и когда оно тебе вообще не нужно.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/n8n-chto-eto-prostymi-slovami.png" alt="n8n: что это простыми словами и как начать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#otlichie">Чем отличается от чата и агента</a></li>
+  <li><a href="#nuzhen">Когда нужен, а когда нет</a></li>
+  <li><a href="#oblako">Облако или свой сервер</a></li>
+  <li><a href="#besplatno">Бесплатно ли и что в лицензии</a></li>
+  <li><a href="#ustanovka">Как скачать и установить</a></li>
+  <li><a href="#pervyy">Первый процесс по шагам</a></li>
+  <li><a href="#bezopasnost">Безопасность и расходы</a></li>
+  <li><a href="#oshibki">Почему процесс не запускается</a></li>
+  <li><a href="#rossiya">n8n в России</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>n8n это конструктор автоматизаций. Ты собираешь на экране цепочку: случилось событие, выполнились шаги, получился результат. Пришла заявка, она записалась в таблицу, тебе прилетело сообщение. Сама по себе это не нейросеть, но нейросеть можно поставить одним из шагов. Пользоваться можно в облаке по подписке или бесплатно на своем сервере, где установка, обновления и защита уже на тебе. Если повторяющейся рутины у тебя нет, n8n, скорее всего, не нужен.</p></div>
+
+        <p>Представь кухню ресторана. Один готовит, другой украшает, третий ставит на раздачу, и никто не бегает к директору спрашивать, что дальше, потому что порядок висит на стене. Вот n8n и есть этот листок на стене, только вместо поваров почта, таблица, мессенджер или сайт. Читается название «эн-эйт-эн», это сокращение от nodemation, <a href="https://github.com/n8n-io/n8n" rel="nofollow noopener" target="_blank">так объясняют сами авторы</a>. Факты ниже взяты из документации, цен и условий n8n на 28 декабря 2026 года. Сами мы эти шаги для статьи не проходили, поэтому названия кнопок сверяй с экраном.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>n8n хорош там, где одно и то же действие повторяется по понятным правилам.</li>
+          <li>Облако: от 20 € в месяц при оплате за год, есть пробные 14 дней.</li>
+          <li>Community-версия для своего сервера бесплатна, но сервер, обновления и защита на тебе.</li>
+          <li>Старые инструкции с командой <code>npx n8n</code> ставят прошлую ветку 2.x. Третья версия ставится через Docker.</li>
+          <li>Начинай с процесса без чужих данных, без ключей и без права что-то удалять.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Процесс (workflow)</dt><dd>Вся цепочка целиком, от события до результата.</dd>
+          <dt>Узел (node)</dt><dd>Один кубик цепочки: получить данные, поправить текст, записать строку.</dd>
+          <dt>Триггер</dt><dd>Узел, который запускает процесс: расписание, новое сообщение, отправленная форма.</dd>
+          <dt>Учетные данные (credentials)</dt><dd>Логины, ключи и разрешения, по которым n8n входит в твои сервисы.</dd>
+          <dt>Вебхук</dt><dd>Адрес, на который другой сервис присылает данные и этим запускает процесс.</dd>
+        </dl>
+
+        <h2 id="otlichie" data-short="Чем отличается от чата и агента">n8n это нейросеть? Чем он отличается от чата и агента</h2>
+        <p>Нет, n8n это программа, которая выполняет шаги по собранной тобой схеме. Нейросеть в ней подключают, если надо понять или написать текст. Записать строку в таблицу можно и без нее.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Кто решает, что делать дальше</th><th>Пример</th></tr></thead>
+          <tbody>
+            <tr><td>Чат с нейросетью</td><td>Ты, каждым новым сообщением</td><td>«Сократи это письмо»</td></tr>
+            <tr><td>Процесс в n8n</td><td>Схема, которую ты собрал заранее</td><td>Каждое утро взять погоду и записать в таблицу</td></tr>
+            <tr><td>Агент</td><td>Модель, в пределах выданных инструментов</td><td>«Разберись с заявкой»: сам выбирает, куда заглянуть</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Разница между цепочкой и агентом по <a href="https://docs.n8n.io/build/integrate-ai/understand-ai-components/what-agents-do" rel="nofollow noopener" target="_blank">документации n8n</a>, остальное наше обобщение.</p>
+        <p>Агента тоже можно собрать внутри n8n, для этого есть узел AI Agent. Что такое агент, <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">разобрано здесь</a>, а сборка по шагам лежит <a href="/blog/kak-sozdat-svoego-ii-agenta.html">в отдельной инструкции</a>.</p>
+
+        <h2 id="nuzhen" data-short="Когда нужен, а когда нет">Когда n8n нужен, а когда проще без него?</h2>
+        <p>Он пригодится, когда действие повторяется часто, правила можно записать на бумаге, а данные ходят между несколькими сервисами. Он лишний, если задача разовая, каждый раз разная или уже решается кнопкой: напоминание умеет телефон, а раскладывать письма по папкам часто умеет сама почта.</p>
+        <p>Идеи, с которых можно начать, от простого к сложному:</p>
+        <ul>
+          <li>погода или напоминание раз в день;</li>
+          <li>подборка новостей с выбранных сайтов одним списком;</li>
+          <li>ответы из формы на сайте сразу в таблицу и уведомление тебе (но не запись к врачу: такие данные сюда не отправляем);</li>
+          <li>раз в неделю сводка: сколько пришло заявок и какие без ответа;</li>
+          <li>черновик ответа на типовой вопрос, который пишет нейросеть, а отправляешь ты.</li>
+        </ul>
+        <p>Готовые схемы лежат <a href="https://n8n.io/workflows/" rel="nofollow noopener" target="_blank">в библиотеке шаблонов</a>, на день статьи их там больше 14 тысяч. Часть делают пользователи, поэтому перед запуском посмотри в каждом узле, куда уходят данные.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=n8n-chto-eto-prostymi-slovami" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=n8n-chto-eto-prostymi-slovami" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="oblako" data-short="Облако или свой сервер">n8n Cloud или свой сервер: что выбрать и сколько стоит?</h2>
+        <p>Если серверами ты никогда не занимался, <a href="https://docs.n8n.io/choose-how-to-use-n8n" rel="nofollow noopener" target="_blank">сама документация</a> советует облако. Свой сервер выбирают ради бесплатной версии и полного контроля.</p>
+        <table>
+          <thead><tr><th>Что сравниваем</th><th>Cloud Starter</th><th>Cloud Pro</th><th>Свой сервер, Community</th></tr></thead>
+          <tbody>
+            <tr><td>Цена в месяц</td><td>20 € при оплате за год, 24 € помесячно</td><td>50 € при оплате за год, 60 € помесячно</td><td>Программа 0 €, сервер отдельно</td></tr>
+            <tr><td>Запусков в месяц</td><td>2500</td><td>10 000</td><td>Квота описана только для платных планов</td></tr>
+            <tr><td>Кто ставит и обновляет</td><td>n8n</td><td>n8n</td><td>Ты</td></tr>
+            <tr><td>Кто отвечает за сервер и сеть</td><td>n8n</td><td>n8n</td><td>Ты</td></tr>
+            <tr><td>Где n8n хранит данные</td><td>Франкфурт, Германия</td><td>Франкфурт, Германия</td><td>Там, где стоит твой сервер</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: <a href="https://n8n.io/pricing/" rel="nofollow noopener" target="_blank">страница цен</a> и документация n8n, 28 декабря 2026 года. У Pro показан младший вариант. По условиям сервиса налоги в цены не входят.</p>
+        <p>Запуск это один проход всей цепочки, сколько бы шагов в ней ни было. Процесс раз в день съест около 30 запусков в месяц, а раз в пять минут больше 8000, и в Starter он не поместится. Ручные пробы из редактора в квоту <a href="https://docs.n8n.io/build/understand-workflows/understand-executions" rel="nofollow noopener" target="_blank">не идут</a>.</p>
+        <p>Пробный период облака длится 14 дней, дает 1000 запусков и карту не просит. Не продлил? Списаний не будет, но <a href="https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial" rel="nofollow noopener" target="_blank">твой n8n удалят</a>, скачать свои процессы можно еще 90 дней.</p>
+
+        <h2 id="besplatno" data-short="Бесплатно ли и что в лицензии">n8n бесплатно или нет: что разрешает лицензия?</h2>
+        <p>Бесплатна Community-версия, которую ставят на свой сервер. По <a href="https://docs.n8n.io/deploy/host-n8n/community-edition-features" rel="nofollow noopener" target="_blank">документации</a>, в ней почти все функции, и пользоваться ею можно бессрочно. Нет, например, общего доступа к процессам, командных проектов и единого входа. Если зарегистрировать ее на свою почту, тоже бесплатно, добавятся папки и разбор прошлых запусков в редакторе.</p>
+        <p>Лицензия называется Sustainable Use License. В <a href="https://github.com/n8n-io/n8n/blob/master/LICENSE.md" rel="nofollow noopener" target="_blank">ее тексте</a> сказано, что использовать и менять программу можно только для внутренних целей своего бизнеса либо для личного или некоммерческого использования. Передавать ее другим можно только бесплатно и в некоммерческих целях. На части кода с пометкой «.ee» нужна отдельная лицензия.</p>
+        <p>В <a href="https://docs.n8n.io/n8n-community-license/community-license/license-faq" rel="nofollow noopener" target="_blank">разъяснениях n8n</a> есть примеры. Собирать автоматизации клиентам за деньги на своем n8n можно, пока клиенты не могут сами их создавать и менять. Открыть n8n как сервис, где клиенты строят свои процессы, нельзя.</p>
+
+        <h2 id="ustanovka" data-short="Как скачать и установить">Как скачать n8n и что нужно для установки?</h2>
+        <p>Привычного установщика «скачал и нажал Далее» в <a href="https://docs.n8n.io/deploy/host-n8n/install-options" rel="nofollow noopener" target="_blank">списке способов</a> нет. Самый короткий путь называется <a href="https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup" rel="nofollow noopener" target="_blank">One-line setup</a>: ставишь Docker (программу, которая запускает другие программы в отдельных коробках), выполняешь одну команду из инструкции, и n8n открывается в браузере по адресу <code>localhost:5678</code>. На Windows понадобится еще WSL, то есть Linux внутри Windows.</p>
+        <p>Для сборки вручную через <a href="https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose" rel="nofollow noopener" target="_blank">Docker Compose</a> указаны минимум 4 ГБ памяти и 2 виртуальных процессорных ядра (vCPU). И важная новость для тех, кто учится по старым роликам: <a href="https://docs.n8n.io/changelog/v30-breaking-changes" rel="nofollow noopener" target="_blank">с версии 3.0</a> установка через npm и <code>npx n8n</code> не поддерживается, а стабильной третья ветка стала 26 ноября 2026 года.</p>
+        <div class="callout callout-warn"><p>В быстрый набор входит песочница для встроенного помощника, и документация предупреждает: изоляция у нее слабая. Поэтому такой набор просят ставить на отдельный компьютер или виртуальную машину, где больше ничего нет, и не открывать в интернет. Рабочий ноутбук с документами сюда не подходит.</p></div>
+        <p>Какое железо вообще держат дома под такие вещи, есть <a href="/blog/svoy-ii-server-doma.html">в разборе домашнего сервера</a>. Выключенный компьютер в восемь утра ничего не запустит.</p>
+
+        <h2 id="pervyy" data-short="Первый процесс по шагам">С чего начать: первый процесс по шагам</h2>
+        <p>Возьмем <a href="https://docs.n8n.io/build-your-first-workflow" rel="nofollow noopener" target="_blank">учебный пример из документации</a>: каждое утро n8n берет погоду в Берлине и складывает в свою таблицу. Ключи не нужны, погоду отдает учебный сервис самой компании, вводить личные данные не нужно. Цифры там примерные, для учебы.</p>
+        <ol class="steps">
+          <li>Слева открой Personal, нажми Create workflow и дай процессу имя.</li>
+          <li>Нажми Add first step, выбери On a schedule и поставь 8am. Это триггер.</li>
+          <li>Нажми плюс, найди узел HTTP Request и вставь в поле URL адрес <code>https://mockingbird.n8n.io/v1/weather/berlin</code>. Нажми Execute step: появятся город, температура и погода.</li>
+          <li>Добавь узел Edit Fields (Set), создай в нем поле report и перетащи туда мышкой город и температуру.</li>
+          <li>Добавь узел Data table, действие Insert row, создай таблицу со столбцом report и выбери Map Automatically.</li>
+          <li>Нажми Execute под схемой. На всех четырех узлах должны появиться зеленые галочки.</li>
+          <li>Проверь часовой пояс в настройках процесса и нажми Publish. Без публикации расписание не сработает.</li>
+        </ol>
+        <div class="hl-frame"><p><b>Сначала процесс, который только читает и записывает себе. Отправлять, платить и удалять он будет учиться потом.</b></p></div>
+
+        <h2 id="bezopasnost" data-short="Безопасность и расходы">Безопасность: ключи, нейросеть и расходы</h2>
+        <p>В n8n лежат входы в твои сервисы, поэтому взломанный n8n открывает чужому все, к чему ты его подключил, в пределах выданных прав. Уязвимости в нем находят: 23 декабря 2026 года на <a href="https://github.com/n8n-io/n8n/security/advisories" rel="nofollow noopener" target="_blank">официальной странице</a> вышло семь предупреждений, пять из них с высокой опасностью. <a href="https://github.com/n8n-io/n8n/security/advisories/GHSA-35pc-7m6h-6c56" rel="nofollow noopener" target="_blank">Одна из этих дыр</a> позволяла пользователю с правом создавать и запускать процессы читать память программы, где могли оказаться и чужие расшифрованные ключи. Закрывается обновлением до версии, указанной в предупреждении.</p>
+        <ul>
+          <li><strong>Интернет.</strong> <a href="https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements" rel="nofollow noopener" target="_blank">Документация</a> просит не выставлять n8n напрямую в сеть, а ставить перед ним прокси с шифрованием. Учетную запись владельца с длинным паролем создай сразу: на чистой установке владельцем станет тот, кто первым заполнит форму.</li>
+          <li><strong>Обновления.</strong> На своем сервере <a href="https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n" rel="nofollow noopener" target="_blank">советуют</a> обновляться хотя бы раз в месяц, перед этим делать копию. Ключ шифрования храни отдельно: без него сохраненные учетные данные не расшифровать.</li>
+          <li><strong>Ключи.</strong> Держи их только в разделе Credentials, а не в тексте узлов. Вебхук, который принимает данные снаружи, закрывай проверкой входа.</li>
+          <li><strong>Чужие узлы.</strong> У узлов от сообщества, по <a href="https://docs.n8n.io/integrations/community-nodes/risks" rel="nofollow noopener" target="_blank">документации</a>, полный доступ к машине, где стоит n8n.</li>
+          <li><strong>Нейросеть.</strong> То, что ты передал в ее узел, может уйти компании, чья модель подключена. А в письме или на сайте может прятаться чужая команда, это <a href="/blog/prompt-inekciya-chto-eto.html">промпт-инъекция</a>.</li>
+          <li><strong>Опасные действия.</strong> Для инструментов узла AI Agent есть <a href="https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools" rel="nofollow noopener" target="_blank">подтверждение человеком</a>: процесс ждет, пока ты одобришь или отклонишь действие, хоть в Telegram. Отправку писем, удаление и покупки пускай только через него.</li>
+          <li><strong>Деньги.</strong> Модель по твоему ключу обычно оплачивается отдельно от n8n. Если у того, кто выдал ключ, есть лимит расходов, поставь его: как это сделать на примере OpenRouter, <a href="/blog/openrouter-chto-eto.html">мы показывали</a>.</li>
+        </ul>
+        <div class="callout callout-warn"><p>Данные пациентов, снимки, анализы, паспорта и чужую переписку в n8n не отправляй. Они могут осесть в истории запусков, в облаке и у компании, чья нейросеть подключена.</p></div>
+
+        <h2 id="oshibki" data-short="Почему процесс не запускается">Почему процесс не запускается: что проверить</h2>
+        <table>
+          <thead><tr><th>Что видишь</th><th>Возможная причина</th><th>Что проверить</th></tr></thead>
+          <tbody>
+            <tr><td>По расписанию тишина</td><td>Процесс сохранен, но не опубликован</td><td>Кнопку Publish. После смены интервала сними с публикации и опубликуй заново</td></tr>
+            <tr><td>Сработало не в то время</td><td>Часовой пояс. На своем сервере по умолчанию стоит нью-йоркский</td><td>Timezone в настройках процесса</td></tr>
+            <tr><td>Connection Lost или ошибка 503</td><td>Возможно, не хватило памяти</td><td>Дели данные на части поменьше</td></tr>
+            <tr><td>Старый процесс не работает после перехода на 3.0</td><td>В нем может быть узел, который из версии 3.0 убрали</td><td>Отчет Migration Report, его смотрят до обновления</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По документации n8n: <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/common-issues" rel="nofollow noopener" target="_blank">ошибки расписания</a>, <a href="https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/fix-memory-issues" rel="nofollow noopener" target="_blank">память</a>, изменения версии 3.0. Статистики, что ломается чаще, мы там не нашли, подборка наша.</p>
+        <p>Искать причину начинай с вкладки Executions, там история запусков. А чтобы не узнавать о поломке через месяц, заведи <a href="https://docs.n8n.io/build/flow-logic/handle-errors-gracefully" rel="nofollow noopener" target="_blank">отдельный процесс для ошибок</a>: он может прислать письмо, если основной упал.</p>
+
+        <h2 id="rossiya" data-short="n8n в России">n8n в России: что написано про доступ и оплату?</h2>
+        <p>Про доступ прямого ответа нет: на странице цен, в условиях, правилах использования и политике приватности n8n Россию мы не нашли, списка стран тоже. Про оплату есть косвенный ответ. В его <a href="https://n8n.io/legal/privacy/" rel="nofollow noopener" target="_blank">политике приватности</a> сказано, что платежи по картам обрабатывает компания Paddle, а <a href="https://www.paddle.com/help/legal/sanctions/impact-of-sanctions-on-russia-and-belarus" rel="nofollow noopener" target="_blank">справка Paddle</a> пишет, что транзакции из России и Беларуси она больше не принимает.</p>
+        <p>Посредника могут сменить, поэтому перед оплатой проверь, кто принимает платеж. Это касается только подписки. Community-версия бесплатна, и ограничений по странам в тексте ее лицензии мы не увидели.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист перед первым рабочим процессом</h2>
+        <ul class="checklist">
+          <li>Задача повторяется, и я могу описать ее правилами.</li>
+          <li>Выбрал, где жить: облако или отдельная машина.</li>
+          <li>Собрал учебный процесс и видел зеленые галочки.</li>
+          <li>Проверил часовой пояс и нажал Publish.</li>
+          <li>Ключи лежат в Credentials, у платных стоит лимит, если он доступен.</li>
+          <li>Письма, удаление и оплата только после моего «да».</li>
+          <li>На своем сервере есть копия, ключ шифрования и день для обновлений.</li>
+          <li>Данных пациентов и чужих документов в процессе нет.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Цены, версии и условия указаны по страницам n8n и Paddle на 28 декабря 2026 года и могут измениться. Лицензию мы пересказали, а не толковали: для коммерческого проекта читай оригинал.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>n8n: что это такое простыми словами?</summary><p>Это конструктор, в котором из готовых блоков собирают автоматизации: событие, шаги, результат. Учебный процесс из документации собирают без кода, но разобраться с сервисами и доступами придется.</p></details>
+        <details class="faq"><summary>n8n бесплатно или нет?</summary><p>Community-версия для своего сервера бесплатна, сам сервер оплачиваешь отдельно, если арендуешь его. Облако платное: Starter стоит 20 € в месяц при оплате за год или 24 € помесячно, на 28 декабря 2026 года. Есть пробный период облака на 14 дней без карты.</p></details>
+        <details class="faq"><summary>Где скачать n8n на компьютер?</summary><p>Инструкция лежит в официальной документации, docs.n8n.io, раздел Install options. Для быстрого способа нужен Docker, а на Windows еще и WSL. Этот набор документация просит ставить на отдельный компьютер или виртуальную машину.</p></details>
+        <details class="faq"><summary>n8n это нейросеть?</summary><p>Нет, это программа для автоматизации. Нейросеть в ней может быть одним из шагов, например для черновика письма.</p></details>
+        <details class="faq"><summary>Что такое n8n AI Agent?</summary><p>Это узел, который добавляет в процесс агента: к нему подключают модель и хотя бы один инструмент, а агент сам решает, какой инструмент вызвать. Отдельно в n8n есть самостоятельные Agents, на день статьи они в предварительной версии и могут меняться.</p></details>
+        <details class="faq"><summary>n8n Cloud: что это и чем отличается от своего сервера?</summary><p>Это n8n на серверах компании: ставить ничего не нужно, обновления приходят не реже раза в две недели. За это платят подписку, и число запусков в месяц ограничено планом.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>n8n, выбор и цены: <a href="https://n8n.io/pricing/" rel="nofollow noopener" target="_blank">тарифы</a>, <a href="https://docs.n8n.io/choose-how-to-use-n8n" rel="nofollow noopener" target="_blank">облако или свой сервер</a>, <a href="https://docs.n8n.io/key-concept-glossary" rel="nofollow noopener" target="_blank">словарь терминов</a></li>
+          <li>n8n, установка и первый процесс: <a href="https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup" rel="nofollow noopener" target="_blank">One-line setup</a>, <a href="https://docs.n8n.io/build-your-first-workflow" rel="nofollow noopener" target="_blank">Build your first workflow</a>, <a href="https://docs.n8n.io/changelog/v30-breaking-changes" rel="nofollow noopener" target="_blank">изменения версии 3.0</a></li>
+          <li>n8n, лицензия и условия: <a href="https://github.com/n8n-io/n8n/blob/master/LICENSE.md" rel="nofollow noopener" target="_blank">Sustainable Use License</a>, <a href="https://docs.n8n.io/n8n-community-license/community-license/license-faq" rel="nofollow noopener" target="_blank">вопросы о лицензии</a>, <a href="https://n8n.io/legal/self-serve-terms/" rel="nofollow noopener" target="_blank">условия от 26 октября 2026 года</a>, <a href="https://n8n.io/legal/ai-terms/" rel="nofollow noopener" target="_blank">условия для функций с нейросетями</a>, <a href="https://n8n.io/legal/privacy/" rel="nofollow noopener" target="_blank">приватность</a></li>
+          <li>n8n, безопасность: <a href="https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/security-checklist" rel="nofollow noopener" target="_blank">чек-лист</a>, <a href="https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/backup-and-restore" rel="nofollow noopener" target="_blank">резервные копии</a>, <a href="https://github.com/n8n-io/n8n/security/advisories" rel="nofollow noopener" target="_blank">предупреждения на GitHub</a></li>
+          <li>Paddle: <a href="https://www.paddle.com/help/legal/sanctions/impact-of-sanctions-on-russia-and-belarus" rel="nofollow noopener" target="_blank">платежи из России и Беларуси</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 28.12.2026, английские версии.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="n8n-chto-eto-prostymi-slovami" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/rag-chto-eto-prostymi-slovami.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>RAG что это простыми словами: как нейросеть отвечает по вашим документам</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/yazykovaya-model-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Языковая модель: что это простыми словами и как она отвечает на вопросы</b></a>
+    <a class="rel" href="/blog/gigachat-chto-umeet-i-sravnenie-s-chatgpt.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>ГигаЧат: что умеет и чем отличается от ChatGPT</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=n8n-chto-eto-prostymi-slovami" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=n8n-chto-eto-prostymi-slovami" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=n8n-chto-eto-prostymi-slovami" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#otlichie" data-toc="otlichie">2. Чем отличается от чата и агента</a></li>
+    <li><a href="#nuzhen" data-toc="nuzhen">3. Когда нужен, а когда нет</a></li>
+    <li><a href="#oblako" data-toc="oblako">4. Облако или свой сервер</a></li>
+    <li><a href="#besplatno" data-toc="besplatno">5. Бесплатно ли и что в лицензии</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">6. Как скачать и установить</a></li>
+    <li><a href="#pervyy" data-toc="pervyy">7. Первый процесс по шагам</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">8. Безопасность и расходы</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">9. Почему процесс не запускается</a></li>
+    <li><a href="#rossiya" data-toc="rossiya">10. n8n в России</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">11. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">12. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
