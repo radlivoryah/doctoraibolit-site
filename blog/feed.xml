@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png" type="image/png"/>
 </item>
 <item>
+<title>Codex от OpenAI: что это за программа и для чего она нужна</title>
+<link>https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Codex это агент OpenAI, который сам читает и меняет файлы в выбранной папке. Разбираем, чем он отличается от чата, где его скачать, что дают бесплатно, какие лимиты и как начать без риска для своих файлов.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/codex-chto-eto-za-programma.png" type="image/png"/>
+</item>
+<item>
 <title>Сколько видеопамяти нужно в 2026 году: для игр, монтажа и нейросетей</title>
 <link>https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Черновик сайта нейросеть соберет бесплатно, а свой домен и страница без чужой рекламы часто платные. Три пути без программирования, пример промпта, проверка перед публикацией, персональные данные и поиск.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-sayta.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для резюме: как составить резюме бесплатно и не соврать</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-rezyume.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-rezyume.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Подойдет бесплатный чат с нейросетью, который пишет по-русски: решают факты, которые вы ему дали. Разбираем порядок по шагам, три готовых запроса, помощников hh.ru и SuperJob, фото для резюме и то, какие данные в чат не вставлять.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-rezyume.png" type="image/png"/>
 </item>
 </channel>
 </rss>

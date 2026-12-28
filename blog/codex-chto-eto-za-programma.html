@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Codex от OpenAI: что это за программа и для чего она нужна</title>
+<meta name="description" content="Codex это агент OpenAI, который сам читает и меняет файлы в выбранной папке. Разбираем, чем он отличается от чата, где его скачать, что дают бесплатно, какие лимиты и как начать без риска для своих файлов." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-28" />
+<meta name="updated" content="2026-12-28" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html" />
+<meta property="og:title" content="Codex в ChatGPT: зачем он тебе, если ты не программист" />
+<meta property="og:description" content="Что умеет агент OpenAI, где его скачать, что дают бесплатно и почему начинать надо с копии папки." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/codex-chto-eto-za-programma.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:modified_time" content="2026-12-28" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/codex-chto-eto-za-programma.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html#article",
+   "headline": "Codex от OpenAI: что это за программа и для чего она нужна",
+   "description": "Codex это агент OpenAI, который сам читает и меняет файлы в выбранной папке. Разбираем, чем он отличается от чата, где его скачать, что дают бесплатно, какие лимиты и как начать без риска для своих файлов.",
+   "image": "https://khairovmultiverse.com/blog/img/codex-chto-eto-za-programma.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Codex от OpenAI: что это за программа и для чего она нужна",
+     "item": "https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ChatGPT Codex: что это такое?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это агент OpenAI для работы с кодом и файлами проекта, который открывается из ChatGPT. Он читает папку, меняет файлы, запускает команды и показывает, что изменил. Вход общий с ChatGPT, но вкладка и история чатов у Codex свои."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где скачать Codex от OpenAI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Он входит в приложение ChatGPT для Windows, macOS и Linux, для Linux это пока предварительная версия. Ссылки есть в официальной документации OpenAI. Версия для терминала, Codex CLI, ставится отдельной командой с той же документации."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли Codex на Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, приложение ChatGPT для Windows запускает Codex через PowerShell с собственной песочницей. Для работы с кодом документация советует поставить еще Git, Node.js и другие программы, список смотри в инструкции для Windows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться Codex бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, по справке OpenAI он входит и в тариф Free. На 28 декабря 2026 года там обещана модель GPT-6 Luna в приложении для компьютера, доступ включают постепенно. Облачных задач на Free и Go нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли уметь программировать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для простых задач с файлами нет, просьбу пишут обычными словами. Но надо понимать, какую папку ты открыл, что разрешаешь и как проверить итог. Если код будет работать с деньгами или чужими данными, его должен посмотреть специалист."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли Codex удалить мои файлы?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Может, если ему разрешена запись. В стандартной настройке внутри рабочей папки он меняет файлы сам, а с полным доступом не ограничен и ею. Поэтому работай с копиями и не включай Full access."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>18</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>22</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>73</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 28 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Codex от OpenAI: что это за программа и для чего она нужна</h1>
+        <p class="lede">Увидел Codex в ChatGPT и не понял, зачем он тебе? Смотрим без программирования: что он умеет, где его взять, что есть на бесплатном тарифе и почему первую задачу дают на копиях. Сразу про Россию: в списке стран OpenAI ее нет, и за доступ оттуда аккаунт могут заблокировать. Подробнее ниже.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/codex-chto-eto-za-programma.png" alt="Codex от OpenAI: что это за программа и для чего она нужна, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-eto">Что это и чем отличается от чата</a></li>
+  <li><a href="#gde">Где скачать и где он живет</a></li>
+  <li><a href="#zadachi">Для чего он непрограммисту</a></li>
+  <li><a href="#limity">Бесплатно ли и какие лимиты</a></li>
+  <li><a href="#nachat">Как начать и проверить</a></li>
+  <li><a href="#bezopasnost">Безопасность и разрешения</a></li>
+  <li><a href="#claude-code">Codex или Claude Code</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Codex это агент компании OpenAI для работы с кодом: он открывает папку, которую ты ему дал, читает и меняет в ней файлы, запускает команды и показывает результат. Файлы умеет делать и обычный ChatGPT, но Codex берет папку целиком и работает прямо в ней. Нужен он прежде всего программистам, но и без кода с ним можно собрать таблицу, маленькую страницу или навести порядок в папке. Входят в него через аккаунт ChatGPT, на бесплатном тарифе Codex тоже есть, только с ограничениями. Начинай с отдельной папки, где лежат копии, а не оригиналы.</p></div>
+
+        <p>Скорее всего, ты увидел слово Codex в меню ChatGPT, нажал, а там что-то про проекты, терминал и ревью кода. И закрыл. Понятная реакция: OpenAI сама пишет, что эта вкладка для разработки. Но часть умений пригодится и тому, кто ни строчки кода не написал. Факты ниже взяты с официальных страниц на 28 декабря 2026 года. Сами мы шаги из статьи не проверяли, поэтому названия кнопок сверяй с экраном.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Codex работает с файлами и командами, поэтому и ошибается он в файлах, а не только в словах.</li>
+          <li>Живет в приложении ChatGPT для компьютера, в браузере, терминале, редакторе кода и частично в телефоне.</li>
+          <li>На тарифах Free и Go он есть с ограничениями, облачные задачи начинаются с Plus.</li>
+          <li>Для писем, пересказов и разовой таблицы часто хватает обычного ChatGPT.</li>
+          <li>Пароли, документы и рабочие базы в папку для Codex не кладем.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Агент</dt><dd>Нейросеть, которой дали инструменты. Она сама проходит несколько шагов: открыла файл, поправила, запустила, посмотрела, что вышло.</dd>
+          <dt>Терминал</dt><dd>Окно, где компьютеру пишут команды текстом. Для первого знакомства с Codex он не нужен.</dd>
+          <dt>Репозиторий</dt><dd>Папка проекта с историей изменений. В ней программисты хранят код.</dd>
+          <dt>Песочница</dt><dd>Граница, за которую агенту нельзя выйти без разрешения: какие файлы менять, пускать ли в сеть.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и чем отличается от чата">Codex: что это за программа и чем она отличается от ChatGPT?</h2>
+        <p>Это отдельный режим для работы над проектом, со своей вкладкой и своей историей чатов. <a href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt" rel="nofollow noopener" target="_blank">Справка OpenAI</a> делит так: вопросы, исследования, файлы и презентации идут в ChatGPT, а код, тесты, команды и репозитории в Codex. Граница при этом размытая, обычный ChatGPT тоже научился делать таблицы и многошаговые задачи.</p>
+        <table>
+          <thead><tr><th>Что сравниваем</th><th>Обычный ChatGPT</th><th>Codex</th></tr></thead>
+          <tbody>
+            <tr><td>Для чего задуман</td><td>Вопросы, тексты, документы, презентации</td><td>Код, проекты, скрипты</td></tr>
+            <tr><td>С чем работает</td><td>С перепиской и файлами, которые ты приложил или открыл</td><td>С папкой проекта целиком</td></tr>
+            <tr><td>Что получаешь</td><td>Ответ или готовый файл</td><td>Измененные файлы и список правок</td></tr>
+            <tr><td>Чем грозит ошибка</td><td>Чаще всего неверным ответом</td><td>Еще и испорченным файлом</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Первые три строки по справке и документации OpenAI, 28 декабря 2026 года. Последняя строка наш вывод.</p>
+        <p>Как агенты устроены внутри, мы разбирали в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">«ИИ-агент простыми словами»</a>.</p>
+        <p>И еще про путаницу. В старых статьях Codex это совсем другое: <a href="https://openai.com/index/openai-codex/" rel="nofollow noopener" target="_blank">модель 2021 года</a>, которая превращала обычную речь в код и работала внутри GitHub Copilot. Ее объявили устаревшей в марте 2023-го. Нынешний Codex взял то же имя: в апреле 2025 года вышла программа для терминала, в мае облачный агент. Так что смотри на дату, прежде чем верить инструкции.</p>
+
+        <h2 id="gde" data-short="Где скачать и где он живет">Где скачать Codex: Windows, Mac, терминал и телефон</h2>
+        <p>Отдельную программу искать не надо: Codex встроен в приложение ChatGPT для компьютера. Ссылки на загрузку лежат на <a href="https://learn.chatgpt.com/docs/app" rel="nofollow noopener" target="_blank">странице приложения</a> в документации, со сторонних сайтов его лучше не качать.</p>
+        <table>
+          <thead><tr><th>Где</th><th>Что это дает</th><th>Кому подойдет</th></tr></thead>
+          <tbody>
+            <tr><td>Приложение ChatGPT</td><td>Windows и macOS, для Linux предварительная версия. Открывает папку на твоем диске</td><td>Новичку, начинать отсюда</td></tr>
+            <tr><td>Браузер, Codex Cloud</td><td>Задача идет на компьютерах OpenAI и может продолжаться, когда твой спит</td><td>Тем, у кого Plus и выше</td></tr>
+            <tr><td>Терминал, Codex CLI</td><td>Те же действия через текстовые команды, код программы открыт</td><td>Тем, кто с терминалом дружит</td></tr>
+            <tr><td>Редактор кода</td><td>VS Code, Cursor, Windsurf, Xcode, среды JetBrains</td><td>Программистам</td></tr>
+            <tr><td>Телефон</td><td>Облачные задачи или управление своим включенным компьютером</td><td>Как пульт к уже настроенному Codex</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: страницы документации OpenAI о приложении, Codex Cloud, CLI, редакторах и мобильной версии, 28 декабря 2026 года. Последний столбец наша оценка.</p>
+        <p>С телефоном есть тонкость: раздел Codex документация описывает в приложении для iOS, Android называет среди устройств для управления компьютером и предупреждает, что доступность зависит от постепенного включения. Компьютер при этом должен быть включен и подключен к сети.</p>
+        <p>Для первого знакомства терминал не нужен. Если захочется именно его, открой <a href="https://learn.chatgpt.com/docs/codex/cli" rel="nofollow noopener" target="_blank">инструкцию Codex CLI</a> и выбери свою систему. Команда установки скачивает из интернета скрипт и сразу его запускает, поэтому бери ее только с официальной страницы.</p>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=codex-chto-eto-za-programma" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="zadachi" data-short="Для чего он непрограммисту">Для чего нужен Codex, если ты не программист?</h2>
+        <p>Для задач, где на выходе файл, который можно открыть и проверить глазами. Вот три, с которых не страшно начать.</p>
+        <ul>
+          <li><strong>Таблица расходов.</strong> «В файле rashody.csv даты записаны по-разному и есть повторы. Сделай исправленную копию в новом файле, исходный не меняй. Отдельно перечисли строки, которые изменил или не понял». Похожий <a href="https://learn.chatgpt.com/use-cases/clean-messy-data" rel="nofollow noopener" target="_blank">пример есть у OpenAI</a>, причем для обычного ChatGPT.</li>
+          <li><strong>Маленькая страница.</strong> «Сделай страницу-приглашение на вымышленный день рождения одним файлом HTML, чтобы она открывалась в браузере без интернета».</li>
+          <li><strong>Папка с файлами.</strong> «Посмотри, что здесь лежит, найди повторы и предложи, как все разложить. Покажи план таблицей, ничего не перемещай и не удаляй».</li>
+        </ul>
+        <p>Для одной таблицы Codex необязателен. Он интереснее, когда хочется инструмент на потом: скрипт, который каждый месяц сам собирает расходы, или страницу, которую будешь дорабатывать. Это уже <a href="/blog/vayb-koding-chto-eto.html">вайб-кодинг</a>, со своими плюсами и слабыми местами.</p>
+        <p>А где он бесполезен? В быстрых вопросах, поздравлениях и пересказах, там проще чат. И в любом деле, где ты не сможешь проверить итог: налоги, договоры, здоровье. Ошибка в аккуратной таблице выглядит так же аккуратно, как правильная цифра.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=codex-chto-eto-za-programma" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="limity" data-short="Бесплатно ли и какие лимиты">Codex бесплатный? Кому доступен и какие лимиты</h2>
+        <p>Попробовать можно и на бесплатном тарифе: <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" rel="nofollow noopener" target="_blank">справка</a> говорит, что Codex входит во все тарифы ChatGPT, включая Free и Go. Но на этих двух <a href="https://learn.chatgpt.com/docs/pricing" rel="nofollow noopener" target="_blank">страница цен</a> называет одну модель, GPT-6 Luna, в приложении для компьютера, и включают ее постепенно.</p>
+        <table>
+          <thead><tr><th>Тариф</th><th>Цена в месяц</th><th>Что сказано про Codex</th></tr></thead>
+          <tbody>
+            <tr><td>Free</td><td>0 $</td><td>GPT-6 Luna в приложении для компьютера, облака нет</td></tr>
+            <tr><td>Go</td><td>8 $</td><td>То же самое</td></tr>
+            <tr><td>Plus</td><td>20 $</td><td>Еще браузер, терминал, редактор кода и iOS, модели до GPT-6.3 Astra</td></tr>
+            <tr><td>Pro</td><td>от 100 $</td><td>Все из Plus, лимиты выше</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: страница цен Codex, 28 декабря 2026 года. Тарифы для компаний мы не разбирали.</p>
+        <p>Твердого «столько-то сообщений» нет. Для Plus OpenAI дает оценку на пять часов: 18-150 локальных сообщений с GPT-6.3 Astra или 350-3000 с GPT-6 Luna. Разброс огромный, потому что расход зависит от размера задачи, файлов и модели. Сверху может действовать недельный лимит, у Pro сейчас остается только он. Чисел для Free и Go на странице нет. На Plus с объединенным лимитом и на Pro запас у Codex и ChatGPT общий. Свой остаток смотри в настройках, раздел Usage, а в терминале командой <code>/status</code>. Чем Astra отличается от остальных, есть в <a href="/blog/gpt-6-3-astra-chto-umeet.html">отдельном разборе</a>.</p>
+        <p>Теперь про Россию. В <a href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories" rel="nofollow noopener" target="_blank">списке поддерживаемых стран</a> OpenAI ее нет, а за доступ из места вне списка компания может заблокировать аккаунт. Подробности в статьях <a href="/blog/chatgpt-ne-otkryvaetsya-kvn.html">о доступе к ChatGPT</a> и <a href="/blog/oplata-neyrosetey-iz-rossii.html">об оплате нейросетей</a>.</p>
+
+        <h2 id="nachat" data-short="Как начать и проверить">Как начать пользоваться Codex и проверить результат?</h2>
+        <p>Через приложение, на пробной папке, с просьбы «посмотри и расскажи». Порядок собран по документации:</p>
+        <ol class="steps">
+          <li>Создай пустую папку, например «codex-проба». Положи туда копии двух-трех файлов, которые не жалко, без личных данных.</li>
+          <li>Поставь приложение ChatGPT с официальной страницы и войди в свой аккаунт.</li>
+          <li>Выбери в боковой панели Codex и открой именно пробную папку, а не «Документы» и не весь диск.</li>
+          <li>Найди под полем ввода переключатель разрешений и поставь Ask for approval, чтобы запросы приходили тебе. Запись внутри папки этот режим не запрещает.</li>
+          <li>Напиши первую просьбу: «Расскажи, что лежит в этой папке. Ничего не меняй».</li>
+          <li>Если ответ похож на правду, дай маленькую задачу и попроси сохранить итог в новый файл.</li>
+        </ol>
+        <p>Потом проверяй, и не по отчету, а по самому файлу. Открой его. Сверь несколько строк с исходником, пересчитай сумму, посчитай, сколько строк было и сколько стало. У страницы понажимай кнопки и открой ее в другом браузере. Попроси Codex перечислить все измененные файлы и загляни в папку сам: нет ли там лишнего. OpenAI прямо пишет, что успешного результата не гарантирует, а неудачная задача тоже может израсходовать часть лимита. Больше приемов в статье <a href="/blog/agent-skazal-gotovo-kak-proveryat-rabotu-ii.html">«Агент сказал готово»</a>.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность и разрешения">Безопасно ли давать Codex доступ к файлам?</h2>
+        <p>К пробной папке с копиями и вымышленными данными риск меньше, ко всему диску уже нет. Копия спасет от неудачной правки, но не скроет то, что в ней написано. Защита состоит из двух частей: песочница решает, куда агент может дотянуться, а разрешения, кто отвечает на его просьбу выйти за границу.</p>
+        <table>
+          <thead><tr><th>Режим</th><th>Кто решает</th><th>Наш совет новичку</th></tr></thead>
+          <tbody>
+            <tr><td>Ask for approval</td><td>Ты сам читаешь каждый такой запрос</td><td>Начинать с него</td></tr>
+            <tr><td>Approve for me</td><td>Отдельная проверяющая нейросеть. В приложении Codex стоит по умолчанию</td><td>Позже, когда освоишься</td></tr>
+            <tr><td>Full access</td><td>Границы папки сняты</td><td>Не включать</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: документация OpenAI, <a href="https://learn.chatgpt.com/docs/permission-modes" rel="nofollow noopener" target="_blank">Permissions</a> и <a href="https://learn.chatgpt.com/docs/windows/windows-app" rel="nofollow noopener" target="_blank">приложение для Windows</a>, 28 декабря 2026 года.</p>
+        <div class="callout callout-warn"><p>Ask for approval не значит «спросит о каждой мелочи». По <a href="https://learn.chatgpt.com/docs/agent-approvals-security" rel="nofollow noopener" target="_blank">документации</a>, в стандартной настройке Codex без вопросов правит файлы и запускает команды внутри рабочей папки. Разрешение нужно, чтобы менять файлы за ее пределами или выйти в сеть. Про чтение других папок такого обещания мы не нашли, так что не считай остальной диск закрытым. Поэтому внутри папки тебя спасает только копия, которая лежит в другом месте.</p></div>
+        <p>В терминале есть и режим только для чтения, он включается через <code>/permissions</code>. А про Full access OpenAI предупреждает прямо: агент может случайно натворить такого, что данные пропадут.</p>
+        <p>Чего не давать совсем:</p>
+        <ul>
+          <li>пароли, коды, ключи доступа и файлы, где они записаны;</li>
+          <li>паспорта, банковские выписки, медицинские документы, свои и тем более чужие;</li>
+          <li>рабочие базы, клиентские списки и единственный экземпляр чего угодно.</li>
+        </ul>
+        <p>Даже когда файлы лежат у тебя, запрос обрабатывает модель OpenAI. Поэтому считай, что содержимое файлов, с которыми работает Codex, может уйти на ее серверы. Это наш вывод из того, как устроен сервис. По справке, на Plus и Pro разговоры могут использовать для улучшения моделей, пока ты не отключишь это в настройках данных. Проверь этот пункт на любом личном тарифе. И осторожнее с чужими файлами и сайтами: внутри может прятаться команда для агента, это называется <a href="/blog/prompt-inekciya-chto-eto.html">промпт-инъекция</a>.</p>
+        <div class="hl-frame"><p><b>Нет копии в другом месте? Значит, папка к работе с агентом еще не готова.</b></p></div>
+
+        <h2 id="claude-code" data-short="Codex или Claude Code">Codex или Claude Code: что лучше?</h2>
+        <p>Победителя официальные страницы не называют, и мы не станем: сами их рядом не сравнивали. По описанию это близкие инструменты, оба читают проект, правят файлы, запускают команды и работают в терминале, редакторе кода, приложении и браузере.</p>
+        <p>Разница для новичка в основном в аккаунте. Codex привязан к ChatGPT и в урезанном виде есть бесплатно, а Claude Code в большинстве вариантов <a href="https://code.claude.com/docs/en/overview" rel="nofollow noopener" target="_blank">требует подписку Claude или аккаунт Console</a>. Уже платишь за один из сервисов? С него и начни, а потом дай обоим одну и ту же маленькую задачу. Как устроен второй, читай в статье <a href="/blog/claude-code-dlya-neprogrammistov.html">«Claude Code для не-программистов»</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первый запуск Codex</h2>
+        <ul class="checklist">
+          <li>Моя страна есть в списке OpenAI.</li>
+          <li>Приложение скачано по ссылке с официального сайта.</li>
+          <li>Пробная папка отдельная, внутри копии без личных данных.</li>
+          <li>Оригиналы лежат там, куда Codex не заходит.</li>
+          <li>Стоит Ask for approval, Full access выключен.</li>
+          <li>Первая просьба: посмотреть и рассказать, а не менять.</li>
+          <li>Результат я открыл и сверил с исходником сам.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Тарифы, лимиты и названия кнопок указаны по страницам OpenAI на 28 декабря 2026 года и меняются часто. Перед оплатой открой официальную страницу цен. Агент может ошибиться, а если ему разрешена запись, то и испортить файлы. За проверку результата отвечаешь ты.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>ChatGPT Codex: что это такое?</summary><p>Это агент OpenAI для работы с кодом и файлами проекта, который открывается из ChatGPT. Он читает папку, меняет файлы, запускает команды и показывает, что изменил. Вход общий с ChatGPT, но вкладка и история чатов у Codex свои.</p></details>
+        <details class="faq"><summary>Где скачать Codex от OpenAI?</summary><p>Он входит в приложение ChatGPT для Windows, macOS и Linux, для Linux это пока предварительная версия. Ссылки есть в официальной документации OpenAI. Версия для терминала, Codex CLI, ставится отдельной командой с той же документации.</p></details>
+        <details class="faq"><summary>Работает ли Codex на Windows?</summary><p>Да, приложение ChatGPT для Windows запускает Codex через PowerShell с собственной песочницей. Для работы с кодом документация советует поставить еще Git, Node.js и другие программы, список смотри в инструкции для Windows.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться Codex бесплатно?</summary><p>Да, по справке OpenAI он входит и в тариф Free. На 28 декабря 2026 года там обещана модель GPT-6 Luna в приложении для компьютера, доступ включают постепенно. Облачных задач на Free и Go нет.</p></details>
+        <details class="faq"><summary>Нужно ли уметь программировать?</summary><p>Для простых задач с файлами нет, просьбу пишут обычными словами. Но надо понимать, какую папку ты открыл, что разрешаешь и как проверить итог. Если код будет работать с деньгами или чужими данными, его должен посмотреть специалист.</p></details>
+        <details class="faq"><summary>Может ли Codex удалить мои файлы?</summary><p>Может, если ему разрешена запись. В стандартной настройке внутри рабочей папки он меняет файлы сам, а с полным доступом не ограничен и ею. Поэтому работай с копиями и не включай Full access.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Справка OpenAI: <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" rel="nofollow noopener" target="_blank">Codex на тарифах ChatGPT</a>, <a href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt" rel="nofollow noopener" target="_blank">ChatGPT и Codex</a>, <a href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories" rel="nofollow noopener" target="_blank">список стран</a></li>
+          <li>Документация, где работает Codex: <a href="https://learn.chatgpt.com/docs/app" rel="nofollow noopener" target="_blank">приложение</a>, <a href="https://learn.chatgpt.com/docs/cloud" rel="nofollow noopener" target="_blank">облако</a>, <a href="https://learn.chatgpt.com/docs/codex/cli" rel="nofollow noopener" target="_blank">терминал</a>, <a href="https://learn.chatgpt.com/docs/codex/ide" rel="nofollow noopener" target="_blank">редакторы кода</a>, <a href="https://learn.chatgpt.com/docs/mobile" rel="nofollow noopener" target="_blank">телефон</a></li>
+          <li>Документация, деньги и безопасность: <a href="https://learn.chatgpt.com/docs/pricing" rel="nofollow noopener" target="_blank">цены и лимиты</a>, <a href="https://learn.chatgpt.com/docs/permission-modes" rel="nofollow noopener" target="_blank">режимы разрешений</a>, <a href="https://learn.chatgpt.com/docs/agent-approvals-security" rel="nofollow noopener" target="_blank">подтверждения и защита</a></li>
+          <li>История и код: <a href="https://openai.com/index/openai-codex/" rel="nofollow noopener" target="_blank">анонс Codex 2021 года с пометками OpenAI</a>, <a href="https://github.com/openai/codex" rel="nofollow noopener" target="_blank">Codex CLI на GitHub</a></li>
+          <li>Anthropic: <a href="https://code.claude.com/docs/en/overview" rel="nofollow noopener" target="_blank">обзор Claude Code</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 28.12.2026, английские версии.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="codex-chto-eto-za-programma" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/gigachat-chto-umeet-i-sravnenie-s-chatgpt.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>ГигаЧат: что умеет и чем отличается от ChatGPT</b></a>
+    <a class="rel" href="/blog/gemini-helium-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Gemini Helium: что умеет новая модель Gemini и где ее попробовать</b></a>
+    <a class="rel" href="/blog/gpt-6-3-astra-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>GPT-6.3 Astra: что умеет новая модель ChatGPT и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/besplatnye-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Бесплатные нейросети 2026: что дают без подписки</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=codex-chto-eto-za-programma" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=codex-chto-eto-za-programma" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=codex-chto-eto-za-programma" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и чем отличается от чата</a></li>
+    <li><a href="#gde" data-toc="gde">3. Где скачать и где он живет</a></li>
+    <li><a href="#zadachi" data-toc="zadachi">4. Для чего он непрограммисту</a></li>
+    <li><a href="#limity" data-toc="limity">5. Бесплатно ли и какие лимиты</a></li>
+    <li><a href="#nachat" data-toc="nachat">6. Как начать и проверить</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">7. Безопасность и разрешения</a></li>
+    <li><a href="#claude-code" data-toc="claude-code">8. Codex или Claude Code</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
