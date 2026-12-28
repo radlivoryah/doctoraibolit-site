@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Mon, 28 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Шедеврум: что это и как пользоваться нейросетью Яндекса</title>
+<link>https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Шедеврум это приложение и сайт Яндекса, где нейросеть рисует картинки и делает короткие видео по описанию. Разбираем первую картинку по шагам, готовые запросы, что бесплатно, кто видит твои работы и можно ли брать их в рекламу.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/shedevrum-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>GigaChat 4 на своем компьютере: какой нужен и как запустить</title>
 <link>https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Память переносят текстом через готовый запрос, историю чатов ZIP-архивом до 5 ГБ. Разбираем шаги по справке Google и OpenAI, что не переедет, что вычистить до загрузки, как удалить импорт и как обойтись без архива.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для создания сайта: как сделать сайт бесплатно и что проверить</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-sayta.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-sayta.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Черновик сайта нейросеть соберет бесплатно, а свой домен и страница без чужой рекламы часто платные. Три пути без программирования, пример промпта, проверка перед публикацией, персональные данные и поиск.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-sayta.png" type="image/png"/>
 </item>
 </channel>
 </rss>
