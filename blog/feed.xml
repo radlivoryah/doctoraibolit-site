@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>GigaChat 4 на своем компьютере: какой нужен и как запустить</title>
+<link>https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Дома пойдет младшая GigaChat4-37B-A4B: файл от 23,3 ГБ, памяти по нашей прикидке от 40 ГБ. Разбираем размеры файлов, запуск через llama.cpp по шагам, что с LM Studio и Ollama, некоммерческую лицензию и приватность.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png" type="image/png"/>
+</item>
 <item>
 <title>Сколько видеопамяти нужно в 2026 году: для игр, монтажа и нейросетей</title>
 <link>https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</link>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Подойдет бесплатный чат с нейросетью, который пишет по-русски: решают факты, которые вы ему дали. Разбираем порядок по шагам, три готовых запроса, помощников hh.ru и SuperJob, фото для резюме и то, какие данные в чат не вставлять.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-rezyume.png" type="image/png"/>
-</item>
-<item>
-<title>MedGemma 2: что умеет медицинская нейросеть от Google и как ее попробовать</title>
-<link>https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/medgemma-2-chto-umeet.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Врачу</category>
-<description>MedGemma 2 это открытая медицинская модель Google от 3 декабря 2026 года. Что она умеет, где на снимках уступает прошлой версии, какой компьютер нужен и почему она не для диагноза.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/medgemma-2-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>

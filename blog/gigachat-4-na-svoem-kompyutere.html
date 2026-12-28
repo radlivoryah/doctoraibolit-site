@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GigaChat 4 на своем компьютере: какой нужен и как запустить</title>
+<meta name="description" content="Дома пойдет младшая GigaChat4-37B-A4B: файл от 23,3 ГБ, памяти по нашей прикидке от 40 ГБ. Разбираем размеры файлов, запуск через llama.cpp по шагам, что с LM Studio и Ollama, некоммерческую лицензию и приватность." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-28" />
+<meta name="updated" content="2026-12-28" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html" />
+<meta property="og:title" content="GigaChat 4 у себя дома: хватит ли твоего компьютера" />
+<meta property="og:description" content="Сколько весит, сколько памяти просит, почему пока нет в LM Studio и что запрещает лицензия." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:modified_time" content="2026-12-28" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html#article",
+   "headline": "GigaChat 4 на своем компьютере: какой нужен и как запустить",
+   "description": "Дома пойдет младшая GigaChat4-37B-A4B: файл от 23,3 ГБ, памяти по нашей прикидке от 40 ГБ. Разбираем размеры файлов, запуск через llama.cpp по шагам, что с LM Studio и Ollama, некоммерческую лицензию и приватность.",
+   "image": "https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "GigaChat 4 на своем компьютере: какой нужен и как запустить",
+     "item": "https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Можно ли установить ГигаЧат на компьютер?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сам сервис ставить не нужно, он открывается в браузере на giga.chat. Отдельно Сбер выложил файлы младшей модели GigaChat4-37B-A4B, ее можно запустить у себя. Для этого нужны примерно 40 ГБ оперативной и видеопамяти вместе, это наша прикидка, и сборка llama.cpp из отдельной ветки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько весит GigaChat 4 37B?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Файлы GGUF от Сбера занимают 23,3 ГБ (Q4_K_M), 31,5 ГБ (Q6_K), 40,7 ГБ (Q8_0) и 76,6 ГБ (bf16, без сжатия). Для домашнего компьютера обычно смотрят на первый. Кроме места на диске, нужна память под файл, систему и разговор."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "GigaChat 4 работает в Ollama и LM Studio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На 28 декабря 2026 года подтверждения мы не нашли. В каталоге LM Studio ее нет, поиск Ollama показывает более старую версию 3.1 от пользователя. В карточке Сбера для файлов GGUF описан запуск через llama.cpp из отдельной ветки."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пойдет ли GigaChat 4 на ноутбуке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На мощном игровом да: автор обзора в блоге Сбера запустил файл на 23,3 ГБ на ноутбуке с 32 ГБ оперативной памяти и видеокартой на 12 ГБ. На обычном ноутбуке с 16 ГБ этот файл целиком в память не поместится."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "GigaChat 4 open source или нет?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Файлы обеих моделей открыты для скачивания, но условия разные. Большая на 708 миллиардов параметров вышла под лицензией MIT, с ней можно работать и в бизнесе. У младшей 37B лицензия некоммерческая, поэтому открытой в привычном смысле ее назвать нельзя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли интернет для локального GigaChat 4?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чтобы скачать программу и файл модели, нужен. Дальше ответы считает твой компьютер. Искать свежие новости модель сама не будет, а программы, которые ты к ней подключишь, могут ходить в сеть, проверь их настройки."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>18</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>22</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>72</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 28 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>GigaChat 4 на своем компьютере: какой нужен и как запустить</h1>
+        <p class="lede">Сбер выложил файлы GigaChat 4, и младшую модель правда можно запустить у себя. Смотрим, хватит ли твоего компьютера, что придется собирать руками и в каких случаях проще остаться на сайте.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/gigachat-4-na-svoem-kompyutere.png" alt="GigaChat 4 на своем компьютере: какой нужен и как запустить, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что это и чем отличается от сайта</a></li>
+  <li><a href="#nazvanie">Что значит 37B-A4B</a></li>
+  <li><a href="#kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-zapustit">Как запустить по шагам</a></li>
+  <li><a href="#licenziya">Лицензия</a></li>
+  <li><a href="#privatnost">Приватность</a></li>
+  <li><a href="#komu">Кому стоит, а кому нет</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Дома запускают младшую модель, GigaChat4-37B-A4B. Самый легкий файл от Сбера весит 23,3 ГБ, и под него мы бы закладывали от 40 ГБ памяти, если сложить оперативную и видеопамять. Старшая, на 708 миллиардов параметров, даже в сжатом виде занимает 429 ГБ. Главная сложность сейчас в программе: на 28 декабря 2026 года в основной версии llama.cpp поддержки GigaChat 4 еще нет, нужную сборку делают из отдельной ветки через командную строку. Лицензия у младшей модели только некоммерческая.</p></div>
+
+        <p>То есть железо может найтись и в игровом ноутбуке, а вот кнопки «скачать и поговорить» пока нет. Если командная строка тебя пугает, спокойно оставайся на сайте giga.chat и вернись к этой идее позже. Сами мы модель не запускали: факты взяты из карточек Сбера, кода llama.cpp и отчетов людей, у которых она заработала, а наши расчеты подписаны как расчеты.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>На giga.chat и у тебя дома будут разные модели: дома младшая, 37B, и только текст. Веб-поиск и картинки к ней сами по себе не прилагаются.</li>
+          <li>Сбер выложил четыре варианта файлов: 23,3, 31,5, 40,7 и 76,6 ГБ.</li>
+          <li>Есть отчеты о запуске на ноутбуке с 32 ГБ оперативной и 12 ГБ видеопамяти и на ПК с 31 и 16 ГБ.</li>
+          <li>Работу в LM Studio и Ollama мы подтвердить не смогли.</li>
+          <li>Для коммерческих целей младшую модель использовать нельзя, это прямо написано в лицензии.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Веса</dt><dd>Числа, из которых состоит обученная нейросеть. «Открыть веса» значит выложить файлы, которые можно скачать.</dd>
+          <dt>Токен</dt><dd>Слово или его кусочек. Модель читает и пишет токенами.</dd>
+          <dt>Контекст</dt><dd>Сколько токенов модель держит в поле зрения: вопрос, документ и свои ответы.</dd>
+          <dt>GGUF</dt><dd>Формат файла для запуска нейросети на своем компьютере.</dd>
+          <dt>llama.cpp</dt><dd>Бесплатная программа, которая запускает такие файлы. Управляют ей в основном командами.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и чем отличается от сайта">Что такое GigaChat 4 37B и чем она отличается от сайта giga.chat?</h2>
+        <p>Это компактная модель из семейства GigaChat 4. По <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B" rel="nofollow noopener" target="_blank">карточке</a>, она ведет диалог, пишет код, решает задачи по математике, отвечает на вопросы по длинным документам и умеет вызывать внешние инструменты. Языки указаны два: русский и английский. Режимов тоже два, быстрый ответ и ответ с рассуждением, второй включен по умолчанию.</p>
+        <p>А сайт это готовый сервис, где вокруг модели собрано много всего. Автор <a href="https://habr.com/ru/specials/1125126/" rel="nofollow noopener" target="_blank">обзора в блоге Сбера</a> пишет, что, насколько он смог понять, на текст там отвечает большая модель на 708 миллиардов параметров.</p>
+        <table>
+          <thead><tr><th>Что сравниваем</th><th>Сайт giga.chat</th><th>GigaChat4-37B-A4B дома</th></tr></thead>
+          <tbody>
+            <tr><td>Модель</td><td>708B, по словам автора обзора</td><td>37B</td></tr>
+            <tr><td>Картинки, файлы, поиск в интернете</td><td>Есть</td><td>В карточке заявлен только текст</td></tr>
+            <tr><td>Где идет расчет</td><td>На серверах сервиса</td><td>На твоем компьютере</td></tr>
+            <tr><td>Что нужно</td><td>Браузер и вход</td><td>Много памяти и командная строка</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: карточка модели, обзор в блоге Сбера и наш разбор <a href="/blog/gigachat-chto-umeet-i-sravnenie-s-chatgpt.html">«ГигаЧат: что умеет»</a>, 25-28 декабря 2026 года.</p>
+        <p>Почему не поставить дома большую? Ее самый компактный <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B-GGUF/tree/main" rel="nofollow noopener" target="_blank">набор файлов GGUF от Сбера</a> весит 429 ГБ, а восьмибитную версию Сбер в <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B" rel="nofollow noopener" target="_blank">примере запуска</a> раскладывает на 16 серверных видеокарт H100 по 80 ГБ.</p>
+
+        <h2 id="nazvanie" data-short="Что значит 37B-A4B">Что значит 37B-A4B простыми словами?</h2>
+        <p>37B это 37 миллиардов параметров всего, A4B это около 4 миллиардов активных на каждый токен. Первая цифра подсказывает, сколько нужно памяти, вторая, сколько приходится считать.</p>
+        <p>Представь библиотеку, где на каждый вопрос библиотекарь снимает с полки несколько книг. Читает он мало, поэтому отвечает быстро. Но полки-то нужны под все книги сразу, ведь следующий вопрос будет про другое. Так и здесь: в слоях с «экспертами» их 192, на каждый токен модель выбирает восемь, плюс один общий работает всегда. Поэтому на «4B» при выборе компьютера не смотри, иначе скачаешь 23 ГБ и упрешься в память.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=gigachat-4-na-svoem-kompyutere" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=gigachat-4-na-svoem-kompyutere" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен для GigaChat 4 37B?</h2>
+        <p>Для самого легкого файла наш ориентир: 40 ГБ на двоих у оперативной и видеопамяти, например 32 плюс 8 у отдельной видеокарты. Такую пару мы не проверяли, а минимум ниже: файл плюс запас дает 31,3 ГБ. Память встроенной графики не прибавляй, она берется из той же оперативной. Официальных требований к домашнему ПК в карточке нет, Сбер лишь советует выбирать файл под свою память. Считали просто: размер файла плюс 8 ГБ на систему, программу и разговор. Эти 8 ГБ наш условный запас.</p>
+        <table>
+          <thead><tr><th>Файл Сбера</th><th>Размер</th><th>Файл + 8 ГБ, прикидка</th><th>Пример памяти, прикидка</th></tr></thead>
+          <tbody>
+            <tr><td>Q4_K_M, самое сильное сжатие</td><td>23,3 ГБ</td><td>31,3 ГБ</td><td>40 ГБ (32 + 8)</td></tr>
+            <tr><td>Q6_K</td><td>31,5 ГБ</td><td>39,5 ГБ</td><td>48 ГБ (32 + 16)</td></tr>
+            <tr><td>Q8_0</td><td>40,7 ГБ</td><td>48,7 ГБ</td><td>64 ГБ</td></tr>
+            <tr><td>bf16, без сжатия</td><td>76,6 ГБ</td><td>84,6 ГБ</td><td>96 ГБ</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Размеры: <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF/tree/main" rel="nofollow noopener" target="_blank">список файлов Сбера на Hugging Face</a>, 28 декабря 2026 года, 1 ГБ это миллиард байт. Последние два столбца наш расчет, запуском мы его не проверяли.</p>
+        <p>Что такое Q4 и Q8 и чем платят за сжатие, разобрано в статье <a href="/blog/kvantovanie-modeli-chto-eto.html">про квантование</a>. А вот что получилось у живых людей с файлом Q4_K_M:</p>
+        <ul>
+          <li><strong>Ноутбук, 32 ГБ оперативной и RTX 4080 Laptop на 12 ГБ.</strong> Автор обзора в блоге Сбера запустил модель с контекстом 16 тысяч токенов. Скорость он не назвал.</li>
+          <li><strong>ПК, 31 ГБ оперативной и Radeon RX 6800 XT на 16 ГБ.</strong> По <a href="https://github.com/ggml-org/llama.cpp/pull/32767#issuecomment-7295719526" rel="nofollow noopener" target="_blank">отчету на GitHub</a>, часть модели держали в оперативной памяти, видеопамяти при контексте 32 тысячи ушло около 14,4 ГБ. Скорость около 30 токенов в секунду на коротком запросе и около 10, когда в контексте было 92 тысячи токенов. Замеры делала и описывала программа-агент по поручению владельца ПК.</li>
+        </ul>
+        <p>На видеокарту с 24 ГБ этот файл ложится впритык: сверх него остается примерно 2,5 ГБ на разговор, программу и экран. Поместится ли все целиком с нужным тебе контекстом, мы не проверяли. С 32 ГБ оперативной без отдельной видеокарты тоже впритык, а скорость на обычном домашнем процессоре мы не нашли. Сбер мерил на сервере с двумя процессорами EPYC и получил 16,8 токена в секунду, на ноутбук это не переносится.</p>
+        <p>С 16 ГБ оперативной и слабой видеокартой файлы Сбера не для тебя. Есть <a href="https://huggingface.co/AtomicChat/GigaChat4-37B-A4B-GGUF" rel="nofollow noopener" target="_blank">копии меньше от AtomicChat</a>, но у самых сильно сжатых, по их же замерам, качество разваливается. Не помнишь, что у тебя стоит? Вот как <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">узнать характеристики</a>, а про объем памяти карты есть статья <a href="/blog/skolko-videopamyati-nuzhno-2026.html">«Сколько видеопамяти нужно»</a>.</p>
+
+        <h2 id="kak-zapustit" data-short="Как запустить по шагам">Как запустить GigaChat 4 локально: LM Studio, Ollama или llama.cpp?</h2>
+        <p>Подтвержденный путь для домашнего компьютера один: llama.cpp, собранная из ветки с поддержкой GigaChat 4. На нее ссылается <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF" rel="nofollow noopener" target="_blank">сама карточка Сбера</a>.</p>
+        <ul>
+          <li><strong>llama.cpp.</strong> <a href="https://github.com/ggml-org/llama.cpp/pull/32767" rel="nofollow noopener" target="_blank">Заявка на поддержку</a> открыта 21 ноября и на 28 декабря висит черновиком, в <a href="https://github.com/ggml-org/llama.cpp/blob/master/src/llama-arch.cpp" rel="nofollow noopener" target="_blank">списке моделей основной версии</a> GigaChat 4 нет. Поэтому на обычную сборку пока не рассчитывай.</li>
+          <li><strong>LM Studio.</strong> В <a href="https://lmstudio.ai/models" rel="nofollow noopener" target="_blank">каталоге</a> и списке изменений GigaChat 4 мы не нашли. Файлы GGUF она запускает через llama.cpp, поэтому логично сначала дождаться поддержки там. Это наш вывод, не заявление разработчика.</li>
+          <li><strong>Ollama.</strong> <a href="https://ollama.com/search?q=gigachat4" rel="nofollow noopener" target="_blank">Поиск по библиотеке</a> выдает более старую версию 3.1 от пользователя. Четвертой нет.</li>
+        </ul>
+        <p>Код берем так, как советует карточка Сбера: основной проект llama.cpp плюс заявка № 32767. Остальное по обзору в блоге Сбера, команды для Windows и PowerShell. Мы упростили пути и сразу включили CUDA для NVIDIA. Сами этот набор команд не запускали. Для Linux команды есть в карточке, для macOS в обзоре.</p>
+        <ol class="steps">
+          <li>Освободи место: 23,3 ГБ под файл и еще запас под сборку.</li>
+          <li>Поставь Git, CMake и компилятор C++ (для Windows инструкция llama.cpp называет Visual Studio 2022). Для видеокарты NVIDIA нужен еще CUDA Toolkit.</li>
+          <li>Скачай код с заявкой и собери сервер. Без карты NVIDIA убери <code>-DGGML_CUDA=ON</code>; для Radeon автор отчета выше собирал с <code>-DGGML_VULKAN=ON</code>, но на Linux.
+<pre><code>git clone https://github.com/ggml-org/llama.cpp.git
+cd llama.cpp
+git fetch origin pull/32767/head:pr-32767
+git checkout pr-32767
+cmake -S . -B build -DLLAMA_USE_PREBUILT_UI=OFF -DLLAMA_BUILD_UI=OFF -DGGML_CUDA=ON
+cmake --build build --config Release --parallel 8 --target llama-server</code></pre></li>
+          <li>Скачай модель. Оборвалось? Повтори команду, загрузка продолжится.
+<pre><code>curl.exe -fL -C - -o giga4.gguf https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF/resolve/main/GigaChat4-37B-A4B-Q4_K_M/GigaChat4-37B-A4B-Q4_K_M.gguf</code></pre></li>
+          <li>Запусти сервер. Контекст здесь 16 384 токена: предел модели около миллиона, но память под разговор тоже нужна.
+<pre><code>.\build\bin\Release\llama-server.exe -m giga4.gguf -a gigachat4 -c 16384 -np 1 --jinja --host 127.0.0.1 --port 8080</code></pre></li>
+          <li>Открой второе окно PowerShell и задай пробный вопрос. Режим рассуждения тут выключен.
+<pre><code>$body = @{
+  model = "gigachat4"
+  messages = @(@{ role = "user"; content = "What is 17 times 24?" })
+  chat_template_kwargs = @{ reasoning = $false }
+} | ConvertTo-Json -Depth 5
+$url = "http://127.0.0.1:8080/v1/chat/completions"
+$reply = Invoke-RestMethod $url -Method Post -ContentType "application/json" -Body $body
+$reply.choices[0].message.content</code></pre></li>
+        </ol>
+        <p>Правильный ответ 408. Привычного окна чата в такой сборке нет: автор обзора подключил к серверу OpenCode, программу-агента для работы с кодом, и настройки для нее привел в статье.</p>
+        <div class="callout callout-note"><p>Код из заявки еще не принят в основную версию llama.cpp, это черновик стороннего автора. Перед сборкой открой заявку на GitHub: если поддержку уже приняли, бери обычную свежую версию, это проще и спокойнее.</p></div>
+
+        <h2 id="licenziya" data-short="Лицензия">Можно ли использовать GigaChat 4 37B бесплатно и в работе?</h2>
+        <p>Для себя можно, для коммерческих целей нельзя, даже если за сам ответ тебе никто не платит. У младшей модели <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF/blob/main/LICENSE.txt" rel="nofollow noopener" target="_blank">лицензия Noncommercial License 1.0</a>: личная учеба, хобби и эксперименты без коммерческих планов разрешены, а получать с ее помощью ответы для коммерческих целей прямо запрещено. Смотрят на цель, а не на то, кто ты по документам.</p>
+        <p>Поэтому тексты для магазина, посты на заказ или бумаги платной клиники мы бы на ней не делали. Забавно, что у большой модели на 708 миллиардов лицензия MIT, она коммерческое использование разрешает. Не перепутай их: в новостях обе называют просто «GigaChat 4».</p>
+
+        <h2 id="privatnost" data-short="Приватность">Останутся ли данные на компьютере?</h2>
+        <p>Расчет идет у тебя, и с адресом 127.0.0.1 сервер отвечает только программам на этом же компьютере. Но «локально» еще не значит «полностью приватно»: смотреть надо на все, что ты подключил вокруг модели.</p>
+        <ul>
+          <li>Замена адреса на 0.0.0.0 открывает сервер другим устройствам сети. А ключ доступа в llama-server по умолчанию <a href="https://github.com/ajpqs/test_llama.cpp/blob/gigachat4/tools/server/README.md" rel="nofollow noopener" target="_blank">не задан</a>.</li>
+          <li>У программы-агента или чата, который ты подключишь к серверу, свои сетевые функции. Веб-поиск, облачные модели и внешние инструменты могут отправить текст наружу.</li>
+          <li>Агент умеет открывать файлы и запускать команды. Не давай ему папки с паролями и документами.</li>
+        </ul>
+        <div class="callout callout-warn"><p>Данные пациентов сюда не загружай, даже с выключенным интернетом. Для чужих персональных данных нужно законное основание, для сведений о здоровье правила еще строже, и действует врачебная тайна. Для пробы хватит вымышленного примера.</p></div>
+
+        <h2 id="komu" data-short="Кому стоит, а кому нет">Кому стоит ставить GigaChat 4 дома, а кому хватит сайта?</h2>
+        <p>Ставить стоит тем, кто любит возиться с такими штуками, дружит с командной строкой и уже имеет память. Ради одной этой модели железо мы бы не покупали.</p>
+        <table>
+          <thead><tr><th>Твоя ситуация</th><th>Наш вывод</th></tr></thead>
+          <tbody>
+            <tr><td>Письма, пересказы, картинки, поиск</td><td>Сайт giga.chat</td></tr>
+            <tr><td>32 ГБ оперативной, карта от 8 ГБ, командная строка не пугает</td><td>Можно пробовать Q4_K_M</td></tr>
+            <tr><td>Хочется своей нейросети, но с кнопками</td><td>Другая модель в <a href="/blog/lm-studio-kak-polzovatsya.html">LM Studio</a> или <a href="/blog/ollama-kak-polzovatsya-komandy.html">Ollama</a></td></tr>
+            <tr><td>16 ГБ оперативной, встроенная графика</td><td>Сайт или модель поменьше</td></tr>
+            <tr><td>Нужно для бизнеса</td><td>Эта модель не подходит по лицензии</td></tr>
+          </tbody>
+        </table>
+        <p>Насколько она хороша? Сбер сравнил ее с моделью похожего размера, Qwen3.6-35B-A3B, и картина пестрая. Вот пять строк из таблиц карточки в режиме рассуждения, больше значит лучше:</p>
+        <table>
+          <thead><tr><th>Тест, по данным Сбера</th><th>GigaChat 4 37B</th><th>Qwen3.6-35B-A3B</th></tr></thead>
+          <tbody>
+            <tr><td>LiveCodeBench v6, задачи по коду</td><td>85</td><td>65</td></tr>
+            <tr><td>IFBench, точность выполнения указаний</td><td>75</td><td>58</td></tr>
+            <tr><td>Terminal-Bench 2.0, работа в терминале</td><td>38,2</td><td>48,3</td></tr>
+            <tr><td>GPQA Diamond, вопросы по наукам</td><td>70</td><td>80</td></tr>
+            <tr><td>HLE, трудные вопросы</td><td>9</td><td>20</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B" rel="nofollow noopener" target="_blank">карточка GigaChat4-37B-A4B</a>. Независимой проверки мы не нашли. Строки выбрали мы, чтобы показать и сильные, и слабые места.</p>
+        <p>А насколько хорошо она пишет по-русски, по карточке не понять: в строке POLLUX, это тест для русскоязычных нейросетей, у нее стоит прочерк.</p>
+        <div class="hl-frame"><p>Память смотри по цифре 37, лицензию читай до скачивания, а поддержку в программе проверяй в день запуска.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: до скачивания и при первом запуске</h2>
+        <ul class="checklist">
+          <li>Оперативной и отдельной видеопамяти вместе около 40 ГБ (наша прикидка для Q4_K_M).</li>
+          <li>На диске есть место под файл и сборку.</li>
+          <li>Я посмотрел, приняли ли поддержку GigaChat 4 в основную llama.cpp.</li>
+          <li>Модель нужна мне для себя, а не для коммерческих целей.</li>
+          <li>Сервер запущен с адресом 127.0.0.1.</li>
+          <li>Чужих персональных данных в запросах нет.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья справочная, это не реклама и не юридическая консультация. Сведения взяты из открытых страниц на 28 декабря 2026 года, сами мы модель не запускали. Нейросеть ошибается и консультацию врача не заменяет.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Можно ли установить ГигаЧат на компьютер?</summary><p>Сам сервис ставить не нужно, он открывается в браузере на giga.chat. Отдельно Сбер выложил файлы младшей модели GigaChat4-37B-A4B, ее можно запустить у себя. Для этого нужны примерно 40 ГБ оперативной и видеопамяти вместе, это наша прикидка, и сборка llama.cpp из отдельной ветки.</p></details>
+        <details class="faq"><summary>Сколько весит GigaChat 4 37B?</summary><p>Файлы GGUF от Сбера занимают 23,3 ГБ (Q4_K_M), 31,5 ГБ (Q6_K), 40,7 ГБ (Q8_0) и 76,6 ГБ (bf16, без сжатия). Для домашнего компьютера обычно смотрят на первый. Кроме места на диске, нужна память под файл, систему и разговор.</p></details>
+        <details class="faq"><summary>GigaChat 4 работает в Ollama и LM Studio?</summary><p>На 28 декабря 2026 года подтверждения мы не нашли. В каталоге LM Studio ее нет, поиск Ollama показывает более старую версию 3.1 от пользователя. В карточке Сбера для файлов GGUF описан запуск через llama.cpp из отдельной ветки.</p></details>
+        <details class="faq"><summary>Пойдет ли GigaChat 4 на ноутбуке?</summary><p>На мощном игровом да: автор обзора в блоге Сбера запустил файл на 23,3 ГБ на ноутбуке с 32 ГБ оперативной памяти и видеокартой на 12 ГБ. На обычном ноутбуке с 16 ГБ этот файл целиком в память не поместится.</p></details>
+        <details class="faq"><summary>GigaChat 4 open source или нет?</summary><p>Файлы обеих моделей открыты для скачивания, но условия разные. Большая на 708 миллиардов параметров вышла под лицензией MIT, с ней можно работать и в бизнесе. У младшей 37B лицензия некоммерческая, поэтому открытой в привычном смысле ее назвать нельзя.</p></details>
+        <details class="faq"><summary>Нужен ли интернет для локального GigaChat 4?</summary><p>Чтобы скачать программу и файл модели, нужен. Дальше ответы считает твой компьютер. Искать свежие новости модель сама не будет, а программы, которые ты к ней подключишь, могут ходить в сеть, проверь их настройки.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Сбер, Hugging Face: <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B" rel="nofollow noopener" target="_blank">карточка GigaChat4-37B-A4B</a>, <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF" rel="nofollow noopener" target="_blank">карточка и файлы GGUF</a>, <a href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF/blob/main/LICENSE.txt" rel="nofollow noopener" target="_blank">текст лицензии</a></li>
+          <li>Сбер: <a href="https://giga.chat/blog/posts/gigachat-4-tech-report" rel="nofollow noopener" target="_blank">технический доклад GigaChat 4, 26 ноября 2026</a> (о большой модели) и <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B" rel="nofollow noopener" target="_blank">карточка GigaChat4-708B-A41B</a></li>
+          <li>GitHub: <a href="https://github.com/ggml-org/llama.cpp/pull/32767" rel="nofollow noopener" target="_blank">заявка на поддержку GigaChat 4 в llama.cpp, № 32767</a>, с отчетами пользователей</li>
+          <li>Хабр, блог Сбера: <a href="https://habr.com/ru/specials/1125126/" rel="nofollow noopener" target="_blank">«Обзор обновлений GigaChat», 25 декабря 2026</a></li>
+          <li>AtomicChat, Hugging Face: <a href="https://huggingface.co/AtomicChat/GigaChat4-37B-A4B-GGUF" rel="nofollow noopener" target="_blank">сжатые копии GigaChat4-37B-A4B и замеры</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="gigachat-4-na-svoem-kompyutere" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/qwen-4-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Qwen 4: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/muse-glimmer-1-5-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=gigachat-4-na-svoem-kompyutere" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=gigachat-4-na-svoem-kompyutere" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=gigachat-4-na-svoem-kompyutere" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и чем отличается от сайта</a></li>
+    <li><a href="#nazvanie" data-toc="nazvanie">3. Что значит 37B-A4B</a></li>
+    <li><a href="#kompyuter" data-toc="kompyuter">4. Какой компьютер нужен</a></li>
+    <li><a href="#kak-zapustit" data-toc="kak-zapustit">5. Как запустить по шагам</a></li>
+    <li><a href="#licenziya" data-toc="licenziya">6. Лицензия</a></li>
+    <li><a href="#privatnost" data-toc="privatnost">7. Приватность</a></li>
+    <li><a href="#komu" data-toc="komu">8. Кому стоит, а кому нет</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
