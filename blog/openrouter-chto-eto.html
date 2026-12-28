@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OpenRouter: что это и как пользоваться</title>
+<meta name="description" content="OpenRouter это сайт, где по одному аккаунту и одному ключу доступны нейросети разных компаний. Разбираем, кому он нужен, что дают бесплатно, как считается цена, как поставить ключу лимит расхода и кто видит твои запросы." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-28" />
+<meta name="updated" content="2026-12-28" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/openrouter-chto-eto.html" />
+<meta property="og:title" content="OpenRouter: один ключ к сотням нейросетей. Нужен ли он тебе" />
+<meta property="og:description" content="Что дают бесплатно, за что берут деньги, кто видит запросы и зачем ключу лимит расхода." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/openrouter-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/openrouter-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:modified_time" content="2026-12-28" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/openrouter-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/openrouter-chto-eto.html#article",
+   "headline": "OpenRouter: что это и как пользоваться",
+   "description": "OpenRouter это сайт, где по одному аккаунту и одному ключу доступны нейросети разных компаний. Разбираем, кому он нужен, что дают бесплатно, как считается цена, как поставить ключу лимит расхода и кто видит твои запросы.",
+   "image": "https://khairovmultiverse.com/blog/img/openrouter-chto-eto.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/openrouter-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT15M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "OpenRouter: что это и как пользоваться",
+     "item": "https://khairovmultiverse.com/blog/openrouter-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "OpenRouter: что это простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это сайт-посредник, через который можно обращаться к нейросетям разных компаний с одного аккаунта и с одного баланса. Он передает запрос выбранной модели и возвращает ответ. Пользоваться можно в чате на сайте или через ключ в своей программе."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться OpenRouter бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, есть бесплатные модели. На 28 декабря 2026 года лимит для моделей с окончанием :free 20 запросов в минуту и 50 в день, а если за все время куплено хотя бы 10 кредитов, то 1000 в день. Веб-поиск и некоторые другие дополнения платные даже с бесплатной моделью."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где взять OpenRouter API key?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В своем аккаунте на openrouter.ai, на странице API Keys. При создании задай имя, лимит расхода и срок действия. Ключ начинается с sk-or-v1-, и показывать его никому нельзя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как пополнить OpenRouter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На странице Credits в аккаунте, минимум 5 $ за раз. В FAQ названы основные кредитные карты, AliPay для некоторых стран и криптовалюта USDC. Комиссия на тарифе Standard 5,5 % с карты, но не меньше 0,80 $."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли OpenRouter в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В условиях и документации мы не нашли ни списка стран, ни упоминания России. Там сказано, что отдельные модели могут быть закрыты для некоторых стран и что обходить это запрещено. Про карты российских банков ничего не написано."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "OpenRouter заменит подписку ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не совсем. Модели OpenAI в каталоге есть, но это доступ к моделям с оплатой за объем, а не аккаунт ChatGPT: твоих чатов и настроек оттуда там не будет. Если нужен просто удобный чат, подписка или бесплатная версия обычно проще."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>18</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>22</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>75</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 15 мин · обновлено 28 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>OpenRouter: что это и как пользоваться</h1>
+        <p class="lede">Знакомые советуют OpenRouter, или программа просит от него какой-то ключ, а ты не программист? Объясняем простыми словами: что это за сайт, нужен ли он тебе вообще, что там бесплатно и как не потерять деньги на забытом ключе.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/openrouter-chto-eto.png" alt="OpenRouter: что это и как пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что это и чем отличается от ChatGPT</a></li>
+  <li><a href="#komu">Кому нужен, а кому нет</a></li>
+  <li><a href="#nachat">Как начать по шагам</a></li>
+  <li><a href="#besplatno">Что дают бесплатно</a></li>
+  <li><a href="#cena">Как считается цена и как пополнить</a></li>
+  <li><a href="#dannye">Кто видит твои запросы</a></li>
+  <li><a href="#klyuch">Ключ: безопасность и ошибки</a></li>
+  <li><a href="#rossiya">OpenRouter в России</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>OpenRouter это посредник между тобой и нейросетями разных компаний: один аккаунт, один баланс и один ключ вместо отдельной регистрации у каждой. Своего ChatGPT там нет, сервис передает твой запрос выбранной модели и возвращает ответ. Нужен он в основном тем, кто подключает нейросеть к программе или агенту. Если тебе хватает одного чата, он, скорее всего, не нужен. Есть бесплатные модели с дневным лимитом запросов, остальные оплачиваются с баланса.</p></div>
+
+        <p>Представь стойку, за которой сидит администратор. Ты говоришь, к кому тебе надо, он передает вопрос в нужный кабинет и приносит ответ, а счет у тебя один на все кабинеты. Вот это и есть OpenRouter, только в кабинетах сидят модели. Факты ниже взяты из документации, условий и страницы цен сервиса на 28 декабря 2026 года. Сами мы OpenRouter для статьи не тестировали, поэтому названия кнопок сверяй с экраном.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Один ключ открывает модели разных компаний, а платишь ты обычно за объем текста, а не за месяц.</li>
+          <li>Попробовать можно без кода, в чате на самом сайте.</li>
+          <li>Наценки на модели, по словам сервиса, нет, комиссию берут при пополнении: на обычном тарифе 5,5 % с карты, но не меньше 0,80 $.</li>
+          <li>Твой текст видят как минимум две стороны: OpenRouter и компания, на чьих серверах работает модель.</li>
+          <li>Ключ это доступ к твоим деньгам. Лимит расхода ставь сразу, пока не забыл.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>API</dt><dd>Способ, которым одна программа обращается к другой. Ты пишешь в своей программе, а она сама отправляет вопрос нейросети и получает ответ.</dd>
+          <dt>API-ключ</dt><dd>Длинная строка, по которой сервис узнает, с чьего баланса списать деньги. У OpenRouter она начинается с <code>sk-or-v1-</code>.</dd>
+          <dt>Токен</dt><dd>Кусочек текста, слово или его часть. В токенах считают и вопрос, и ответ, подробнее <a href="/blog/limity-i-tokeny-neyroseti.html">в статье о лимитах и токенах</a>.</dd>
+          <dt>Провайдер</dt><dd>Компания, на серверах которой работает модель. У одной модели их может быть несколько.</dd>
+          <dt>Кредиты</dt><dd>Деньги на балансе OpenRouter. Один кредит равен одному доллару.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и чем отличается от ChatGPT">OpenRouter: что это такое и чем он отличается от ChatGPT?</h2>
+        <p>ChatGPT это готовый чат одной компании. OpenRouter это вход к моделям многих: на <a href="https://openrouter.ai/pricing" rel="nofollow noopener" target="_blank">странице цен</a> у тарифа Standard заявлено «800+» моделей и «100+» провайдеров. Их список с ценами лежит <a href="https://openrouter.ai/models" rel="nofollow noopener" target="_blank">в каталоге</a>.</p>
+        <table>
+          <thead><tr><th>Вариант</th><th>За что платишь</th><th>Куда уходит текст</th><th>Кому удобно</th></tr></thead>
+          <tbody>
+            <tr><td>Подписка ChatGPT</td><td>За месяц</td><td>В OpenAI</td><td>Тем, кому нужен готовый чат</td></tr>
+            <tr><td>Прямой API одной компании</td><td>За объем текста</td><td>В эту компанию</td><td>Тем, кто выбрал одну модель для своей программы</td></tr>
+            <tr><td>OpenRouter</td><td>За объем текста плюс комиссия при пополнении</td><td>В OpenRouter и дальше провайдеру модели</td><td>Тем, кто хочет менять модели и не заводить пять аккаунтов</td></tr>
+            <tr><td>Модель на своем компьютере</td><td>За компьютер и электричество</td><td>Остается у тебя, если программа не подключает облако</td><td>Тем, у кого хватает железа и терпения</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Строка про OpenRouter по его документации, раздельная оплата ChatGPT и API по справке OpenAI, 28 декабря 2026 года. Остальное, включая последний столбец, наше обобщение.</p>
+        <p>Частая путаница: «у меня есть ChatGPT Plus, значит, и ключ мне положен». Нет. OpenAI <a href="https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform" rel="nofollow noopener" target="_blank">пишет прямо</a>, что подписка и API оплачиваются отдельно. А про модели без облака у нас есть разбор <a href="/blog/ollama-kak-polzovatsya-komandy.html">программы Ollama</a>.</p>
+        <h3>Почему одна и та же модель отвечает по-разному</h3>
+        <p>Потому что за одним названием могут стоять серверы разных компаний. По умолчанию OpenRouter <a href="https://openrouter.ai/docs/guides/routing/provider-selection" rel="nofollow noopener" target="_blank">сам выбирает провайдера</a>: учитывает цену, скорость и надежность, а выбор отчасти случайный. При этом открытые модели провайдеры могут запускать в сжатом виде, и документация предупреждает, что на некоторых запросах сжатая модель может отвечать хуже. Еще провайдер может не поддерживать какую-то настройку, тогда ее просто пропустят.</p>
+        <p>Живой пример на день статьи: у <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash" rel="nofollow noopener" target="_blank">DeepSeek V4.1 Flash</a> в списке больше десятка провайдеров, и отличаются у них степень сжатия, цена и предельная длина ответа.</p>
+
+        <h2 id="komu" data-short="Кому нужен, а кому нет">Кому нужен OpenRouter, а кому нет?</h2>
+        <p>Если ты открываешь одну нейросеть, спрашиваешь про рецепт, письмо или отпуск и закрываешь, OpenRouter тебе чаще всего ни к чему. Появится еще один аккаунт, а с программами еще баланс и ключ, за которым надо следить. Начни с <a href="/blog/besplatnye-neyroseti.html">бесплатных нейросетей</a>, там все проще.</p>
+        <p>А пригодиться он может в таких случаях:</p>
+        <ul>
+          <li>программа или <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">ИИ-агент</a> просит ключ, и среди вариантов есть OpenRouter;</li>
+          <li>хочешь дать одно задание нескольким моделям и сравнить ответы;</li>
+          <li>нейросеть нужна изредка, и платить за месяц жалко.</li>
+        </ul>
+        <p>С последним пунктом осторожнее: оплата за объем не обязательно дешевле. Агент за одну задачу может обратиться к модели много раз, и с платной моделью каждое обращение стоит денег.</p>
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=openrouter-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="nachat" data-short="Как начать по шагам">Как пользоваться OpenRouter: чат, баланс и API-ключ</h2>
+        <p>Начни с чата на сайте: ключ для него не нужен, а вот вход в аккаунт, скорее всего, попросят. Открываешь <a href="https://openrouter.ai/chat" rel="nofollow noopener" target="_blank">openrouter.ai/chat</a>, нажимаешь Add Model, выбираешь модель и пишешь. Переписка, по <a href="https://openrouter.ai/docs/faq" rel="nofollow noopener" target="_blank">FAQ сервиса</a>, хранится на твоем устройстве и на другие не переносится.</p>
+        <p>Если нужно подключить программу, порядок такой:</p>
+        <ol class="steps">
+          <li>Создай аккаунт на openrouter.ai. По условиям пользоваться сервисом можно с 18 лет.</li>
+          <li>Реши, нужен ли баланс. Он не требуется, если все модели, до которых может дойти запрос, бесплатны, запасные тоже, и платные дополнения не включены; для остальных пополни счет на странице Credits. Минимум за одну покупку 5 $.</li>
+          <li>Открой страницу <a href="https://openrouter.ai/keys" rel="nofollow noopener" target="_blank">API Keys</a> и создай ключ. Назови его по имени программы, чтобы потом не гадать, чей он.</li>
+          <li>Там же, в блоке Key limit, поставь Credit limit: сколько долларов этот ключ может потратить. Лимит бывает на день, неделю, месяц или один на все время. Перебор возможен, если модель сама ищет в интернете: стоимость такого поиска может выйти за лимит. А еще на странице цен контроль расходов у тарифа Free отмечен как недоступный, хотя документация о ключах говорит иначе, так что проверь, есть ли это поле у тебя.</li>
+          <li>Скопируй ключ и сразу убери в менеджер паролей: рассчитывай на то, что целиком его больше не покажут.</li>
+          <li>В настройках своей программы выбери OpenRouter и вставь ключ. Если такого пункта нет, но есть «OpenAI-совместимый» сервис, понадобится еще адрес <code>https://openrouter.ai/api/v1</code>.</li>
+          <li>Укажи модель, скопировав ее точное имя из каталога, и отправь короткий вопрос. Потом загляни в раздел Activity: там видно, что и сколько потратило.</li>
+        </ol>
+        <div class="hl-frame"><p><b>Одна программа, один ключ, один лимит. Тогда при проблеме ты отключишь только ее.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=openrouter-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <h2 id="besplatno" data-short="Что дают бесплатно">OpenRouter бесплатно: какие модели и лимиты?</h2>
+        <p>Бесплатные модели есть, на странице цен у тарифа Free указано «25+». В каталоге у них нулевая цена, а в имени для программ стоит окончание <code>:free</code>. Можно и не выбирать: Free Models Router, он же <code>openrouter/free</code>, сам возьмет случайную из бесплатных.</p>
+        <table>
+          <thead><tr><th>Сколько кредитов куплено за все время</th><th>Запросов в минуту</th><th>Запросов в день</th></tr></thead>
+          <tbody>
+            <tr><td>Меньше 10</td><td>20</td><td>50</td></tr>
+            <tr><td>10 и больше</td><td>20</td><td>1000</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: <a href="https://openrouter.ai/docs/api_reference/limits" rel="nofollow noopener" target="_blank">документация, раздел Limits</a>, 28 декабря 2026 года. Это лимиты моделей с окончанием :free.</p>
+        <p>Второй аккаунт или второй ключ лимит не увеличит, это написано там же. Неудачные попытки тоже идут в дневной счет. Сам сервис говорит, что такие модели хороши для проб и учебы, а для серьезной работы обычно не годятся.</p>
+        <div class="callout callout-warn"><p>Бесплатная модель не значит, что бесплатно все. <a href="https://openrouter.ai/docs/guides/routing/model-variants/free" rel="nofollow noopener" target="_blank">Документация</a> предупреждает: веб-поиск и некоторые другие дополнения платные даже с ней. А если в программе запасной стоит платная модель, запрос может уйти к ней, и тогда деньги спишутся. Проверь имя модели до последнего символа: без <code>:free</code> это, как правило, уже платный вариант, исключение <code>openrouter/free</code>.</p></div>
+
+        <h2 id="cena" data-short="Как считается цена и как пополнить">Как считается цена и как пополнить OpenRouter?</h2>
+        <p>У текстовых моделей цена обычно указана за миллион токенов, отдельно за вопрос и отдельно за ответ. Возьмем вопрос на 2000 токенов и ответ на 1000.</p>
+        <table>
+          <thead><tr><th>Модель</th><th>Миллион на входе</th><th>Миллион на выходе</th><th>Наш пример</th></tr></thead>
+          <tbody>
+            <tr><td>Claude Sonnet 5.6</td><td>2 $</td><td>10 $</td><td>0,014 $</td></tr>
+            <tr><td>DeepSeek V4.1 Flash</td><td>0,05 $</td><td>0,24 $</td><td>0,00034 $</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Цены из каталога OpenRouter, 28 декабря 2026 года, расчет наш. У DeepSeek взята цена из каталога, у разных провайдеров она отличается.</p>
+        <p>Копейки? За один вопрос да. Но в длинной беседе программа обычно отправляет модели и предыдущие сообщения, а рассуждающие модели тратят токены еще и на размышления, поэтому длинный чат обходится дороже.</p>
+        <p>Комиссия берется при покупке кредитов, сверх суммы. На обычном тарифе Standard это 5,5 % с карты, но не меньше 0,80 $, и 5 % при оплате криптовалютой. Пример из FAQ: за 5 $ на балансе с карты спишут 5,80 $, налоги могут добавиться отдельно.</p>
+        <p>Три вещи, о которых лучше знать до оплаты:</p>
+        <ul>
+          <li>вернуть неистраченное можно попросить в течение 24 часов, комиссию не вернут, а платежи криптовалютой не возвращают совсем;</li>
+          <li>сервис оставляет за собой право сжечь кредиты через 365 дней после покупки;</li>
+          <li>есть автопополнение. Новичку мы советуем его не включать: пусть деньги лучше закончатся, чем спишутся сами.</li>
+        </ul>
+
+        <h2 id="dannye" data-short="Кто видит твои запросы">Кто видит твои запросы и учатся ли на них нейросети?</h2>
+        <p>Запрос проходит через OpenRouter и уходит провайдеру модели, и правила у них разные.</p>
+        <p><strong>Сам OpenRouter</strong> <a href="https://openrouter.ai/docs/guides/privacy/data-collection" rel="nofollow noopener" target="_blank">пишет</a>, что по умолчанию не хранит тексты запросов и ответов и не учит на них модели. Исключения названы там же. Все запросы автоматически проверяют на материалы о сексуальном насилии над детьми, подозрительное могут сохранить. Часть моделей работает в режиме Safety Retention, когда тексты могут хранить для борьбы со злоупотреблениями. Небольшую долю запросов разбирают по темам, и результат, по словам сервиса, хранят анонимно. Данные о самом запросе, то есть модель, время и число токенов, сохраняются.</p>
+        <p>Есть две настройки, которые по умолчанию выключены. Одна сохраняет переписку для тебя самого. Вторую FAQ описывает так: ты разрешаешь записывать запросы и ответы, а взамен получаешь скидку 1 %. В пункте 6.2 <a href="https://openrouter.ai/terms" rel="nofollow noopener" target="_blank">условий</a> сказано, что включивший запись запросов дает сервису бессрочное и безотзывное право использовать эти тексты, в том числе продавать их в обезличенном виде. В документации при этом написано, что тексты сервис никогда не продавал. Но за один процент мы бы ее не включали.</p>
+        <p><strong>Провайдер</strong> живет по своим правилам, и некоторые могут учить модели на твоих текстах. FAQ обещает не отправлять запросы таким компаниям, пока ты сам не разрешишь. Но на странице о маршрутизации значение по умолчанию описано иначе, поэтому открой <a href="https://openrouter.ai/settings/privacy" rel="nofollow noopener" target="_blank">настройки приватности</a> и проверь своими глазами. Для платных и бесплатных моделей там отдельные переключатели.</p>
+        <p>По документации, там же включается <a href="https://openrouter.ai/docs/guides/features/zdr" rel="nofollow noopener" target="_blank">Zero Data Retention</a>, то есть отправка только туда, где тексты после обработки обычно не хранят. Часть моделей может стать недоступной. На веб-поиск и другие дополнения эта настройка не действует.</p>
+        <div class="callout callout-warn"><p>Чего не отправлять ни при каких настройках: пароли и коды, ключи, сканы паспорта, банковские данные, чужую переписку, фамилии, снимки и анализы пациентов. Текст уходит минимум в две компании, и отозвать его может уже не получиться. К тому же по условиям ты подтверждаешь, что у тебя есть права и согласия на все, что вводишь.</p></div>
+
+        <h2 id="klyuch" data-short="Ключ: безопасность и ошибки">OpenRouter API key: как не потерять деньги и что значат ошибки?</h2>
+        <p>Относись к ключу как к банковской карте без пин-кода. Кто его получил, тот тратит твой баланс, а по условиям за расходы по ключу отвечаешь ты, даже если разрешения не давал. Исключение одно: расходы, которые напрямую вызвал сам OpenRouter, нарушив условия.</p>
+        <ul>
+          <li>Не присылай ключ в чаты, не показывай на скриншотах и записи экрана.</li>
+          <li>Не вставляй его на незнакомых сайтах, которые обещают «проверить ключ» или «добавить кредитов».</li>
+          <li>Не оставляй в коде, который выкладываешь в открытый доступ.</li>
+          <li>Ставь лимит и срок действия. Срок задают при создании, у готового ключа его не поменять.</li>
+        </ul>
+        <p>Ключ утек или есть подозрение? <a href="https://openrouter.ai/docs/api_reference/authentication" rel="nofollow noopener" target="_blank">Документация</a> советует не ждать: сразу открой страницу ключей, удали этот и создай новый. Потом посмотри в Activity, не было ли чужих трат, и напиши в поддержку, support@openrouter.ai: условия просят сообщать сразу, даже если это только подозрение. Сам ключ в письме не отправляй.</p>
+        <table>
+          <thead><tr><th>Код ошибки</th><th>Что обычно случилось</th><th>Что проверить</th></tr></thead>
+          <tbody>
+            <tr><td>401</td><td>Ключ не подошел</td><td>Скопирован ли целиком, не удален ли, не истек ли, от OpenRouter ли он</td></tr>
+            <tr><td>402</td><td>Не хватает кредитов</td><td>Баланс и имя модели, вдруг она платная</td></tr>
+            <tr><td>403</td><td>Ключ уперся в лимит или модель недоступна в регионе</td><td>Текст ошибки, там названа причина</td></tr>
+            <tr><td>429</td><td>Слишком много запросов</td><td>Лимит своей модели: у моделей с :free это 20 в минуту и дневной запас. Либо перегружен провайдер</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: разделы документации Authentication, Limits и Errors, 28 декабря 2026 года. Перечислены частые причины, не все.</p>
+
+        <h2 id="rossiya" data-short="OpenRouter в России">OpenRouter в России: что написано в условиях?</h2>
+        <p>Прямого ответа нет. Списка стран, где OpenRouter работает или не работает, мы в условиях, FAQ и документации не нашли, Россия там отдельно не упомянута. Поэтому обещать, что все заработает или что точно не заработает, не будем.</p>
+        <p>Вот что написано:</p>
+        <ul>
+          <li>некоторые компании не дают свои модели пользователям из определенных стран, и через OpenRouter такие модели использовать тоже нельзя;</li>
+          <li>обходить эти ограничения <a href="https://openrouter.ai/terms" rel="nofollow noopener" target="_blank">условия</a> запрещают, в том числе техническими средствами, за это могут закрыть доступ;</li>
+          <li>если модель закрыта для региона, приходит <a href="https://openrouter.ai/docs/api_reference/errors-and-debugging" rel="nofollow noopener" target="_blank">ошибка 403</a> с текстом «This model is not available in your region»;</li>
+          <li>для оплаты названы основные кредитные карты, AliPay и криптовалюта USDC. AliPay предлагают только для шести стран и территорий, России среди них нет.</li>
+        </ul>
+        <p>Про карты российских банков на этих страницах ни слова. Что вообще известно об оплате зарубежных нейросетей и где на этом теряют деньги, собрано <a href="/blog/oplata-neyrosetey-iz-rossii.html">в отдельной статье</a>. Чужой аккаунт или купленный с рук ключ не выход: владелец может закрыть его в любой момент, а условия запрещают передавать доступ другим.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: до и после первого запроса в OpenRouter</h2>
+        <ul class="checklist">
+          <li>Я понимаю, зачем мне несколько моделей, и одного чата мне мало.</li>
+          <li>Сначала попробовал бесплатную модель в чате на сайте.</li>
+          <li>Для каждой программы свой ключ с лимитом расхода и сроком.</li>
+          <li>Ключ лежит в менеджере паролей, а не в заметках и не в переписке.</li>
+          <li>Автопополнение выключено.</li>
+          <li>Настройки приватности открыл и проверил сам.</li>
+          <li>В запросах нет паролей, документов и данных пациентов.</li>
+          <li>Через день заглянул в Activity и посмотрел расход.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Цены, лимиты и условия указаны по страницам OpenRouter на 28 декабря 2026 года и могут измениться. Перед оплатой открой официальную страницу цен. Нейросеть может ошибаться, а решения о здоровье, деньгах и документах по ее ответу не принимают.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>OpenRouter: что это простыми словами?</summary><p>Это сайт-посредник, через который можно обращаться к нейросетям разных компаний с одного аккаунта и с одного баланса. Он передает запрос выбранной модели и возвращает ответ. Пользоваться можно в чате на сайте или через ключ в своей программе.</p></details>
+        <details class="faq"><summary>Можно ли пользоваться OpenRouter бесплатно?</summary><p>Да, есть бесплатные модели. На 28 декабря 2026 года лимит для моделей с окончанием :free 20 запросов в минуту и 50 в день, а если за все время куплено хотя бы 10 кредитов, то 1000 в день. Веб-поиск и некоторые другие дополнения платные даже с бесплатной моделью.</p></details>
+        <details class="faq"><summary>Где взять OpenRouter API key?</summary><p>В своем аккаунте на openrouter.ai, на странице API Keys. При создании задай имя, лимит расхода и срок действия. Ключ начинается с sk-or-v1-, и показывать его никому нельзя.</p></details>
+        <details class="faq"><summary>Как пополнить OpenRouter?</summary><p>На странице Credits в аккаунте, минимум 5 $ за раз. В FAQ названы основные кредитные карты, AliPay для некоторых стран и криптовалюта USDC. Комиссия на тарифе Standard 5,5 % с карты, но не меньше 0,80 $.</p></details>
+        <details class="faq"><summary>Работает ли OpenRouter в России?</summary><p>В условиях и документации мы не нашли ни списка стран, ни упоминания России. Там сказано, что отдельные модели могут быть закрыты для некоторых стран и что обходить это запрещено. Про карты российских банков ничего не написано.</p></details>
+        <details class="faq"><summary>OpenRouter заменит подписку ChatGPT?</summary><p>Не совсем. Модели OpenAI в каталоге есть, но это доступ к моделям с оплатой за объем, а не аккаунт ChatGPT: твоих чатов и настроек оттуда там не будет. Если нужен просто удобный чат, подписка или бесплатная версия обычно проще.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>OpenRouter, деньги и лимиты: <a href="https://openrouter.ai/pricing" rel="nofollow noopener" target="_blank">цены и тарифы</a>, <a href="https://openrouter.ai/docs/faq" rel="nofollow noopener" target="_blank">FAQ</a>, <a href="https://openrouter.ai/docs/api_reference/limits" rel="nofollow noopener" target="_blank">лимиты</a>, <a href="https://openrouter.ai/docs/guides/routing/model-variants/free" rel="nofollow noopener" target="_blank">бесплатные модели</a></li>
+          <li>OpenRouter, ключи и ошибки: <a href="https://openrouter.ai/docs/api_reference/authentication" rel="nofollow noopener" target="_blank">авторизация и утечка ключа</a>, <a href="https://openrouter.ai/docs/guides/best-practices/capping-shared-agent-keys" rel="nofollow noopener" target="_blank">лимит на ключ</a>, <a href="https://openrouter.ai/docs/guides/overview/auth/security-settings" rel="nofollow noopener" target="_blank">настройки безопасности</a>, <a href="https://openrouter.ai/docs/api_reference/errors-and-debugging" rel="nofollow noopener" target="_blank">ошибки</a></li>
+          <li>OpenRouter, данные: <a href="https://openrouter.ai/docs/guides/privacy/data-collection" rel="nofollow noopener" target="_blank">что собирает сервис</a>, <a href="https://openrouter.ai/docs/guides/privacy/provider-logging" rel="nofollow noopener" target="_blank">что хранят провайдеры</a>, <a href="https://openrouter.ai/docs/guides/features/zdr" rel="nofollow noopener" target="_blank">Zero Data Retention</a>, <a href="https://openrouter.ai/privacy" rel="nofollow noopener" target="_blank">политика приватности от 2 декабря 2026 года</a></li>
+          <li>OpenRouter: <a href="https://openrouter.ai/terms" rel="nofollow noopener" target="_blank">условия использования от 31 августа 2026 года</a>, <a href="https://openrouter.ai/docs/guides/routing/provider-selection" rel="nofollow noopener" target="_blank">как выбирается провайдер</a></li>
+          <li>OpenAI: <a href="https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform" rel="nofollow noopener" target="_blank">оплата ChatGPT и API</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 28.12.2026, английские версии.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="openrouter-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/shedevrum-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Шедеврум: что это и как пользоваться нейросетью Яндекса</b></a>
+    <a class="rel" href="/blog/google-ai-studio-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Google AI Studio: что это и как пользоваться в 2026 году</b></a>
+    <a class="rel" href="/blog/kimi-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kimi: что это за нейросеть и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/deepseek-kak-polzovatsya-besplatno.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>DeepSeek: как пользоваться бесплатно и какие лимиты</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=openrouter-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=openrouter-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=openrouter-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и чем отличается от ChatGPT</a></li>
+    <li><a href="#komu" data-toc="komu">3. Кому нужен, а кому нет</a></li>
+    <li><a href="#nachat" data-toc="nachat">4. Как начать по шагам</a></li>
+    <li><a href="#besplatno" data-toc="besplatno">5. Что дают бесплатно</a></li>
+    <li><a href="#cena" data-toc="cena">6. Как считается цена и как пополнить</a></li>
+    <li><a href="#dannye" data-toc="dannye">7. Кто видит твои запросы</a></li>
+    <li><a href="#klyuch" data-toc="klyuch">8. Ключ: безопасность и ошибки</a></li>
+    <li><a href="#rossiya" data-toc="rossiya">9. OpenRouter в России</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

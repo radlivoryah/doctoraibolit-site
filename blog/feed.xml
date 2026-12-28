@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/shedevrum-kak-polzovatsya.png" type="image/png"/>
 </item>
 <item>
+<title>OpenRouter: что это и как пользоваться</title>
+<link>https://khairovmultiverse.com/blog/openrouter-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/openrouter-chto-eto.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>OpenRouter это сайт, где по одному аккаунту и одному ключу доступны нейросети разных компаний. Разбираем, кому он нужен, что дают бесплатно, как считается цена, как поставить ключу лимит расхода и кто видит твои запросы.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/openrouter-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>GigaChat 4 на своем компьютере: какой нужен и как запустить</title>
 <link>https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Единой нормы нет: у каждой видеокарты свой предел, у моделей NVIDIA из нашей таблицы он от 85 до 93 °C. Разбираем, что значат 75, 80 и 90 градусов, чем отличается hot spot, где посмотреть температуру и как ее снизить.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/temperatura-videokarty-norma.png" type="image/png"/>
-</item>
-<item>
-<title>Как перенести чаты и память из ChatGPT в Gemini</title>
-<link>https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/perenesti-chaty-iz-chatgpt-v-gemini.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Память переносят текстом через готовый запрос, историю чатов ZIP-архивом до 5 ГБ. Разбираем шаги по справке Google и OpenAI, что не переедет, что вычистить до загрузки, как удалить импорт и как обойтись без архива.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/perenesti-chaty-iz-chatgpt-v-gemini.png" type="image/png"/>
 </item>
 </channel>
 </rss>
