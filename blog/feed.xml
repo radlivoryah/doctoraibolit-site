@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Технологический сбор на электронику: что это и подорожают ли ноутбуки и смартфоны</title>
+<link>https://khairovmultiverse.com/blog/tehnologicheskiy-sbor-na-elektroniku.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/tehnologicheskiy-sbor-na-elektroniku.html</guid>
+<pubDate>Tue, 29 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Технологический сбор платят компании и ИП, которые ввозят или выпускают технику, а не покупатель: 500 или 992 ₽ за ноутбук, 250 или 496 ₽ за смартфон. Разбираем даты, список техники, посылки из-за рубежа и просьбы «доплатить техсбор».</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/tehnologicheskiy-sbor-na-elektroniku.png" type="image/png"/>
+</item>
 <item>
 <title>Шедеврум: что это и как пользоваться нейросетью Яндекса</title>
 <link>https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Nano Banana 3 это нейросеть Google для создания и правки картинок, вышла 8 декабря 2026 года. Что нового, где включить, сколько бесплатно, что с Россией, как писать запрос и где она ошибается.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/nano-banana-3-chto-umeet.png" type="image/png"/>
-</item>
-<item>
-<title>Kimi: что это за нейросеть и как ей пользоваться</title>
-<link>https://khairovmultiverse.com/blog/kimi-kak-polzovatsya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/kimi-kak-polzovatsya.html</guid>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Kimi это нейросеть-помощник китайской Moonshot AI, официальный сайт kimi.ai, есть русский язык. Разбираем первые шаги, презентации, бесплатный доступ и тарифы, можно ли скачать K3, что известно про Россию и личные данные.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/kimi-kak-polzovatsya.png" type="image/png"/>
 </item>
 </channel>
 </rss>
