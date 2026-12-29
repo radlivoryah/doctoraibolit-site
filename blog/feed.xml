@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/grok-chto-eto-kak-polzovatsya.png" type="image/png"/>
 </item>
 <item>
+<title>ComfyUI: что это, как установить и сделать первую картинку</title>
+<link>https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html</guid>
+<pubDate>Tue, 29 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>ComfyUI это бесплатная программа, которая запускает нейросети для картинок и видео на твоем компьютере, а управляют ею через схему из блоков. Какой компьютер нужен, что скачать, как сделать первую картинку по шаблону и чем опасны чужие узлы.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/comfyui-chto-eto-kak-ustanovit.png" type="image/png"/>
+</item>
+<item>
 <title>Шедеврум: что это и как пользоваться нейросетью Яндекса</title>
 <link>https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Заработать на ИИ-мультиках можно, но доход не гарантирован: платят за зрителей, заказ или продукт. Условия YouTube, VK Видео, Rutube и Дзена, права на героев, налог, реклама и формула, по которой считают свой доход.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/zarabotok-na-ii-multikah.png" type="image/png"/>
-</item>
-<item>
-<title>Верификация в Claude: зачем просят документ и что проверить</title>
-<link>https://khairovmultiverse.com/blog/verifikaciya-claude.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/verifikaciya-claude.html</guid>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Claude может попросить документ и селфи: проверка личности описана в официальной справке, данные собирает партнер Persona. Разбираем, какой документ подойдет, куда уйдет паспорт, как узнать подделку и что с Россией.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/verifikaciya-claude.png" type="image/png"/>
 </item>
 </channel>
 </rss>

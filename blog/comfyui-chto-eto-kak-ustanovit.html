@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ComfyUI: что это, как установить и сделать первую картинку</title>
+<meta name="description" content="ComfyUI это бесплатная программа, которая запускает нейросети для картинок и видео на твоем компьютере, а управляют ею через схему из блоков. Какой компьютер нужен, что скачать, как сделать первую картинку по шаблону и чем опасны чужие узлы." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-29" />
+<meta name="updated" content="2026-12-29" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html" />
+<meta property="og:title" content="ComfyUI без паники: установка и первая картинка" />
+<meta property="og:description" content="Desktop, portable или облако, какой нужен компьютер, где лежат модели и почему чужие узлы ставят с оглядкой." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/comfyui-chto-eto-kak-ustanovit.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:modified_time" content="2026-12-29" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/comfyui-chto-eto-kak-ustanovit.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html#article",
+   "headline": "ComfyUI: что это, как установить и сделать первую картинку",
+   "description": "ComfyUI это бесплатная программа, которая запускает нейросети для картинок и видео на твоем компьютере, а управляют ею через схему из блоков. Какой компьютер нужен, что скачать, как сделать первую картинку по шаблону и чем опасны чужие узлы.",
+   "image": "https://khairovmultiverse.com/blog/img/comfyui-chto-eto-kak-ustanovit.png",
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ComfyUI: что это, как установить и сделать первую картинку",
+     "item": "https://khairovmultiverse.com/blog/comfyui-chto-eto-kak-ustanovit.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Где скачать ComfyUI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Установщик Comfy Desktop лежит на comfy.org/download, portable-архивы на странице релизов репозитория Comfy-Org/ComfyUI на GitHub. Старый адрес comfyanonymous/ComfyUI теперь перенаправляет туда же."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить ComfyUI без видеокарты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, на процессоре, но очень медленно. В portable-сборке для NVIDIA есть файл run_cpu.bat в папке advanced. Другой путь: Comfy Cloud, где считает чужая видеокарта."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как установить ComfyUI Manager?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Desktop он уже есть. В portable и ручной установке сначала ставят его зависимости из файла manager_requirements.txt, потом запускают программу с параметром --enable-manager."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли ComfyUI без интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, если программа и модели уже скачаны, а все узлы схемы работают локально. Для этого есть параметр запуска --offline. Стороннее дополнение может ходить в сеть и без оплаты, проверяй его описание. Для новых моделей и обновлений интернет понадобится."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ComfyUI и Stable Diffusion это одно и то же?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Stable Diffusion это семейство моделей, а ComfyUI программа, которая их запускает. Кроме них она работает с Flux, Qwen Image, Z-Image и многими другими."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>6</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>22</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>82</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 29 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>ComfyUI: что это, как установить и сделать первую картинку</h1>
+        <p class="lede">Какой компьютер нужен, что скачать, как сделать первую картинку по готовому шаблону и почему с чужими узлами лучше не спешить.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/comfyui-chto-eto-kak-ustanovit.png" alt="ComfyUI: что это, как установить и сделать первую картинку, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-takoe">Что это и кому подойдет</a></li>
+  <li><a href="#trebovaniya">Какой нужен компьютер</a></li>
+  <li><a href="#varianty">Desktop, portable или облако</a></li>
+  <li><a href="#ustanovka">Установка по шагам</a></li>
+  <li><a href="#pervaya-kartinka">Первая картинка</a></li>
+  <li><a href="#manager">Manager и чужие узлы</a></li>
+  <li><a href="#platno">Бесплатно ли и что уходит наружу</a></li>
+  <li><a href="#oshibki">Частые ошибки</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>ComfyUI это бесплатная программа, в которой нейросети для картинок, видео и звука работают на твоем компьютере, а управляешь ты ими через схему из блоков. Новичку проще всего поставить Comfy Desktop: обычный установщик для Windows 10 и новее, Mac с чипом M1 и новее и Linux. Дальше открываешь готовый шаблон, программа сама предлагает скачать недостающие модели, ты пишешь запрос и нажимаешь Run. Видеокарта желательна, без нее генерация идет намного медленнее. Если нужна пара картинок в месяц, проще взять сайт.</p></div>
+
+        <p>Пугает она с первого взгляда: вместо строки «напиши, что нарисовать» на экране провода и коробочки. На деле для первой картинки собирать ничего не надо. Саму программу мы не ставили, шаги и требования взяты из официальной документации на 29 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Программа бесплатная, код открыт. Платные в ней облако (после пробных запусков) и Partner Nodes, узлы для чужих закрытых моделей.</li>
+          <li>Под каждую сборку программы нужно не меньше 4,85 ГБ свободного места. Модели отдельно: набор для первого шаблона весит около 20,7 ГБ.</li>
+          <li>Модели в комплект не входят, их докачивают отдельно, и у каждой своя лицензия.</li>
+          <li>Чужие узлы запускают код на твоем компьютере. Вредоносные однажды попали даже в официальный реестр.</li>
+          <li>С локальной моделью и встроенными локальными узлами картинки остаются у тебя. Облачные узлы отправляют запрос и изображения наружу, сторонние дополнения тоже могут ходить в сеть.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Узел (нода)</dt><dd>Блок схемы, который делает одно дело: загружает модель, принимает текст, сохраняет картинку.</dd>
+          <dt>Воркфлоу</dt><dd>Вся схема целиком, узлы и связи между ними. Ее можно сохранить и передать.</dd>
+          <dt>Шаблон</dt><dd>Готовый воркфлоу из библиотеки внутри программы.</dd>
+          <dt>Модель</dt><dd>Файл с весами нейросети, который и рисует. Программа без него пустая.</dd>
+          <dt>Видеопамять (VRAM)</dt><dd>Память видеокарты. От нее зависит, какие модели пойдут и как быстро.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что это и кому подойдет">ComfyUI: что это такое и чем отличается от сайта с нейросетью?</h2>
+        <p>Это программа-конструктор. На сайте ты пишешь фразу и получаешь результат, а что было посередине, не видно. Здесь середина открыта: один узел загружает модель, второй превращает текст в данные, третий рисует, четвертый сохраняет. Любой можно настроить или заменить, а потом прогнать ту же схему еще раз с другим текстом.</p>
+        <p>От готовых программ с одной формой и кнопкой она отличается тем же: больше свободы и больше мест, где можно запутаться. Хотя и тут есть послабление, раздел Apps, где схема спрятана за простой формой. Узел Save Image по умолчанию записывает в PNG всю схему, так что картинку можно перетащить в окно и увидеть, как она сделана. Учти это, когда отправляешь такой файл другим: вместе с ним уходит и твой запрос.</p>
+        <ul>
+          <li><b>ComfyUI подойдет</b>, если картинок нужно много, важен контроль над каждым шагом или файлы не должны уходить на чужой сервер.</li>
+          <li><b>Проще взять сайт</b>, если картинка нужна изредка, компьютер слабый или разбираться некогда. Варианты есть в обзоре <a href="/blog/neyroset-dlya-foto-besplatno.html">бесплатных нейросетей для фото</a>.</li>
+        </ul>
+
+        <h2 id="trebovaniya" data-short="Какой нужен компьютер">Какой компьютер нужен для ComfyUI?</h2>
+        <p>Для Comfy Desktop <a href="https://docs.comfy.org/installation/desktop/faq" rel="nofollow noopener" target="_blank">документация называет</a> минимум 8 ГБ оперативной памяти и советует 16. Видеокарта рекомендована, но не обязательна (исключение: Windows на ARM). Дальше все зависит от железа.</p>
+        <table>
+          <thead><tr><th>Что у тебя</th><th>Что говорит документация</th></tr></thead>
+          <tbody>
+            <tr><td>NVIDIA</td><td>Подходит Desktop. Для карт 10-й серии и старше есть отдельная portable-сборка</td></tr>
+            <tr><td>AMD на Windows</td><td>Desktop работает с картами от RDNA 2, это Radeon RX 6000 и новее. Для более старых советуют облако</td></tr>
+            <tr><td>Intel Arc</td><td>Portable-сборка для Intel или ручная установка</td></tr>
+            <tr><td>Mac</td><td>Apple Silicon, то есть M1 и новее, и macOS 13 или новее. Маки на Intel среди поддерживаемых не названы</td></tr>
+            <tr><td>Windows на ARM</td><td>Для работы на своем компьютере нужна видеокарта NVIDIA</td></tr>
+            <tr><td>Без видеокарты</td><td>Можно считать на процессоре. Документация называет это очень медленным, последним средством</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: <a href="https://docs.comfy.org/installation/system_requirements" rel="nofollow noopener" target="_blank">системные требования</a>, <a href="https://docs.comfy.org/troubleshooting/overview" rel="nofollow noopener" target="_blank">раздел о неполадках</a> и страницы установки ComfyUI, 29.12.2026.</p>
+        <p>С диском хитрее. На каждую сборку Desktop просят от 4,85 ГБ, а при сбоях установки на Windows советуют освободить хотя бы 15. И это без моделей: набор для шаблона Z-Image-Turbo весит около 20,7 ГБ, его облегченный вариант Int8 около 12,2 ГБ, файл старой Stable Diffusion 1.5 около 2,1 ГБ.</p>
+        <p>Про видеопамять разработчики пишут, что даже самые большие открытые модели у них запускаются на 4 ГБ видеопамяти и 8 ГБ оперативной. Это их слова, не независимый замер. Как объем памяти связан с размером модели, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=comfyui-chto-eto-kak-ustanovit" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=comfyui-chto-eto-kak-ustanovit" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="varianty" data-short="Desktop, portable или облако">Что выбрать: ComfyUI Desktop, portable, ручную установку или облако?</h2>
+        <p>Почти всем новичкам нужен Desktop, его же <a href="https://github.com/Comfy-Org/ComfyUI" rel="nofollow noopener" target="_blank">рекомендуют разработчики</a>. Остальное под конкретные случаи.</p>
+        <table>
+          <thead><tr><th>Вариант</th><th>Кому</th><th>Что учесть</th></tr></thead>
+          <tbody>
+            <tr><td>Desktop</td><td>Новичку на Windows, Mac с M1 и новее или Linux</td><td>Сам ставит окружение, обновляется, делает снимки состояния. Менеджер узлов уже внутри</td></tr>
+            <tr><td>Portable</td><td>Опытным на Windows и владельцам Intel Arc</td><td>Архив: распаковал и запустил файл .bat. За обновлениями следишь сам</td></tr>
+            <tr><td>Ручная</td><td>Тем, кто дружит с командной строкой</td><td>Нужны Git и Python, рекомендованы версии от 3.12 до 3.14</td></tr>
+            <tr><td>Comfy Cloud</td><td>Тем, у кого слабый компьютер</td><td>Работает в браузере, нужны интернет и аккаунт. После пробных запусков платно</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По документации ComfyUI и странице тарифов, 29.12.2026. Доступ к облаку и оплату из России мы не проверяли.</p>
+
+        <h2 id="ustanovka" data-short="Установка по шагам">Как установить ComfyUI на компьютер с Windows и на Mac?</h2>
+        <p>Скачивай установщик только с <a href="https://comfy.org/download" rel="nofollow noopener" target="_blank">comfy.org/download</a>, кнопка называется DOWNLOAD DESKTOP. Сайт сам определяет систему, а другой файл можно выбрать по стрелке All installers.</p>
+        <ol class="steps">
+          <li><b>Windows:</b> запусти скачанный .exe, пройди шаги и открой Comfy Desktop из меню «Пуск».</li>
+          <li><b>Mac:</b> открой .dmg, перетащи Comfy Desktop в папку Applications и запусти. При первом запуске macOS может показать предупреждение. Прочитай его целиком. Если система пишет о вредоносной программе или повреждении, останови установку и удали файл. Если она лишь просит подтвердить запуск программы, скачанной с comfy.org, документация предлагает раздел «Конфиденциальность и безопасность» в «Системных настройках» и кнопку Open Anyway («Все равно открыть»).</li>
+          <li>На экране настройки проверь найденную видеокарту, папку и размер загрузки. Для первого раза документация советует оставить то, что выбрала программа.</li>
+          <li>Отметь согласие с условиями. Галочки про анонимную статистику и бета-функции необязательны.</li>
+          <li>Нажми Install и дождись, пока на карточке сборки появится Running.</li>
+        </ol>
+        <p>В portable-варианте архив распаковывают 7-Zip и запускают <code>run_nvidia_gpu.bat</code>, <code>run_amd_gpu.bat</code> или <code>run_intel_gpu.bat</code>. Программа откроется в браузере по адресу <code>http://127.0.0.1:8188</code>, а черное окно закрывать нельзя, вместе с ним остановится и она.</p>
+
+        <h2 id="pervaya-kartinka" data-short="Первая картинка">Как сделать первую картинку в ComfyUI через шаблон?</h2>
+        <p>Возьмем шаблон Z-Image-Turbo: модель открытая, лицензия Apache 2.0, а в документации сказано, что она помещается в 16 ГБ видеопамяти. У версии Int8 файлы легче, но сколько видеопамяти ей нужно, документация не говорит. Файл старой Stable Diffusion 1.5 намного меньше, и <a href="/blog/stable-diffusion-na-pk-kak-ustanovit.html">отдельная инструкция</a>.</p>
+        <ol class="steps">
+          <li>Нажми Templates на боковой панели и найди Z-Image-Turbo: Text to Image.</li>
+          <li>В Desktop откроется список Template requirements: какие файлы нужны, сколько весят и в какую папку лягут. Нажми Download models &amp; open.</li>
+          <li>Дождись конца загрузки. Впиши запрос на английском: в описании шаблона названы английский и китайский, русского там нет.</li>
+          <li>Нажми Run или Ctrl+Enter, на Mac Cmd+Enter.</li>
+          <li>Готовая картинка появится в узле Save Image и на вкладке Assets, Generated.</li>
+        </ol>
+        <p>В portable и ручной установке файлы придется разложить самому внутри <code>ComfyUI/models</code>. Для обычной версии этого шаблона, не Int8, нужны три папки:</p>
+        <ul>
+          <li><code>diffusion_models</code>: сама модель, <code>z_image_turbo_bf16.safetensors</code>;</li>
+          <li><code>text_encoders</code>: файл <code>qwen_3_4b.safetensors</code>, он разбирает твой текст;</li>
+          <li><code>vae</code>: файл <code>ae.safetensors</code>, он собирает итоговое изображение.</li>
+        </ul>
+        <p>Готовые чекпойнты, вроде файла Stable Diffusion 1.5, кладут в <code>checkpoints</code>, а дополнения LoRA в <code>loras</code>. В Desktop папка общая для всех сборок: Menu, Desktop Settings, вкладка Storage, раздел Shared Models. После ручного копирования нажми R, чтобы программа перечитала папки.</p>
+        <p><b>Узел красный?</b> Открой View details. Если там Missing Models, не хватает файла: скачай его, положи в указанную папку и нажми Refresh. Если не хватает самого узла, причин две: устарела программа или автор схемы использовал чужое дополнение. Начни с обновления.</p>
+        <p>Как читать карточку модели и где там лицензия, есть в статье <a href="/blog/hugging-face-kak-polzovatsya.html">как пользоваться Hugging Face</a>. А почему Int8 легче обычной версии, объясняет разбор <a href="/blog/kvantovanie-modeli-chto-eto.html">про квантование</a>.</p>
+
+        <h2 id="manager" data-short="Manager и чужие узлы">Что такое ComfyUI Manager и чем опасны чужие узлы?</h2>
+        <p>Manager ставит, обновляет и отключает дополнения других авторов. Дополнение это программный код, и запускается он у тебя на компьютере. <a href="https://docs.comfy.org/installation/install_custom_node" rel="nofollow noopener" target="_blank">Документация предупреждает</a> прямо: непроверенный плагин может привести к взлому системы.</p>
+        <p>Такое уже было. В октябре 2025 года в официальный реестр загрузили наборы узлов с вредоносной программой под видом улучшения картинок, и до блокировки их скачали 790 раз, <a href="https://blog.comfy.org/p/upscaler-4k-malicious-node-pack-post" rel="nofollow noopener" target="_blank">рассказала сама Comfy Org</a>. А в декабре 2024 года <a href="https://blog.comfy.org/p/comfyui-statement-on-the-ultralytics-crypto-miner-situation" rel="nofollow noopener" target="_blank">скрытый майнер нашли</a> в библиотеке Ultralytics, от которой зависят некоторые популярные узлы. Он загружался на Mac и Linux, Windows не затронуло.</p>
+        <div class="callout callout-warn"><p>Не нажимай Install All в чужой схеме, пока не посмотрел, что именно она ставит. В Desktop оставь уровень защиты Standard: он не дает ставить узлы из незарегистрированных источников. Но реестр не гарантия, поэтому первые недели лучше обойтись встроенными узлами.</p></div>
+        <p>С моделями похожая история. Старые форматы на основе pickle, например многие .ckpt и .pt, <a href="https://huggingface.co/docs/hub/security-pickle" rel="nofollow noopener" target="_blank">могут выполнить код при открытии</a>. Формат safetensors создан, чтобы хранить веса безопасно, поэтому бери файлы .safetensors с официальных страниц моделей.</p>
+
+        <h2 id="platno" data-short="Бесплатно ли и что уходит наружу">ComfyUI бесплатно или платно, и куда уходят данные?</h2>
+        <p>Программа бесплатная, ядро под лицензией GPL-3.0. Лицензию на картинки и коммерческое использование смотри у каждой модели отдельно. Платят за две вещи: Comfy Cloud и Partner Nodes, узлы для закрытых моделей вроде Nano Banana. Облако после пробных запусков требует платного тарифа, а Partner Nodes списывают заранее купленные кредиты. Условия <a href="https://comfy.org/pricing/" rel="nofollow noopener" target="_blank">на странице тарифов</a>.</p>
+        <p>С данными граница та же. Если схема собрана из обычных узлов и локальных моделей, картинки считает твой компьютер, и ядро после загрузки моделей работает без интернета. <a href="https://docs.comfy.org/tutorials/partner-nodes/faq" rel="nofollow noopener" target="_blank">Partner Nodes отправляют</a> запросы и изображения сторонним компаниям, облако тоже считает не у тебя. Отключить платные узлы можно параметром запуска <code>--disable-partner-nodes</code>.</p>
+        <div class="hl-frame"><p><b>Для проб бери свои картинки, а чужие фото только с согласия человека. Снимки и документы пациентов в облачные узлы не отправляй, и для проб на своем компьютере их тоже не бери.</b></p></div>
+
+        <h2 id="oshibki" data-short="Частые ошибки">Почему ComfyUI выдает ошибку и что делать?</h2>
+        <table>
+          <thead><tr><th>Что видишь</th><th>Что советует документация</th></tr></thead>
+          <tbody>
+            <tr><td>CUDA out of memory, не хватило видеопамяти</td><td>Уменьшить размер картинки и число картинок за раз, закрыть лишние программы. Затем параметр <code>--lowvram</code>, если мало, то <code>--novram</code>. При включенном динамическом управлении памятью <code>--lowvram</code> не действует</td></tr>
+            <tr><td>Value not in list, модели нет в списке</td><td>Проверить папку и нажать R</td></tr>
+            <tr><td>Error while deserializing header</td><td>Файл мог скачаться с ошибкой: загрузить заново и проверить место на диске</td></tr>
+            <tr><td>После обновления сломались узлы</td><td>Запустить с <code>--disable-all-custom-nodes</code>. Если ошибка исчезла, виновато дополнение. В Desktop можно вернуть прежнее состояние на вкладке Snapshots</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: разделы документации о <a href="https://docs.comfy.org/troubleshooting/model-issues" rel="nofollow noopener" target="_blank">моделях</a>, <a href="https://docs.comfy.org/troubleshooting/custom-node-issues" rel="nofollow noopener" target="_blank">сторонних узлах</a> и <a href="https://docs.comfy.org/installation/desktop/usage/build-snapshots" rel="nofollow noopener" target="_blank">снимках</a>. Сами модели в снимок не входят.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что проверить перед установкой ComfyUI</h2>
+        <ul class="checklist">
+          <li>Система и видеокарта есть в таблице требований.</li>
+          <li>На диске хватает места и под программу, и под модели.</li>
+          <li>Установщик скачан с comfy.org.</li>
+          <li>Первая схема взята из встроенных шаблонов, без чужих узлов.</li>
+          <li>Модели в формате .safetensors, лицензия прочитана.</li>
+          <li>Понятно, какие узлы в схеме локальные, а какие отправляют данные наружу.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по документации ComfyUI, блогу Comfy Org и страницам Hugging Face на 29 декабря 2026 года. Программа обновляется часто, поэтому кнопки и требования перед установкой сверяй с официальными страницами.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Где скачать ComfyUI?</summary><p>Установщик Comfy Desktop лежит на comfy.org/download, portable-архивы на странице релизов репозитория Comfy-Org/ComfyUI на GitHub. Старый адрес comfyanonymous/ComfyUI теперь перенаправляет туда же.</p></details>
+        <details class="faq"><summary>Можно ли запустить ComfyUI без видеокарты?</summary><p>Да, на процессоре, но очень медленно. В portable-сборке для NVIDIA есть файл run_cpu.bat в папке advanced. Другой путь: Comfy Cloud, где считает чужая видеокарта.</p></details>
+        <details class="faq"><summary>Как установить ComfyUI Manager?</summary><p>В Desktop он уже есть. В portable и ручной установке сначала ставят его зависимости из файла manager_requirements.txt, потом запускают программу с параметром --enable-manager.</p></details>
+        <details class="faq"><summary>Работает ли ComfyUI без интернета?</summary><p>Да, если программа и модели уже скачаны, а все узлы схемы работают локально. Для этого есть параметр запуска --offline. Стороннее дополнение может ходить в сеть и без оплаты, проверяй его описание. Для новых моделей и обновлений интернет понадобится.</p></details>
+        <details class="faq"><summary>ComfyUI и Stable Diffusion это одно и то же?</summary><p>Нет. Stable Diffusion это семейство моделей, а ComfyUI программа, которая их запускает. Кроме них она работает с Flux, Qwen Image, Z-Image и многими другими.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://docs.comfy.org/installation/desktop/install" rel="nofollow noopener" target="_blank">ComfyUI: установка Comfy Desktop на Windows, Mac и Linux</a></li>
+          <li><a href="https://docs.comfy.org/interface/features/template" rel="nofollow noopener" target="_blank">ComfyUI: шаблоны и загрузка недостающих моделей</a></li>
+          <li><a href="https://docs.comfy.org/tutorials/image/z-image/z-image-turbo" rel="nofollow noopener" target="_blank">ComfyUI: шаблон Z-Image-Turbo, файлы и папки</a></li>
+          <li><a href="https://blog.comfy.org/p/upscaler-4k-malicious-node-pack-post" rel="nofollow noopener" target="_blank">Comfy Org: разбор случая с вредоносными узлами в реестре, 11 января 2026 года</a></li>
+          <li><a href="https://huggingface.co/Comfy-Org/z_image_turbo" rel="nofollow noopener" target="_blank">Hugging Face: файлы и лицензия Z-Image-Turbo для ComfyUI</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="comfyui-chto-eto-kak-ustanovit" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/stable-diffusion-na-pk-kak-ustanovit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер</b></a>
+    <a class="rel" href="/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/qwen-4-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Qwen 4: что это за нейросеть и какой компьютер нужен</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=comfyui-chto-eto-kak-ustanovit" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=comfyui-chto-eto-kak-ustanovit" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=comfyui-chto-eto-kak-ustanovit" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что это и кому подойдет</a></li>
+    <li><a href="#trebovaniya" data-toc="trebovaniya">3. Какой нужен компьютер</a></li>
+    <li><a href="#varianty" data-toc="varianty">4. Desktop, portable или облако</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">5. Установка по шагам</a></li>
+    <li><a href="#pervaya-kartinka" data-toc="pervaya-kartinka">6. Первая картинка</a></li>
+    <li><a href="#manager" data-toc="manager">7. Manager и чужие узлы</a></li>
+    <li><a href="#platno" data-toc="platno">8. Бесплатно ли и что уходит наружу</a></li>
+    <li><a href="#oshibki" data-toc="oshibki">9. Частые ошибки</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
