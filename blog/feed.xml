@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/lga-1954-chto-eto.png" type="image/png"/>
 </item>
 <item>
+<title>Grok: что это за нейросеть, как пользоваться и что доступно бесплатно</title>
+<link>https://khairovmultiverse.com/blog/grok-chto-eto-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/grok-chto-eto-kak-polzovatsya.html</guid>
+<pubDate>Tue, 29 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Grok это нейросеть-помощник компании Илона Маска, официальный сайт grok.com. Чат и картинки бесплатны с лимитом, видео только по подписке. Разбираем первые шаги, приложения, русский язык, Россию, приватность и спорные истории.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/grok-chto-eto-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>Шедеврум: что это и как пользоваться нейросетью Яндекса</title>
 <link>https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/shedevrum-kak-polzovatsya.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Claude может попросить документ и селфи: проверка личности описана в официальной справке, данные собирает партнер Persona. Разбираем, какой документ подойдет, куда уйдет паспорт, как узнать подделку и что с Россией.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/verifikaciya-claude.png" type="image/png"/>
-</item>
-<item>
-<title>Qwen 4: что это за нейросеть и какой компьютер нужен</title>
-<link>https://khairovmultiverse.com/blog/qwen-4-chto-eto.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/qwen-4-chto-eto.html</guid>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Qwen 4 это нейросеть Alibaba, которую можно скачать и запустить у себя. Что значит 35B-A3B, сколько памяти нужно, как поставить через Ollama или LM Studio, что с Россией и данными.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/qwen-4-chto-eto.png" type="image/png"/>
 </item>
 </channel>
 </rss>
