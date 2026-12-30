@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Контекстное окно нейросети: что это простыми словами и у какой оно больше</title>
+<meta name="description" content="Контекстное окно это весь текст, который нейросеть видит за один раз: переписка, файлы и ее ответ. Сравниваем окна ChatGPT, Claude, Gemini, DeepSeek, Kimi и GigaChat и разбираем, что делать, когда чат забывает начало." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-30" />
+<meta name="updated" content="2026-12-30" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html" />
+<meta property="og:title" content="Почему нейросеть забывает начало разговора" />
+<meta property="og:description" content="Что такое контекстное окно, сколько его дают в популярных чатах и как переехать в новый чат без потерь." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kontekstnoe-okno-neyroseti-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-30" />
+<meta property="article:modified_time" content="2026-12-30" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kontekstnoe-okno-neyroseti-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html#article",
+   "headline": "Контекстное окно нейросети: что это простыми словами и у какой оно больше",
+   "description": "Контекстное окно это весь текст, который нейросеть видит за один раз: переписка, файлы и ее ответ. Сравниваем окна ChatGPT, Claude, Gemini, DeepSeek, Kimi и GigaChat и разбираем, что делать, когда чат забывает начало.",
+   "image": "https://khairovmultiverse.com/blog/img/kontekstnoe-okno-neyroseti-chto-eto.png",
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Контекстное окно нейросети: что это простыми словами и у какой оно больше",
+     "item": "https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое окно контекста в нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это объем текста, который модель видит за один раз: сообщения, файлы, инструкции и ее собственный ответ. Измеряется в токенах. Что не поместилось или было сжато, модель может учесть не полностью."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какое контекстное окно у Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "У Fable 5.2, Opus 5.6, Sonnet 5.6 и Haiku 5.5 один миллион токенов, в чате это указано для платных планов. Если чат объединен с Cowork, у Sonnet 5.6 будет 500 тысяч. У части старых моделей 500 или 200 тысяч. Для бесплатного плана мы цифру не нашли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какое контекстное окно у DeepSeek (дипсик)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Один миллион токенов у deepseek-flash и deepseek-v4-pro по документации для разработчиков. В апреле 2026 года компания объявила, что миллион стал стандартом во всех ее официальных сервисах."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какое контекстное окно у Gemini?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В приложении 32 тысячи токенов без подписки, 128 тысяч на AI Plus и миллион на AI Pro и AI Ultra. У моделей Gemini 4 Carbon, Neon и Helium для разработчиков миллион, у голосовой модели «Gemini Live 1» окно 128 тысяч."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "У какой нейросети самое большое контекстное окно в бесплатной версии?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Больше всего заявляла DeepSeek: миллион токенов во всех официальных сервисах, но это объявление апреля 2026 года, свежего подтверждения для чата мы не нашли. У Gemini без подписки 32 тысячи, у ChatGPT Free в режиме Instant 27 тысяч. Для бесплатных Claude, Kimi и GigaChat точной цифры мы не нашли, поэтому это не рейтинг всех сервисов."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли увеличить контекстное окно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В чате размер задают модель и план: на платном окно может быть больше, а в Kimi с плана Pro длинный режим включают отдельно. В Ollama на своем компьютере размер меняют в настройках, если хватает памяти. Удаление старых сообщений помогает не везде: справка Kimi пишет, что у нее окно от этого не освобождается."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>8</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>90</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 30 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Контекстное окно нейросети: что это простыми словами и у какой оно больше</h1>
+        <p class="lede">Почему чат теряет начало длинного разговора, сколько текста помещается в популярные нейросети и как переехать в новый чат, не объясняя все заново.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kontekstnoe-okno-neyroseti-chto-eto.png" alt="Контекстное окно нейросети: что это простыми словами и у какой оно больше, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-takoe">Что такое контекстное окно</a></li>
+  <li><a href="#kogda-konchaetsya">Когда окно заполнено</a></li>
+  <li><a href="#samoe-bolshoe">У какой нейросети окно больше</a></li>
+  <li><a href="#bolshoe-ne-znachit">Почему большого окна мало</a></li>
+  <li><a href="#chto-delat">Как не терять нить</a></li>
+  <li><a href="#lokalnye">Окно у локальной модели</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Контекстное окно это предельный объем текста, который нейросеть видит, когда пишет ответ. Место в нем делят ваши сообщения, ее реплики, файлы, служебные инструкции и сам новый ответ. Меряют его в токенах, кусочках слов. Когда место кончается, сервис может сжать начало разговора, учесть не все или перестать читать новое. Среди проверенных нами моделей для разработчиков у GPT, Claude, Gemini 4, DeepSeek, Kimi и открытого GigaChat 4 окно около миллиона токенов. В самом чате его бывает намного меньше.</p></div>
+
+        <p>Представьте рабочий стол. Пока бумаг немного, все перед глазами. Потом вы приносите папку, еще одну, и первые листы приходится убирать или заменять короткой запиской. Начало длинной переписки теряется похожим образом. Цифры ниже собраны 30 декабря 2026 года с официальных страниц, сами модели для статьи мы не тестировали.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Место в окне делят вопрос, история чата, файлы, инструкции и ответ модели.</li>
+          <li>Окно модели для разработчиков и окно в чате на вашем плане могут отличаться в десятки раз.</li>
+          <li>Без подписки в Gemini дают 32 тысячи токенов, в ChatGPT в режиме Instant 27 тысяч.</li>
+          <li>Большое окно не гарантирует, что модель учтет каждую страницу.</li>
+          <li>Наш совет: новая тема, новый чат, а старый разговор переносите краткой сводкой.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Токен</dt><dd>Кусочек текста, которым считает модель: слово, часть слова, знак. Подробнее в статье <a href="/blog/limity-i-tokeny-neyroseti.html">про лимиты и токены</a>.</dd>
+          <dt>Контекст</dt><dd>Все, что лежит перед моделью в момент ответа.</dd>
+          <dt>Сжатие</dt><dd>Сервис заменяет старые сообщения их пересказом, чтобы освободить место.</dd>
+          <dt>Память между чатами</dt><dd>Отдельная функция: сервис хранит сведения о вас и подставляет их в новые разговоры.</dd>
+        </dl>
+
+        <h2 id="chto-takoe" data-short="Что такое контекстное окно">Что такое контекстное окно нейросети простыми словами?</h2>
+        <p>Это рабочая память на один разговор. Так ее называет и <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" rel="nofollow noopener" target="_blank">документация Anthropic</a>: в окно входит весь текст, к которому модель может обратиться при ответе, включая сам ответ. Google сравнивает окно с кратковременной памятью человека, у которой тоже есть предел.</p>
+        <p>Его легко спутать с тремя соседними вещами:</p>
+        <ul>
+          <li><b>Лимит сообщений.</b> Он про то, сколько можно работать с сервисом за период. Окно про то, сколько из одного разговора модель видит за раз.</li>
+          <li><b>Память между чатами.</b> ChatGPT и Claude могут запоминать сведения о вас и брать их в новый чат, если функция включена. OpenAI прямо <a href="https://help.openai.com/en/articles/8590148-memory-faq" rel="nofollow noopener" target="_blank">предупреждает</a>, что каждую деталь каждого разговора память не хранит.</li>
+          <li><b>Данные обучения.</b> Это тексты, на которых модель училась до встречи с вами. Как это устроено, рассказано в статье <a href="/blog/yazykovaya-model-chto-eto.html">про языковую модель</a>.</li>
+        </ul>
+
+        <h2 id="kogda-konchaetsya" data-short="Когда окно заполнено">Почему нейросеть забывает начало чата и что бывает, когда окно заполнено?</h2>
+        <p>Потому что начало либо уже не помещается целиком, либо заменено пересказом, либо затерялось среди остального. Единого правила у сервисов нет. Вот что нашлось в справках:</p>
+        <ul>
+          <li><b>Claude</b> сжимает. Когда разговор подходит к пределу, сервис пересказывает ранние сообщения и продолжает. Условие: в настройках <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow noopener" target="_blank">включено выполнение кода</a>. Но и тогда можно упереться в предел, например с очень большим первым сообщением. Документация для разработчиков упоминает и другой способ: чат может вытеснять самое старое первым.</li>
+          <li><b>Gemini</b> предупреждает о пропусках. Если превысить окно, ответ может <a href="https://support.google.com/gemini/answer/16275805" rel="nofollow noopener" target="_blank">учесть не все содержимое</a> или потерять связи и детали.</li>
+          <li><b>Kimi</b> останавливается. На пределе модель <a href="https://www.kimi.ai/ru/help/others/chat-issues" rel="nofollow noopener" target="_blank">больше не может считывать новое</a>. Удалять ранние сообщения бесполезно, окно от этого не освобождается, нужна новая беседа.</li>
+          <li><b>ChatGPT, DeepSeek и GigaChat:</b> на открытых нами страницах описания такого момента мы не нашли.</li>
+        </ul>
+        <p>Отсюда и знакомая сцена: вы в начале просили писать без канцелярита, а через час он вернулся. Возможно, вашей просьбы перед моделью уже нет или от нее осталась половина строчки в пересказе.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kontekstnoe-okno-neyroseti-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kontekstnoe-okno-neyroseti-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="samoe-bolshoe" data-short="У какой нейросети окно больше">У какой нейросети самое большое контекстное окно?</h2>
+        <p>Среди проверенных нами моделей явного победителя нет: у шести семейств заявлено около миллиона токенов. Разница между точными цифрами ничтожна: 1 050 000 у GPT-6.3 Astra и 1 048 576 у Gemini 4 и открытого GigaChat 4. У остальных компании пишут округленно, поэтому расставить их по местам нельзя. Для обычного человека важнее правая колонка.</p>
+        <table>
+          <thead><tr><th>Нейросеть</th><th>Окно модели для разработчиков</th><th>Окно в самом чате</th></tr></thead>
+          <tbody>
+            <tr><td>ChatGPT</td><td>1,05 млн: GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna</td><td>Instant: 27 тысяч на Free, 54 тысячи на Go и Plus, 128 тысяч на Pro. Reasoning: на Free «по-разному», 256 тысяч на Go и Plus, 400 тысяч на Pro</td></tr>
+            <tr><td>Claude</td><td>1 млн: Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5. У части старых моделей 200 тысяч</td><td>На платных планах у этих четырех 1 млн. Исключение: если чат объединен с Cowork, у Sonnet 5.6 500 тысяч. Для Free цифры не нашли</td></tr>
+            <tr><td>Gemini</td><td>1 млн: Gemini 4 Carbon, Neon и Helium. У голосовой модели «Gemini Live 1» окно 128 тысяч</td><td>32 тысячи без подписки, 128 тысяч на AI Plus, 1 млн на AI Pro и AI Ultra</td></tr>
+            <tr><td>DeepSeek</td><td>1 млн: deepseek-flash и deepseek-v4-pro</td><td>1 млн «во всех официальных сервисах», так компания объявила в апреле 2026 года</td></tr>
+            <tr><td>Kimi</td><td>1 млн: K3.2 Flash, K3.1 Pro, K3</td><td>До 1 млн с плана Pro, если включить Extra Long. Для остальных планов справка отсылает к интерфейсу</td></tr>
+            <tr><td>GigaChat</td><td>128 тысяч у GigaChat 2 Max в API. 1 048 576 у открытой GigaChat4-708B-A41B</td><td>Размер не нашли. Справка советует до 10 000 знаков в одном сообщении, это рекомендация, а не размер окна</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Размеры в токенах, проверено 30 декабря 2026 года. Источники: <a href="https://developers.openai.com/api/docs/models" rel="nofollow noopener" target="_blank">OpenAI</a> и <a href="https://chatgpt.com/pricing/" rel="nofollow noopener" target="_blank">планы ChatGPT</a>, <a href="https://platform.claude.com/docs/en/models/overview" rel="nofollow noopener" target="_blank">Anthropic</a> и <a href="https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans" rel="nofollow noopener" target="_blank">планы Claude</a>, <a href="https://ai.google.dev/gemini-api/docs/long-context" rel="nofollow noopener" target="_blank">Google</a>, <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow noopener" target="_blank">DeepSeek</a> и <a href="https://api-docs.deepseek.com/news/news260424" rel="nofollow noopener" target="_blank">его анонс</a>, <a href="https://platform.kimi.ai/docs/models" rel="nofollow noopener" target="_blank">Kimi</a>, <a href="https://developers.sber.ru/docs/ru/gigachat/models/gigachat-2-max" rel="nofollow noopener" target="_blank">Сбер</a> и <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B" rel="nofollow noopener" target="_blank">карточка GigaChat 4</a>. Корпоративные планы не включены. Не все эти сервисы официально работают в России.</p>
+        <p>А в бесплатной версии? В справках прямо указаны 32 тысячи у Gemini и 27 тысяч у ChatGPT Free в режиме Instant, причем на сам ввод, по оценке OpenAI, там остается около 12 страниц. DeepSeek в апреле 2026 года объявила о миллионе во всех своих сервисах, но свежего подтверждения именно для чата мы не нашли. Про работу с Kimi есть <a href="/blog/kimi-kak-polzovatsya.html">отдельный разбор</a>, про планы Claude <a href="/blog/claude-chto-eto-kak-polzovatsya.html">тоже</a>.</p>
+
+        <h3>Сколько это в страницах?</h3>
+        <p>Google пишет, что миллион токенов это до 1500 страниц текста, а Anthropic приравнивает 200 тысяч примерно к 500 страницам. Про русский язык обе справки ничего не уточняют, а токенов на нем может уйти больше. Наша грубая оценка: если на странице 300 русских слов, а тысяча слов занимает 2-3 тысячи токенов (ориентир взят из <a href="/blog/limity-i-tokeny-neyroseti.html">статьи про лимиты</a>, для токенизаторов OpenAI, у других моделей может быть иначе), то в 32 тысячи войдет примерно 35-50 страниц, в миллион 1100-1650. Реально меньше: место нужно еще истории, инструкциям и ответу.</p>
+
+        <h2 id="bolshoe-ne-znachit" data-short="Почему большого окна мало">Почему большое контекстное окно не спасает?</h2>
+        <p>Поместиться в окно и быть учтенным это разные вещи. Anthropic в своей документации пишет, что с ростом числа токенов точность и способность вспомнить нужное снижаются. Проверяли это и исследователи:</p>
+        <ul>
+          <li><b><a href="https://arxiv.org/abs/2307.03172" rel="nofollow noopener" target="_blank">Lost in the Middle</a>, 2023 год.</b> Моделям давали пачку документов и вопрос, ответ на который лежал в одном из них. Лучше всего модели нередко справлялись, когда нужное стояло в начале или в конце, а в середине результат заметно падал.</li>
+          <li><b><a href="https://arxiv.org/abs/2404.06654" rel="nofollow noopener" target="_blank">RULER</a>, 2024 год.</b> Из 17 моделей с заявленным окном от 32 тысяч токенов только половина держала приемлемый по меркам авторов результат на длине 32 тысячи. Задания были искусственные.</li>
+          <li><b><a href="https://www.trychroma.com/research/context-rot" rel="nofollow noopener" target="_blank">Context Rot</a>, июль 2025 года.</b> Компания Chroma проверила 18 моделей, среди них GPT-4.1, Claude 4 и Gemini 2.5. Чем длиннее был ввод, тем менее надежными становились ответы, даже на простых заданиях. Учтите, что Chroma сама делает платные инструменты поиска по данным.</li>
+        </ul>
+        <p>Модели с тех пор сменились, и переносить эти результаты на сегодняшние напрямую нельзя. Google, например, пишет, что ее модели извлекают нужное из большого текста с точностью до 99% во многих случаях, но оговаривается: когда искать надо сразу несколько сведений, точность уже не та.</p>
+        <div class="hl-frame"><p>Размер окна говорит, сколько текста влезет. Сколько из него модель учтет, он не обещает.</p></div>
+
+        <h2 id="chto-delat" data-short="Как не терять нить">Что делать, если нейросеть забывает разговор?</h2>
+        <p>Держать в чате только нужное, а важное вовремя переносить. Порядок наш, часть шагов совпадает с советами самих сервисов:</p>
+        <ol class="steps">
+          <li><b>Новая тема, новый чат.</b> Google советует то же для обычных чатов Gemini, чтобы экономить лимит.</li>
+          <li><b>Нужные страницы вместо всей книги.</b> Вопрос по главе? Дайте главу. Личные данные и документы пациентов в чат не загружайте.</li>
+          <li><b>Сначала документ, потом вопрос.</b> Anthropic и Google советуют ставить вопрос после длинного текста, Google с оговоркой «в большинстве случаев».</li>
+          <li><b>Повторите важное.</b> Срок, формат, запреты напишите еще раз рядом с новой просьбой, а не надейтесь на первое сообщение.</li>
+          <li><b>Попросите цитату и номер страницы.</b> Потом откройте документ и сверьте: и цитата, и номер могут оказаться выдуманными.</li>
+          <li><b>Переезжайте со сводкой.</b> Разговор разросся, а работа не закончена? Попросите сводку, проверьте ее и вставьте в новый чат. Такой переезд предлагает и справка Kimi.</li>
+        </ol>
+        <p>Заготовка для последнего шага наша, на моделях мы ее не прогоняли:</p>
+        <div class="callout callout-note"><p>«Сделай сводку этого разговора, чтобы я продолжил его в новом чате. Пиши по пунктам: 1) какая у нас цель; 2) что уже решили и почему; 3) точные цифры, сроки и формулировки, которые нельзя менять; 4) мои требования к стилю и формату; 5) что не подошло; 6) что осталось сделать и какой шаг следующий. Если начало разговора тебе не видно или ты в чем-то не уверен, так и напиши. Личные данные людей не включай. Ничего не додумывай».</p></div>
+        <p>Перед переносом прочитайте сводку и уберите все, по чему можно узнать человека. Просите ее заранее. Если начало уже выпало или сжалось, восстановить его дословно модель может и не суметь, тогда проще скопировать нужное из истории руками. А когда документов целая полка и вопросы к ним постоянные, присмотритесь к поиску по своим файлам: он описан в статье <a href="/blog/rag-chto-eto-prostymi-slovami.html">про RAG</a>.</p>
+
+        <h2 id="lokalnye" data-short="Окно у локальной модели">Что с контекстным окном у нейросети на своем компьютере?</h2>
+        <p>Там за длину окна платит ваша память: чем оно больше, тем больше памяти нужно модели. <a href="https://docs.ollama.com/context-length" rel="nofollow noopener" target="_blank">Ollama</a> по умолчанию выбирает размер по видеопамяти: меньше 24 ГиБ это 4 тысячи токенов, от 24 ГиБ и до 48 ГиБ 32 тысячи, 48 ГиБ и больше 256 тысяч. То есть модель может быть рассчитана на миллион, а запустится с четырьмя тысячами, и длинный текст в них не поместится.</p>
+        <p>Размер меняют ползунком в настройках приложения, но сперва проверьте, хватает ли видеопамяти. У облачных моделей Ollama правило другое: там по умолчанию стоит максимум. Как прикинуть железо, есть в статье <a href="/blog/videokarta-dlya-neyrosetey.html">про видеокарту для нейросетей</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: чтобы чат не терял начало</h2>
+        <ul class="checklist">
+          <li>Посмотрите окно именно своего плана в чате, а не рекордную цифру модели.</li>
+          <li>Одна тема, один чат.</li>
+          <li>Вместо всей книги загружайте нужные страницы, без личных данных.</li>
+          <li>Важные условия повторяйте рядом с новой просьбой.</li>
+          <li>Сводку просите до того, как чат начал путаться, и проверяйте глазами.</li>
+          <li>Цитаты и номера страниц сверяйте с документом.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Это справочный обзор по страницам, открытым 30 декабря 2026 года. Размеры окон, планы и модели меняются, сверяйте их у самого сервиса. Нейросеть ошибается и на коротком тексте, поэтому решения о здоровье, деньгах и праве принимайте со специалистом.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое окно контекста в нейросети?</summary><p>Это объем текста, который модель видит за один раз: сообщения, файлы, инструкции и ее собственный ответ. Измеряется в токенах. Что не поместилось или было сжато, модель может учесть не полностью.</p></details>
+        <details class="faq"><summary>Какое контекстное окно у Claude?</summary><p>У Fable 5.2, Opus 5.6, Sonnet 5.6 и Haiku 5.5 один миллион токенов, в чате это указано для платных планов. Если чат объединен с Cowork, у Sonnet 5.6 будет 500 тысяч. У части старых моделей 500 или 200 тысяч. Для бесплатного плана мы цифру не нашли.</p></details>
+        <details class="faq"><summary>Какое контекстное окно у DeepSeek (дипсик)?</summary><p>Один миллион токенов у deepseek-flash и deepseek-v4-pro по документации для разработчиков. В апреле 2026 года компания объявила, что миллион стал стандартом во всех ее официальных сервисах.</p></details>
+        <details class="faq"><summary>Какое контекстное окно у Gemini?</summary><p>В приложении 32 тысячи токенов без подписки, 128 тысяч на AI Plus и миллион на AI Pro и AI Ultra. У моделей Gemini 4 Carbon, Neon и Helium для разработчиков миллион, у голосовой модели «Gemini Live 1» окно 128 тысяч.</p></details>
+        <details class="faq"><summary>У какой нейросети самое большое контекстное окно в бесплатной версии?</summary><p>Больше всего заявляла DeepSeek: миллион токенов во всех официальных сервисах, но это объявление апреля 2026 года, свежего подтверждения для чата мы не нашли. У Gemini без подписки 32 тысячи, у ChatGPT Free в режиме Instant 27 тысяч. Для бесплатных Claude, Kimi и GigaChat точной цифры мы не нашли, поэтому это не рейтинг всех сервисов.</p></details>
+        <details class="faq"><summary>Можно ли увеличить контекстное окно?</summary><p>В чате размер задают модель и план: на платном окно может быть больше, а в Kimi с плана Pro длинный режим включают отдельно. В Ollama на своем компьютере размер меняют в настройках, если хватает памяти. Удаление старых сообщений помогает не везде: справка Kimi пишет, что у нее окно от этого не освобождается.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Anthropic: <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" rel="nofollow noopener" target="_blank">Context windows</a>; <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" rel="nofollow noopener" target="_blank">Prompting best practices</a>; <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow noopener" target="_blank">How do usage and length limits work?</a></li>
+          <li>Google: <a href="https://ai.google.dev/gemini-api/docs/long-context" rel="nofollow noopener" target="_blank">Long context</a>; <a href="https://support.google.com/gemini/answer/16275805" rel="nofollow noopener" target="_blank">Gemini Apps limits</a></li>
+          <li>OpenAI: <a href="https://developers.openai.com/api/docs/models" rel="nofollow noopener" target="_blank">Models</a>; <a href="https://chatgpt.com/pricing/" rel="nofollow noopener" target="_blank">ChatGPT Pricing</a>; <a href="https://help.openai.com/en/articles/8590148-memory-faq" rel="nofollow noopener" target="_blank">Memory in ChatGPT</a></li>
+          <li>Kimi: <a href="https://www.kimi.ai/ru/help/others/chat-issues" rel="nofollow noopener" target="_blank">проблемы с чатом</a>; <a href="https://www.kimi.ai/ru/help/others/model-mode-selection" rel="nofollow noopener" target="_blank">выбор модели и длины контекста</a>. Сбер: <a href="https://giga.chat/help/articles/faq" rel="nofollow noopener" target="_blank">вопросы о ГигаЧате</a></li>
+          <li>Исследования: <a href="https://arxiv.org/abs/2307.03172" rel="nofollow noopener" target="_blank">Liu et al., Lost in the Middle, 2023</a>; <a href="https://arxiv.org/abs/2404.06654" rel="nofollow noopener" target="_blank">Hsieh et al., RULER, 2024</a>; <a href="https://www.trychroma.com/research/context-rot" rel="nofollow noopener" target="_blank">Chroma, Context Rot, 2025</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kontekstnoe-okno-neyroseti-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/limity-i-tokeny-neyroseti.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Лимиты и токены в нейросетях простыми словами: почему ChatGPT и Claude «закончились»</b></a>
+    <a class="rel" href="/blog/rag-chto-eto-prostymi-slovami.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>RAG что это простыми словами: как нейросеть отвечает по вашим документам</b></a>
+    <a class="rel" href="/blog/kvantovanie-modeli-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Квантование модели нейросети: что это простыми словами</b></a>
+    <a class="rel" href="/blog/embeddingi-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 10 мин</span><b>Эмбеддинги: что это простыми словами и зачем они нейросетям</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kontekstnoe-okno-neyroseti-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kontekstnoe-okno-neyroseti-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kontekstnoe-okno-neyroseti-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-takoe" data-toc="chto-takoe">2. Что такое контекстное окно</a></li>
+    <li><a href="#kogda-konchaetsya" data-toc="kogda-konchaetsya">3. Когда окно заполнено</a></li>
+    <li><a href="#samoe-bolshoe" data-toc="samoe-bolshoe">4. У какой нейросети окно больше</a></li>
+    <li><a href="#bolshoe-ne-znachit" data-toc="bolshoe-ne-znachit">5. Почему большого окна мало</a></li>
+    <li><a href="#chto-delat" data-toc="chto-delat">6. Как не терять нить</a></li>
+    <li><a href="#lokalnye" data-toc="lokalnye">7. Окно у локальной модели</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

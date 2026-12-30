@@ -47,6 +47,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/lora-chto-eto-v-neyroseti.png" type="image/png"/>
 </item>
 <item>
+<title>Контекстное окно нейросети: что это простыми словами и у какой оно больше</title>
+<link>https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kontekstnoe-okno-neyroseti-chto-eto.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Контекстное окно это весь текст, который нейросеть видит за один раз: переписка, файлы и ее ответ. Сравниваем окна ChatGPT, Claude, Gemini, DeepSeek, Kimi и GigaChat и разбираем, что делать, когда чат забывает начало.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kontekstnoe-okno-neyroseti-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>ElevenLabs: что это за нейросеть, как пользоваться и что доступно бесплатно</title>
 <link>https://khairovmultiverse.com/blog/elevenlabs-chto-eto-kak-polzovatsya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/elevenlabs-chto-eto-kak-polzovatsya.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Агент Алисы AI сам переходит по сайтам, нажимает кнопки и заполняет формы в твоем Яндекс Браузере. Разбираем по документам Яндекса, как его включить, что будет после 15 января, где он ждет подтверждения и что ему не поручать.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/ii-agent-yandex-brauzer-deystvuy-na-saytah.png" type="image/png"/>
-</item>
-<item>
-<title>ЧатГПТ не открывается с КВН: почему так и что проверить</title>
-<link>https://khairovmultiverse.com/blog/chatgpt-ne-otkryvaetsya-kvn.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/chatgpt-ne-otkryvaetsya-kvn.html</guid>
-<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Причин четыре: страны нет в списке сервиса, у него сбой, ему не понравился общий адрес подключения или мешает браузер. Как отличить их по сообщению на экране, чем рискует аккаунт и что говорит закон.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/chatgpt-ne-otkryvaetsya-kvn.png" type="image/png"/>
 </item>
 </channel>
 </rss>
