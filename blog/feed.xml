@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Tue, 29 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Unsloth: что это за программа, как установить и чем отличается от LM Studio</title>
+<link>https://khairovmultiverse.com/blog/unsloth-chto-eto-kak-ustanovit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/unsloth-chto-eto-kak-ustanovit.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Unsloth это бесплатная программа, которая запускает и дообучает нейросети на вашем компьютере. Разбираем, чем Studio отличается от Desktop, какой нужен компьютер, как установить и когда хватит LM Studio.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/unsloth-chto-eto-kak-ustanovit.png" type="image/png"/>
+</item>
 <item>
 <title>Технологический сбор на электронику: что это и подорожают ли ноутбуки и смартфоны</title>
 <link>https://khairovmultiverse.com/blog/tehnologicheskiy-sbor-na-elektroniku.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Magenta RealTime 3 это открытая модель Google DeepMind: она слушает вашу игру и подыгрывает на ходу. Какой Mac нужен, как попробовать по шагам, что с задержкой, вокалом и правами на музыку.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/magenta-realtime-3-chto-umeet.png" type="image/png"/>
-</item>
-<item>
-<title>GLM-5.4: что это за нейросеть и как ей пользоваться</title>
-<link>https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/glm-5-4-chto-umeet.html</guid>
-<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>GLM-5.4 это нейросеть китайской Z.ai для сложных задач и кода. Где найти ее в чате, сколько стоит доступ, почему она не поместится в обычный ПК и что туда не загружать.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/glm-5-4-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>
