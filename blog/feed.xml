@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Wed, 30 Dec 2026 10:00:00 +0300</lastBuildDate>
 <item>
+<title>XMP и EXPO: что это в оперативной памяти и как включить в BIOS</title>
+<link>https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>XMP и EXPO это готовые профили разгона, записанные в саму память. Пока профиль выключен, она обычно работает на стандартной скорости. Как проверить свою, включить профиль на ASUS, MSI, Gigabyte и ASRock, что с гарантией и что делать, если компьютер не стартует.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/xmp-expo-chto-eto-kak-vklyuchit.png" type="image/png"/>
+</item>
+<item>
 <title>Unsloth: что это за программа, как установить и чем отличается от LM Studio</title>
 <link>https://khairovmultiverse.com/blog/unsloth-chto-eto-kak-ustanovit.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/unsloth-chto-eto-kak-ustanovit.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Российской картой официально оплачиваются российские нейросети, а ChatGPT, Claude и Google AI Pro Россию не поддерживают. Разбираем, что есть бесплатно, почему карта не проходит, чем опасны посредники и общие аккаунты и как отменить подписку.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/oplata-neyrosetey-iz-rossii.png" type="image/png"/>
-</item>
-<item>
-<title>Нейросеть для дизайна интерьера: как бесплатно примерить новый стиль комнаты по фото</title>
-<link>https://khairovmultiverse.com/blog/neyroset-dlya-dizayna-interera.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-dizayna-interera.html</guid>
-<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Нейросети в жизни</category>
-<description>Загрузите фото комнаты, попросите сменить стиль, цвет или мебель и получите картинку-идею. Размеры, проводку и смету она не заменит. Пять сервисов на русском, шаги, готовые запросы, проверка рулеткой и правила перепланировки.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-dizayna-interera.png" type="image/png"/>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>XMP и EXPO: что это в оперативной памяти и как включить в BIOS</title>
+<meta name="description" content="XMP и EXPO это готовые профили разгона, записанные в саму память. Пока профиль выключен, она обычно работает на стандартной скорости. Как проверить свою, включить профиль на ASUS, MSI, Gigabyte и ASRock, что с гарантией и что делать, если компьютер не стартует." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-30" />
+<meta name="updated" content="2026-12-30" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html" />
+<meta property="og:title" content="XMP и EXPO: почему память медленнее, чем на коробке" />
+<meta property="og:description" content="Как проверить скорость, включить профиль в BIOS и что делать, если компьютер после этого не стартует." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/xmp-expo-chto-eto-kak-vklyuchit.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-30" />
+<meta property="article:modified_time" content="2026-12-30" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/xmp-expo-chto-eto-kak-vklyuchit.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html#article",
+   "headline": "XMP и EXPO: что это в оперативной памяти и как включить в BIOS",
+   "description": "XMP и EXPO это готовые профили разгона, записанные в саму память. Пока профиль выключен, она обычно работает на стандартной скорости. Как проверить свою, включить профиль на ASUS, MSI, Gigabyte и ASRock, что с гарантией и что делать, если компьютер не стартует.",
+   "image": "https://khairovmultiverse.com/blog/img/xmp-expo-chto-eto-kak-vklyuchit.png",
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "XMP и EXPO: что это в оперативной памяти и как включить в BIOS",
+     "item": "https://khairovmultiverse.com/blog/xmp-expo-chto-eto-kak-vklyuchit.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое XMP в оперативной памяти?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это готовый профиль разгона, который придумала Intel. Он записан в модуль памяти и задает скорость, тайминги и напряжение. Пока профиль не включен в BIOS, память обычно работает на стандартной, более низкой скорости."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое A-XMP в BIOS MSI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Так MSI на платах для AMD называет загрузку профиля XMP. Пункт доступен, только если его поддерживают процессор, память и плата. Для памяти с EXPO там есть отдельный пункт EXPO."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A-XMP или EXPO, что лучше выбрать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если в памяти есть оба профиля, NZXT советует брать тот, что подходит платформе, то есть на плате AMD это EXPO. Если профилей несколько под номерами, советуют начинать с первого."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли включать XMP профиль?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это не обязательно: без него память работает на стандартной скорости. Включать есть смысл, если нужна скорость с коробки и вы согласны с риском нестабильности и условиями гарантии. На рабочем компьютере мы бы оставили как есть."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как включить XMP профиль на ноутбуке?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Начните с руководства к своей модели: единого правила для ноутбуков мы в открытых официальных источниках не нашли. Если пункта в BIOS нет, обходные способы искать не советуем."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли использовать память с XMP на плате AMD?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На многих платах для этого есть свой пункт: у ASUS он называется DOCP, у MSI A-XMP. Заявленную скорость это не гарантирует. Сверьте комплект со списком совместимости платы."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>8</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>87</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 30 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>XMP и EXPO: что это в оперативной памяти и как включить в BIOS</h1>
+        <p class="lede">На коробке 6000, в Windows 4800, и кажется, что обманули. Скорее всего, нет: быстрый режим лежит в самой памяти и ждет, пока его включат. Как это сделать и чем вы при этом рискуете.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/xmp-expo-chto-eto-kak-vklyuchit.png" alt="XMP и EXPO: что это в оперативной памяти и как включить в BIOS, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#pochemu">Почему скорость ниже, чем на коробке</a></li>
+  <li><a href="#raznica">XMP и EXPO: в чем разница</a></li>
+  <li><a href="#vklyuchit">Как включить в BIOS</a></li>
+  <li><a href="#chto-daet">Что это даст играм и нейросетям</a></li>
+  <li><a href="#garantiya">Риски и гарантия</a></li>
+  <li><a href="#ne-vklyuchaetsya">Если компьютер не стартует</a></li>
+  <li><a href="#raznye-komplekty">Два разных комплекта</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>XMP и EXPO это готовые профили разгона, которые производитель записал в саму оперативную память. XMP придумала Intel, EXPO придумала AMD. Пока профиль выключен, память обычно работает на стандартной скорости, поэтому в Windows и видно меньшее число, чем на коробке. Включают профиль в BIOS: зайти клавишей Delete или F2, выбрать XMP, EXPO, DOCP или A-XMP, сохранить по F10. Но это разгон: стабильность производители не гарантируют, а у AMD и Intel есть оговорки о гарантии.</p></div>
+
+        <p>Скорость на упаковке обычно указана для профиля. Потянут ли ее именно ваши память, плата и процессор вместе, заранее неизвестно, поэтому первый запуск идет на осторожных настройках. Сами мы профили не включали и скорость не измеряли: все ниже взято из руководств и справки производителей, а позиция Intel об обычном XMP из публикации PCWorld. Проверено 30 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Если скорость в Windows ниже, чем на коробке, первым делом проверьте, включен ли профиль.</li>
+          <li>Текущая скорость видна в Диспетчере задач: «Производительность», затем «Память».</li>
+          <li>На некоторых платах AMD работает профиль XMP, а на некоторых платах Intel профиль EXPO. Зависит от модели.</li>
+          <li>AMD пишет, что работа вне ее характеристик лишает гарантии AMD. Представитель Intel в 2021 году тоже назвал XMP разгоном. Отдельные условия гарантии есть у профиля 200S Boost.</li>
+          <li>Компьютер не стартует после включения? С четырьмя модулями сначала подождите несколько минут. Потом отключают профиль, а если в BIOS не войти, сбрасывают настройки по инструкции к плате.</li>
+          <li>Смешивать разные комплекты памяти G.Skill и ASUS не советуют.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>JEDEC</dt><dd>Стандарт памяти. На его настройках модули запускаются по умолчанию: совместимость здесь важнее скорости.</dd>
+          <dt>XMP</dt><dd>Extreme Memory Profile, профиль от Intel, появился в 2007 году.</dd>
+          <dt>EXPO</dt><dd>Extended Profiles for Overclocking, профиль от AMD, появился в 2022 году. Сделан для Ryzen на сокете AM5 и DDR5.</dd>
+          <dt>DOCP и A-XMP</dt><dd>Названия в BIOS у ASUS и MSI. Их можно увидеть, когда профиль памяти «чужой» для платформы.</dd>
+          <dt>QVL</dt><dd>Список памяти, которую проверили с конкретной платой.</dd>
+        </dl>
+
+        <h2 id="pochemu" data-short="Почему скорость ниже, чем на коробке">Почему оперативная память работает на меньшей частоте, чем должна?</h2>
+        <p>Потому что по умолчанию она стартует на <a href="https://www.corsair.com/us/en/explorer/diy-builder/memory/how-to-enable-xmpexpo-in-bios/" rel="nofollow noopener" target="_blank">безопасных настройках JEDEC</a>, как объясняет Corsair. Большая цифра на коробке обычно относится к профилю, а его нужно включить. G.Skill на вопрос, почему комплект <a href="https://www.gskill.com/faq/1502180912/DRAM-Memory" rel="nofollow noopener" target="_blank">работает только как DDR4-2133, DDR4-2400 или DDR5-4800</a>, отвечает так же: проверьте XMP, EXPO, DOCP или A-XMP в BIOS. У DDR5 стандартная скорость, по данным сборщика компьютеров NZXT, <a href="https://support.nzxt.com/hc/en-us/articles/44531476313115-Why-is-my-RAM-speed-lower-than-expected" rel="nofollow noopener" target="_blank">обычно 4800, 5200 или 5600 МТ/с</a>.</p>
+        <p>Свою скорость смотрят так:</p>
+        <ol class="steps">
+          <li>Нажмите Ctrl+Shift+Esc, откроется Диспетчер задач.</li>
+          <li>Откройте «Производительность», затем «Память».</li>
+          <li>Сравните скорость с числом на упаковке. Для DDR5-6000 это 6000.</li>
+        </ol>
+        <p>Рядом с числом может стоять МГц или МТ/с. В мае 2024 года Microsoft <a href="https://blogs.windows.com/windows-insider/2024/05/03/announcing-windows-11-insider-preview-build-22635-3570-beta-channel/" rel="nofollow noopener" target="_blank">заменила МГц на МТ/с</a> в тестовой сборке Windows 11, так что подпись может зависеть от версии. Точнее МТ/с, миллионы передач в секунду: DDR передает данные дважды за такт. Поэтому программа CPU-Z показывает рабочую частоту вдвое меньше: если DDR5-6000 действительно работает на 6000 МТ/с, там будет около 3000 МГц. А параметры профиля из памяти программа может показать, даже если он выключен. Где искать точную модель платы, рассказано в статье <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">про характеристики компьютера</a>.</p>
+
+        <h2 id="raznica" data-short="XMP и EXPO: в чем разница">XMP и EXPO: в чем разница и подойдет ли чужой профиль?</h2>
+        <p>Оба одной настройкой ставят скорость, тайминги и напряжение, которые записал производитель памяти. Разница в том, под чью платформу профиль готовили. Но жесткой границы нет, вот что пишет ASUS о своих платах:</p>
+        <table>
+          <thead><tr><th>Плата ASUS</th><th>Память с XMP</th><th>Память с EXPO</th></tr></thead>
+          <tbody>
+            <tr><td>Intel, 600-я серия и новее</td><td>пункт XMP</td><td>пункт DOCP</td></tr>
+            <tr><td>Intel, до 600-й серии</td><td>пункт XMP</td><td>неприменимо</td></tr>
+            <tr><td>AMD, AM5 и новее</td><td>пункт DOCP</td><td>пункт EXPO</td></tr>
+            <tr><td>AMD, до AM5</td><td>пункт DOCP</td><td>неприменимо</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: <a href="https://www.asus.com/support/faq/1042256/" rel="nofollow noopener" target="_blank">ASUS, настройка XMP, EXPO и DOCP</a>. На конкретной плате и версии BIOS может быть иначе, у других марок названия свои.</p>
+        <p>У MSI на платах AMD для памяти с XMP есть пункт A-XMP. Но пункт в меню еще не обещает, что скорость с коробки заработает: по словам ASUS, предел зависит от памяти, платы и процессора вместе. Если комплект только выбираете, мы бы брали профиль под свою платформу и искали модель в QVL платы. А какое поколение памяти вообще подойдет, разобрано в статье <a href="/blog/ddr4-ili-ddr5-chto-vybrat.html">DDR4 или DDR5</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=xmp-expo-chto-eto-kak-vklyuchit" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=xmp-expo-chto-eto-kak-vklyuchit" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="vklyuchit" data-short="Как включить в BIOS">Как включить XMP или EXPO в BIOS на ASUS, MSI, Gigabyte и ASRock?</h2>
+        <p>Порядок у всех похож, отличаются клавиши и названия. Сначала подготовка, это наш совет: сохраните важные файлы на другой диск и найдите ключ восстановления BitLocker. Шифрование могло включиться без вас: Microsoft пишет, что так бывает <a href="https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df" rel="nofollow noopener" target="_blank">при первом входе с учетной записью Microsoft</a>. Профиля памяти в ее <a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/recovery-overview" rel="nofollow noopener" target="_blank">примерах причин для запроса ключа</a> нет, зато обновление BIOS есть. А потерянный ключ <a href="https://support.microsoft.com/en-us/windows/find-your-bitlocker-recovery-key-6b71ad27-0b89-ea08-f143-056f5ab347d6" rel="nofollow noopener" target="_blank">поддержка Microsoft не восстановит</a>.</p>
+        <ol class="steps">
+          <li>Перезагрузите компьютер и сразу нажимайте Delete, на части плат F2.</li>
+          <li>Найдите профиль памяти. Он бывает уже на первом, упрощенном экране.</li>
+          <li>Выберите профиль. Если их несколько под номерами, Corsair и NZXT советуют начинать с первого.</li>
+          <li>Нажмите F10 и подтвердите сохранение. Компьютер перезагрузится.</li>
+          <li>Снова проверьте скорость в Диспетчере задач.</li>
+        </ol>
+        <table>
+          <thead><tr><th>Плата</th><th>Подробный режим</th><th>Где искать профиль</th></tr></thead>
+          <tbody>
+            <tr><td>ASUS</td><td>F7</td><td>Ai Tweaker, пункт Ai Overclock Tuner: XMP I, EXPO I или DOCP. На части плат раздел называется Extreme Tweaker</td></tr>
+            <tr><td>MSI</td><td>F7</td><td>Прямо в EZ Mode: A-XMP/EXPO Profile на AMD 800, XMP/iEXPO Profile на Intel 800. Есть и в подробном режиме, в меню разгона</td></tr>
+            <tr><td>Gigabyte</td><td>F2</td><td>Tweaker: XMP/EXPO Profile на AMD X670/B650, Extreme Memory Profile (X.M.P.) на Intel 700</td></tr>
+            <tr><td>ASRock, AMD B850</td><td>F6</td><td>OC Tweaker, DRAM Profile Configuration, DRAM Profile Setting</td></tr>
+            <tr><td>ASRock, Intel B860</td><td>F6</td><td>OC Tweaker, раздел DRAM Configuration: Load XMP Setting или Load EXPO Setting</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По руководствам <a href="https://www.asus.com/support/faq/1042256/" rel="nofollow noopener" target="_blank">ASUS</a>, MSI (<a href="https://download-2.msi.com/archive/mnu_exe/mb/AMDAM5800BIOS_English.pdf" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://download-2.msi.com/archive/mnu_exe/mb/Intel800BIOS_English.pdf" rel="nofollow noopener" target="_blank">Intel</a>), Gigabyte (<a href="https://download.gigabyte.com/FileList/Manual/mb_manual_amd600series-bios_e_261019.pdf" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://download.gigabyte.com/FileList/Manual/mb_manual_intel700-X-bios_e.pdf" rel="nofollow noopener" target="_blank">Intel</a>), ASRock (<a href="https://download.asrock.com/Manual/Software/AMD%20B850/Software_BIOS%20Setup%20Guide_English.pdf" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://download.asrock.com/Manual/Software/Intel%20B860/Software_BIOS%20Setup%20Guide_English.pdf" rel="nofollow noopener" target="_blank">Intel</a>) и инструкции <a href="https://www.gskill.com/community/1584933243/1646893264/How-to-Enable-XMP-EXPO-for-DDR4-DDR5" rel="nofollow noopener" target="_blank">G.Skill</a>. На других сериях и версиях BIOS пункты могут отличаться.</p>
+        <p>Пункта нет или он неактивен? У MSI он доступен, только если профиль поддерживают плата, память и процессор. У Gigabyte на AMD X670/B650 для выбора должна стоять память с XMP или EXPO. Напряжение и тайминги руками не трогайте: профиль ставит их сам.</p>
+        <div class="callout callout-note"><p>С ноутбуками общего ответа у нас нет. G.Skill пишет, что поддержка профиля зависит от модели платы, а открытой официальной страницы про ноутбуки в целом мы не нашли. Если в руководстве к вашей модели XMP или EXPO не упомянуты, мы бы не покупали память в расчете на скорость профиля.</p></div>
+
+        <h2 id="chto-daet" data-short="Что это даст играм и нейросетям">Стоит ли включать XMP: что это даст играм и нейросетям?</h2>
+        <p>В играх прибавка возможна, но не везде. NZXT в одной инструкции называет <a href="https://support.nzxt.com/hc/en-us/articles/43548922919195" rel="nofollow noopener" target="_blank">4-10% к среднему числу кадров</a>, в зависимости от игры и настроек. В другой оговаривается, что <a href="https://support.nzxt.com/hc/en-us/articles/43552644516123" rel="nofollow noopener" target="_blank">общий FPS может и не вырасти</a>, но самые медленные кадры могут подтянуться. NZXT продает компьютеры и условий теста не приводит, так что на свою систему эти проценты не переносите.</p>
+        <p>С нейросетями еще осторожнее. AMD в разборе про LM Studio пишет, что языковые модели <a href="https://www.amd.com/en/blogs/2024/accelerating-llama-cpp-performance-in-consumer-llm.html" rel="nofollow noopener" target="_blank">очень чувствительны к скорости памяти</a>. Мы бы ждали пользы прежде всего там, где модель считает процессор из оперативной памяти, но это наш вывод: замеров с профилем и без него в разборе нет. И объема профиль не добавит. Если модель не помещается, начните со статьи <a href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html">сколько оперативной памяти нужно</a>.</p>
+
+        <h2 id="garantiya" data-short="Риски и гарантия">Чем рискуете и что будет с гарантией?</h2>
+        <p>Вылетами, зависаниями или компьютером, который не загрузился. NZXT объясняет, что растет нагрузка на память и на контроллер памяти в процессоре. AMD среди возможных последствий разгона называет и повреждение железа, и потерю данных.</p>
+        <p>О гарантии AMD пишет жестко: разгон процессора и памяти за пределы ее опубликованных характеристик <a href="https://www.amd.com/en/products/processors/technologies/expo.html" rel="nofollow noopener" target="_blank">«will void any applicable AMD product warranty»</a>, то есть лишает гарантии AMD, даже если он включен ее собственными средствами. Там же сказано, что это может затронуть и гарантию сборщика или продавца. Это позиция AMD, а условия продавца уточните у него самого.</p>
+        <p>Страницы Intel об XMP у нас не открылись. Изданию PCWorld представитель компании в 2021 году сказал: <a href="https://www.pcworld.com/article/3611674/why-xmp-and-memory-overclocking-are-ok-even-if-they-void-your-warranty.html" rel="nofollow noopener" target="_blank">«XMP is classified as overclocking»</a>, XMP считается разгоном, а разгон гарантия не покрывает. Особый случай: отдельный профиль <a href="https://game.intel.com/stories/200s-boost-overclocking-profile/" rel="nofollow noopener" target="_blank">200S Boost</a> для процессоров Core Ultra 200S с индексом K и 200S Plus, с подходящей памятью XMP и платой Z890. Гарантию Intel на коробочный процессор он не отменяет. К обычному XMP это не относится.</p>
+        <div class="hl-frame"><p><b>Профиль включается одним пунктом, но для производителя процессора это все равно разгон.</b></p></div>
+        <p>Условия своей гарантии прочитайте до включения. Компьютер куплен готовым? Спросите продавца.</p>
+
+        <h2 id="ne-vklyuchaetsya" data-short="Если компьютер не стартует">Что делать, если после включения XMP компьютер не включается или вылетает?</h2>
+        <p>Вернуть стандартные настройки. Если в BIOS попасть можно, выключите профиль или загрузите значения по умолчанию: F5 у ASUS, F6 у MSI, F9 у ASRock, а у Gigabyte F7, но только для открытого раздела. Если экран черный, а модулей четыре, сначала подождите: NZXT предупреждает, что с профилем первый запуск такой системы может длиться 2-6 минут.</p>
+        <p>Не помогло? Тогда сбрасывают настройки BIOS, это называется Clear CMOS. Способ зависит от платы, поэтому откройте руководство именно к своей. Схема <a href="https://www.asus.com/support/faq/1040820/" rel="nofollow noopener" target="_blank">у ASUS</a> такая:</p>
+        <ol class="steps">
+          <li>Выключите компьютер и отсоедините шнур питания.</li>
+          <li>Найдите в руководстве кнопку Clear CMOS или контакты CLRTC. Кнопку держат примерно 5-10 секунд, контакты на столько же замыкают.</li>
+          <li>Подключите питание, включите компьютер, зайдите в BIOS и загрузите настройки по умолчанию.</li>
+        </ol>
+        <p>Не готовы лезть в корпус? Отдайте мастеру. В этой памяти ASUS хранит дату, время, пароль и настройки BIOS, так что после сброса проверьте их заново. Что именно сбросится на вашей плате, написано в ее руководстве.</p>
+        <p>Дальше <a href="https://www.gskill.com/community/1584933243/1646893264/How-to-Enable-XMP-EXPO-for-DDR4-DDR5" rel="nofollow noopener" target="_blank">G.Skill советует</a> проверить, в тех ли слотах стоят модули, свежий ли BIOS, есть ли плата в списке совместимости комплекта и работает ли память без профиля. С обновлением BIOS аккуратно: Gigabyte называет его потенциально рискованным и, если проблем нет, обновлять не советует. Стабильности так и нет? Мы бы остались на стандартной скорости. Подбирать частоту вручную ради цифры с коробки не советуем.</p>
+        <p>Проверить память можно средством диагностики памяти Windows: наберите в поиске меню «Пуск» mdsched.exe, нажмите Enter и выберите перезагрузку. Описание Microsoft <a href="https://technet.microsoft.com/magazine/ff700221.aspx" rel="nofollow noopener" target="_blank">сделано еще для Windows 7</a>, в новых версиях экран может отличаться. Второй вариант, MemTest86 с сайта memtest86.com, запускается с флешки, есть бесплатная версия. Тест без ошибок не обещает, что сбоев не будет, так что копии важных файлов держите. А если ошибки идут и на стандартной скорости, G.Skill подозревает уже сам комплект. Тогда к продавцу.</p>
+
+        <h2 id="raznye-komplekty" data-short="Два разных комплекта">Можно ли включить профиль на двух разных комплектах памяти?</h2>
+        <p>Рассчитывать на это не стоит. G.Skill <a href="https://www.gskill.com/faq/1502180912/DRAM-Memory" rel="nofollow noopener" target="_blank">не рекомендует смешивать комплекты</a> независимо от марки и модели, даже два одинаковых: вместе их не проверяли, компьютер может не загрузиться или не взять заявленную скорость. ASUS тоже против. А NZXT при проблемах с четырьмя модулями советует профиль не включать. Мы бы брали один комплект нужного объема.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как включить XMP или EXPO</h2>
+        <ul class="checklist">
+          <li>Посмотрели скорость в Диспетчере задач и сравнили с упаковкой.</li>
+          <li>Знаете точную модель платы и открыли ее руководство.</li>
+          <li>Проверили, есть ли ваш комплект в списке совместимости.</li>
+          <li>Прочитали условия гарантии на процессор, память и компьютер.</li>
+          <li>Сохранили важные файлы и нашли ключ BitLocker, если диск зашифрован.</li>
+          <li>Знаете, как на вашей плате сбросить настройки BIOS.</li>
+          <li>Меняете только профиль, без ручных напряжений и таймингов.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по страницам и руководствам производителей и публикации PCWorld на 30 декабря 2026 года, сами мы эти настройки не проверяли. Если инструкция к вашей модели говорит другое, верьте ей.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое XMP в оперативной памяти?</summary><p>Это готовый профиль разгона, который придумала Intel. Он записан в модуль памяти и задает скорость, тайминги и напряжение. Пока профиль не включен в BIOS, память обычно работает на стандартной, более низкой скорости.</p></details>
+        <details class="faq"><summary>Что такое A-XMP в BIOS MSI?</summary><p>Так MSI на платах для AMD называет загрузку профиля XMP. Пункт доступен, только если его поддерживают процессор, память и плата. Для памяти с EXPO там есть отдельный пункт EXPO.</p></details>
+        <details class="faq"><summary>A-XMP или EXPO, что лучше выбрать?</summary><p>Если в памяти есть оба профиля, NZXT советует брать тот, что подходит платформе, то есть на плате AMD это EXPO. Если профилей несколько под номерами, советуют начинать с первого.</p></details>
+        <details class="faq"><summary>Нужно ли включать XMP профиль?</summary><p>Это не обязательно: без него память работает на стандартной скорости. Включать есть смысл, если нужна скорость с коробки и вы согласны с риском нестабильности и условиями гарантии. На рабочем компьютере мы бы оставили как есть.</p></details>
+        <details class="faq"><summary>Как включить XMP профиль на ноутбуке?</summary><p>Начните с руководства к своей модели: единого правила для ноутбуков мы в открытых официальных источниках не нашли. Если пункта в BIOS нет, обходные способы искать не советуем.</p></details>
+        <details class="faq"><summary>Можно ли использовать память с XMP на плате AMD?</summary><p>На многих платах для этого есть свой пункт: у ASUS он называется DOCP, у MSI A-XMP. Заявленную скорость это не гарантирует. Сверьте комплект со списком совместимости платы.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.gskill.com/community/1584933243/1646893264/How-to-Enable-XMP-EXPO-for-DDR4-DDR5" rel="nofollow noopener" target="_blank">G.Skill: как включить XMP и EXPO, сброс BIOS и что проверить при черном экране</a></li>
+          <li><a href="https://www.asus.com/support/faq/1042256/" rel="nofollow noopener" target="_blank">ASUS: настройка XMP, EXPO и DOCP в BIOS</a></li>
+          <li><a href="https://www.amd.com/en/products/processors/technologies/expo.html" rel="nofollow noopener" target="_blank">AMD: технология EXPO и предупреждение о гарантии</a></li>
+          <li><a href="https://game.intel.com/stories/200s-boost-overclocking-profile/" rel="nofollow noopener" target="_blank">Intel: профиль 200S Boost, условия и гарантия</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/recovery-overview" rel="nofollow noopener" target="_blank">Microsoft: когда BitLocker просит ключ восстановления</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="xmp-expo-chto-eto-kak-vklyuchit" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/ufs-pamyat-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Память UFS что это: как она влияет на нейросети в смартфоне</b></a>
+    <a class="rel" href="/blog/hugging-face-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Hugging Face: что это и как пользоваться нейросетями с сайта</b></a>
+    <a class="rel" href="/blog/besplatnaya-neyroset-dlya-video-trebovaniya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Бесплатная нейросеть для видео: что на самом деле нужно от компьютера</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=xmp-expo-chto-eto-kak-vklyuchit" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=xmp-expo-chto-eto-kak-vklyuchit" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=xmp-expo-chto-eto-kak-vklyuchit" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#pochemu" data-toc="pochemu">2. Почему скорость ниже, чем на коробке</a></li>
+    <li><a href="#raznica" data-toc="raznica">3. XMP и EXPO: в чем разница</a></li>
+    <li><a href="#vklyuchit" data-toc="vklyuchit">4. Как включить в BIOS</a></li>
+    <li><a href="#chto-daet" data-toc="chto-daet">5. Что это даст играм и нейросетям</a></li>
+    <li><a href="#garantiya" data-toc="garantiya">6. Риски и гарантия</a></li>
+    <li><a href="#ne-vklyuchaetsya" data-toc="ne-vklyuchaetsya">7. Если компьютер не стартует</a></li>
+    <li><a href="#raznye-komplekty" data-toc="raznye-komplekty">8. Два разных комплекта</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
