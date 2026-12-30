@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LoRA: что это в нейросети простыми словами и как использовать</title>
+<meta name="description" content="LoRA это небольшой файл-надстройка, который учит готовую нейросеть новому стилю, персонажу или предмету. Как подобрать LoRA к своей модели, прочитать карточку на Civitai и Hugging Face, подключить в ComfyUI и не нарваться на опасный файл." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-30" />
+<meta name="updated" content="2026-12-30" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html" />
+<meta property="og:title" content="LoRA: маленький файл, который меняет стиль нейросети" />
+<meta property="og:description" content="Чем она отличается от модели и запроса, почему подходит не ко всему, как подключить в ComfyUI и что проверить до скачивания." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/lora-chto-eto-v-neyroseti.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-30" />
+<meta property="article:modified_time" content="2026-12-30" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/lora-chto-eto-v-neyroseti.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html#article",
+   "headline": "LoRA: что это в нейросети простыми словами и как использовать",
+   "description": "LoRA это небольшой файл-надстройка, который учит готовую нейросеть новому стилю, персонажу или предмету. Как подобрать LoRA к своей модели, прочитать карточку на Civitai и Hugging Face, подключить в ComfyUI и не нарваться на опасный файл.",
+   "image": "https://khairovmultiverse.com/blog/img/lora-chto-eto-v-neyroseti.png",
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "LoRA: что это в нейросети простыми словами и как использовать",
+     "item": "https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое LoRA в нейросети простыми словами?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Небольшой файл, который добавляет готовой нейросети новый стиль, персонажа или предмет. Саму модель он не заменяет и без нее не работает. Подключают его в программе для генерации, например в ComfyUI."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где скачать LoRA для Stable Diffusion?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "На Civitai или Hugging Face. В карточке проверьте базовую модель: для SD 1.5 нужна LoRA с пометкой SD 1.5, для SDXL своя. Берите формат .safetensors и прочитайте лицензию."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Civitai что это и нужен ли аккаунт?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это площадка, где делятся моделями, LoRA и картинками, созданными нейросетью. По справке, материалы категории SFW, без откровенного содержания, смотрят и скачивают без аккаунта. Условия сервиса разрешают пользоваться им с 18 лет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему LoRA не работает?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Мы бы проверили три места: LoRA от другого семейства моделей, в запросе нет триггера, который указал автор, или сила стоит близко к нулю. Если файла нет в списке ComfyUI, проверьте папку loras и нажмите R."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько картинок нужно, чтобы обучить LoRA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Civitai для своей студии рекомендует минимум 10 картинок для персонажа и 15 для стиля, а для персонажа советует начинать с 15-30. Это ориентир одной площадки, результат зависит еще от качества кадров, подписей и модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать LoRA по фото человека?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Без согласия этого человека не делайте. На Civitai материалы с внешностью реальных людей запрещены совсем, и оговорки про согласие или свое лицо в этих правилах мы не нашли. У других площадок правила свои, их читают до загрузки фото."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>8</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>86</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 30 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>LoRA: что это в нейросети простыми словами и как использовать</h1>
+        <p class="lede">Маленький файл рядом с большой моделью, и картинки выходят в другом стиле. Как это устроено, где такие файлы берут, как их подключают и почему чужое лицо туда нести нельзя.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/lora-chto-eto-v-neyroseti.png" alt="LoRA: что это в нейросети простыми словами и как использовать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что такое LoRA и что она меняет</a></li>
+  <li><a href="#otlichie">LoRA, модель и запрос: разница</a></li>
+  <li><a href="#sovmestimost">Почему LoRA подходит не к любой модели</a></li>
+  <li><a href="#gde-skachat">Где скачать и как читать карточку</a></li>
+  <li><a href="#comfyui">Как добавить LoRA в ComfyUI</a></li>
+  <li><a href="#obuchit">Как обучают свою LoRA</a></li>
+  <li><a href="#bezopasnost">Опасные файлы, чужие лица и стили</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>LoRA это небольшой файл-надстройка к готовой нейросети. Так же называют и сам способ дообучения, которым ее делают. Сама модель остается прежней, а надстройка добавляет ей то, чего она не умела или делала плохо: стиль, персонажа, предмет. Отдельно LoRA ничего не рисует, ей нужна базовая модель, причем из того же семейства, для которого ее обучали. Чтобы ее использовать, файл кладут в папку программы. В ComfyUI его выбирают в узле Load LoRA, в программе AUTOMATIC1111 указывают в запросе, а потом настраивают силу.</p></div>
+
+        <p>Представьте фотоаппарат и насадку на объектив. Снимает камера, насадка меняет характер кадра, и подходит она только к своему креплению. С LoRA примерно так же. Кстати, радиосвязь LoRa и сеть <a href="https://lora-alliance.org/about-lorawan/" rel="nofollow noopener" target="_blank">LoRaWAN</a> для датчиков это совсем другая история, совпало только название. Мы LoRA для статьи не обучали и не запускали: все ниже взято из документации и правил площадок на 30 декабря 2026 года.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>LoRA работает только вместе с базовой моделью. Первым делом смотрите в карточке строку Base Model.</li>
+          <li>Файл обычно занимает пару сотен мегабайт, а полная модель часто весит гигабайты.</li>
+          <li>Слова-триггеры, если автор их указал, добавляют в запрос. Нужны они не каждой LoRA.</li>
+          <li>Силу обычно ставят от 0 до 1, но сначала посмотрите, что советует автор.</li>
+          <li>Берите файлы .safetensors и читайте лицензию.</li>
+          <li>LoRA по фото другого человека без его согласия не делайте. На Civitai запрещены любые реальные люди.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Базовая модель</dt><dd>Нейросеть, к которой подключают LoRA. Например, Stable Diffusion 1.5, SDXL или Flux.</dd>
+          <dt>Чекпойнт (checkpoint)</dt><dd>Файл полной модели, который рисует сам, без надстроек.</dd>
+          <dt>Триггер</dt><dd>Слово или фраза в запросе, на которую LoRA приучили откликаться.</dd>
+          <dt>Сила (strength, вес)</dt><dd>Число, которое задает, насколько заметно надстройка влияет на результат.</dd>
+          <dt>Safetensors</dt><dd>Формат файла для весов нейросети, сделанный для безопасного хранения, в отличие от pickle.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что такое LoRA и что она меняет">Что такое LoRA в нейросети и что она меняет?</h2>
+        <p>Это результат дообучения, сохраненный отдельно от модели. Название расшифровывается как Low-Rank Adaptation, «адаптация низкого ранга». Веса исходной модели замораживают, рядом добавляют немного новых и обучают только их. Документация ComfyUI сравнивает LoRA с фильтрами, которые дают картинке определенный стиль, черты персонажа или детали.</p>
+        <p>Придумали ее не для картинок. <a href="https://arxiv.org/abs/2106.09685" rel="nofollow noopener" target="_blank">Статья исследователей</a> вышла в июне 2021 года и была про большие языковые модели: переобучать их целиком слишком дорого. На примере GPT-3 со 175 миллиардами параметров авторы показали, что обучаемых параметров может быть в 10 000 раз меньше, а видеопамяти может понадобиться втрое меньше, чем при полном дообучении с оптимизатором Adam. Это цифры для той модели, на вашу картиночную их переносить не надо. К Stable Diffusion метод <a href="https://huggingface.co/blog/lora" rel="nofollow noopener" target="_blank">приспособили позже</a>.</p>
+        <p>Отсюда и маленький файл: в нем лежат только добавленные веса, без копии всей модели. Hugging Face пишет, что <a href="https://huggingface.co/docs/diffusers/tutorials/using_peft_for_inference" rel="nofollow noopener" target="_blank">обычно это пара сотен мегабайт</a>, хотя бывает и меньше: в примере 2023 года файл занял 3,29 МБ. А вот пара из урока ComfyUI: LoRA blindbox весит около 151 МБ, модель DreamShaper 8 к ней около 2,1 ГБ.</p>
+
+        <h2 id="otlichie" data-short="LoRA, модель и запрос: разница">Чем LoRA отличается от модели и обычного запроса?</h2>
+        <p>Запрос просит модель сделать то, что она уже умеет. LoRA добавляет новое умение. Чекпойнт это сама модель целиком, без него рисовать нечему.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Что делает</th><th>Когда брать</th></tr></thead>
+          <tbody>
+            <tr><td>Запрос</td><td>Описывает картинку словами, файлов не добавляет</td><td>Всегда начинайте с него</td></tr>
+            <tr><td>LoRA</td><td>Добавляет стиль, персонажа или предмет к своей базовой модели</td><td>Словами не выходит или результат каждый раз разный</td></tr>
+            <tr><td>Чекпойнт</td><td>Рисует сам, задает общий характер картинки</td><td>Нужна основа или не устраивает вся модель целиком</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Описание по документации ComfyUI и Civitai, колонка «Когда брать» это наш совет.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=lora-chto-eto-v-neyroseti" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=lora-chto-eto-v-neyroseti" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="sovmestimost" data-short="Почему LoRA подходит не к любой модели">Почему LoRA подходит только к своей базовой модели?</h2>
+        <p>Потому что внутри нее поправки к весам конкретной модели, а у другого семейства эти веса устроены иначе. Документация ComfyUI советует <a href="https://docs.comfy.org/troubleshooting/model-issues" rel="nofollow noopener" target="_blank">держать все модели схемы в одном семействе</a>: если смешать разные, программа может выдать ошибку про несовпадение размеров. Отсюда наш вывод: LoRA для SD 1.5 к SDXL или Flux не подойдет, ищите версию под свою модель.</p>
+        <p>Семейство и конкретный файл это разные вещи. LoRA blindbox помечена как SD 1.5, и в уроке ComfyUI ее подключают к DreamShaper 8, другой модели на той же основе. Автор blindbox советует третью, RevAnimated, или любую другую по вкусу. Картинки при этом будут разными: подходящее семейство дает шанс на хороший результат, а не гарантию.</p>
+
+        <h2 id="gde-skachat" data-short="Где скачать и как читать карточку">Где скачать LoRA и как пользоваться Civitai?</h2>
+        <p>Две большие площадки это Civitai и Hugging Face. Civitai это каталог моделей, LoRA и картинок, сделанных нейросетью. По <a href="https://education.civitai.com/using-civitai-a-guide/" rel="nofollow noopener" target="_blank">справке сайта</a>, материалы категории SFW, то есть без откровенного содержания, можно смотреть и скачивать без аккаунта, а модели фильтруются по типу и категории. Открывается ли сайт из России, мы не проверяли. На Hugging Face LoRA тоже выкладывают, как там ориентироваться, написано в <a href="/blog/hugging-face-kak-polzovatsya.html">отдельной статье</a>.</p>
+        <p>Скачать файл легко. Сложнее понять, ваш ли он, поэтому сначала карточка. Вот что в ней искать на примере <a href="https://civitai.com/models/25995/blindbox" rel="nofollow noopener" target="_blank">blindbox</a>.</p>
+        <table>
+          <thead><tr><th>Строка</th><th>Что значит</th><th>У blindbox v1_mix</th></tr></thead>
+          <tbody>
+            <tr><td>Type</td><td>Тип файла: LoRA или полная модель</td><td>LoRA</td></tr>
+            <tr><td>Base Model</td><td>К какому семейству подходит</td><td>SD 1.5</td></tr>
+            <tr><td>Trigger Words</td><td>Что добавить в запрос. Строки может не быть</td><td>full body, chibi</td></tr>
+            <tr><td>Описание</td><td>Советы автора: сила, модель</td><td>Сила 1, модель RevAnimated или другая по вкусу</td></tr>
+            <tr><td>Формат файла</td><td>Нужен SafeTensor</td><td>SafeTensor</td></tr>
+            <tr><td>Лицензия</td><td>Что разрешено с файлом и результатом</td><td>Автора надо указывать. Разрешений на коммерческое использование в открытых данных нет, подробности уточняйте в лицензии</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Карточка и открытые данные Civitai, 30.12.2026. Условия автор может поменять, смотрите их перед скачиванием.</p>
+        <p>На Hugging Face базовая модель и лицензия тоже стоят на странице, если автор их заполнил. Триггеры и силу ищите в тексте. Например, у <a href="https://huggingface.co/ostris/super-cereal-sdxl-lora" rel="nofollow noopener" target="_blank">LoRA с коробками хлопьев</a> для SDXL сказано, что триггер не нужен, а сила хорошо работает от 0,9 до 1,1. Лицензию проверяйте дважды: у LoRA и у базовой модели.</p>
+        <div class="callout callout-warn"><p>На Civitai есть материалы для взрослых. По справке, на основном сайте остаются только уровни PG и PG-13 (во второй входят откровенная одежда и легкое насилие), остальное вынесено на отдельный сайт и включается вручную с подтверждением возраста. Сам сервис по <a href="https://civitai.com/content/tos" rel="nofollow noopener" target="_blank">условиям</a> разрешен с 18 лет.</p></div>
+
+        <h2 id="comfyui" data-short="Как добавить LoRA в ComfyUI">Как добавить LoRA в ComfyUI и Stable Diffusion?</h2>
+        <p>Положить файл в папку loras и выбрать его в узле Load LoRA. Программа должна уже стоять, <a href="/blog/comfyui-chto-eto-kak-ustanovit.html">как ее установить</a>, мы разбирали. Порядок по <a href="https://docs.comfy.org/tutorials/basic/lora" rel="nofollow noopener" target="_blank">уроку ComfyUI</a>:</p>
+        <ol class="steps">
+          <li>Скачайте базовую модель и положите в <code>ComfyUI/models/checkpoints</code>. В уроке это DreamShaper 8.</li>
+          <li>Файл LoRA положите в <code>ComfyUI/models/loras</code>. В Desktop папки моделей показаны на вкладке Storage.</li>
+          <li>Скачайте со страницы урока картинку со схемой и перетащите ее в окно ComfyUI: схема откроется сама.</li>
+          <li>В узле Load Checkpoint выберите модель, в Load LoRA свою LoRA. Нет файла в списке: нажмите R, программа перечитает папки.</li>
+          <li>Впишите запрос, добавьте триггеры из карточки, если они там есть.</li>
+          <li>Запустите: Ctrl+Enter, на Mac Cmd+Enter.</li>
+        </ol>
+        <p>Load LoRA стоит между загрузкой модели и остальной схемой: получает модель, отдает ее уже с поправками. Силу задают два числа. <b>strength_model</b> отвечает за влияние на саму модель, <b>strength_clip</b> за влияние на ту часть, что понимает текст. Узел принимает значения от -100 до 100, но <a href="https://docs.comfy.org/built-in-nodes/LoraLoader" rel="nofollow noopener" target="_blank">обычно берут от 0 до 1</a>. Чтобы надстройка совсем не действовала, на ноль ставят оба числа. Мы бы начали с силы, которую советует автор, закрепили начальное случайное число (seed) и меняли по одному параметру, не трогая запрос: так видно, что именно изменилось.</p>
+        <p>Можно подключить <a href="https://docs.comfy.org/tutorials/basic/multiple-loras" rel="nofollow noopener" target="_blank">несколько LoRA сразу</a>. Узлы Load LoRA ставят цепочкой, один за другим, и у каждого своя сила. Все они должны подходить к одной базовой модели. Если картинка поплыла, отключите все и возвращайте по одной, это тоже наш совет.</p>
+        <p>В программе Stable Diffusion WebUI от AUTOMATIC1111 узлов нет. Файл кладут в <code>models/Lora</code>, а в запрос пишут <code>&lt;lora:имя_файла:0.8&gt;</code>, где имя без расширения, а число это сила. По <a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features" rel="nofollow noopener" target="_blank">описанию программы</a>, в негативный запрос так вставить нельзя, и поддерживаются LoRA не для всех семейств моделей. Про свою проверьте там же.</p>
+
+        <h2 id="obuchit" data-short="Как обучают свою LoRA">Как обучить LoRA для Stable Diffusion на своих картинках?</h2>
+        <p>Собирают картинки, подписывают каждую, выбирают базовую модель и запускают обучение: на сайте или на своей видеокарте. <a href="https://education.civitai.com/civitais-guide-to-training-studio/" rel="nofollow noopener" target="_blank">Справка Civitai</a> для своей платной онлайн-студии рекомендует не меньше 10 картинок для персонажа и 15 для стиля, а хорошим началом для персонажа называет 15-30 четких снимков с разных сторон. Разные и аккуратно подписанные кадры лучше кучи почти одинаковых. Это рекомендации, а не гарантия результата.</p>
+        <p>С видеокартой точнее всего сказано у Hugging Face: их скрипт для Stable Diffusion в 2023 году работал от 11 ГБ видеопамяти, один прогон на RTX 2080 Ti занял около 5 часов. Для других моделей и настроек цифры будут другими. Чем вообще отличаются карты, написано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">про видеокарту для нейросетей</a>.</p>
+        <p>У текстовых нейросетей LoRA тоже есть, с них все и началось. Так дообучают модель на своих примерах, скажем, в программе <a href="/blog/unsloth-chto-eto-kak-ustanovit.html">Unsloth</a>. Но мы бы начинали с <a href="/blog/kak-obuchit-neyroset-pod-sebya.html">постоянной инструкции</a>, а за обучение брались, когда ее не хватает.</p>
+
+        <h2 id="bezopasnost" data-short="Опасные файлы, чужие лица и стили">Безопасно ли скачивать LoRA и можно ли брать чужие лица?</h2>
+        <p>С файлами главное формат. Старые форматы на основе pickle (часто это .pt и .ckpt) <a href="https://huggingface.co/docs/hub/security-pickle" rel="nofollow noopener" target="_blank">могут запустить чужой код</a> при открытии. <a href="https://huggingface.co/docs/safetensors/index" rel="nofollow noopener" target="_blank">Safetensors</a> создан, чтобы хранить веса безопасно, поэтому ищите .safetensors. Риск получить вредный код вместе с весами он снижает, а от плохого качества, нарушенных чужих прав и подозрительных дополнений к программе не спасает.</p>
+        <p>С людьми строже. <a href="https://civitai.com/content/rules/real-people" rel="nofollow noopener" target="_blank">Правила Civitai</a> запрещают материалы с внешностью реальных людей: знаменитостей, частных лиц, даже давно умерших. Персонаж, похожий на сыгравшего его актера, тоже под запретом. Исключения для своего лица в этих правилах мы не нашли. У <a href="https://huggingface.co/content-policy" rel="nofollow noopener" target="_blank">Hugging Face</a> формулировка другая: нельзя нарушать частную жизнь людей, а сексуальный контент без явного согласия запрещен прямо.</p>
+        <div class="hl-frame"><p><b>Наш совет: без согласия человека не делайте LoRA с его лицом, даже для себя.</b> А на Civitai и согласие запрета не снимает.</p></div>
+        <p>Со стилем живого художника тоньше. Отдельной строки про стиль в списке запретов Civitai нет, но загружать можно только то, на что у вас есть права, и чужие авторские права нарушать нельзя. Похожее требование есть у Hugging Face. Обучать на чужих работах мы бы не стали без разрешения автора.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что проверить перед тем, как скачать LoRA</h2>
+        <ul class="checklist">
+          <li>Base Model в карточке совпадает с семейством вашей модели.</li>
+          <li>Файл в формате .safetensors.</li>
+          <li>Записаны триггеры, если они есть, и сила, которую советует автор.</li>
+          <li>Лицензии LoRA и базовой модели разрешают то, что вы задумали.</li>
+          <li>Внутри нет лица реального человека, который на это не соглашался. Для Civitai: никаких реальных людей вообще.</li>
+          <li>Знаете, куда положить файл: в ComfyUI это <code>models/loras</code>, в AUTOMATIC1111 <code>models/Lora</code>.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по документации ComfyUI и Hugging Face и по справке и правилам Civitai на 30 декабря 2026 года. Правила, кнопки и лицензии меняются, перед скачиванием и публикацией сверяйте их на самой площадке. Это не юридическая консультация.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое LoRA в нейросети простыми словами?</summary><p>Небольшой файл, который добавляет готовой нейросети новый стиль, персонажа или предмет. Саму модель он не заменяет и без нее не работает. Подключают его в программе для генерации, например в ComfyUI.</p></details>
+        <details class="faq"><summary>Где скачать LoRA для Stable Diffusion?</summary><p>На Civitai или Hugging Face. В карточке проверьте базовую модель: для SD 1.5 нужна LoRA с пометкой SD 1.5, для SDXL своя. Берите формат .safetensors и прочитайте лицензию.</p></details>
+        <details class="faq"><summary>Civitai что это и нужен ли аккаунт?</summary><p>Это площадка, где делятся моделями, LoRA и картинками, созданными нейросетью. По справке, материалы категории SFW, без откровенного содержания, смотрят и скачивают без аккаунта. Условия сервиса разрешают пользоваться им с 18 лет.</p></details>
+        <details class="faq"><summary>Почему LoRA не работает?</summary><p>Мы бы проверили три места: LoRA от другого семейства моделей, в запросе нет триггера, который указал автор, или сила стоит близко к нулю. Если файла нет в списке ComfyUI, проверьте папку loras и нажмите R.</p></details>
+        <details class="faq"><summary>Сколько картинок нужно, чтобы обучить LoRA?</summary><p>Civitai для своей студии рекомендует минимум 10 картинок для персонажа и 15 для стиля, а для персонажа советует начинать с 15-30. Это ориентир одной площадки, результат зависит еще от качества кадров, подписей и модели.</p></details>
+        <details class="faq"><summary>Можно ли сделать LoRA по фото человека?</summary><p>Без согласия этого человека не делайте. На Civitai материалы с внешностью реальных людей запрещены совсем, и оговорки про согласие или свое лицо в этих правилах мы не нашли. У других площадок правила свои, их читают до загрузки фото.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://arxiv.org/abs/2106.09685" rel="nofollow noopener" target="_blank">Hu E. J. et al. LoRA: Low-Rank Adaptation of Large Language Models. arXiv:2106.09685, 2021</a></li>
+          <li><a href="https://docs.comfy.org/tutorials/basic/lora" rel="nofollow noopener" target="_blank">ComfyUI: как установить и подключить LoRA</a></li>
+          <li><a href="https://huggingface.co/docs/diffusers/tutorials/using_peft_for_inference" rel="nofollow noopener" target="_blank">Hugging Face Diffusers: LoRA, размер файлов и сила</a></li>
+          <li><a href="https://civitai.com/content/rules/real-people" rel="nofollow noopener" target="_blank">Civitai: правила о реальных людях</a></li>
+          <li><a href="https://huggingface.co/docs/hub/security-pickle" rel="nofollow noopener" target="_blank">Hugging Face: чем опасен формат pickle</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="lora-chto-eto-v-neyroseti" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/hugging-face-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Hugging Face: что это и как пользоваться нейросетями с сайта</b></a>
+    <a class="rel" href="/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</b></a>
+    <a class="rel" href="/blog/rag-chto-eto-prostymi-slovami.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>RAG что это простыми словами: как нейросеть отвечает по вашим документам</b></a>
+    <a class="rel" href="/blog/kvantovanie-modeli-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Квантование модели нейросети: что это простыми словами</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=lora-chto-eto-v-neyroseti" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=lora-chto-eto-v-neyroseti" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=lora-chto-eto-v-neyroseti" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что такое LoRA и что она меняет</a></li>
+    <li><a href="#otlichie" data-toc="otlichie">3. LoRA, модель и запрос: разница</a></li>
+    <li><a href="#sovmestimost" data-toc="sovmestimost">4. Почему LoRA подходит не к любой модели</a></li>
+    <li><a href="#gde-skachat" data-toc="gde-skachat">5. Где скачать и как читать карточку</a></li>
+    <li><a href="#comfyui" data-toc="comfyui">6. Как добавить LoRA в ComfyUI</a></li>
+    <li><a href="#obuchit" data-toc="obuchit">7. Как обучают свою LoRA</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">8. Опасные файлы, чужие лица и стили</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

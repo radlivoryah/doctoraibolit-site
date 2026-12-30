@@ -17,6 +17,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/unsloth-chto-eto-kak-ustanovit.png" type="image/png"/>
 </item>
 <item>
+<title>LoRA: что это в нейросети простыми словами и как использовать</title>
+<link>https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>LoRA это небольшой файл-надстройка, который учит готовую нейросеть новому стилю, персонажу или предмету. Как подобрать LoRA к своей модели, прочитать карточку на Civitai и Hugging Face, подключить в ComfyUI и не нарваться на опасный файл.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/lora-chto-eto-v-neyroseti.png" type="image/png"/>
+</item>
+<item>
 <title>ElevenLabs: что это за нейросеть, как пользоваться и что доступно бесплатно</title>
 <link>https://khairovmultiverse.com/blog/elevenlabs-chto-eto-kak-polzovatsya.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/elevenlabs-chto-eto-kak-polzovatsya.html</guid>
@@ -295,16 +305,6 @@
 <category>Нейросети в жизни</category>
 <description>Загрузите фото комнаты, попросите сменить стиль, цвет или мебель и получите картинку-идею. Размеры, проводку и смету она не заменит. Пять сервисов на русском, шаги, готовые запросы, проверка рулеткой и правила перепланировки.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-dizayna-interera.png" type="image/png"/>
-</item>
-<item>
-<title>Muse Glimmer 1.5: что это за нейросеть и какой компьютер нужен</title>
-<link>https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/muse-glimmer-1-5-chto-umeet.html</guid>
-<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Muse Glimmer 1.5 это открытая нейросеть на 30 миллиардов параметров для работы без облака. Разработчик называет 24 ГБ видеопамяти или Mac с 32 ГБ. Размеры файлов, запуск, русский язык и слабые места.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/muse-glimmer-1-5-chto-umeet.png" type="image/png"/>
 </item>
 </channel>
 </rss>
