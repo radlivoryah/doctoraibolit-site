@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/unsloth-chto-eto-kak-ustanovit.png" type="image/png"/>
 </item>
 <item>
+<title>Resizable BAR: что это, как включить и стоит ли включать</title>
+<link>https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Resizable BAR открывает процессору всю видеопамять вместо окна в 256 МБ. В одних играх это прибавка, в других ноль или небольшой минус. Как проверить, включена ли функция, где она в BIOS у ASUS, MSI, Gigabyte и ASRock и почему перед отключением CSM надо посмотреть режим BIOS.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/resizable-bar-chto-eto-kak-vklyuchit.png" type="image/png"/>
+</item>
+<item>
 <title>LoRA: что это в нейросети простыми словами и как использовать</title>
 <link>https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/lora-chto-eto-v-neyroseti.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Причин четыре: страны нет в списке сервиса, у него сбой, ему не понравился общий адрес подключения или мешает браузер. Как отличить их по сообщению на экране, чем рискует аккаунт и что говорит закон.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/chatgpt-ne-otkryvaetsya-kvn.png" type="image/png"/>
-</item>
-<item>
-<title>Raspberry Pi: что это, для чего используется и что можно сделать</title>
-<link>https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/raspberry-pi-chto-mozhno-sdelat.html</guid>
-<pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Raspberry Pi это компьютер размером с банковскую карту: на нем учатся, собирают умный дом и пробуют нейросети. Разбираем модели, установку системы по шагам, шесть проектов, платы AI HAT+ и частые проблемы первой недели.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/raspberry-pi-chto-mozhno-sdelat.png" type="image/png"/>
 </item>
 </channel>
 </rss>

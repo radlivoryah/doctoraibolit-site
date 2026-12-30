@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Resizable BAR: что это, как включить и стоит ли включать</title>
+<meta name="description" content="Resizable BAR открывает процессору всю видеопамять вместо окна в 256 МБ. В одних играх это прибавка, в других ноль или небольшой минус. Как проверить, включена ли функция, где она в BIOS у ASUS, MSI, Gigabyte и ASRock и почему перед отключением CSM надо посмотреть режим BIOS." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-30" />
+<meta name="updated" content="2026-12-30" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html" />
+<meta property="og:title" content="Resizable BAR: No. Что это значит и надо ли чинить" />
+<meta property="og:description" content="Как проверить, где включить в BIOS, что это дает в играх и почему Windows может не загрузиться после отключения CSM." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/resizable-bar-chto-eto-kak-vklyuchit.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-30" />
+<meta property="article:modified_time" content="2026-12-30" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/resizable-bar-chto-eto-kak-vklyuchit.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html#article",
+   "headline": "Resizable BAR: что это, как включить и стоит ли включать",
+   "description": "Resizable BAR открывает процессору всю видеопамять вместо окна в 256 МБ. В одних играх это прибавка, в других ноль или небольшой минус. Как проверить, включена ли функция, где она в BIOS у ASUS, MSI, Gigabyte и ASRock и почему перед отключением CSM надо посмотреть режим BIOS.",
+   "image": "https://khairovmultiverse.com/blog/img/resizable-bar-chto-eto-kak-vklyuchit.png",
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT13M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Resizable BAR: что это, как включить и стоит ли включать",
+     "item": "https://khairovmultiverse.com/blog/resizable-bar-chto-eto-kak-vklyuchit.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое Re-Size BAR Support в BIOS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пункт, который включает Resizable BAR: доступ процессора ко всей видеопамяти. Функцию должны поддерживать еще видеокарта, процессор и драйвер."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Above 4G Decoding: что это в биосе и стоит ли включать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Пункт разрешает размещать адреса 64-битных устройств выше 4 ГБ. Для Resizable BAR его включают вместе с Re-Size BAR Support, если на плате есть оба. Сам по себе прибавки в играх он не обещает. Если Windows загружается в режиме Legacy, CSM ради этого не выключайте."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как включить Smart Access Memory?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В BIOS включают те же пункты: Above 4G Decoding, если он есть, и Re-Size BAR Support. Перед этим проверьте в msinfo32, что режим BIOS UEFI. Дальше AMD Software на совместимом компьютере, по словам AMD, включает функцию само при установке драйвера."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Resizable BAR enabled in BIOS: No. Что делать?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зайдите в BIOS и проверьте Re-Size BAR Support, Above 4G Decoding и CSM. Прежде чем выключать CSM, убедитесь, что Windows загружается в режиме UEFI. Если оба пункта включены, CSM выключен, а строка не меняется, проверьте драйвер, версию BIOS и прошивку видеокарты."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какие видеокарты поддерживают Resizable BAR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В открытых нами источниках названы GeForce RTX 30, Radeon RX 5000 и новее, Intel Arc. NVIDIA указывает функцию и в характеристиках RTX 5070 и 5070 Ti . Другую модель ищите на сайте производителя."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>8</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>89</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 13 мин · обновлено 30 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Resizable BAR: что это, как включить и стоит ли включать</h1>
+        <p class="lede">В панели NVIDIA стоит «Resizable BAR: No», и кажется, что видеокарта недорабатывает. Иногда так и есть, иногда разницы вы не заметите. Как проверить, где искать пункт в BIOS и что посмотреть до того, как что-то менять.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/resizable-bar-chto-eto-kak-vklyuchit.png" alt="Resizable BAR: что это, как включить и стоит ли включать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что это простыми словами</a></li>
+  <li><a href="#podderzhka">Какие платы и процессоры подходят</a></li>
+  <li><a href="#proverit">Как проверить, включено ли</a></li>
+  <li><a href="#csm">Сначала проверьте режим BIOS</a></li>
+  <li><a href="#vklyuchit">Как включить в BIOS</a></li>
+  <li><a href="#stoit-li">Стоит ли включать: что в играх</a></li>
+  <li><a href="#arc-i-neyroseti">Intel Arc и нейросети</a></li>
+  <li><a href="#cherny-ekran">Если черный экран</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Resizable BAR позволяет процессору обращаться сразу ко всей памяти видеокарты, а не через окно в 256 МБ. Включают его в BIOS, если функцию поддерживают видеокарта, процессор и плата. Прибавка зависит от игры: где-то заметная, где-то ноль или небольшой минус. Если все поддерживается и Windows уже загружается в режиме UEFI, мы бы включили. Если в «Сведениях о системе» указан любой другой режим (Legacy, «Устаревший»), CSM пока не трогайте: Windows может не загрузиться.</p></div>
+
+        <p>«No» в панели NVIDIA не поломка: скорее всего, функция выключена в BIOS или чего-то не хватает в цепочке. На своем компьютере мы это не проверяли, все ниже собрано по страницам и руководствам производителей, справке Microsoft и двум публикациям изданий о железе.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Smart Access Memory у AMD это та же технология под своим именем.</li>
+          <li>Нужна поддержка сразу от видеокарты, процессора, платы с ее BIOS и драйвера.</li>
+          <li>ASUS прямо пишет: для Resizable BAR пункт Launch CSM должен быть выключен.</li>
+          <li>До отключения CSM посмотрите режим BIOS в Windows. Там не UEFI? Значит, «стоп».</li>
+          <li>У NVIDIA включенный пункт в BIOS еще не значит, что функция работает в каждой игре: это решает профиль драйвера.</li>
+          <li>Для видеокарт Intel Arc функция важнее: Intel в 2022 году назвала ее обязательной для хорошей работы.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>BAR</dt><dd>Base Address Register, регистр с адресом области, через которую процессор обращается к устройству. Resizable BAR меняет размер этой области.</dd>
+          <dt>Above 4G Decoding</dt><dd>Пункт BIOS, который разрешает размещать адреса устройств выше границы 4 ГБ.</dd>
+          <dt>CSM</dt><dd>Режим совместимости в BIOS для старых систем и устройств.</dd>
+          <dt>UEFI и Legacy</dt><dd>Новый и старый способы загрузки компьютера.</dd>
+          <dt>GPT и MBR</dt><dd>Новая и старая схемы разметки диска. С MBR Windows загружается в старом режиме.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это простыми словами">Что такое Resizable BAR простыми словами и при чем тут Above 4G Decoding?</h2>
+        <p>Представьте склад, куда грузчика пускают через одну форточку. Склад большой, а окно маленькое. Microsoft объясняет это суше: ради совместимости с 32-битными системами видеокарты обычно открывают <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/display/resizable-bar-support" rel="nofollow noopener" target="_blank">область в 256 МБ</a>. Если карта поддерживает Resizable BAR, Windows может увеличить окно до всей видеопамяти. Самой памяти больше не станет.</p>
+        <p>Теперь о названиях:</p>
+        <ul>
+          <li><b>Resizable BAR</b>, он же Re-Size BAR, ReBAR или Resize BAR: сама функция.</li>
+          <li><b>Smart Access Memory</b>, SAM: имя, под которым ее продвигает AMD. MSI в руководстве к платам AMD 800 называет пункт Re-Size BAR Support требованием для SAM.</li>
+          <li><b>Above 4G Decoding</b>: отдельный пункт BIOS. Он дает место в адресах выше 4 ГБ, а большому окну видеопамяти оно и нужно. Resizable BAR он не заменяет.</li>
+        </ul>
+
+        <h2 id="podderzhka" data-short="Какие платы и процессоры подходят">На каких материнских платах и процессорах есть Resizable BAR?</h2>
+        <p>Общего списка мы не нашли, а часть страниц производителей старая. Вот что открылось:</p>
+        <table>
+          <thead><tr><th>Видеокарта</th><th>Процессор</th><th>Плата</th></tr></thead>
+          <tbody>
+            <tr><td>GeForce RTX 30 (список NVIDIA на март 2021)</td><td>Ryzen 5000 на Zen 3; Intel Core 10-го и 11-го поколений, i3 только 10-го</td><td>AMD 500; AMD 400 с поддержкой Zen 3; Intel Z490, H470, B460, H410 и чипсеты 11-го поколения</td></tr>
+            <tr><td>Radeon RX 5000 и новее (AMD, для SAM)</td><td>Ryzen 3000 и новее, кроме Ryzen 5 3400G и Ryzen 3 3200G</td><td>AMD 500 и новее с последней версией BIOS. Нужна еще поддержка от производителя компьютера</td></tr>
+            <tr><td>Intel Arc (Intel, август 2022)</td><td>Intel Core 10-го поколения и новее, большинство Ryzen 3000 и все Ryzen 5000</td><td>В этой публикации не указана</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: <a href="https://www.nvidia.com/en-us/geforce/news/geforce-rtx-30-series-resizable-bar-support/" rel="nofollow noopener" target="_blank">NVIDIA</a>, <a href="https://www.amd.com/en/legal/claims/gaming-details.html" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://game.intel.com/stories/intel-arc-graphics-resizable-bar/" rel="nofollow noopener" target="_blank">Intel</a>. На других страницах AMD условия для SAM уже: от Radeon RX 6000. Более новое железо в старых списках не названо, это не значит, что оно не подходит.</p>
+        <p>Кроме железа нужны подходящий BIOS платы, прошивка самой видеокарты и драйвер. RTX 3060 вышла уже с нужной прошивкой, а RTX 3060 Ti, 3070, 3080 и 3090, по словам NVIDIA в 2021 году, могли требовать обновления. Прошивку берут только для своей модели: чужая, предупреждает компания, несовместима. С ноутбуком вопрос к его производителю. А точное название платы и процессора поможет найти статья <a href="/blog/kak-uznat-harakteristiki-kompyutera.html">про характеристики компьютера</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=resizable-bar-chto-eto-kak-vklyuchit" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=resizable-bar-chto-eto-kak-vklyuchit" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="proverit" data-short="Как проверить, включено ли">Как проверить, включен ли Resizable BAR?</h2>
+        <p>Проще всего в программе видеокарты. Для карт NVIDIA:</p>
+        <ol class="steps">
+          <li>Щелкните правой кнопкой по рабочему столу и откройте панель управления NVIDIA.</li>
+          <li>Откройте «Информация о системе» (System Information), ссылка внизу слева.</li>
+          <li>Найдите строку Resizable BAR. Yes значит включено, No значит нет.</li>
+        </ol>
+        <p>У AMD откройте AMD Software, наберите в его поиске Tuning и перейдите в Performance Tuning. Среди настроек должна быть Smart Access Memory. По <a href="https://www.amd.com/en/resources/support-articles/faqs/DH3-020.html" rel="nofollow noopener" target="_blank">справке AMD</a> от марта 2025 года на совместимых компьютерах она включается сама при установке драйвера. При переключении экран может ненадолго погаснуть, поэтому игры лучше закрыть.</p>
+        <p>Для Intel Arc страницы поддержки Intel у нас не открылись, так что путь в ее программе не называем. Запасной вариант: программа GPU-Z. <a href="https://www.asus.com/support/faq/1046107/" rel="nofollow noopener" target="_blank">ASUS советует</a> запустить ее от имени администратора и найти строку Resizable BAR со значением Enabled.</p>
+
+        <h2 id="csm" data-short="Сначала проверьте режим BIOS">Почему после отключения CSM Windows может не загрузиться?</h2>
+        <p>Потому что система могла быть установлена по старой схеме: режим Legacy и диск MBR. Microsoft пишет, что загрузка с такого диска <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/frequently-asked-questions" rel="nofollow noopener" target="_blank">поддерживается только в режиме BIOS</a>, а его как раз и обеспечивает CSM. Выключили CSM, и загружаться не с чего. Как проверить:</p>
+        <ol class="steps">
+          <li>Нажмите Win+R, введите msinfo32 и нажмите Enter.</li>
+          <li>В «Сведениях о системе» найдите строку «Режим BIOS» (BIOS Mode).</li>
+          <li>UEFI: Windows уже загружается по-новому. Любое другое значение (Legacy, в русской Windows «Устаревший» или похожее слово): остановитесь и CSM не выключайте.</li>
+        </ol>
+        <div class="callout callout-warn"><p><b>Режим Legacy.</b> Сначала диск переводят из MBR в GPT, и только потом переключают BIOS на UEFI. У Microsoft для этого есть <a href="https://learn.microsoft.com/en-us/windows/deployment/mbr-to-gpt" rel="nofollow noopener" target="_blank">MBR2GPT</a>: по описанию, данные она не удаляет, но подходит не каждый диск, а защиту BitLocker на время перевода приостанавливают. Ради нескольких кадров в игре мы бы за это без копии всех важных файлов не брались.</p></div>
+        <p>Даже если режим уже UEFI, до изменений в BIOS сохраните копию важных файлов, а если диск зашифрован BitLocker, найдите ключ восстановления. Где его взять, есть в <a href="/blog/xmp-expo-chto-eto-kak-vklyuchit.html">статье про XMP и EXPO</a>.</p>
+        <p>В декабре 2026 года Microsoft объявила, что <a href="https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases" rel="nofollow noopener" target="_blank">следующая версия Windows 11</a> не установится на компьютер, который загружается в режиме Legacy. Нынешние версии продолжат работать, а инструкцию по переходу компания планирует выпустить заранее.</p>
+
+        <h2 id="vklyuchit" data-short="Как включить в BIOS">Как включить Resizable BAR в BIOS на ASUS, MSI, Gigabyte и ASRock?</h2>
+        <p>Если режим UEFI и железо подходит, порядок такой:</p>
+        <ol class="steps">
+          <li>Обновите драйвер видеокарты.</li>
+          <li>Перезагрузите компьютер и войдите в BIOS клавишей Delete, на ASRock подойдет и F2.</li>
+          <li>Проверьте, что CSM выключен. Пункта может не быть вовсе.</li>
+          <li>Включите Above 4G Decoding, если такой пункт есть, затем Re-Size BAR Support.</li>
+          <li>Сохраните настройки, обычно это F10, и снова проверьте строку Resizable BAR в Windows.</li>
+        </ol>
+        <table>
+          <thead><tr><th>Плата из руководства</th><th>Где Resizable BAR</th><th>Где CSM</th></tr></thead>
+          <tbody>
+            <tr><td>ASUS, пример TUF Gaming X570-Plus (Wi-Fi)</td><td>Значок Resize BAR прямо в EZ Mode, положение On</td><td>Пункт Launch CSM, нужен Disabled</td></tr>
+            <tr><td>MSI, AMD 800</td><td>Advanced, PCIe Sub-system Settings, Re-Size BAR Support</td><td>Advanced, BIOS UEFI/CSM Mode, нужен UEFI</td></tr>
+            <tr><td>MSI, Intel 800</td><td>Advanced, PCIe Sub-system Settings, Re-Size BAR Support</td><td>В руководстве пункта нет</td></tr>
+            <tr><td>Gigabyte, AMD X670/B650 и Intel 700</td><td>Settings, IO Ports: Above 4G Decoding и Re-Size BAR Support</td><td>Boot, CSM Support, нужен Disabled</td></tr>
+            <tr><td>ASRock, AMD B850</td><td>Advanced, PCI Configuration: Above 4G Decoding и Re-Size BAR Support</td><td>Boot, CSM, нужен Disabled</td></tr>
+            <tr><td>ASRock, Intel B860</td><td>Advanced, Chipset Configuration, Re-Size BAR Support</td><td>В руководстве пункта нет</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По руководствам <a href="https://www.asus.com/support/faq/1046107/" rel="nofollow noopener" target="_blank">ASUS</a>, MSI (<a href="https://download-2.msi.com/archive/mnu_exe/mb/AMDAM5800BIOS_English.pdf" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://download-2.msi.com/archive/mnu_exe/mb/Intel800BIOS_English.pdf" rel="nofollow noopener" target="_blank">Intel</a>), Gigabyte (<a href="https://download.gigabyte.com/FileList/Manual/mb_manual_amd600series-bios_e_261019.pdf" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://download.gigabyte.com/FileList/Manual/mb_manual_intel700-X-bios_e.pdf" rel="nofollow noopener" target="_blank">Intel</a>), ASRock (<a href="https://download.asrock.com/Manual/Software/AMD%20B850/Software_BIOS%20Setup%20Guide_English.pdf" rel="nofollow noopener" target="_blank">AMD</a>, <a href="https://download.asrock.com/Manual/Software/Intel%20B860/Software_BIOS%20Setup%20Guide_English.pdf" rel="nofollow noopener" target="_blank">Intel</a>). На других сериях и версиях BIOS пункты могут стоять иначе.</p>
+        <p>В BIOS включено, а в Windows по-прежнему No? ASUS советует обновить BIOS платы, прошивку видеокарты и драйвер. Мы бы начали с драйвера. BIOS шьют только файлом для своей модели, а Gigabyte вообще называет обновление потенциально рискованным и без проблем его делать не рекомендует.</p>
+        <div class="callout callout-note"><p>Плата старая и пункта нет? NVIDIA еще в 2021 году писала, что некоторые производители плат расширили поддержку на прошлые поколения неофициально и результат бывает разным. Переделанные прошивки с форумов не советуем: после неудачной плата может перестать работать.</p></div>
+
+        <h2 id="stoit-li" data-short="Стоит ли включать: что в играх">Стоит ли включать Resizable BAR: что он дает в играх?</h2>
+        <p>На наш взгляд, стоит, если железо подходит и режим уже UEFI. В июне 2026 года Club386 <a href="https://www.club386.com/resizable-bar-on-or-off/" rel="nofollow noopener" target="_blank">сравнил десять игр</a> с функцией и без нее.</p>
+        <table>
+          <thead><tr><th>Игра</th><th>Средний FPS без функции</th><th>С функцией</th><th>Разница</th></tr></thead>
+          <tbody>
+            <tr><td>Atomic Heart</td><td>138,5</td><td>162,8</td><td>+17,5%</td></tr>
+            <tr><td>Assassin's Creed Valhalla</td><td>126</td><td>147</td><td>+16,6%</td></tr>
+            <tr><td>Red Dead Redemption 2</td><td>109,7</td><td>120,5</td><td>+9,8%</td></tr>
+            <tr><td>Arc Raiders</td><td>136,1</td><td>147,8</td><td>+8,5%</td></tr>
+            <tr><td>Forza Horizon 6</td><td>77</td><td>78</td><td>+1,2%</td></tr>
+            <tr><td>Destiny 2</td><td>165,7</td><td>160,3</td><td>-3,3%</td></tr>
+            <tr><td>Batman: Arkham City</td><td>455,6</td><td>436,8</td><td>-4,1%</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Radeon RX 7900 XT, Ryzen 5 7600X, плата X670E, Windows 10. Разрешение 2560×1440, максимальные настройки без самых тяжелых вроде трассировки лучей, апскейлинг FSR или XeSS там, где он есть. Проценты посчитал Club386, при пересчете по округленным FPS возможна разница в десятую долю. Показаны семь игр из десяти, в остальных трех разница от -2,4% до +3,5%.</p>
+        <p>Это один компьютер с картой AMD, на свой проценты не переносите. NVIDIA в 2021 году на RTX 30 называла прибавку от нескольких процентов до 12%, причем в некоторых играх скорость падала. Поэтому она проверяет игры сама и включает функцию через профили драйвера. Подход, судя по <a href="https://www.pcgameshardware.de/Nvidia-Geforce-Grafikkarte-255598/News/Resizable-BAR-Konfiguration-Performance-1553986/" rel="nofollow noopener" target="_blank">разбору PC Games Hardware</a> за сентябрь 2026 года, сохранился.</p>
+        <p>В приложении NVIDIA App (описание версии 11.0.9) есть <a href="https://www.nvidia.com/en-us/software/nvidia-app/release-highlights/" rel="nofollow noopener" target="_blank">переключатель для отдельной игры</a>: Graphics, Program Settings, Driver Settings, Resizable BAR. PC Games Hardware советует оставить значение драйвера, а если включаете принудительно, замерить результат.</p>
+        <div class="hl-frame"><p><b>Пункт в BIOS только открывает дверь. Будет ли прибавка, решают игра и драйвер.</b></p></div>
+
+        <h2 id="arc-i-neyroseti" data-short="Intel Arc и нейросети">Зачем Resizable BAR видеокартам Intel Arc и поможет ли он нейросетям?</h2>
+        <p>В августе 2022 года Intel прямо написала, что для хорошей работы Arc <a href="https://game.intel.com/stories/intel-arc-graphics-resizable-bar/" rel="nofollow noopener" target="_blank">функция обязательна</a>. Без нее, объясняет компания, контроллер памяти забрасывает мелкими передачами, и рывки при смене сцен и загрузке уровней становятся заметнее. Поэтому перед покупкой Arc в старый компьютер проверьте плату и процессор.</p>
+        <p>С нейросетями коротко: сравнения с функцией и без нее на обычном домашнем компьютере мы не нашли. Видеопамяти функция точно не добавит, а сколько ее нужно, разобрано в статье <a href="/blog/videokarta-dlya-neyrosetey.html">какая видеокарта нужна для нейросетей</a>.</p>
+
+        <h2 id="cherny-ekran" data-short="Если черный экран">Что делать, если после включения черный экран или Windows не грузится?</h2>
+        <p>Верните как было. Если BIOS открывается, верните прежние значения Re-Size BAR Support и Above 4G Decoding, если его меняли. Windows загружалась в режиме Legacy, а вы отключили CSM? Включите его обратно: Microsoft пишет, что старая система должна загрузиться, если больше ничего в компьютере и на диске не меняли. А вот если диск уже перевели в GPT через MBR2GPT, нужен режим UEFI, к старому возвращаться нельзя.</p>
+        <p>В BIOS не попасть? Тогда сбрасывают его настройки, Clear CMOS. MSI описывает перемычку на плате, а на некоторых моделях и кнопку сзади, и требует сначала выключить компьютер. Порядок для своей платы смотрите в ее руководстве, общая схема есть в <a href="/blog/xmp-expo-chto-eto-kak-vklyuchit.html">статье про XMP</a>. Сброс вернет к заводским и остальные настройки. Если Windows стояла в режиме Legacy, проверьте после него, включен ли CSM.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как включить Resizable BAR</h2>
+        <ul class="checklist">
+          <li>Посмотрели, что сейчас показывает панель NVIDIA, AMD Software или GPU-Z.</li>
+          <li>Проверили, что функцию поддерживают видеокарта, процессор и плата.</li>
+          <li>В msinfo32 указан режим UEFI. Если там не UEFI, CSM не выключаете.</li>
+          <li>Сохранили важные файлы и нашли ключ BitLocker, если диск зашифрован.</li>
+          <li>Сфотографировали настройки BIOS до изменений.</li>
+          <li>Открыли руководство к своей плате и знаете, как сбросить BIOS.</li>
+          <li>После включения сравнили FPS в своих играх.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по открытым страницам и руководствам на 30 декабря 2026 года, сами мы эти настройки не проверяли. Если инструкция к вашей плате или видеокарте говорит другое, верьте ей.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое Re-Size BAR Support в BIOS?</summary><p>Пункт, который включает Resizable BAR: доступ процессора ко всей видеопамяти. Функцию должны поддерживать еще видеокарта, процессор и драйвер.</p></details>
+        <details class="faq"><summary>Above 4G Decoding: что это в биосе и стоит ли включать?</summary><p>Пункт разрешает размещать адреса 64-битных устройств выше 4 ГБ. Для Resizable BAR его включают вместе с Re-Size BAR Support, если на плате есть оба. Сам по себе прибавки в играх он не обещает. Если Windows загружается в режиме Legacy, CSM ради этого не выключайте.</p></details>
+        <details class="faq"><summary>Как включить Smart Access Memory?</summary><p>В BIOS включают те же пункты: Above 4G Decoding, если он есть, и Re-Size BAR Support. Перед этим проверьте в msinfo32, что режим BIOS UEFI. Дальше AMD Software на совместимом компьютере, по словам AMD, включает функцию само при установке драйвера.</p></details>
+        <details class="faq"><summary>Resizable BAR enabled in BIOS: No. Что делать?</summary><p>Зайдите в BIOS и проверьте Re-Size BAR Support, Above 4G Decoding и CSM. Прежде чем выключать CSM, убедитесь, что Windows загружается в режиме UEFI. Если оба пункта включены, CSM выключен, а строка не меняется, проверьте драйвер, версию BIOS и прошивку видеокарты.</p></details>
+        <details class="faq"><summary>Какие видеокарты поддерживают Resizable BAR?</summary><p>В открытых нами источниках названы GeForce RTX 30, Radeon RX 5000 и новее, Intel Arc. NVIDIA указывает функцию и в <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/" rel="nofollow noopener" target="_blank">характеристиках RTX 5070 и 5070 Ti</a>. Другую модель ищите на сайте производителя.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/display/resizable-bar-support" rel="nofollow noopener" target="_blank">Microsoft: поддержка Resizable BAR в Windows, окно 256 МБ</a></li>
+          <li><a href="https://www.nvidia.com/en-us/geforce/news/geforce-rtx-30-series-resizable-bar-support/" rel="nofollow noopener" target="_blank">NVIDIA: Resizable BAR на GeForce RTX 30, требования и проверка, 2021</a></li>
+          <li><a href="https://www.asus.com/support/faq/1046107/" rel="nofollow noopener" target="_blank">ASUS: как включить Resize BAR и почему нужен выключенный CSM</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/frequently-asked-questions" rel="nofollow noopener" target="_blank">Microsoft: вопросы о UEFI, CSM и дисках MBR</a></li>
+          <li><a href="https://www.club386.com/resizable-bar-on-or-off/" rel="nofollow noopener" target="_blank">Club386: сравнение десяти игр с Resizable BAR и без него, 2026</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="resizable-bar-chto-eto-kak-vklyuchit" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/xmp-expo-chto-eto-kak-vklyuchit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>XMP и EXPO: что это в оперативной памяти и как включить в BIOS</b></a>
+    <a class="rel" href="/blog/neyroset-dlya-grafikov-i-diagramm.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Нейросеть для графиков и диаграмм: как ChatGPT отвечает схемами и интерактивом</b></a>
+    <a class="rel" href="/blog/glm-5-4-chto-umeet.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>GLM-5.4: что это за нейросеть и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 8 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=resizable-bar-chto-eto-kak-vklyuchit" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=resizable-bar-chto-eto-kak-vklyuchit" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=resizable-bar-chto-eto-kak-vklyuchit" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это простыми словами</a></li>
+    <li><a href="#podderzhka" data-toc="podderzhka">3. Какие платы и процессоры подходят</a></li>
+    <li><a href="#proverit" data-toc="proverit">4. Как проверить, включено ли</a></li>
+    <li><a href="#csm" data-toc="csm">5. Сначала проверьте режим BIOS</a></li>
+    <li><a href="#vklyuchit" data-toc="vklyuchit">6. Как включить в BIOS</a></li>
+    <li><a href="#stoit-li" data-toc="stoit-li">7. Стоит ли включать: что в играх</a></li>
+    <li><a href="#arc-i-neyroseti" data-toc="arc-i-neyroseti">8. Intel Arc и нейросети</a></li>
+    <li><a href="#cherny-ekran" data-toc="cherny-ekran">9. Если черный экран</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
