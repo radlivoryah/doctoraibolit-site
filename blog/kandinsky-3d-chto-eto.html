@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kandinsky 3D: что это за нейросеть и как сделать 3D-модель по фото</title>
+<meta name="description" content="Kandinsky 3D это нейросеть Сбера, которая делает по одной картинке 3D-модель с текстурой. Разбираем, где попробовать в браузере, какой нужен компьютер, как запустить у себя, годится ли модель для 3D-печати и что с лицензией." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-31" />
+<meta name="updated" content="2026-12-31" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kandinsky-3d-chto-eto.html" />
+<meta property="og:title" content="3D-модель из одной фотографии: Сбер открыл Kandinsky 3D" />
+<meta property="og:description" content="Где попробовать в браузере, какая видеокарта нужна дома и чего от такой модели ждать не надо." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kandinsky-3d-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kandinsky-3d-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:modified_time" content="2026-12-31" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kandinsky-3d-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kandinsky-3d-chto-eto.html#article",
+   "headline": "Kandinsky 3D: что это за нейросеть и как сделать 3D-модель по фото",
+   "description": "Kandinsky 3D это нейросеть Сбера, которая делает по одной картинке 3D-модель с текстурой. Разбираем, где попробовать в браузере, какой нужен компьютер, как запустить у себя, годится ли модель для 3D-печати и что с лицензией.",
+   "image": "https://khairovmultiverse.com/blog/img/kandinsky-3d-chto-eto.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kandinsky-3d-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Kandinsky 3D: что это за нейросеть и как сделать 3D-модель по фото",
+     "item": "https://khairovmultiverse.com/blog/kandinsky-3d-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kandinsky 3D бесплатная?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Скачать код и веса с GitHub и Hugging Face можно без оплаты, лицензия Apache 2.0. Для запуска у себя понадобится мощная видеокарта NVIDIA. Цену и лимиты браузерной версии на открытых страницах мы не нашли, проверьте их после входа."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где попробовать Kandinsky 3D онлайн?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сбер называет две площадки: GigaChat AI Studio и портал разработчиков developers.sber.ru. На портале нужен вход по Сбер ID. Туда загружают картинку или пишут описание предмета."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать 3D-модель человека по фото?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сбер упоминает людей и персонажей среди данных, на которых учил нейросеть. Выйдет ли из одного фото узнаваемый человек, по этим сведениям сказать нельзя, а то, чего на снимке не видно, она достроит. Для пробы лучше взять свой снимок предмета, без людей."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как из фото получить STL для 3D-принтера?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Создайте модель и сохраните ее в STL, если сервис предлагает этот формат. При запуске у себя получится GLB, его переводят в STL в программе для 3D-графики. Потом задайте размер и проверьте сетку и тонкие стенки в программе для печати."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Пойдет ли Kandinsky 3D на видеокарте с 8 ГБ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По документации нет: для создания формы Сбер называет минимум 16 ГБ видеопамяти, и даже этого хватит не для каждого предмета. С такой картой проще пользоваться браузерной версией."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем 3D-модель от нейросети отличается от 3D-скана?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сканер измеряет настоящую поверхность предмета. Нейросеть видит одну картинку и строит правдоподобную форму, а невидимое достраивает. Там, где важен точный размер, нужны замеры или скан."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>10</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>92</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 31 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Kandinsky 3D: что это за нейросеть и как сделать 3D-модель по фото</h1>
+        <p class="lede">Сбер выложил в открытый доступ нейросеть, которая превращает одну картинку в объемный предмет. Разбираем, как получить свою модель без установки, когда нужен мощный компьютер и для чего результат годится.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kandinsky-3d-chto-eto.png" alt="Kandinsky 3D: что это за нейросеть и как сделать 3D-модель по фото, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что это и что нового</a></li>
+  <li><a href="#kak-sdelat">Модель по фото онлайн</a></li>
+  <li><a href="#kakoy-kompyuter">Какой компьютер нужен</a></li>
+  <li><a href="#kak-zapustit">Запуск на своем компьютере</a></li>
+  <li><a href="#chego-ne-umeet">Ограничения и 3D-печать</a></li>
+  <li><a href="#sravnenie">Качество и альтернативы</a></li>
+  <li><a href="#licenziya">Лицензия и работа</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Kandinsky 3D это нейросеть Сбера, которая по одной картинке строит 3D-модель предмета и раскрашивает ее. Проще всего попробовать в браузере: Сбер называет две площадки, GigaChat AI Studio и свой портал разработчиков, туда загружают изображение или пишут описание словами. Для запуска у себя нужна видеокарта NVIDIA минимум с 16 ГБ видеопамяти и готовность работать с командной строкой. Среди применений Сбер называл игры и декоративную 3D-печать. Там, где важен точный размер, понадобятся замеры самого предмета.</p></div>
+
+        <p>30 декабря 2026 года Сбер <a href="https://habr.com/ru/companies/sberbank/articles/1126662/" rel="nofollow noopener" target="_blank">открыл код и веса</a> новой версии. Веса это файлы самой обученной нейросети, раньше ею пользовались через сервисы компании. Сами мы Kandinsky 3D не запускали: все ниже взято из статей Сбера, инструкции на GitHub и страниц моделей на 31 декабря, а свои советы мы так и называем.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>На входе одна картинка. При запуске у себя сначала получается файл GLB с формой, а цвет и свойства поверхности добавляют вторым шагом.</li>
+          <li>Новичку лучше начать с браузера. Для портала разработчиков нужен вход по Сбер ID.</li>
+          <li>Домашний запуск: для формы от 16 ГБ видеопамяти и 32 ГБ оперативной, для текстур около 23 ГБ видеопамяти или около 10 ГБ в экономном режиме. Файлы моделей займут около 45 ГБ на диске.</li>
+          <li>Обратную сторону предмета нейросеть додумывает, настоящих размеров по одному фото она не знает.</li>
+          <li>Код и веса Сбера под лицензией Apache 2.0, но у вспомогательных моделей условия свои.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Меш, или сетка</dt><dd>Поверхность предмета, собранная из множества мелких треугольников. Это и есть форма модели.</dd>
+          <dt>Текстура</dt><dd>Изображение, которым обтянута сетка: цвет, рисунок, надписи.</dd>
+          <dt>PBR-материалы</dt><dd>Карты, которые описывают, как поверхность ведет себя на свету: где металл, где глянец, где матовое.</dd>
+          <dt>GLB</dt><dd>Формат файла 3D-модели. Внутри может быть одна форма или форма вместе с текстурами.</dd>
+          <dt>STL</dt><dd>Формат для 3D-печати. Хранит форму, цвет в обычном виде не передает.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что это и что нового">Что такое Kandinsky 3D от Сбера и что изменилось?</h2>
+        <p>Работа идет в два захода. Сначала по картинке строится форма: грубая, потом с мелкими деталями. Затем отдельная модель берет готовую форму и ту же картинку, рисует предмет с шести сторон и переносит краски на поверхность. Вместе с цветом она создает карты шероховатости и металличности, поэтому при смене освещения металл и керамика должны выглядеть по-разному.</p>
+        <p>Первую версию Сбер <a href="https://habr.com/ru/companies/sberdevices/articles/908820/" rel="nofollow noopener" target="_blank">показал в мае 2025 года</a>. Она тоже принимала текст или картинку, а готовую модель отдавала в формате FBX. Что поменялось, по словам компании:</p>
+        <ul>
+          <li>форма стала детальнее, ее теперь уточняет отдельный второй этап;</li>
+          <li>вместе с цветом создаются карты шероховатости и металличности (о PBR-текстурах Сбер писал и в 2025 году);</li>
+          <li>веса и код можно скачать и запустить у себя.</li>
+        </ul>
+
+        <h2 id="kak-sdelat" data-short="Модель по фото онлайн">Как сделать 3D-модель по фото онлайн?</h2>
+        <p>Через браузер, саму нейросеть на компьютер ставить не надо. Сбер пишет, что достаточно загрузить изображение или описать предмет словами. Генератор после входа мы не открывали, поэтому какая версия модели стоит на каждой площадке, не проверяли.</p>
+        <ol class="steps">
+          <li><b>Откройте площадку.</b> Сбер дает два адреса: <a href="https://aistudio.giga.chat/kandinsky-3d" rel="nofollow noopener" target="_blank">GigaChat AI Studio</a> и <a href="https://developers.sber.ru/portal/products/kandinsky-3d" rel="nofollow noopener" target="_blank">портал разработчиков</a>. Второй сразу просит войти по Сбер ID.</li>
+          <li><b>Подготовьте фото.</b> Один предмет, целиком в кадре, на простом фоне.</li>
+          <li><b>Загрузите его и запустите генерацию.</b></li>
+          <li><b>Покрутите результат.</b> Смотрите прежде всего сзади и снизу, куда камера не заглядывала.</li>
+          <li><b>Скачайте файл.</b> В <a href="https://developers.sber.ru/help/business-development/3d-design-ai" rel="nofollow noopener" target="_blank">справке Сбера 2025 года</a> названы OBJ, STL, FBX, GLB и USDZ. Остался ли список прежним, без входа не видно.</li>
+        </ol>
+        <p>Бесплатно ли это? Скачать веса можно без оплаты, а вот цену и лимиты браузерной версии на открытых страницах мы не нашли. Проверьте их после входа, до первой генерации. На Hugging Face есть и <a href="https://huggingface.co/spaces/hugging-apps/kandinsky3d-geo" rel="nofollow noopener" target="_blank">демо, которое строит только форму</a>, но его сделал не Сбер. Что это за сайт, <a href="/blog/hugging-face-kak-polzovatsya.html">рассказано отдельно</a>.</p>
+
+        <h3>Какое фото подойдет</h3>
+        <p>Инструкция просит, чтобы предмет был виден полностью. В статье о первой версии советы подробнее: снимать спереди, камеру держать чуть выше предмета, без сверхширокого угла и без вида сверху, иначе пропорции могут исказиться. Справка Сбера добавляет хороший свет, четкость и минимум лишнего на фоне.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kandinsky-3d-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kandinsky-3d-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kakoy-kompyuter" data-short="Какой компьютер нужен">Какой компьютер нужен для Kandinsky 3D?</h2>
+        <p>Нужны Windows или Linux и карта NVIDIA, для создания формы минимум с 16 ГБ видеопамяти. Версии для Mac и для карт AMD в инструкции нет.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Сколько</th></tr></thead>
+          <tbody>
+            <tr><td>Видеокарта</td><td>NVIDIA с compute capability от 8.0. Среди GeForce RTX это серия 30 и новее, серия 20 не проходит</td></tr>
+            <tr><td>Видеопамять для формы</td><td>От 16 ГБ, если часть модели выгружать в оперативную память</td></tr>
+            <tr><td>Видеопамять для текстур</td><td>В замерах Сбера около 23 ГБ, в экономном режиме около 10 ГБ, но почти вдвое дольше</td></tr>
+            <tr><td>Оперативная память</td><td>32 ГБ</td></tr>
+            <tr><td>Файлы моделей на диске</td><td>14,7 ГБ форма, 27,1 ГБ текстуры, 3,4 ГБ модель DINOv3, которая разбирает картинку</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: Сбер, GitHub, Hugging Face, NVIDIA, 31.12.2026.</p>
+        <p>И 16 ГБ это не гарантия. Авторы прямо предупреждают, что такой карты хватит не на каждый предмет: сложным нужно больше. Общего требования к диску в инструкции нет. По нашей сумме одни модели займут около 45 ГБ, а сверху лягут программы для сборки и Blender.</p>
+        <p>Скорость Сбер мерил на серверной карте NVIDIA H100: на форму уходило 105,6 секунды (медиана), на текстуры от 70 до 138 секунд. Времени для домашних карт мы не нашли. Как подобрать карту по памяти, есть в статье <a href="/blog/videokarta-dlya-neyrosetey.html">про видеокарту для нейросетей</a>.</p>
+
+        <h2 id="kak-zapustit" data-short="Запуск на своем компьютере">Как запустить Kandinsky 3D на своем компьютере?</h2>
+        <p>Через командную строку, установщика с кнопкой «Далее» нет. Ниже путь для Windows с программой Conda, она создает для нейросети отдельную среду. Для Linux вместо <code>install.cmd</code> стоит <code>bash install.sh</code>, остальное в <a href="https://github.com/ai-forever/Kandinsky3D" rel="nofollow noopener" target="_blank">инструкции</a>.</p>
+        <ol class="steps">
+          <li><b>Получите доступ к DINOv3.</b> На Hugging Face войдите в аккаунт и отправьте заявку на <a href="https://huggingface.co/facebook/dinov3-vith16plus-pretrain-lvd1689m" rel="nofollow noopener" target="_blank">странице модели</a>. Ее рассматривают вручную и могут отклонить, а без DINOv3 форму не построить. Пока ответа нет, остальное ставить рано.</li>
+          <li><b>Поставьте нужные программы.</b> Git, Conda, CUDA Toolkit 12.8, инструменты C++ из Visual Studio 2022 и Windows SDK. Зачем нужна CUDA, объяснено <a href="/blog/cuda-chto-eto-v-videokarte.html">в отдельной статье</a>.</li>
+          <li><b>Скачайте код</b> со страницы проекта на GitHub и откройте его папку в x64 Native Tools Command Prompt for VS 2022.</li>
+          <li><b>Установите и включите среду:</b> <code>install.cmd</code>, затем <code>conda activate kandinsky3d</code>.</li>
+          <li><b>Войдите в Hugging Face:</b> <code>hf auth login</code>.</li>
+          <li><b>Положите в папку картинку input.png</b> с прозрачным фоном и создайте форму:<br /><code>python generate.py input.png output.glb --model ai-forever/Kandinsky3D-geo --seed 42</code></li>
+        </ol>
+        <p>Получится файл <code>output.glb</code> без раскраски. Для текстур один раз скачивают Blender 4.1.1, в проекте для этого есть скрипт <code>scripts/download_blender.ps1</code>. Потом дают команду, в которой указаны та же картинка, файл формы и папка для результата:<br /><code>python generate_texture.py input.png output.glb output/textured --model ai-forever/Kandinsky3D-tex</code></p>
+        <p>Памяти мало: добавьте <code>--offload sequential</code>, будет экономнее, но дольше. Готовый файл будет называться <code>textured_mesh.glb</code>. Для раскраски авторы предлагают делать сетку проще, их пример ограничен 100 000 граней.</p>
+        <p>Прозрачный фон тут не мелочь. Если подать обычное фото, понадобится ключ <code>--remove-background</code>, он подключает чужую модель <a href="https://huggingface.co/briaai/RMBG-2.0" rel="nofollow noopener" target="_blank">RMBG-2.0</a>, а ее веса бесплатны только для некоммерческих задач.</p>
+        <p>Есть и вариант со схемой из блоков, расширение для ComfyUI. Его авторы проверили на Windows 11 с RTX 5080 на 16 ГБ. С самой программой поможет статья <a href="/blog/comfyui-chto-eto-kak-ustanovit.html">про ComfyUI</a>.</p>
+
+        <h2 id="chego-ne-umeet" data-short="Ограничения и 3D-печать">Чего нейросеть не умеет и годится ли модель для 3D-печати?</h2>
+        <p>Для декоративной печати Сбер сам предлагал Kandinsky 3D еще в 2025 году, в статье о первой версии. Для деталей, которые должны точно подойти к другим деталям, без доработки и измерений полагаться на нее нельзя. Причины такие:</p>
+        <ul>
+          <li><b>Невидимое додумывается.</b> На одном фото нет задней стенки, и нейросеть предлагает правдоподобную. Скрытые участки текстуры, как пишет Сбер, заполняются по соседним.</li>
+          <li><b>Размеры условные.</b> В кадре нет линейки. Масштаб перед печатью задаете вы сами, по реальному замеру.</li>
+          <li><b>Прозрачное может пропасть.</b> В примере авторов у редуктора исчезла прозрачная крышка.</li>
+          <li><b>Мелкий текст может не прочитаться.</b> В примере Сбера буквы на табличке вышли выпуклыми, но разобрать их нельзя.</li>
+        </ul>
+        <p>Теперь про печать. Сетка с дырами или с ошибочными ребрами может подвести при подготовке к печати. По описанию Сбера, программа закрывает отверстия и чинит сетку перед сохранением, а на показанном драконе проверка в Bambu Studio не нашла ни одного неправильного ребра. Но это один пример, а не обещание для любой модели. О толщине стенок в инструкции не сказано ничего, так что тонкие места проверяйте в программе для печати.</p>
+        <p>Порядок в первой статье Сбера простой: перевести модель в STL, открыть в программе-слайсере, настроить под принтер и материал.</p>
+        <div class="hl-frame"><p><b>Такая модель похожа на предмет. Копией предмета она не становится.</b></p></div>
+        <div class="callout callout-warn"><p><b>Врачам.</b> Это картинка в объеме, а не измерение: масштаб условный, а невидимое нейросеть достроила. Данных о точности, по которым такую модель можно было бы брать для хирургического шаблона или коронки, в источниках нет. Фото и снимки пациентов в такие сервисы не загружайте.</p></div>
+
+        <h2 id="sravnenie" data-short="Качество и альтернативы">Kandinsky 3D, Hunyuan3D или TRELLIS.2: что выбрать?</h2>
+        <p>Независимых сравнений новой версии мы не нашли, есть только замеры самого Сбера. Людям показывали две модели по одной картинке, за каждую пару голосовали пятеро, и считали, чей ответ набрал больше. По форме Kandinsky 3D лидировала в 59,4% пар против 19,4% у TRELLIS.2 и в 56,8% против 20,3% у Hunyuan3D 2.1, в остальных победил ответ «обе хороши» или «обе плохи». По текстурам разрыв намного меньше: 40,3% против 36,3% у TRELLIS.2 и 39,4% против 34,1% у Hunyuan3D-Paint 2.1. А по автоматическим метрикам, пишет Сбер, все проверенные модели близки. Есть и проигрыш: электронику люди чаще выбирали у другой открытой модели, Hi3D.</p>
+        <table>
+          <thead><tr><th>Модель</th><th>Видеопамять по документации</th><th>Система</th><th>Лицензия</th></tr></thead>
+          <tbody>
+            <tr><td>Kandinsky 3D, Сбер</td><td>От 16 ГБ для формы</td><td>Windows, Linux</td><td>Apache 2.0, у вспомогательных моделей своя</td></tr>
+            <tr><td><a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1" rel="nofollow noopener" target="_blank">Hunyuan3D 2.1</a>, Tencent</td><td>10 ГБ форма, 21 ГБ текстуры, 29 ГБ вместе</td><td>Windows, Linux, macOS</td><td>Своя. Не действует в ЕС, Великобритании и Южной Корее. Если за месяц до выхода версии у всех продуктов и сервисов компании вместе было больше 1 млн активных пользователей, лицензию надо запрашивать у Tencent</td></tr>
+            <tr><td><a href="https://github.com/microsoft/TRELLIS.2" rel="nofollow noopener" target="_blank">TRELLIS.2</a>, Microsoft</td><td>От 24 ГБ</td><td>Проверена только на Linux</td><td>MIT, у части библиотек своя</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: страницы проектов и тексты лицензий, 31.12.2026.</p>
+        <p>Мы бы начали с браузерной версии Kandinsky 3D, ставить ничего не надо. У двух других на страницах проектов тоже есть ссылки на демо в браузере.</p>
+
+        <h2 id="licenziya" data-short="Лицензия и работа">Можно ли использовать Kandinsky 3D в работе?</h2>
+        <p>Код и веса Сбера да: Apache 2.0 разрешает бесплатно копировать, менять и распространять их при соблюдении ее условий, запрета на коммерческое применение в ней нет. Но для запуска у себя нужны и чужие части:</p>
+        <ul>
+          <li><b>DINOv3</b> от Meta. Своя лицензия, в ней есть условие о санкциях и экспортном контроле. Для организации это повод показать текст юристу.</li>
+          <li><b>RMBG-2.0</b> для удаления фона. Для коммерческого использования нужен отдельный договор. Обойти ее просто: подавайте PNG, где фон уже прозрачный.</li>
+        </ul>
+        <p>Условия браузерной версии читайте в самом сервисе, прежде чем брать результат в работу. И отдельно проверьте, есть ли у вас права на исходную картинку и на персонажа или дизайн, который вы переводите в объем: лицензия нейросети этого не решает.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первая 3D-модель по фото</h2>
+        <ul class="checklist">
+          <li>На фото один предмет, он виден целиком, фон простой, свет ровный.</li>
+          <li>Права на изображение есть, чужих личных данных на нем нет.</li>
+          <li>Сначала пробую в браузере, цену и лимиты смотрю до генерации.</li>
+          <li>Результат осмотрел со всех сторон, включая низ и спину.</li>
+          <li>Для печати: размер задан по замеру, сетка и тонкие места проверены.</li>
+          <li>Для запуска у себя: карта NVIDIA от 16 ГБ, 32 ГБ памяти, заявка на DINOv3 одобрена.</li>
+          <li>Для работы: лицензии всех частей прочитаны.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по официальным страницам на 31 декабря 2026 года, нейросеть мы для нее не запускали. Требования, адреса и условия меняются, перед установкой сверьтесь с инструкцией. Модель, созданная нейросетью, не заменяет измерения, диагностику и решение врача.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Kandinsky 3D бесплатная?</summary><p>Скачать код и веса с GitHub и Hugging Face можно без оплаты, лицензия Apache 2.0. Для запуска у себя понадобится мощная видеокарта NVIDIA. Цену и лимиты браузерной версии на открытых страницах мы не нашли, проверьте их после входа.</p></details>
+        <details class="faq"><summary>Где попробовать Kandinsky 3D онлайн?</summary><p>Сбер называет две площадки: GigaChat AI Studio и портал разработчиков developers.sber.ru. На портале нужен вход по Сбер ID. Туда загружают картинку или пишут описание предмета.</p></details>
+        <details class="faq"><summary>Можно ли сделать 3D-модель человека по фото?</summary><p>Сбер упоминает людей и персонажей среди данных, на которых учил нейросеть. Выйдет ли из одного фото узнаваемый человек, по этим сведениям сказать нельзя, а то, чего на снимке не видно, она достроит. Для пробы лучше взять свой снимок предмета, без людей.</p></details>
+        <details class="faq"><summary>Как из фото получить STL для 3D-принтера?</summary><p>Создайте модель и сохраните ее в STL, если сервис предлагает этот формат. При запуске у себя получится GLB, его переводят в STL в программе для 3D-графики. Потом задайте размер и проверьте сетку и тонкие стенки в программе для печати.</p></details>
+        <details class="faq"><summary>Пойдет ли Kandinsky 3D на видеокарте с 8 ГБ?</summary><p>По документации нет: для создания формы Сбер называет минимум 16 ГБ видеопамяти, и даже этого хватит не для каждого предмета. С такой картой проще пользоваться браузерной версией.</p></details>
+        <details class="faq"><summary>Чем 3D-модель от нейросети отличается от 3D-скана?</summary><p>Сканер измеряет настоящую поверхность предмета. Нейросеть видит одну картинку и строит правдоподобную форму, а невидимое достраивает. Там, где важен точный размер, нужны замеры или скан.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Сбер на Хабре: <a href="https://habr.com/ru/companies/sberbank/articles/1126662/" rel="nofollow noopener" target="_blank">новая версия Kandinsky 3D в Open Source, 30.12.2026</a>, <a href="https://habr.com/ru/companies/sberdevices/articles/908820/" rel="nofollow noopener" target="_blank">первая версия, 13.05.2025</a></li>
+          <li>Kandinsky 3D: <a href="https://github.com/ai-forever/Kandinsky3D" rel="nofollow noopener" target="_blank">код и инструкция на GitHub</a>, <a href="https://github.com/ai-forever/Kandinsky3D/blob/main/LICENSE" rel="nofollow noopener" target="_blank">лицензия Apache 2.0</a>, <a href="https://github.com/ai-forever/Kandinsky3D/blob/main/comfyui/README.md" rel="nofollow noopener" target="_blank">расширение для ComfyUI</a>, модели на Hugging Face: <a href="https://huggingface.co/ai-forever/Kandinsky3D-geo" rel="nofollow noopener" target="_blank">форма</a> и <a href="https://huggingface.co/ai-forever/Kandinsky3D-tex" rel="nofollow noopener" target="_blank">текстуры</a></li>
+          <li>Сервисы Сбера: <a href="https://aistudio.giga.chat/kandinsky-3d" rel="nofollow noopener" target="_blank">GigaChat AI Studio</a>, <a href="https://developers.sber.ru/portal/products/kandinsky-3d" rel="nofollow noopener" target="_blank">портал разработчиков</a>, <a href="https://developers.sber.ru/help/business-development/3d-design-ai" rel="nofollow noopener" target="_blank">справка о 3D-моделях, 2025 год</a></li>
+          <li>Вспомогательные модели и карты: <a href="https://huggingface.co/facebook/dinov3-vith16plus-pretrain-lvd1689m" rel="nofollow noopener" target="_blank">DINOv3</a>, <a href="https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md" rel="nofollow noopener" target="_blank">лицензия DINOv3</a>, <a href="https://huggingface.co/briaai/RMBG-2.0" rel="nofollow noopener" target="_blank">RMBG-2.0</a>, <a href="https://huggingface.co/docs/hub/models-gated" rel="nofollow noopener" target="_blank">как работают заявки на Hugging Face</a>, <a href="https://developer.nvidia.com/cuda/gpus" rel="nofollow noopener" target="_blank">таблица карт NVIDIA</a></li>
+          <li>Альтернативы: <a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1" rel="nofollow noopener" target="_blank">Hunyuan3D 2.1</a> и <a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE" rel="nofollow noopener" target="_blank">ее лицензия</a>, <a href="https://github.com/microsoft/TRELLIS.2" rel="nofollow noopener" target="_blank">TRELLIS.2</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 31.12.2026.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kandinsky-3d-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/comfyui-chto-eto-kak-ustanovit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>ComfyUI: что это, как установить и сделать первую картинку</b></a>
+    <a class="rel" href="/blog/unsloth-chto-eto-kak-ustanovit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Unsloth: что это за программа, как установить и чем отличается от LM Studio</b></a>
+    <a class="rel" href="/blog/gigachat-4-na-svoem-kompyutere.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>GigaChat 4 на своем компьютере: какой нужен и как запустить</b></a>
+    <a class="rel" href="/blog/hugging-face-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Hugging Face: что это и как пользоваться нейросетями с сайта</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kandinsky-3d-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kandinsky-3d-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kandinsky-3d-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что это и что нового</a></li>
+    <li><a href="#kak-sdelat" data-toc="kak-sdelat">3. Модель по фото онлайн</a></li>
+    <li><a href="#kakoy-kompyuter" data-toc="kakoy-kompyuter">4. Какой компьютер нужен</a></li>
+    <li><a href="#kak-zapustit" data-toc="kak-zapustit">5. Запуск на своем компьютере</a></li>
+    <li><a href="#chego-ne-umeet" data-toc="chego-ne-umeet">6. Ограничения и 3D-печать</a></li>
+    <li><a href="#sravnenie" data-toc="sravnenie">7. Качество и альтернативы</a></li>
+    <li><a href="#licenziya" data-toc="licenziya">8. Лицензия и работа</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
