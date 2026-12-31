@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Как обновить BIOS на компьютере и ноутбуке и нужно ли это делать</title>
+<meta name="description" content="Работает нормально? Обновлять BIOS только ради новой версии не обязательно. Когда это нужно, как узнать версию, подготовить BitLocker и обновить BIOS с флешки, через Windows или кнопкой на ASUS, MSI, Gigabyte, ASRock, Lenovo и HP." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2026-12-31" />
+<meta name="updated" content="2026-12-31" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/kak-obnovit-bios.html" />
+<meta property="og:title" content="Обновить BIOS и не остаться с черным экраном" />
+<meta property="og:description" content="Когда обновлять, когда не трогать, что сделать с BitLocker и как вернуть компьютер, если он не запускается." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/kak-obnovit-bios.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/kak-obnovit-bios.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:modified_time" content="2026-12-31" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/kak-obnovit-bios.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/kak-obnovit-bios.html#article",
+   "headline": "Как обновить BIOS на компьютере и ноутбуке и нужно ли это делать",
+   "description": "Работает нормально? Обновлять BIOS только ради новой версии не обязательно. Когда это нужно, как узнать версию, подготовить BitLocker и обновить BIOS с флешки, через Windows или кнопкой на ASUS, MSI, Gigabyte, ASRock, Lenovo и HP.",
+   "image": "https://khairovmultiverse.com/blog/img/kak-obnovit-bios.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/kak-obnovit-bios.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Как обновить BIOS на компьютере и ноутбуке и нужно ли это делать",
+     "item": "https://khairovmultiverse.com/blog/kak-obnovit-bios.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как обновить BIOS без флешки?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Через программу производителя в Windows: MyASUS, MSI Center, Lenovo Vantage, HP Support Assistant. Иногда прошивка приходит через Центр обновления Windows. Подойдет не каждая модель, проверьте страницу своей."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли обновлять BIOS на новой материнской плате?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если плата видит процессор и память и работает стабильно, спешить некуда. Сравните свою версию с последней и прочитайте, что в ней исправили. Для нового процессора посмотрите на сайте производителя платы, с какой версии BIOS он поддерживается. Если ваша версия его уже знает, обновлять только ради него не нужно."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли обновлять BIOS при замене видеокарты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Общего правила в инструкциях мы не нашли. Посмотрите описания версий на странице своей платы: если там названа ваша видеокарта или ваша ошибка с ней, обновление имеет смысл."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли ставить все версии BIOS последовательно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от модели и от версии, которая стоит сейчас. ASUS, например, рекомендует скачивать последнюю, но для некоторых плат сначала требуют другое обновление. Можно ли перейти сразу, написано в примечаниях к версии на странице вашей модели."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Удалятся ли файлы и Windows после обновления BIOS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "BIOS хранится на плате, а не на диске, и Windows обновление не переустанавливает. Но доступ к зашифрованному диску без ключа BitLocker можно потерять, поэтому копия важных файлов и ключ нужны заранее."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько длится обновление BIOS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от модели. Для обновления кнопкой ASUS называет ориентир в 8 минут, Gigabyte для плат B560 6-8 минут. Смотрите не на часы, а на сигнал завершения из руководства своей платы. Пока его нет, питание не отключайте, даже если время вышло."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>10</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>93</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 31 декабря 2026</p>
+<!-- seo:info:end -->
+        <h1>Как обновить BIOS на компьютере и ноутбуке и нужно ли это делать</h1>
+        <p class="lede">Обновление BIOS занимает минуты, а страшно из-за одного: прервали, и компьютер может не включиться. Когда оно действительно нужно, как подготовиться, чем пользоваться на ASUS, MSI, Gigabyte, ASRock, Lenovo и HP и что делать, если экран остался черным.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/kak-obnovit-bios.png" alt="Как обновить BIOS на компьютере и ноутбуке и нужно ли это делать, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Что такое BIOS и UEFI</a></li>
+  <li><a href="#nuzhno-li">Нужно ли обновлять</a></li>
+  <li><a href="#versiya">Как узнать версию и модель</a></li>
+  <li><a href="#podgotovka">Подготовка и BitLocker</a></li>
+  <li><a href="#kak-obnovit">С флешки, без флешки, кнопкой</a></li>
+  <li><a href="#posle">Что будет с настройками</a></li>
+  <li><a href="#ne-zapuskaetsya">Если не запускается</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Если компьютер работает нормально, обновлять BIOS только ради новой версии не обязательно. Обновляют под новый процессор, ради исправления вашей ошибки или закрытия уязвимости. Файл берут на сайте производителя строго для своей модели. На плате его обычно ставят с флешки через меню самого BIOS, на ноутбуке часто проще через фирменную программу в Windows. До начала найдите ключ BitLocker, а во время обновления не отключайте питание.</p></div>
+
+        <p>Сами мы для этой статьи ничего не прошивали: все ниже собрано по инструкциям производителей и справке Microsoft. Меню у плат и ноутбуков разные, поэтому шаги здесь общие, а точные ищите на странице своей модели.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Gigabyte прямо рекомендует не прошивать BIOS, если с текущей версией проблем нет.</li>
+          <li>Версию BIOS видно в Windows: Win+R, msinfo32.</li>
+          <li>Файл от похожей модели не подходит. Плата после него может не запуститься.</li>
+          <li>На части плат есть кнопка, которая обновляет BIOS, даже когда компьютер не стартует.</li>
+          <li>После обновления проверьте настройки: профиль памяти и другие ваши изменения могли сброситься.</li>
+          <li>Черный экран в первые минуты еще не поломка: компьютер может заново настраивать память.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>BIOS</dt><dd>Программа в микросхеме на плате, которая запускается раньше Windows.</dd>
+          <dt>UEFI</dt><dd>Современный вид такой программы. По привычке ее тоже зовут BIOS.</dd>
+          <dt>Прошивка</dt><dd>И сама эта программа, и ее замена на другую версию.</dd>
+          <dt>BitLocker</dt><dd>Шифрование диска в Windows. После смены прошивки может попросить ключ из 48 цифр.</dd>
+          <dt>FAT32</dt><dd>Формат флешки, который понимают программы обновления в BIOS.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Что такое BIOS и UEFI">Что такое BIOS и UEFI простыми словами?</h2>
+        <p>Это первое, что запускается после нажатия кнопки питания. ASUS описывает работу BIOS так: он <a href="https://www.asus.com/support/faq/1008859/" rel="nofollow noopener" target="_blank">готовит железо к работе, проверяет его</a> и передает управление операционной системе. Представьте дежурного, который приходит раньше всех, включает свет, обходит кабинеты и только потом пускает остальных.</p>
+        <p>Отсюда и осторожность. Сломалась программа в Windows, ее переустановили. Сломался дежурный, и до Windows дело не дойдет.</p>
+
+        <h2 id="nuzhno-li" data-short="Нужно ли обновлять">Нужно ли обновлять BIOS и когда лучше не трогать?</h2>
+        <p>Нужно, когда есть причина. Вот четыре понятные:</p>
+        <ul>
+          <li><b>Новый процессор.</b> AMD предупреждает, что платам на чипсетах 600 для Ryzen 8000 и 9000 <a href="https://www.amd.com/en/products/processors/chipsets/am5.html" rel="nofollow noopener" target="_blank">может понадобиться обновление BIOS</a>. А вот разъем оно не поменяет, об этом есть в статье <a href="/blog/lga-1954-chto-eto.html">про LGA 1954</a>.</li>
+          <li><b>Уязвимость.</b> Часть дыр закрывают именно прошивкой. Например, по уязвимости CVE-2023-31315 AMD <a href="https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7014.html" rel="nofollow noopener" target="_blank">отправляет за обновлением BIOS</a> к производителю устройства.</li>
+          <li><b>Ошибка, которая есть у вас.</b> Откройте описание версии на странице модели. Если там названа ваша беда, обновление имеет смысл.</li>
+          <li><b>Прямая рекомендация.</b> Владельцам настольных Intel Core 13-го и 14-го поколений Intel в мае 2025 года <a href="https://community.intel.com/t/intel-core-13th-and-14th-gen-vmin-shift-instabilty-update-new-microcode-update-0x12f/132113/1" rel="nofollow noopener" target="_blank">советовала поставить последний BIOS</a>, с профилем Intel Default Settings, чтобы снизить риск нестабильной работы.</li>
+        </ul>
+        <p>Теперь обратная сторона. Gigabyte пишет: прошивка потенциально рискованна, и если с текущей версией проблем нет, <a href="https://download.gigabyte.com/FileList/Manual/mb_manual_amd600series-bios_e_261019.pdf" rel="nofollow noopener" target="_blank">BIOS лучше не трогать</a>. Lenovo в описании обновления для ThinkPad X1 <a href="https://download.lenovo.com/pccbbs/mobiles/n3auj20w.txt" rel="nofollow noopener" target="_blank">говорит мягче</a>: если компьютер работает нормально, обновлять, возможно, не нужно, а решать стоит по списку изменений. Там же, кстати, перечислены закрытые уязвимости, так что список читайте целиком.</p>
+        <div class="hl-frame"><p><b>Сначала причина в описании версии, потом прошивка. «Вышла новая» само по себе не причина.</b></p></div>
+        <p>Собираете компьютер для нейросетей? Быстрее отвечать они от новой версии не обязаны. Проверить BIOS стоит, если плата куплена раньше, чем вышел ваш процессор, или если с большим объемом памяти система не стартует либо сбоит. Сколько памяти брать, разобрано <a href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html">отдельно</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=kak-obnovit-bios" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=kak-obnovit-bios" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="versiya" data-short="Как узнать версию и модель">Как узнать версию BIOS и модель материнской платы?</h2>
+        <ol class="steps">
+          <li>Нажмите Win+R, введите msinfo32 и нажмите Enter.</li>
+          <li>В «Сведениях о системе» найдите строку с версией и датой BIOS. Запишите ее или сфотографируйте.</li>
+          <li>Модель ноутбука посмотрите на наклейке снизу, модель платы на коробке, на самой плате или на главном экране BIOS.</li>
+          <li>Не хотите открывать корпус? Запустите PowerShell и введите <b>Get-CimInstance Win32_BaseBoard</b>. В поле Product стоит номер изделия, который задал производитель. Перед скачиванием сверьте его с надписью на плате или главным экраном BIOS.</li>
+          <li>Откройте страницу этой модели на сайте производителя и сравните свою версию с последней.</li>
+        </ol>
+        <p>Сверяйте название до последней буквы и ревизию, если она указана. ASRock предупреждает: у некоторых плат <a href="https://download.asrock.com/TSD/InstantFlash/BIOS9.pdf" rel="nofollow noopener" target="_blank">похожие имена или номера ревизий</a>, и скачать чужой файл легко.</p>
+
+        <h2 id="podgotovka" data-short="Подготовка и BitLocker">Что сделать перед обновлением BIOS?</h2>
+        <p>Больше всего неприятностей снимает подготовка:</p>
+        <ol class="steps">
+          <li>Скопируйте важные файлы на другой диск. Об этом просит и ASUS.</li>
+          <li>Найдите ключ восстановления BitLocker. Если его сохраняли в учетную запись Microsoft, он лежит на aka.ms/myrecoverykey. Другие места <a href="https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key" rel="nofollow noopener" target="_blank">перечислены у Microsoft</a>.</li>
+          <li>Диск зашифрован, а обновляете не через Центр обновления Windows? Проверьте, не нужно ли приостановить BitLocker. Microsoft пишет, что пауза нужна, если он не использует безопасную загрузку (Secure Boot) для проверки целостности. Не знаете, как у вас, до обновления спросите в поддержке производителя или у администратора компьютера. В Windows Pro управление находится через поиск по слову BitLocker. Ключ восстановления в любом случае откройте заранее с другого устройства.</li>
+          <li>Входите в Windows по PIN? Вспомните и пароль: ASRock советует на время обновления перейти на другой способ входа.</li>
+          <li>Сфотографируйте свои настройки BIOS, а разгон верните к обычным значениям. Это наш совет.</li>
+          <li>Ноутбук подключите к зарядке. ASUS просит еще и не меньше 20% заряда, HP запрещает обновлять от батареи и через док-станцию.</li>
+        </ol>
+        <div class="callout callout-warn"><p><b>Не пропускайте BitLocker.</b> Microsoft пишет: если в таком случае обновить прошивку без паузы, компьютер при перезагрузке <a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/faq" rel="nofollow noopener" target="_blank">может запросить ключ восстановления</a>. Потерянный ключ поддержка Microsoft не восстановит. В Windows Home тоже бывает «Шифрование устройства», и включиться оно могло само при первом входе с учетной записью Microsoft.</p></div>
+        <p>Пункта приостановки в Home может не быть. ASUS для своих ноутбуков предлагает выключить шифрование до обновления и включить после. В любом случае ключ должен быть у вас под рукой, а не на этом же компьютере.</p>
+
+        <h2 id="kak-obnovit" data-short="С флешки, без флешки, кнопкой">Как обновить BIOS с флешки, через Windows и без процессора?</h2>
+        <p><b>Способ 1. С флешки из самого BIOS.</b> Основной для настольных плат, есть и на многих ноутбуках. Windows в нем не участвует.</p>
+        <ol class="steps">
+          <li>Откройте инструкцию для своей модели и примечания к выбранной версии BIOS. Проверьте, можно ли перейти на нее с вашей версии, нужны ли до этого другие обновления и какие настройки сохранить или поменять заранее.</li>
+          <li>Скачайте BIOS со страницы своей модели. Если файл в архиве, распакуйте его.</li>
+          <li>Проверьте, какую флешку просит инструкция. Для M-Flash на платах MSI AMD 800, например, нужна FAT32 и не больше 32 ГБ. Если формат другой, флешку форматируют, и все с нее сотрется. Файл BIOS положите туда, куда велит инструкция, обычно в корень.</li>
+          <li>Перезагрузитесь, войдите в BIOS и откройте встроенную программу обновления. В таблице ниже они названы вместе с приложениями для Windows, те нужны для способа 2.</li>
+          <li>Выберите файл, сверьте модель и версию, подтвердите.</li>
+          <li>Дождитесь признака завершения, который указан в инструкции к вашей модели. До него не выключайте и не перезагружайте компьютер.</li>
+        </ol>
+        <table>
+          <thead><tr><th>Марка и модель</th><th>Вход в BIOS</th><th>Чем обновлять</th><th>Кнопка на плате и имя файла</th></tr></thead>
+          <tbody>
+            <tr><td>ASUS, платы</td><td>Delete или F2</td><td>EZ Flash 3 в разделе Tool</td><td>USB BIOS FlashBack, файл переименует BIOSRenamer из архива</td></tr>
+            <tr><td>ASUS, ноутбуки</td><td>F2</td><td>Advanced, ASUS Firmware Update или EZ Flash 3; в Windows MyASUS</td><td>Не указана</td></tr>
+            <tr><td>MSI, платы AMD 800</td><td>Delete</td><td>M-Flash, при запуске Ctrl+F5; в Windows MSI Center</td><td>Flash BIOS Button, MSI.ROM</td></tr>
+            <tr><td>Gigabyte, платы</td><td>Delete (AMD 600)</td><td>Q-Flash, при запуске End (AMD 600)</td><td>Q-Flash Plus, GIGABYTE.bin, флешка USB 2.0 (B560)</td></tr>
+            <tr><td>ASRock, платы</td><td>F2 или Delete</td><td>Instant Flash в разделе Tool</td><td>BIOS Flashback, creative.rom (B850 Pro-A)</td></tr>
+            <tr><td>Lenovo ThinkPad</td><td>F1</td><td>Vantage: Device, System Update</td><td>Не указана</td></tr>
+            <tr><td>HP, ноутбуки</td><td>F10 или Esc, затем F10</td><td>HP Support Assistant, раздел Updates</td><td>Не указана</td></tr>
+          </tbody>
+        </table>
+        <p class="src">По инструкциям ASUS (<a href="https://www.asus.com/support/faq/1012815/" rel="nofollow noopener" target="_blank">платы</a>, <a href="https://www.asus.com/support/faq/1038568/" rel="nofollow noopener" target="_blank">FlashBack</a>, <a href="https://www.asus.com/support/faq/1008859/" rel="nofollow noopener" target="_blank">ноутбуки</a>), <a href="https://download-2.msi.com/archive/mnu_exe/mb/AMDAM5800BIOS_English.pdf" rel="nofollow noopener" target="_blank">MSI</a>, <a href="https://download.gigabyte.com/FileList/Manual/mb_manual_b560-features.pdf" rel="nofollow noopener" target="_blank">Gigabyte</a>, ASRock (<a href="https://download.asrock.com/TSD/InstantFlash/BIOS9.pdf" rel="nofollow noopener" target="_blank">Instant Flash</a>, <a href="https://download.asrock.com/Manual/B850%20Pro-A.pdf" rel="nofollow noopener" target="_blank">B850 Pro-A</a>), <a href="https://download.lenovo.com/pccbbs/mobiles_pdf/p1_gen7_ug_en.pdf" rel="nofollow noopener" target="_blank">Lenovo</a>, <a href="https://kaas.hpcloud.hp.com/pdf-public/pdf_7507466_en-US-1.pdf" rel="nofollow noopener" target="_blank">HP</a>. Кнопка есть не на каждой плате, имя файла сверьте со своим руководством. Страницы Dell у нас не открылись, поэтому ее в таблице нет.</p>
+        <p><b>Способ 2. Через Windows, без флешки.</b> Для ноутбука это часто самый короткий путь: фирменная программа находит обновление, скачивает его и перезагружает компьютер. Прошивки приходят и через Центр обновления Windows, такая доставка в системе <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/windows-uefi-firmware-update-platform" rel="nofollow noopener" target="_blank">предусмотрена</a>. На некоторых ноутбуках ASUS обновление может запуститься само после системного уведомления. Увидели на экране ход обновления, не выключайте ноутбук. Работает ли обновление через Windows, зависит от модели. Перед запуском закройте все программы. А у части новых ноутбуков ASUS есть Cloud Update: BIOS сам скачивает файл по сети.</p>
+        <p><b>Способ 3. Кнопкой на плате.</b> Выручает, когда плата не знает новый процессор или вообще не показывает картинку. MSI прямо пишет, что процессор и память ставить не нужно, ASRock обещает работу без процессора. Компьютер выключен, но питание подведено, флешка вставлена в отмеченный порт. У ASUS кнопку держат около трех секунд, пока индикатор не мигнет три раза: это знак, что запись началась. Знак, что она закончилась, другой: у ASUS и плат MSI AMD 800 индикатор гаснет, у ASRock B850 Pro-A и Gigabyte B560 перестает мигать. Найдите оба сигнала в руководстве своей платы до начала и питание раньше второго не трогайте.</p>
+        <div class="callout callout-warn"><p><b>Пока идет обновление:</b> не выключайте и не перезагружайте компьютер, не вынимайте флешку, не отправляйте ноутбук в сон, то есть и крышку не закрывайте. ASRock предупреждает: после обрыва питания или чужого файла плата может <a href="https://download.asrock.com/TSD/InstantFlash/BIOS9.pdf" rel="nofollow noopener" target="_blank">не запуститься или повредиться</a>. Прошивки с форумов и сторонние программы-обновляторы не берите.</p></div>
+
+        <h2 id="posle" data-short="Что будет с настройками">Что будет с настройками после обновления BIOS?</h2>
+        <p>Рассчитывайте, что они станут заводскими. Gigabyte просит после обновления всегда загружать настройки по умолчанию (Load Optimized Defaults), ASUS советует то же самое, чтобы избежать сбоев. После этого проверьте:</p>
+        <ul>
+          <li>профиль памяти, как его вернуть, есть в статье <a href="/blog/xmp-expo-chto-eto-kak-vklyuchit.html">про XMP и EXPO</a>;</li>
+          <li><a href="/blog/resizable-bar-chto-eto-kak-vklyuchit.html">Resizable BAR</a>, а если Windows стоит в старом режиме Legacy, то и CSM;</li>
+          <li>порядок загрузки, обороты вентиляторов, дату и время;</li>
+          <li>настройки RAID, если диски собраны в массив: по инструкции ASRock команда Load UEFI Defaults возвращает их к исходным;</li>
+          <li>BitLocker: убедитесь, что защита снова включена.</li>
+        </ul>
+        <p>Порядок загрузки, режим дисков и RAID сверьте со своими снимками до запуска Windows, иначе она может не найти диск. Остальное возвращайте по одному, так будет понятно, что именно мешает.</p>
+
+        <h2 id="ne-zapuskaetsya" data-short="Если не запускается">Что делать, если после обновления BIOS компьютер не запускается?</h2>
+        <p>Сначала подождать. ASUS объясняет, что после обновления компьютер может заново настраивать память, и экран остается черным <a href="https://www.asus.com/support/faq/1014276/" rel="nofollow noopener" target="_blank">примерно 5-10 минут</a>. Выключать его в это время нельзя.</p>
+        <p>Эти минуты сказаны про память, а не про саму прошивку. Поэтому сначала сверьте индикаторы с руководством и убедитесь, что обновление закончилось. Пока это неясно, не отключайте питание, не сбрасывайте настройки и не запускайте прошивку второй раз, лучше напишите в поддержку производителя. Обновление точно закончилось, а компьютер не стартует? Дальше так:</p>
+        <ol class="steps">
+          <li>Откройте в руководстве своей модели раздел о восстановлении BIOS. Сброс настроек (Clear CMOS) делают по нему же, у ноутбука порядок свой.</li>
+          <li>Если на плате есть кнопка обновления и руководство это допускает, повторите прошивку ею. Сначала проверьте модель, имя файла и формат флешки.</li>
+          <li>Посмотрите, есть ли запасная микросхема. На платах Gigabyte с DualBIOS при повреждении основной <a href="https://download.gigabyte.com/FileList/Manual/mb_manual_b560-features.pdf" rel="nofollow noopener" target="_blank">работу берет на себя резервная</a>.</li>
+          <li>Для ноутбука найдите режим восстановления своей модели. У ASUS это флешка с файлом и Ctrl+R при включении, на некоторых моделях другие клавиши. ThinkPad P1 Gen 7 умеет восстанавливать прошивку сам.</li>
+          <li>Не помогло? В сервис. Скажите мастеру, какую версию ставили и на чем все остановилось.</li>
+        </ol>
+        <p>Гарантии, что плата оживет, ни один из этих способов не дает.</p>
+        <div class="callout callout-note"><p><b>Можно ли вернуть старую версию?</b> Зависит от модели. Для своих ноутбуков ASUS пишет прямо: понижать версию BIOS нельзя. У ThinkPad X1 есть настройка защиты от отката. Q-Flash на платах Gigabyte позволяет сохранить текущий BIOS в файл, но пустит ли плата его обратно, читайте в примечаниях к версии. До обновления, а не после.</p></div>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: перед тем как обновить BIOS</h2>
+        <ul class="checklist">
+          <li>Есть причина: новый процессор, ваша ошибка, уязвимость или прямой совет производителя.</li>
+          <li>Модель и ревизия совпадают с файлом до буквы.</li>
+          <li>Прочитали примечания к версии: порядок установки и можно ли вернуться назад.</li>
+          <li>Важные файлы скопированы на другой диск.</li>
+          <li>Ключ BitLocker под рукой, вопрос с паузой защиты решен.</li>
+          <li>Настройки сфотографированы, разгон снят.</li>
+          <li>Ноутбук на зарядке, грозы и перебоев со светом нет.</li>
+          <li>Знаете, как на вашей модели восстановить BIOS.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по открытым инструкциям на 31 декабря 2026 года, сами мы BIOS для нее не обновляли. Если руководство к вашей модели говорит другое, верьте ему. Не уверены в шагах, отдайте компьютер в сервис.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Как обновить BIOS без флешки?</summary><p>Через программу производителя в Windows: MyASUS, MSI Center, Lenovo Vantage, HP Support Assistant. Иногда прошивка приходит через Центр обновления Windows. Подойдет не каждая модель, проверьте страницу своей.</p></details>
+        <details class="faq"><summary>Нужно ли обновлять BIOS на новой материнской плате?</summary><p>Если плата видит процессор и память и работает стабильно, спешить некуда. Сравните свою версию с последней и прочитайте, что в ней исправили. Для нового процессора посмотрите на сайте производителя платы, с какой версии BIOS он поддерживается. Если ваша версия его уже знает, обновлять только ради него не нужно.</p></details>
+        <details class="faq"><summary>Нужно ли обновлять BIOS при замене видеокарты?</summary><p>Общего правила в инструкциях мы не нашли. Посмотрите описания версий на странице своей платы: если там названа ваша видеокарта или ваша ошибка с ней, обновление имеет смысл.</p></details>
+        <details class="faq"><summary>Нужно ли ставить все версии BIOS последовательно?</summary><p>Зависит от модели и от версии, которая стоит сейчас. ASUS, например, рекомендует скачивать последнюю, но для некоторых плат сначала требуют другое обновление. Можно ли перейти сразу, написано в примечаниях к версии на странице вашей модели.</p></details>
+        <details class="faq"><summary>Удалятся ли файлы и Windows после обновления BIOS?</summary><p>BIOS хранится на плате, а не на диске, и Windows обновление не переустанавливает. Но доступ к зашифрованному диску без ключа BitLocker можно потерять, поэтому копия важных файлов и ключ нужны заранее.</p></details>
+        <details class="faq"><summary>Сколько длится обновление BIOS?</summary><p>Зависит от модели. Для обновления кнопкой ASUS называет ориентир в 8 минут, Gigabyte для плат B560 6-8 минут. Смотрите не на часы, а на сигнал завершения из руководства своей платы. Пока его нет, питание не отключайте, даже если время вышло.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.asus.com/support/faq/1008859/" rel="nofollow noopener" target="_blank">ASUS: обновление BIOS на ноутбуках, питание, BitLocker и запрет отката</a></li>
+          <li><a href="https://download.gigabyte.com/FileList/Manual/mb_manual_amd600series-bios_e_261019.pdf" rel="nofollow noopener" target="_blank">Gigabyte: руководство по BIOS плат AMD 600, предупреждение о риске прошивки</a></li>
+          <li><a href="https://download-2.msi.com/archive/mnu_exe/mb/AMDAM5800BIOS_English.pdf" rel="nofollow noopener" target="_blank">MSI: M-Flash, MSI Center и Flash BIOS Button, платы AMD 800</a></li>
+          <li><a href="https://download.asrock.com/TSD/InstantFlash/BIOS9.pdf" rel="nofollow noopener" target="_blank">ASRock: порядок обновления через Instant Flash и риски</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/faq" rel="nofollow noopener" target="_blank">Microsoft: когда приостанавливать BitLocker перед обновлением прошивки</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="kak-obnovit-bios" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/xmp-expo-chto-eto-kak-vklyuchit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>XMP и EXPO: что это в оперативной памяти и как включить в BIOS</b></a>
+    <a class="rel" href="/blog/resizable-bar-chto-eto-kak-vklyuchit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Resizable BAR: что это, как включить и стоит ли включать</b></a>
+    <a class="rel" href="/blog/skolko-videopamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Сколько видеопамяти нужно в 2026 году: для игр, монтажа и нейросетей</b></a>
+    <a class="rel" href="/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=kak-obnovit-bios" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=kak-obnovit-bios" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=kak-obnovit-bios" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Что такое BIOS и UEFI</a></li>
+    <li><a href="#nuzhno-li" data-toc="nuzhno-li">3. Нужно ли обновлять</a></li>
+    <li><a href="#versiya" data-toc="versiya">4. Как узнать версию и модель</a></li>
+    <li><a href="#podgotovka" data-toc="podgotovka">5. Подготовка и BitLocker</a></li>
+    <li><a href="#kak-obnovit" data-toc="kak-obnovit">6. С флешки, без флешки, кнопкой</a></li>
+    <li><a href="#posle" data-toc="posle">7. Что будет с настройками</a></li>
+    <li><a href="#ne-zapuskaetsya" data-toc="ne-zapuskaetsya">8. Если не запускается</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 899 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
