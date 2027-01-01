@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Андервольт видеокарты: что это и как сделать в MSI Afterburner</title>
+<meta name="description" content="Андервольт снижает напряжение видеокарты, чтобы убавить ватты, тепло и шум. Начни с лимита мощности, потом переходи к кривой в MSI Afterburner. Шаги для NVIDIA и AMD, проверка стабильности, откат, ноутбуки и нейросети." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2027-01-01" />
+<meta name="updated" content="2027-01-01" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html" />
+<meta property="og:title" content="Видеокарта шумит? Ей можно убавить напряжение" />
+<meta property="og:description" content="Сначала один ползунок, потом кривая в Afterburner. И как все вернуть, если экран погас." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/andervolt-videokarty-chto-eto-kak-sdelat.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-01" />
+<meta property="article:modified_time" content="2027-01-01" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/andervolt-videokarty-chto-eto-kak-sdelat.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html#article",
+   "headline": "Андервольт видеокарты: что это и как сделать в MSI Afterburner",
+   "description": "Андервольт снижает напряжение видеокарты, чтобы убавить ватты, тепло и шум. Начни с лимита мощности, потом переходи к кривой в MSI Afterburner. Шаги для NVIDIA и AMD, проверка стабильности, откат, ноутбуки и нейросети.",
+   "image": "https://khairovmultiverse.com/blog/img/andervolt-videokarty-chto-eto-kak-sdelat.png",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Андервольт видеокарты: что это и как сделать в MSI Afterburner",
+     "item": "https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какой андервольт поставить на RTX 5070, 5060 или 3060 Ti?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Единого значения нет даже для карт одной модели. Запиши напряжение своей карты под нагрузкой и снижай его понемногу с проверкой. Для RTX 5070 и 5060 Ti MSI предлагает шаг 25 или 50 мВ, для 5060 и 3060 Ti отдельного совета мы не нашли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Безопасен ли андервольт для видеокарты?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "MSI называет его безопасным, но на твой риск. При ошибке возможны вылет и зависание, так что сначала сохрани работу. Настройки можно сбросить."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Упадет ли FPS после андервольта?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Может упасть, остаться прежним или немного вырасти. Со снижением Power Limit скорость падает, если карта упирается в новый лимит. С кривой можно удержать прежнюю частоту, если чип это выдержит."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли MSI Afterburner с картами AMD и других марок?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, MSI пишет, что программа работает с картами разных марок. Но для Radeon проще начать с AMD Software, там нужные ползунки уже есть."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>10</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>99</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 1 января 2027</p>
+<!-- seo:info:end -->
+        <h1>Андервольт видеокарты: что это и как сделать в MSI Afterburner</h1>
+        <p class="lede">Карта гудит в игре, а на длинной генерации греет комнату. Часть этого шума можно убрать программно, без отвертки. Только готовых чисел из чужого ролика тут не будет: у твоего экземпляра они свои.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/andervolt-videokarty-chto-eto-kak-sdelat.png" alt="Андервольт видеокарты: что это и как сделать в MSI Afterburner, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и три термина</a></li>
+  <li><a href="#chto-eto">Андервольт, лимит и разгон</a></li>
+  <li><a href="#zachem">Что дает и чего не обещает</a></li>
+  <li><a href="#podgotovka">Подготовка и скачивание</a></li>
+  <li><a href="#power-limit">Первый шаг: лимит мощности</a></li>
+  <li><a href="#krivaya">Кривая в Afterburner</a></li>
+  <li><a href="#amd">AMD и Intel</a></li>
+  <li><a href="#stabilnost">Проверка стабильности</a></li>
+  <li><a href="#otkat">Как вернуть назад</a></li>
+  <li><a href="#noutbuk">Ноутбуки</a></li>
+  <li><a href="#neyroseti">Локальные нейросети</a></li>
+  <li><a href="#garantiya">Гарантия и риски</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Андервольт видеокарты это снижение рабочего напряжения ее чипа. Частота при этом может сохраниться или упасть. Карта может брать меньше ватт, слабее греться и тише работать. Начни с простого: в MSI Afterburner сдвинь Power Limit ниже 100% и проверь результат. Если мало, переходи к кривой: выбери рабочую точку с меньшим напряжением и проверь стабильность. Числа подбирают под свой экземпляр, чужие копировать нельзя.</p></div>
+
+        <p>Порядок действий взят из руководств MSI, AMD и NVIDIA, открытых 1 января 2027 года. Сами мы карту для этой статьи не настраивали, поэтому своих замеров не приводим.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и три термина">Коротко: главное и три термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Первый шаг это лимит мощности: один ползунок, заводская кривая не меняется.</li>
+          <li>До проверки не включай применение настроек при старте Windows.</li>
+          <li>Для Intel Arc андервольт не поддерживается, так пишет сама Intel.</li>
+          <li>Вылет заметен, ошибка в расчетах может пройти молча.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Кривая напряжения и частоты</dt><dd>Заводские правила карты: какое напряжение подать для какой частоты.</dd>
+          <dt>Power Limit</dt><dd>Потолок мощности карты. В Afterburner он задан в процентах от заводского.</dd>
+          <dt>Милливольт, мВ</dt><dd>Тысячная доля вольта, 950 мВ это 0,95 В.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Андервольт, лимит и разгон">Что такое андервольт видеокарты и чем он отличается от power limit и разгона?</h2>
+        <p>Завод задает напряжение с расчетом на все чипы модели, а они немного разные. <a href="https://www.msi.com/blog/msi-afterburner-overclocking-undervolting-guide" rel="nofollow noopener" target="_blank">MSI объясняет</a>: даже одинаковые карты по-разному переносят снижение напряжения. Твоему может хватить меньшего.</p>
+        <table>
+          <thead><tr><th>Настройка</th><th>Что меняешь</th><th>Чем платишь</th></tr></thead>
+          <tbody>
+            <tr><td>Power Limit ниже 100%</td><td>Потолок мощности. Частоту и напряжение карта снижает сама</td><td>Частью скорости, если карта упрется в новый лимит</td></tr>
+            <tr><td>Андервольт по кривой</td><td>Напряжение для выбранной частоты</td><td>Временем на проверку и риском вылетов</td></tr>
+            <tr><td>Разгон</td><td>Частоту вверх, часто вместе с лимитом мощности</td><td>Ваттами, теплом и риском вылетов</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: руководства MSI по Afterburner, проверено 1 января 2027 года.</p>
+
+        <h2 id="zachem" data-short="Что дает и чего не обещает">Зачем делать андервольт видеокарты и чего он не обещает?</h2>
+        <p>Ради ватт, тепла и шума. Немецкое издание PC Games Hardware <a href="https://www.pcgameshardware.de/Geforce-RTX-5070-Ti-Grafikkarte-281031/Tests/Release-Preis-Test-Benchmarks-vs-5080-1466041/6/" rel="nofollow noopener" target="_blank">настроило кривую</a> на MSI GeForce RTX 5070 Ti Ventus 3X и получило около 240 Вт вместо 300 при той же производительности. Это одна карта и одна тяжелая игра, Metro Exodus Enhanced Edition, где карта упиралась в лимит мощности.</p>
+        <p>Прибавку кадров, конкретные градусы и тишину никто не гарантирует. С чего начать при перегреве, разобрано в статье про <a href="/blog/temperatura-videokarty-norma.html">температуру видеокарты</a>.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=andervolt-videokarty-chto-eto-kak-sdelat" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=andervolt-videokarty-chto-eto-kak-sdelat" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="podgotovka" data-short="Подготовка и скачивание">Что подготовить и где скачать MSI Afterburner?</h2>
+        <p>Сначала запиши, как карта работает с завода. Прогони свою игру или тест около 10 минут и выпиши температуру, частоту, напряжение, мощность в ваттах, обороты вентиляторов и результат: кадры в секунду или время генерации.</p>
+        <p>Afterburner бесплатный и работает с картами разных марок, не только MSI. Бери его на <a href="https://www.msi.com/Landing/afterburner/graphics-cards" rel="nofollow noopener" target="_blank">странице msi.com</a> или на guru3d.com. MSI прямо предупреждает о поддельных сайтах, которые крадут данные, и называет настоящими только эти два адреса. Бери финальную версию, на дату проверки это 4.6.6.</p>
+        <p>Сохрани документы. Если карта уже сбоит на заводских настройках, андервольт не начинай: сперва выясни причину, вот <a href="/blog/kak-proverit-videokartu.html">как проверить видеокарту</a>.</p>
+
+        <h2 id="power-limit" data-short="Первый шаг: лимит мощности">Как снизить power limit видеокарты?</h2>
+        <p>Это самый простой вариант: напряжение и частоту внутри нового потолка карта подбирает по заводской кривой.</p>
+        <ol class="steps">
+          <li>Запусти игру или тест в окне, чтобы видеть показания.</li>
+          <li>В главном окне Afterburner сдвинь Power Limit влево. <a href="https://www.msi.com/blog/rtx-5070-5060ti-overclocking-undervolting-guide-with-msi-afterburner-part-2" rel="nofollow noopener" target="_blank">MSI советует</a> начать с 80-85%.</li>
+          <li>Нажми Apply, это галочка.</li>
+          <li>Сравни ватты, температуру, шум и скорость с записанными.</li>
+          <li>Медленно? Подними лимит на 5 процентных пунктов, например с 80 до 85%, и повтори.</li>
+        </ol>
+        <p>Устроило? Можно на этом остановиться. Для командной строки есть <code>nvidia-smi</code> с <a href="https://docs.nvidia.com/deploy/nvidia-smi/index.html" rel="nofollow noopener" target="_blank">параметром power-limit</a>: нужны права администратора и поддерживаемая карта.</p>
+
+        <h2 id="krivaya" data-short="Кривая в Afterburner">Как сделать андервольт видеокарты NVIDIA через MSI Afterburner?</h2>
+        <p>Через редактор кривой: выбираешь для карты рабочую точку с меньшим напряжением. Порядок из <a href="https://www.msi.com/blog/rtx-5070-5060ti-overclocking-undervolting-guide-with-msi-afterburner-part-2" rel="nofollow noopener" target="_blank">руководства MSI</a> для RTX 5070 и 5060 Ti, осторожный вариант в начале.</p>
+        <ol class="steps">
+          <li>Нажми Reset и верни Power Limit на 100%. Кнопка Apply at Windows Startup должна быть выключена.</li>
+          <li>В Settings, вкладка General, отметь Unlock voltage control и Unlock voltage monitoring. Программа перезапустится.</li>
+          <li>Дай нагрузку и запиши рабочую частоту и напряжение.</li>
+          <li>Открой Curve Editor или нажми Ctrl+F. Снизу напряжение, слева частота. Найди точку, где карта работает сейчас.</li>
+          <li>Щелкни точку левее, на 25 мВ ниже. Дважды нажми L, потом Apply. Через точку пройдет горизонтальный пунктир.</li>
+          <li>Сними нагрузку и посмотри на частоту и напряжение. Застыли на выбранных значениях: нажми Reset и начни с шага 4, но вместо L используй способ под списком, здесь и дальше.</li>
+          <li>Проверь под нагрузкой. Частота будет ниже прежней, зато пара «напряжение и частота» осталась заводской.</li>
+          <li>Хочешь вернуть прежнюю частоту: зажми Shift и подними выбранную точку до той, что записал под нагрузкой. Закрепи точку тем же способом и нажми Apply.</li>
+          <li>Держится: спускайся дальше шагами по 25 мВ, каждый раз проверяя и нагрузку, и простой. Появился сбой: вернись к последней стабильной точке и добавь небольшой запас.</li>
+          <li>Сохрани результат в профиль: кнопка Save и номер.</li>
+        </ol>
+        <p>Зачем проверка в простое: в <a href="https://www.msi.com/blog/msi-afterburner-overclocking-undervolting-guide" rel="nofollow noopener" target="_blank">другом руководстве MSI</a> клавиша L описана как жесткая фиксация, карта держит одну точку и энергию не экономит. Там же есть способ без L. Выбери точку, зажми Shift, протяни мышью по пустому месту чуть левее точки и до правого края, дважды нажми Shift+Enter: линия справа станет плоской. Потом Apply.</p>
+        <div class="hl-frame"><p>Переноси метод, а не чужие милливольты.</p></div>
+
+        <h2 id="amd" data-short="AMD и Intel">Как сделать андервольт видеокарты AMD в Adrenalin?</h2>
+        <p>Отдельная программа не нужна. В AMD Software набери в поиске Tuning и открой Performance Tuning. Дальше, <a href="https://www.amd.com/en/resources/support-articles/faqs/DH3-020.html" rel="nofollow noopener" target="_blank">по справке AMD</a>, есть два пути:</p>
+        <ul>
+          <li><strong>Автоматический.</strong> Пункт Undervolt GPU снижает напряжение и сохраняет частоты. Есть только на части карт.</li>
+          <li><strong>Ручной.</strong> Custom, затем GPU Tuning и ползунок Voltage. На RX 6000 и новее он сдвигает всю кривую сразу: было 1150 мВ, поставил 1125, значит, вся кривая ушла на 25 мВ вниз.</li>
+        </ul>
+        <p>Лимит мощности там же, в Power Tuning. Набор пунктов зависит от карты и версии программы.</p>
+        <p>В <a href="https://www.intel.com/content/www/us/en/support/articles/000103106.html" rel="nofollow noopener" target="_blank">справке Intel для Arc B580</a> сказано, что карты Arc андервольт не поддерживают, а значение ниже допустимого порога программа исправит сама.</p>
+
+        <h2 id="stabilnost" data-short="Проверка стабильности">Как проверить, что андервольт стабилен?</h2>
+        <p>MSI предлагает 10 минут нагрузки, потом любимую игру, а в <a href="https://www.msi.com/blog/rtx-5070-5060ti-overclocking-undervolting-guide-with-msi-afterburner-part-1" rel="nofollow noopener" target="_blank">руководстве для RTX 50</a> советует гонять тесты несколько часов. Добавь все, чем правда пользуешься: игру с трассировкой лучей, генерацию, монтаж. Stress Test у AMD по умолчанию идет 60 секунд, это только прикидка.</p>
+        <p>Признаки, что напряжения не хватает:</p>
+        <ul>
+          <li>точки, полосы, мерцание на экране;</li>
+          <li>рывки и просадки, которых не было;</li>
+          <li>игра закрывается, компьютер зависает или перезагружается;</li>
+          <li>экран мигнул и вернулся: так выглядит <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/display/timeout-detection-and-recovery" rel="nofollow noopener" target="_blank">сброс зависшей видеокарты</a> в Windows.</li>
+        </ul>
+        <p>Верни заводские настройки и повтори ту же нагрузку. Сбой больше не повторяется: вероятно, дело в настройках, но в какой именно, один сброс не покажет.</p>
+
+        <h2 id="otkat" data-short="Как вернуть назад">Как вернуть все назад, если экран погас или игра вылетает?</h2>
+        <p>Windows работает: нажми Reset в Afterburner или Ctrl+D. Сохраненные профили останутся. В AMD Software своя кнопка Reset, а если Stress Test закончился сбоем системы, программа вернет заводские значения сама.</p>
+        <p>Если экран черный и ничего не отвечает:</p>
+        <ol class="steps">
+          <li>Подожди пару минут: драйвер может восстановиться.</li>
+          <li>Удерживай кнопку питания дольше 4 секунд, потом включи компьютер.</li>
+          <li>Автозапуск настроек был включен: при загрузке Windows держи Ctrl, Afterburner их пропустит.</li>
+          <li>Не помогло: загрузись в <a href="https://support.microsoft.com/en-us/windows/windows-startup-settings-1af6ec8c-4d4a-4b23-adb7-e76eef0b847f" rel="nofollow noopener" target="_blank">безопасном режиме</a>. Там стартует минимум файлов и драйверов, и проще понять, в чем дело. Не выходит и туда: неси мастеру.</li>
+        </ol>
+        <div class="callout callout-warn"><p>Apply at Windows Startup включай последним, когда все проверено. MSI предупреждает: нестабильные настройки в автозапуске могут загнать компьютер в круг перезагрузок и синих экранов.</p></div>
+
+        <h2 id="noutbuk" data-short="Ноутбуки">Можно ли сделать андервольт видеокарты на ноутбуке и почему он бывает недоступен?</h2>
+        <p>Иногда можно: Afterburner, <a href="https://www.msi.com/blog/msi-afterburner-overclocking-undervolting-guide" rel="nofollow noopener" target="_blank">по словам MSI</a>, с ноутбуками работает, но двигаться надо мелкими шагами и следить за температурой и процессора, и видеокарты. Если напряжение не меняется, общей официальной причины мы не нашли.</p>
+        <p>RTX 5070 Laptop, <a href="https://www.nvidia.com/en-us/geforce/laptops/compare/" rel="nofollow noopener" target="_blank">по таблице NVIDIA</a>, работает в пределах от 50 до 100 Вт, смотря какой ноутбук. Один владелец <a href="https://forums.developer.nvidia.com/t/unable-to-change-power-limit-with-nvidia-smi/265355" rel="nofollow noopener" target="_blank">пишет на форуме NVIDIA</a>, что после обновления драйвера команда смены лимита стала отвечать отказом. О доступности напряжения это ничего не говорит, его проверяй отдельно. Ползунок серый? Чужую прошивку не ставь, посмотри тихий режим в фирменной программе ноутбука.</p>
+
+        <h2 id="neyroseti" data-short="Локальные нейросети">Подходит ли андервольт для локальных нейросетей?</h2>
+        <p>Общего ответа для любой карты и модели нет, и удачный запуск игры тут ничего не доказывает. Пакет картинок или обучение может держать карту занятой часами. Главное: ошибка в расчете возможна и без вылета, и ты можешь ее не заметить. Как она скажется на твоей генерации, заранее не предсказать.</p>
+        <p>Исследователи из Лиссабона <a href="https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043837450/Paper_SBAC_PAD_Francisco_Mendes.pdf" rel="nofollow noopener" target="_blank">снижали напряжение</a> на AMD Vega Frontier Edition. В тесте вычислительных блоков на высоких частотах сначала появлялись ошибки в расчетах, и только при дальнейшем снижении карта падала. Точность обученных сетей при этом заметно не менялась. Но это одна старая карта и сверточные сети, а не твоя модель.</p>
+        <p>Простая проверка, наша: на заводских настройках дважды сделай одну генерацию с тем же seed и параметрами. Совпало? Повтори с андервольтом и сравни. Появилась разница: верни напряжение. Если результаты расходятся и на заводских, тест не подходит: порядок вычислений может меняться сам. Совпадение ничего не гарантирует, редкую ошибку так не поймать. Поэтому важные расчеты мы бы оставили на заводских настройках. О выборе карты под модели есть <a href="/blog/videokarta-dlya-neyrosetey.html">отдельная статья</a>.</p>
+
+        <h2 id="garantiya" data-short="Гарантия и риски">Слетит ли гарантия из-за андервольта?</h2>
+        <p>Прямого официального ответа про андервольт мы не нашли. Что есть в текстах:</p>
+        <ul>
+          <li><strong>MSI</strong> называет андервольт безопасным, но на твой риск. Про разгон <a href="https://www.msi.com/support/technical_details/VGA_MSI_Utility_AfterBurner" rel="nofollow noopener" target="_blank">сказано жестче</a>: ущерб от него гарантия не покрывает.</li>
+          <li><strong>AMD</strong> <a href="https://www.amd.com/en/legal/claims/gaming-details.html" rel="nofollow noopener" target="_blank">не покрывает</a> ущерб от разгона, даже если он включен в ее же программе. Андервольт там не назван.</li>
+          <li><strong>NVIDIA</strong> для карт под своей маркой <a href="https://www.nvidia.com/en-us/support/warranty/graphics-cards/" rel="nofollow noopener" target="_blank">исключает</a> проблемы из-за неправильного использования и программ. Андервольт отдельно не упомянут.</li>
+        </ul>
+        <p>Карту ASUS, Gigabyte или другой марки обслуживают по правилам этой марки, спроси ее до настройки. В России у покупателя есть еще <a href="https://www.consultant.ru/document/cons_doc_LAW_305/76ae101b731ecc22467fd9f1f14cb9e2b8799026/" rel="nofollow noopener" target="_blank">закон о защите прав потребителей</a>: по пункту 6 статьи 18 в гарантийный срок продавец отвечает за недостаток, если не докажет, что тот возник после передачи товара из-за нарушения правил использования, хранения или перевозки, действий третьих лиц или непреодолимой силы. Про андервольт там не сказано.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: андервольт видеокарты</h2>
+        <ul class="checklist">
+          <li>Записал заводские температуру, частоту, напряжение, ватты и результат.</li>
+          <li>Снижал напряжение мелкими шагами и проверял каждый.</li>
+          <li>Проверил игрой, тестом и своей нейросетью.</li>
+          <li>Автозапуск настроек включил последним.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Это справочный обзор по открытым источникам на 1 января 2027 года. Меню и условия гарантии меняются, сверься с сайтом производителя карты. Настройки ты меняешь на свой риск.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какой андервольт поставить на RTX 5070, 5060 или 3060 Ti?</summary><p>Единого значения нет даже для карт одной модели. Запиши напряжение своей карты под нагрузкой и снижай его понемногу с проверкой. Для RTX 5070 и 5060 Ti MSI предлагает шаг 25 или 50 мВ, для 5060 и 3060 Ti отдельного совета мы не нашли.</p></details>
+        <details class="faq"><summary>Безопасен ли андервольт для видеокарты?</summary><p>MSI называет его безопасным, но на твой риск. При ошибке возможны вылет и зависание, так что сначала сохрани работу. Настройки можно сбросить.</p></details>
+        <details class="faq"><summary>Упадет ли FPS после андервольта?</summary><p>Может упасть, остаться прежним или немного вырасти. Со снижением Power Limit скорость падает, если карта упирается в новый лимит. С кривой можно удержать прежнюю частоту, если чип это выдержит.</p></details>
+        <details class="faq"><summary>Работает ли MSI Afterburner с картами AMD и других марок?</summary><p>Да, MSI пишет, что программа работает с картами разных марок. Но для Radeon проще начать с AMD Software, там нужные ползунки уже есть.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://www.msi.com/blog/rtx-5070-5060ti-overclocking-undervolting-guide-with-msi-afterburner-part-2" rel="nofollow noopener" target="_blank">MSI: андервольт RTX 5070 и 5060 Ti в Afterburner, часть 2</a>, <a href="https://www.msi.com/blog/rtx-5070-5060ti-overclocking-undervolting-guide-with-msi-afterburner-part-1" rel="nofollow noopener" target="_blank">часть 1</a></li>
+          <li><a href="https://www.msi.com/blog/msi-afterburner-overclocking-undervolting-guide" rel="nofollow noopener" target="_blank">MSI: руководство по разгону и андервольту в Afterburner</a>, <a href="https://www.msi.com/support/technical_details/VGA_MSI_Utility_AfterBurner" rel="nofollow noopener" target="_blank">справка поддержки</a>, <a href="https://www.msi.com/Landing/afterburner/graphics-cards" rel="nofollow noopener" target="_blank">официальная страница загрузки</a></li>
+          <li><a href="https://www.amd.com/en/resources/support-articles/faqs/DH3-020.html" rel="nofollow noopener" target="_blank">AMD: настройка видеокарты в Adrenalin, DH3-020</a>, <a href="https://www.amd.com/en/legal/claims/gaming-details.html" rel="nofollow noopener" target="_blank">оговорка о гарантии GD-26</a></li>
+          <li>NVIDIA: <a href="https://www.nvidia.com/en-us/support/warranty/graphics-cards/" rel="nofollow noopener" target="_blank">гарантия на видеокарты</a>, <a href="https://docs.nvidia.com/deploy/nvidia-smi/index.html" rel="nofollow noopener" target="_blank">документация nvidia-smi</a>, <a href="https://www.nvidia.com/en-us/geforce/laptops/compare/" rel="nofollow noopener" target="_blank">таблица видеокарт для ноутбуков</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_305/76ae101b731ecc22467fd9f1f14cb9e2b8799026/" rel="nofollow noopener" target="_blank">Закон РФ «О защите прав потребителей», статья 18</a></li>
+          <li><a href="https://www.intel.com/content/www/us/en/support/articles/000103106.html" rel="nofollow noopener" target="_blank">Intel: почему сбрасывается андервольт Arc B580</a></li>
+          <li><a href="https://www.pcgameshardware.de/Geforce-RTX-5070-Ti-Grafikkarte-281031/Tests/Release-Preis-Test-Benchmarks-vs-5080-1466041/6/" rel="nofollow noopener" target="_blank">PC Games Hardware: тест GeForce RTX 5070 Ti, раздел об андервольте</a>, на немецком</li>
+          <li><a href="https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043837450/Paper_SBAC_PAD_Francisco_Mendes.pdf" rel="nofollow noopener" target="_blank">Mendes, Tomás, Roma: Exploiting non-conventional DVFS on GPUs, application to Deep Learning, PDF</a></li>
+          <li>Microsoft: <a href="https://support.microsoft.com/en-us/windows/windows-startup-settings-1af6ec8c-4d4a-4b23-adb7-e76eef0b847f" rel="nofollow noopener" target="_blank">параметры загрузки Windows</a>, <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/display/timeout-detection-and-recovery" rel="nofollow noopener" target="_blank">сброс зависшей видеокарты, TDR</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="andervolt-videokarty-chto-eto-kak-sdelat" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/noutbuk-dlya-raboty-s-ii.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>Какой ноутбук нужен для работы с ИИ: облачные нейросети, локальные модели, видеокарта и NPU</b></a>
+    <a class="rel" href="/blog/videokarta-dlya-neyrosetey.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>Какая видеокарта нужна для нейросетей: сколько видеопамяти и что выбрать</b></a>
+    <a class="rel" href="/blog/rynok-zheleza-2026-pochemu-podorozhali.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 16 мин</span><b>Рынок железа в 2026 году: почему подорожали память, SSD и видеокарты</b></a>
+    <a class="rel" href="/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=andervolt-videokarty-chto-eto-kak-sdelat" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=andervolt-videokarty-chto-eto-kak-sdelat" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=andervolt-videokarty-chto-eto-kak-sdelat" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и три термина</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Андервольт, лимит и разгон</a></li>
+    <li><a href="#zachem" data-toc="zachem">3. Что дает и чего не обещает</a></li>
+    <li><a href="#podgotovka" data-toc="podgotovka">4. Подготовка и скачивание</a></li>
+    <li><a href="#power-limit" data-toc="power-limit">5. Первый шаг: лимит мощности</a></li>
+    <li><a href="#krivaya" data-toc="krivaya">6. Кривая в Afterburner</a></li>
+    <li><a href="#amd" data-toc="amd">7. AMD и Intel</a></li>
+    <li><a href="#stabilnost" data-toc="stabilnost">8. Проверка стабильности</a></li>
+    <li><a href="#otkat" data-toc="otkat">9. Как вернуть назад</a></li>
+    <li><a href="#noutbuk" data-toc="noutbuk">10. Ноутбуки</a></li>
+    <li><a href="#neyroseti" data-toc="neyroseti">11. Локальные нейросети</a></li>
+    <li><a href="#garantiya" data-toc="garantiya">12. Гарантия и риски</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">13. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">14. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

@@ -57,6 +57,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/google-antigravity-chto-eto-kak-polzovatsya.png" type="image/png"/>
 </item>
 <item>
+<title>Андервольт видеокарты: что это и как сделать в MSI Afterburner</title>
+<link>https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/andervolt-videokarty-chto-eto-kak-sdelat.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Андервольт снижает напряжение видеокарты, чтобы убавить ватты, тепло и шум. Начни с лимита мощности, потом переходи к кривой в MSI Afterburner. Шаги для NVIDIA и AMD, проверка стабильности, откат, ноутбуки и нейросети.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/andervolt-videokarty-chto-eto-kak-sdelat.png" type="image/png"/>
+</item>
+<item>
 <title>Яндекс Пин: что это за устройство, как работает и сколько стоит</title>
 <link>https://khairovmultiverse.com/blog/yandex-pin-chto-eto-kak-rabotaet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/yandex-pin-chto-eto-kak-rabotaet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Для новых игр ориентир по требованиям разработчиков: 8 ГБ видеопамяти для Full HD и 12 ГБ для 2К. Разбираем таблицу из восьми игр, данные опроса Steam, монтаж и 3D, нейросети и показываем, как узнать свою видеопамять в Windows.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/skolko-videopamyati-nuzhno-2026.png" type="image/png"/>
-</item>
-<item>
-<title>NVIDIA Nemotron-Labs-Cascade-3-30B-A3B: что это за нейросеть и какой компьютер нужен</title>
-<link>https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.html</guid>
-<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Cascade 3 это открытая нейросеть NVIDIA для программирования. Исходные файлы весят 63 ГБ, сжатые от 9,7 ГБ, ориентир по расчету: видеокарта на 24 ГБ. Разбираем по карточке, что значит 30B-A3B, есть ли русский, в чем запускать и можно ли брать в работу.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png" type="image/png"/>
 </item>
 </channel>
 </rss>
