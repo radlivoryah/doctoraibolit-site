@@ -27,6 +27,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/minimax-neyroset-kak-polzovatsya.png" type="image/png"/>
 </item>
 <item>
+<title>Какой блок питания нужен для видеокарты: мощность, разъемы и таблица по моделям</title>
+<link>https://khairovmultiverse.com/blog/kakoy-blok-pitaniya-nuzhen-dlya-videokarty.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kakoy-blok-pitaniya-nuzhen-dlya-videokarty.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Не слабее, чем указал производитель карты: для RTX 5060 Ti 600 Вт, для RTX 5070 650 Вт, для RTX 5070 Ti 750 Вт. Таблица по GeForce, Radeon и Arc, расчет под свой компьютер, разъемы 8 pin и 12V-2x6, 80 PLUS и две видеокарты.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kakoy-blok-pitaniya-nuzhen-dlya-videokarty.png" type="image/png"/>
+</item>
+<item>
 <title>Как поменять имя Алисы на Яндекс Станции: на какие имена она откликается</title>
 <link>https://khairovmultiverse.com/blog/kak-pomenyat-imya-alisy.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-pomenyat-imya-alisy.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Hugging Face это сайт, где разработчики выкладывают нейросети, наборы данных и готовые демо. Часть демо работает прямо в браузере. Разбираем, как читать страницу модели, что скачать для своего компьютера, как проверить лицензию и файлы.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/hugging-face-kak-polzovatsya.png" type="image/png"/>
-</item>
-<item>
-<title>Google AI Studio: что это и как пользоваться в 2026 году</title>
-<link>https://khairovmultiverse.com/blog/google-ai-studio-kak-polzovatsya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/google-ai-studio-kak-polzovatsya.html</guid>
-<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Google AI Studio это сайт, где можно пробовать модели Google в браузере. Разбираем первые шаги, настройки, что бесплатно, кто читает запросы, зачем нужен ключ API и есть ли Россия в списке стран.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/google-ai-studio-kak-polzovatsya.png" type="image/png"/>
 </item>
 </channel>
 </rss>
