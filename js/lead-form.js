@@ -16,12 +16,17 @@
   var KARTA_JOBS = ['Врач', 'Свое дело или кабинет', 'Работаю в найме', 'Веду блог', 'Для себя и семьи'];
   var KARTA_TASKS = ['Переписка и запись', 'Документы и отчеты', 'Контент и соцсети',
     'Учеба и поиск информации', 'Быт и семья'];
+  // Return mark left by another page that uses the same receiver.
+  var RETURN_KEY = 'lead-return';
+  var RETURN_PAGES = ['/vorkshop/'];
+  var RETURN_TTL_MS = 30 * 60 * 1000;
   var ERRORS = {
     fields: 'Заполни, пожалуйста, все обязательные поля.',
     consent: 'Отметь согласие на обработку персональных данных.',
     limit: 'Слишком много попыток. Подожди минуту и отправь снова.',
     server: 'Не получилось отправить. Попробуй еще раз через минуту.'
   };
+  if (returnToSender()) return;
   var form = document.getElementById('lead-form');
   if (!form) return;
   var store = { get: function () {
@@ -94,6 +99,23 @@
         if (karta[n] && f) f.value = karta[n].slice(0, f.maxLength > 0 ? f.maxLength : 1000);
       });
     }
+  }
+  /**
+   * /vorkshop/ posts to the same receiver, which always answers to /razbor/. If the request was sent
+   * from there (mark in sessionStorage, js/kurs-form.js), go back with the same result code.
+   * @return {boolean} True when the visitor is being sent back.
+   */
+  function returnToSender() {
+    var mark = null;
+    try {
+      mark = JSON.parse(sessionStorage.getItem(RETURN_KEY) || 'null');
+      sessionStorage.removeItem(RETURN_KEY);
+    } catch (e) { return false; }
+    var result = new URLSearchParams(location.search).get('r');
+    if (!mark || !result || RETURN_PAGES.indexOf(mark.to) < 0) return false;
+    if (typeof mark.ts !== 'number' || Date.now() - mark.ts > RETURN_TTL_MS) return false;
+    location.replace(mark.to + '?r=' + encodeURIComponent(result) + '#zayavka');
+    return true;
   }
   /**
    * Reads and deletes the record /karta/ leaves in sessionStorage. Only fixed answer labels are
