@@ -47,6 +47,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/kak-pomenyat-imya-alisy.png" type="image/png"/>
 </item>
 <item>
+<title>Google Antigravity: что это, как скачать и пользоваться</title>
+<link>https://khairovmultiverse.com/blog/google-antigravity-chto-eto-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/google-antigravity-chto-eto-kak-polzovatsya.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Google Antigravity это программа с нейросетью-агентом, которая сама работает с файлами, командами и сайтами. Разбираем, где скачать, что нужно компьютеру, что бесплатно, какой режим доступа выбрать и есть ли Россия в списке стран.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/google-antigravity-chto-eto-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>Яндекс Пин: что это за устройство, как работает и сколько стоит</title>
 <link>https://khairovmultiverse.com/blog/yandex-pin-chto-eto-kak-rabotaet.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/yandex-pin-chto-eto-kak-rabotaet.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Cascade 3 это открытая нейросеть NVIDIA для программирования. Исходные файлы весят 63 ГБ, сжатые от 9,7 ГБ, ориентир по расчету: видеокарта на 24 ГБ. Разбираем по карточке, что значит 30B-A3B, есть ли русский, в чем запускать и можно ли брать в работу.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/nemotron-cascade-3-30b-a3b-chto-eto-kakoy-kompyuter-nuzhen.png" type="image/png"/>
-</item>
-<item>
-<title>Hugging Face: что это и как пользоваться нейросетями с сайта</title>
-<link>https://khairovmultiverse.com/blog/hugging-face-kak-polzovatsya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/hugging-face-kak-polzovatsya.html</guid>
-<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Hugging Face это сайт, где разработчики выкладывают нейросети, наборы данных и готовые демо. Часть демо работает прямо в браузере. Разбираем, как читать страницу модели, что скачать для своего компьютера, как проверить лицензию и файлы.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/hugging-face-kak-polzovatsya.png" type="image/png"/>
 </item>
 </channel>
 </rss>
