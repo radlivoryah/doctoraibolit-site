@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Thu, 31 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Как поменять имя Алисы на Яндекс Станции: на какие имена она откликается</title>
+<link>https://khairovmultiverse.com/blog/kak-pomenyat-imya-alisy.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/kak-pomenyat-imya-alisy.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>В приложении «Дом с Алисой» выбери колонку, открой «Ассистент» и «Откликаться на имя». На любой Станции есть «Алиса» и «Яндекс», свое имя принимают четыре модели. Пошагово: как задать имя, вернуть «Алису» и что делать, если колонка молчит.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/kak-pomenyat-imya-alisy.png" type="image/png"/>
+</item>
 <item>
 <title>Яндекс Пин: что это за устройство, как работает и сколько стоит</title>
 <link>https://khairovmultiverse.com/blog/yandex-pin-chto-eto-kak-rabotaet.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Для документов, браузера и старого компьютера хватит SATA, для новой сборки, больших файлов, игр и нейросетей берите NVMe, если его поддерживает разъем. Разбираем M.2, ключи, скорости и проверку перед покупкой.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/nvme-ili-sata-ssd-chto-vybrat.png" type="image/png"/>
-</item>
-<item>
-<title>NotebookLM: что это и как пользоваться</title>
-<link>https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/notebooklm-kak-polzovatsya.html</guid>
-<pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>NotebookLM, который Google переименовала в Gemini Notebook, отвечает по вашим файлам и ссылкам и показывает цитату. Разбираем первый блокнот по шагам, лимиты, русский язык, приватность и доступность в России.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/notebooklm-kak-polzovatsya.png" type="image/png"/>
 </item>
 </channel>
 </rss>
