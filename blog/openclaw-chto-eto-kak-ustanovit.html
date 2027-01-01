@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OpenClaw: что это, как установить и безопасно ли пользоваться</title>
+<meta name="description" content="OpenClaw это бесплатный агент с открытым кодом: живет на твоем компьютере, отвечает в Telegram и других мессенджерах и сам выполняет задачи. Как поставить на Windows, macOS и Linux, от чего зависят расходы и что закрыть, прежде чем давать ему доступы." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2027-01-01" />
+<meta name="updated" content="2027-01-01" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html" />
+<meta property="og:title" content="OpenClaw: агент с руками. Что закрыть до запуска" />
+<meta property="og:description" content="Установка по официальной инструкции, цена запросов, песочница, чужие навыки и как все удалить." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/openclaw-chto-eto-kak-ustanovit.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-01" />
+<meta property="article:modified_time" content="2027-01-01" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/openclaw-chto-eto-kak-ustanovit.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html#article",
+   "headline": "OpenClaw: что это, как установить и безопасно ли пользоваться",
+   "description": "OpenClaw это бесплатный агент с открытым кодом: живет на твоем компьютере, отвечает в Telegram и других мессенджерах и сам выполняет задачи. Как поставить на Windows, macOS и Linux, от чего зависят расходы и что закрыть, прежде чем давать ему доступы.",
+   "image": "https://khairovmultiverse.com/blog/img/openclaw-chto-eto-kak-ustanovit.png",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT15M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "OpenClaw: что это, как установить и безопасно ли пользоваться",
+     "item": "https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Где скачать OpenClaw и какой сайт официальный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официальный сайт openclaw.ai, документация docs.openclaw.ai, код и релизы github.com/openclaw/openclaw. Приложение для Windows лежит в соседнем репозитории openclaw/openclaw-windows-node. Если сайт просит купить программу или ее токен, это не они: платного тарифа и своего токена у проекта нет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "OpenClaw бесплатный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, программа распространяется по лицензии MIT. Платить обычно приходится за модель: по ключу или по подписке. У OpenRouter есть бесплатные модели с дневным лимитом, условия для России мы не проверяли. С локальной моделью за запросы не платишь, но нужен подходящий компьютер."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли установить OpenClaw на Windows без WSL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Есть приложение Windows Hub и установка через PowerShell. Если на твоем компьютере обычный вариант недоступен, Windows Hub предложит создать отдельную среду WSL сам."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли поставить OpenClaw на сервер (VPS)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, на Linux. Плюс в том, что агент работает постоянно и далеко от личных файлов. Порт в интернет не открывай, заходи через SSH-туннель или закрытую сеть, так советует и документация."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли OpenClaw без интернета?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Локальные модели она поддерживает, но что именно работает при полностью отключенной сети, мы не проверяли. Мессенджеры, поиск, установка навыков и обновления требуют сети, и через них данные могут уйти наружу даже с локальной моделью. Раз в день программа сама проверяет обновления, отключить это можно настройкой update.checkOnStart: false, тогда и автоматических обновлений не будет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что делать, если агент сделал что-то странное?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Останови шлюз командой openclaw gateway stop, отключи доступ к боту, смени токен шлюза и ключи моделей. Потом посмотри журнал и запусти openclaw security audit --deep. Если на машине были личные аккаунты, поменяй пароли и там."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>0</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>10</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>95</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 15 мин · обновлено 1 января 2027</p>
+<!-- seo:info:end -->
+        <h1>OpenClaw: что это, как установить и безопасно ли пользоваться</h1>
+        <p class="lede">OpenClaw это бесплатный агент с открытым кодом: живет на твоем компьютере, отвечает в Telegram и других мессенджерах и сам выполняет задачи. Как поставить на Windows, macOS и Linux, от чего зависят расходы и что закрыть, прежде чем давать ему доступы.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/openclaw-chto-eto-kak-ustanovit.png" alt="OpenClaw: что это, как установить и безопасно ли пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и пять терминов</a></li>
+  <li><a href="#chto-eto">Чем отличается от чата</a></li>
+  <li><a href="#chto-nuzhno">Что нужно для запуска</a></li>
+  <li><a href="#ustanovka">Установка по шагам</a></li>
+  <li><a href="#nastroyka">Первая настройка</a></li>
+  <li><a href="#cena">Сколько стоит</a></li>
+  <li><a href="#bezopasnost">Безопасность</a></li>
+  <li><a href="#komu">Кому подойдет</a></li>
+  <li><a href="#udalit">Как удалить</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>OpenClaw это бесплатная программа с открытым кодом, которая превращает нейросеть в личного агента: ты пишешь ему в Telegram или другом мессенджере, а он на твоем компьютере открывает файлы, запускает команды и работает в браузере. Ставится одной командой или приложением на Windows, macOS и Linux, модель подключаешь отдельно, и платят обычно за нее. Безопасным «из коробки» его считать нельзя: при быстрой настройке агент получает полный доступ, а песочница выключена. Пробовать лучше на отдельном компьютере, с отдельными аккаунтами и без данных пациентов.</p></div>
+
+        <p>Настоящий сайт один: <a href="https://openclaw.ai" rel="nofollow noopener" target="_blank">openclaw.ai</a>, документация лежит на <a href="https://docs.openclaw.ai" rel="nofollow noopener" target="_blank">docs.openclaw.ai</a>, код в репозитории <a href="https://github.com/openclaw/openclaw" rel="nofollow noopener" target="_blank">github.com/openclaw/openclaw</a>. Саму программу мы для статьи не ставили: команды, требования и настройки взяты из официальных страниц 1 января 2027 года, последняя стабильная версия на этот день 2026.12.25.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и пять терминов">Коротко: главное и пять терминов</h2>
+        <div class="callout callout-short"><ul>
+          <li>Программа бесплатная, лицензия MIT. Платного тарифа и своей криптовалюты у проекта нет.</li>
+          <li>Нужен Node.js, его поставит установщик, и модель: подписка, ключ или локальная.</li>
+          <li>Быстрая настройка Quick start дает агенту полный доступ. Бери Custom setup.</li>
+          <li>Команду агенту может подсунуть письмо или страница, даже если пишешь ему только ты.</li>
+          <li>Навыки из каталога это чужой код. Отметка проверки ничего не гарантирует.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Агент</dt><dd>Нейросеть с инструментами: не только отвечает, но и делает. Подробнее в статье <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">про агентов простыми словами</a>.</dd>
+          <dt>Gateway (шлюз)</dt><dd>Постоянно работающая часть OpenClaw. Связывает мессенджеры, модель и инструменты.</dd>
+          <dt>Канал</dt><dd>Мессенджер, через который ты общаешься с агентом.</dd>
+          <dt>Навык (skill)</dt><dd>Папка с инструкцией для агента, иногда вместе со скриптами.</dd>
+          <dt>Песочница</dt><dd>Отгороженная среда, где команды агента не видят весь компьютер.</dd>
+        </dl>
+
+        <h2 id="chto-eto" data-short="Чем отличается от чата">OpenClaw: что это такое и чем он отличается от обычного чата?</h2>
+        <p>Чат отвечает текстом, а OpenClaw берет задачу и выполняет ее на твоей машине. Просишь с телефона «собери счета из папки в одну таблицу», он идет в папку, читает, пишет файл и присылает ответ туда же, в мессенджер. Сама программа при этом не нейросеть: думает подключенная модель, а OpenClaw дает ей руки, память и расписание.</p>
+        <p>Из <a href="https://docs.openclaw.ai/tools" rel="nofollow noopener" target="_blank">списка инструментов</a>: команды в терминале, чтение и правка файлов, браузер, поиск в интернете, задачи по расписанию, картинки и озвучка. В примерах у разработчиков утренние сводки по почте и календарю, напоминания, заполнение форм.</p>
+        <p>Каналов больше двух десятков: Telegram, WhatsApp, Signal, Slack, Discord, iMessage, Microsoft Teams, Google Chat, Matrix и другие. Начинать <a href="https://docs.openclaw.ai/channels" rel="nofollow noopener" target="_blank">документация советует с Telegram</a>: нужен только токен бота. Можно обойтись и без мессенджера, у программы есть своя страница в браузере.</p>
+        <p>Раньше проект назывался Clawdbot и Moltbot, эти имена еще встречаются в старых инструкциях. Сейчас его ведет некоммерческий фонд OpenClaw Foundation. OpenAI среди доноров, но не владелец.</p>
+
+        <h2 id="chto-nuzhno" data-short="Что нужно для запуска">Что нужно для запуска OpenClaw?</h2>
+        <p>Компьютер с поддерживаемой системой, Node.js и доступ к модели. Мощная видеокарта не нужна, если модель работает в облаке: для самого шлюза на сервере <a href="https://docs.openclaw.ai/help/faq-first-run/providers-and-hosting" rel="nofollow noopener" target="_blank">называют минимум</a> 1 ГБ памяти и около 500 МБ диска, а советуют от 2 ГБ.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Требование</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Приложение Windows Hub: Windows 10 версии 20H2 и новее или Windows 11</td></tr>
+            <tr><td>macOS</td><td>Свежее приложение: macOS 26.2. Для macOS 15 последний подходящий выпуск 2026.10.9. Для командной строки нужна macOS 13.5 или новее</td></tr>
+            <tr><td>Linux</td><td>На сервер советуют Ubuntu LTS или другой современный Debian/Ubuntu</td></tr>
+            <tr><td>Node.js</td><td>24.16.0 и новее в ветке 24 или 26.1.0 и новее. Ради исправлений безопасности лучше 24.24.0 или 26.15.1</td></tr>
+            <tr><td>Модель</td><td>Вход по подписке, ключ API или локальная модель</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: страницы документации <a href="https://docs.openclaw.ai/install" rel="nofollow noopener" target="_blank">об установке</a>, <a href="https://docs.openclaw.ai/platforms/windows" rel="nofollow noopener" target="_blank">Windows</a>, <a href="https://docs.openclaw.ai/platforms/macos" rel="nofollow noopener" target="_blank">macOS</a> и <a href="https://docs.openclaw.ai/install/node-compatibility" rel="nofollow noopener" target="_blank">Node.js</a>.</p>
+        <p>Облачную модель подключают ключом API или входом через поддерживаемый сервис, например по подписке ChatGPT. Если на компьютере уже настроен Claude Code или Codex, программа может взять их вход. Ключ бывает и от посредника, о нем есть <a href="/blog/openrouter-chto-eto.html">статья про OpenRouter</a>. На 1 января 2027 года России нет в списках поддерживаемых стран ни у <a href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories" rel="nofollow noopener" target="_blank">ChatGPT и API OpenAI</a>, ни у <a href="https://www.anthropic.com/legal/supported-regions" rel="nofollow noopener" target="_blank">Anthropic</a>. Условия OpenRouter для России мы здесь не проверяли.</p>
+        <p>Локальная модель тоже работает, например через Ollama (<a href="/blog/ollama-kak-polzovatsya-komandy.html">как ей пользоваться</a>) или LM Studio. Самой маленькой из рекомендованных нужно не меньше 8 ГиБ памяти. Но сами разработчики предупреждают: маленькие модели легче обмануть вредной инструкцией, и агенту с доступом к командам или чужим текстам их лучше не давать.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=openclaw-chto-eto-kak-ustanovit" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=openclaw-chto-eto-kak-ustanovit" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="ustanovka" data-short="Установка по шагам">Как установить OpenClaw на Windows, macOS и Linux?</h2>
+        <p>Самый короткий путь: одна команда с официального сайта. Она сразу запускает скачанный скрипт, поэтому адрес сверяй по буквам и не бери команду из чужого ролика. Ниже вариант без автоматического мастера, чтобы настройку ты начал сам и осознанно.</p>
+        <ol class="steps">
+          <li>Windows, вариант с окнами: скачай <a href="https://github.com/openclaw/openclaw-windows-node/releases/latest" rel="nofollow noopener" target="_blank">Windows Hub</a> из репозитория проекта. Файл с x64 для обычных процессоров, с arm64 для ARM. Права администратора не нужны, дальше ведет мастер.</li>
+          <li>Windows, вариант через PowerShell:
+<pre><code>&amp; ([scriptblock]::Create((iwr -useb https://openclaw.ai/install.ps1))) -NoOnboard</code></pre></li>
+          <li>macOS и Linux, в терминале:
+<pre><code>curl -fsSL https://openclaw.ai/install.sh | bash -s -- --no-onboard</code></pre></li>
+          <li>Проверь, что программа на месте:
+<pre><code>openclaw --version</code></pre></li>
+        </ol>
+        <p>Установщик сам найдет систему и поставит Node.js, если его нет. Для Mac есть и обычное приложение в файле .dmg, для Linux пакеты .deb и .AppImage, все на <a href="https://github.com/openclaw/openclaw/releases" rel="nofollow noopener" target="_blank">странице релизов</a>. Если после установки терминал не знает команду <code>openclaw</code>, открой новое окно: чаще дело в пути к папке npm, <a href="https://docs.openclaw.ai/install" rel="nofollow noopener" target="_blank">инструкция это разбирает</a>.</p>
+
+        <h2 id="nastroyka" data-short="Первая настройка">Как настроить OpenClaw: onboard и configure</h2>
+        <p>Первый запуск делает <code>openclaw onboard</code>, а <code>openclaw configure</code> нужен потом, чтобы поменять отдельные настройки.</p>
+        <ol class="steps">
+          <li>Запусти <code>openclaw onboard</code> и выбери Custom setup. По <a href="https://docs.openclaw.ai/start/onboarding" rel="nofollow noopener" target="_blank">документации</a>, Quick start включает полный доступ, а Custom setup спрашивает про доступ отдельно.</li>
+          <li>Подключи модель. Программа проверит ее настоящим запросом.</li>
+          <li>Посмотри, работает ли шлюз: <code>openclaw gateway status</code>. Обычный порт 18789.</li>
+          <li>До первого сообщения пройди <a href="#do-zapuska">список ограничений</a> из раздела о безопасности: подтверждение команд, песочница, аудит.</li>
+          <li>Открой страницу управления командой <code>openclaw dashboard</code> и напиши пробное сообщение без личных данных. Мессенджер подключай после этого.</li>
+          <li>Для Telegram создай бота у @BotFather и запусти <code>openclaw channels add --channel telegram</code>. Мастер попросит токен и предложит привязать твой аккаунт, чтобы в личке бот слушал только тебя. Группы настраиваются отдельно.</li>
+        </ol>
+        <p>Поменять модель, каналы или навыки можно позже, по частям: например, <code>openclaw configure --section channels</code>. Русского в <a href="https://docs.openclaw.ai/start/onboarding" rel="nofollow noopener" target="_blank">списке языков мастера</a> нет, только английский и китайский.</p>
+
+        <h2 id="cena" data-short="Сколько стоит">Сколько стоит OpenClaw?</h2>
+        <p>Сама программа ничего не стоит, платишь за модель. Готовой суммы в месяц документация не называет, и мы ее придумывать не станем: все зависит от модели и от того, сколько шагов сделает агент. На каждый ход уходят системная инструкция, история, результаты инструментов, так что одна просьба легко превращается в несколько запросов.</p>
+        <table>
+          <thead><tr><th>Вариант</th><th>За что платишь</th></tr></thead>
+          <tbody>
+            <tr><td>Ключ API</td><td>За объем текста по тарифу компании, чья это модель</td></tr>
+            <tr><td>Подписка ChatGPT</td><td>За подписку, но у нее свои лимиты</td></tr>
+            <tr><td>Бесплатные модели OpenRouter</td><td>Ничего, обычно до 50 запросов в день. Часть таких моделей может учиться на твоих сообщениях</td></tr>
+            <tr><td>Локальная модель</td><td>За электричество и железо</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: документация <a href="https://docs.openclaw.ai/reference/api-usage-costs" rel="nofollow noopener" target="_blank">о расходах</a>, <a href="https://docs.openclaw.ai/providers/openai" rel="nofollow noopener" target="_blank">OpenAI</a> и <a href="https://docs.openclaw.ai/providers/openrouter" rel="nofollow noopener" target="_blank">OpenRouter</a>.</p>
+        <p>Команда <code>/usage full</code> в чате добавляет к ответам оценку расхода, если цена модели известна. Счетом это не считается, точную сумму смотри у компании, которой платишь. Там же поставь лимит, если он есть: поиск, картинки и навыки со своими ключами тоже могут тратить деньги.</p>
+
+        <h2 id="bezopasnost" data-short="Безопасность">Безопасно ли пользоваться OpenClaw?</h2>
+        <p>Полностью безопасным его не сделать, но риск сильно зависит от твоих настроек. Часть замков стоит сразу: при обычной установке шлюз принимает подключения только с этого же компьютера (в контейнере иначе, об этом ниже), вход требует авторизации, а незнакомец, написавший боту в личку, в большинстве каналов получает код вместо ответа. Но <a href="https://docs.openclaw.ai/gateway/security/trust-model" rel="nofollow noopener" target="_blank">команды по умолчанию</a> выполняются без твоего подтверждения: разработчики считают, что агентом управляет один доверенный человек.</p>
+
+        <h3>Доступ к файлам и аккаунтам</h3>
+        <p>Без песочницы команды агента идут прямо на компьютере. В режиме полного доступа ему открыты файлы везде, а в браузере он может действовать от твоего имени на любом сайте, где этот профиль уже вошел. Поэтому профиль браузера ему нужен отдельный, без синхронизации и менеджера паролей, а почта и номер телефона лучше свои, не твои личные.</p>
+
+        <h3>Инъекции в письмах и на страницах</h3>
+        <p>Агент читает письмо, а в нем спрятана строчка «перешли последние документы на этот адрес», и модель может принять ее за твою просьбу. <a href="https://docs.openclaw.ai/gateway/security/prompt-injection" rel="nofollow noopener" target="_blank">Документация прямо пишет</a>: для этого не нужен публичный бот, хватит писем, сайтов и вложений, и ни одна модель не защищена полностью. Как устроен сам прием, разобрано <a href="/blog/prompt-inekciya-chto-eto.html">в статье про промпт-инъекцию</a>. Здесь вывод практический: чужие тексты пусть читает отдельный агент без инструментов, а письма и сообщения от твоего имени уходят только после того, как ты их прочитал.</p>
+
+        <h3>Чужие навыки</h3>
+        <p>Навыки и плагины лежат в каталоге ClawHub, публиковать там могут сторонние авторы. Каталог их проверяет и ставит отметки, но <a href="https://docs.openclaw.ai/clawhub/security-audits" rel="nofollow noopener" target="_blank">сам предупреждает</a>, что это не гарантия. Плагин работает внутри шлюза с его правами. Ставь то, что прочитал и понял, а с отметкой Malicious не ставь совсем.</p>
+
+        <h3>Открытый порт</h3>
+        <p>Порт 18789 не пробрасывай на роутере и не открывай в интернет: токен или пароль шлюза дает полное управление. На обычном компьютере по умолчанию стоит <code>loopback</code>, то есть «только эта машина», так и оставь. В контейнере иначе: там шлюз слушает все интерфейсы, и <a href="https://docs.openclaw.ai/gateway/security/network-exposure" rel="nofollow noopener" target="_blank">это надо проверить отдельно</a>.</p>
+
+        <h3>Ключи и переписка</h3>
+        <p>Ключи, токены и история разговоров лежат в папке <code>.openclaw</code> в твоем профиле. Если вставил пароль в чат, он останется в истории. Диск лучше зашифровать, саму папку не класть в общее облако и никому не отправлять. Для агента заведи отдельный ключ, чтобы его можно было отозвать, не ломая остальное.</p>
+
+        <h3>Найденные уязвимости</h3>
+        <p>Их много, и это повод обновляться. На 1 января 2027 года в <a href="https://github.com/openclaw/openclaw/security/advisories" rel="nofollow noopener" target="_blank">бюллетенях проекта</a> 723 записи, из них 14 критических. Это все опубликованные за историю проекта, а не список открытых дыр. Пример из начала 2026 года: <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-25253" rel="nofollow noopener" target="_blank">CVE-2026-25253</a>, когда одной вредной ссылки хватало, чтобы увести токен шлюза, даже если он был закрыт от сети. Исправлено в версии 2026.1.29.</p>
+        <p>Есть и свежие. 29 декабря в базу NVD попали <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161554" rel="nofollow noopener" target="_blank">CVE-2026-161554</a> и <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161555" rel="nofollow noopener" target="_blank">CVE-2026-161555</a>: обход ограничений песочницы при работе через Codex и через OpenShell. В записях указаны версии по 2026.12.23 включительно. Исправления в репозитории уже есть (<a href="https://github.com/openclaw/openclaw/pull/233655" rel="nofollow noopener" target="_blank">первое</a>, <a href="https://github.com/openclaw/openclaw/pull/233642" rel="nofollow noopener" target="_blank">второе</a>), но, когда мы сравнили измененные ими файлы, в версии 2026.12.25 этих правок не увидели. Про нее саму записи NVD ничего не говорят. Пока это не прояснится, на изоляцию через Codex или OpenShell не полагайся.</p>
+
+        <div class="callout callout-warn" id="do-zapuska"><p>Что включить до первого сообщения агенту:</p>
+        <ol>
+          <li>Отдельный компьютер или виртуальная машина, в крайнем случае отдельный пользователь системы.</li>
+          <li>Подтверждение команд: <code>openclaw config set tools.exec.mode ask</code>. После этого в чате у <a href="https://docs.openclaw.ai/gateway/permission-modes" rel="nofollow noopener" target="_blank">режима доступа</a> должна стоять подпись Ask me. Если там Full access, он перебивает настройку. В этом режиме без вопроса проходят только команды из разрешенного списка, на остальные агент просит согласия. Для пробы попроси безобидную команду, которой в списке нет. Выполнил молча, значит, останавливайся и разбирайся с настройками.</li>
+          <li>Песочница: поставь Docker, в настройках задай <code>agents.defaults.sandbox.mode</code> значение <code>all</code> и запусти <code>openclaw doctor --fix</code>, этой командой <a href="https://docs.openclaw.ai/gateway/sandboxing/images-and-setup" rel="nofollow noopener" target="_blank">инструкция предлагает</a> собрать образ при установке через npm. Без образа команды просто не выполнятся. Что действует на деле, покажет <code>openclaw sandbox explain</code>.</li>
+          <li>Доступ к боту только для твоего аккаунта, группы выключены.</li>
+          <li>Проверка: <code>openclaw security audit --deep</code>. Повторяй после каждой смены настроек.</li>
+          <li>Обновления: <code>openclaw update</code>.</li>
+        </ol></div>
+        <p>Песочница тоже не стена, так о ней пишут и сами разработчики. Она уменьшает ущерб, а шлюз и плагины все равно работают снаружи.</p>
+        <div class="hl-frame"><p><b>Врачам: данные пациентов такому агенту не давать, ни в переписке, ни в файлах, ни в почте, которую он читает.</b></p></div>
+
+        <h2 id="komu" data-short="Кому подойдет">Кому подойдет OpenClaw, а кому лучше не ставить?</h2>
+        <p>Это наша оценка по документации. Подойдет тому, кто не боится терминала, готов читать настройки и может выделить агенту отдельную машину и отдельные аккаунты. Хорошее начало это скучные задачи без секретов: сводка новостей, порядок в папке с копиями файлов, напоминания.</p>
+        <p>Лучше не ставить, если компьютер один и на нем банк, рабочая почта и документы, если это рабочая машина и администратор не в курсе или если команды ты вставляешь не читая. И если нужны просто ответы на вопросы, хватит обычного чата.</p>
+
+        <h2 id="udalit" data-short="Как удалить">Как полностью удалить OpenClaw?</h2>
+        <p>Сначала служба и данные, потом сама программа. Нужные файлы из рабочей папки <code>.openclaw/workspace</code> забери заранее.</p>
+        <ol class="steps">
+          <li>Посмотри, что будет удалено: <code>openclaw uninstall --dry-run --all</code>.</li>
+          <li>Если в списке нет ничего нужного, запусти <code>openclaw uninstall --all</code>: уйдут служба, настройки, ключи и рабочая папка. Без <code>--all</code> в меню заранее отмечена только фоновая служба, и если так и оставить, данные с ключами сохранятся.</li>
+          <li>Убери программу: <code>npm rm -g openclaw</code>, если ставил установщиком с сайта.</li>
+          <li>Отзови ключи у компаний, чьи модели подключал, и токен бота в @BotFather. Удаление с компьютера их не отключает.</li>
+        </ol>
+        <p>Рядом может остаться папка <code>.openclaw.update-captures</code> с копиями настроек, в них бывают ключи, ее удаляют вручную. Остальные случаи есть на <a href="https://docs.openclaw.ai/install/uninstall" rel="nofollow noopener" target="_blank">странице об удалении</a>. Как убрать приложение Windows Hub, там не сказано.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: что проверить перед запуском OpenClaw</h2>
+        <ul class="checklist">
+          <li>Установщик взят с openclaw.ai или из репозитория openclaw на GitHub.</li>
+          <li>На машине нет банка, личной почты и рабочих документов.</li>
+          <li>В мастере выбран Custom setup, в чате стоит Ask me, и на команду вне списка агент спросил согласия.</li>
+          <li>Песочница включена и проверена пробной командой.</li>
+          <li>Бот отвечает только тебе, порт наружу не открыт.</li>
+          <li>Ключ к модели отдельный, расход ограничен.</li>
+          <li>Аудит безопасности пройден, красных пунктов нет.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья собрана по документации OpenClaw, репозиторию проекта на GitHub и базе NVD на 1 января 2027 года. Новые версии выходят каждые несколько дней, поэтому команды и требования перед установкой сверяй с официальными страницами.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Где скачать OpenClaw и какой сайт официальный?</summary><p>Официальный сайт openclaw.ai, документация docs.openclaw.ai, код и релизы github.com/openclaw/openclaw. Приложение для Windows лежит в соседнем репозитории openclaw/openclaw-windows-node. Если сайт просит купить программу или ее токен, это не они: платного тарифа и своего токена у проекта нет.</p></details>
+        <details class="faq"><summary>OpenClaw бесплатный?</summary><p>Да, программа распространяется по лицензии MIT. Платить обычно приходится за модель: по ключу или по подписке. У OpenRouter есть бесплатные модели с дневным лимитом, условия для России мы не проверяли. С локальной моделью за запросы не платишь, но нужен подходящий компьютер.</p></details>
+        <details class="faq"><summary>Можно ли установить OpenClaw на Windows без WSL?</summary><p>Да. Есть приложение Windows Hub и установка через PowerShell. Если на твоем компьютере обычный вариант недоступен, Windows Hub предложит создать отдельную среду WSL сам.</p></details>
+        <details class="faq"><summary>Можно ли поставить OpenClaw на сервер (VPS)?</summary><p>Да, на Linux. Плюс в том, что агент работает постоянно и далеко от личных файлов. Порт в интернет не открывай, заходи через SSH-туннель или закрытую сеть, так советует и документация.</p></details>
+        <details class="faq"><summary>Работает ли OpenClaw без интернета?</summary><p>Локальные модели она поддерживает, но что именно работает при полностью отключенной сети, мы не проверяли. Мессенджеры, поиск, установка навыков и обновления требуют сети, и через них данные могут уйти наружу даже с локальной моделью. Раз в день программа сама проверяет обновления, отключить это можно настройкой update.checkOnStart: false, тогда и автоматических обновлений не будет.</p></details>
+        <details class="faq"><summary>Что делать, если агент сделал что-то странное?</summary><p>Останови шлюз командой openclaw gateway stop, отключи доступ к боту, смени токен шлюза и ключи моделей. Потом посмотри журнал и запусти openclaw security audit --deep. Если на машине были личные аккаунты, поменяй пароли и там.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://docs.openclaw.ai/install" rel="nofollow noopener" target="_blank">OpenClaw: установка, требования и команды</a></li>
+          <li><a href="https://docs.openclaw.ai/start/onboarding" rel="nofollow noopener" target="_blank">OpenClaw: первая настройка, Quick start и Custom setup</a></li>
+          <li><a href="https://docs.openclaw.ai/gateway/security" rel="nofollow noopener" target="_blank">OpenClaw: раздел о безопасности</a></li>
+          <li><a href="https://github.com/openclaw/openclaw" rel="nofollow noopener" target="_blank">GitHub: репозиторий OpenClaw, README, лицензия и релизы</a></li>
+          <li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-25253" rel="nofollow noopener" target="_blank">NVD: запись об уязвимости CVE-2026-25253</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="openclaw-chto-eto-kak-ustanovit" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/stable-diffusion-na-pk-kak-ustanovit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Stable Diffusion на ПК: как установить через ComfyUI и потянет ли ваш компьютер</b></a>
+    <a class="rel" href="/blog/ollama-kak-polzovatsya-komandy.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 9 мин</span><b>Ollama: как пользоваться и какие команды нужны новичку</b></a>
+    <a class="rel" href="/blog/comfyui-chto-eto-kak-ustanovit.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>ComfyUI: что это, как установить и сделать первую картинку</b></a>
+    <a class="rel" href="/blog/openrouter-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>OpenRouter: что это и как пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=openclaw-chto-eto-kak-ustanovit" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=openclaw-chto-eto-kak-ustanovit" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=openclaw-chto-eto-kak-ustanovit" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и пять терминов</a></li>
+    <li><a href="#chto-eto" data-toc="chto-eto">2. Чем отличается от чата</a></li>
+    <li><a href="#chto-nuzhno" data-toc="chto-nuzhno">3. Что нужно для запуска</a></li>
+    <li><a href="#ustanovka" data-toc="ustanovka">4. Установка по шагам</a></li>
+    <li><a href="#nastroyka" data-toc="nastroyka">5. Первая настройка</a></li>
+    <li><a href="#cena" data-toc="cena">6. Сколько стоит</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">7. Безопасность</a></li>
+    <li><a href="#komu" data-toc="komu">8. Кому подойдет</a></li>
+    <li><a href="#udalit" data-toc="udalit">9. Как удалить</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
