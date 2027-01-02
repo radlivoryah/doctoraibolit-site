@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Manus: что это за нейросеть и как ей пользоваться</title>
+<meta name="description" content="Manus это нейросеть-агент: получает задачу, сама ищет в сети и отдает готовую таблицу, презентацию или сайт. Разобрали первый запуск, бесплатные кредиты, версии, владельца, доступ из России и данные, которые туда нельзя загружать." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2027-01-02" />
+<meta name="updated" content="2027-01-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html" />
+<meta property="og:title" content="Manus: нейросеть, которая работает, пока ты закрыл вкладку" />
+<meta property="og:description" content="Что умеет, на сколько хватает бесплатных кредитов, чья она теперь и почему почту лучше не подключать." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/manus-neyroset-chto-eto.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-02" />
+<meta property="article:modified_time" content="2027-01-02" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/manus-neyroset-chto-eto.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html#article",
+   "headline": "Manus: что это за нейросеть и как ей пользоваться",
+   "description": "Manus это нейросеть-агент: получает задачу, сама ищет в сети и отдает готовую таблицу, презентацию или сайт. Разобрали первый запуск, бесплатные кредиты, версии, владельца, доступ из России и данные, которые туда нельзя загружать.",
+   "image": "https://khairovmultiverse.com/blog/img/manus-neyroset-chto-eto.png",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Manus: что это за нейросеть и как ей пользоваться",
+     "item": "https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Manus бесплатный или платный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Есть и то и другое. Бесплатно дают 1000 кредитов при регистрации и 300 в день, но не больше 1500 дневных кредитов в месяц и только в режиме Lite. Тариф Pro стоит от 20 долларов в месяц, проверено 2 января 2027 года."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где скачать Manus и какой сайт официальный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официальный сайт manus.im, ссылки на приложения для Windows, macOS, iOS и Android собраны на manus.im/download. В магазине проверь разработчика: BUTTERFLY EFFECT PTE. LTD. Ставить программу не обязательно, сервис работает в браузере."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Manus понимает русский язык?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В справке по презентациям обещаны все основные языки, нужный просят назвать в запросе. Русского меню на сайте нет, в App Store русский указан среди языков приложения. Качество русского текста мы не проверяли."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Работает ли Manus в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официального ответа на открытых страницах мы не нашли. В российском App Store приложения нет, а в мае 2025 года СМИ писали об отказе по региону на сайте. Сначала проверь вход и бесплатную задачу, потом думай об оплате."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Manus принадлежит Meta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По словам самого Manus, уже нет. Meta* купила сервис 29 декабря 2025 года, китайский регулятор сделку запретил, и 1 сентября 2026 года Manus объявил, что снова независим. Разработчик: Butterfly Effect из Сингапура. Сохранилась ли у Meta* доля, мы в открытых источниках не нашли. *Meta признана в России экстремистской организацией, ее деятельность запрещена."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что такое Manus 1.6 Lite?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Так ищут в Яндексе, но на официальных страницах мы нашли только версии 1.6 и 1.6 Max от декабря 2025 года, без Lite. Сейчас в документации стоит Manus 2.0 Lite, он же единственный режим агента на бесплатном тарифе."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>1</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>11</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>103</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 2 января 2027</p>
+<!-- seo:info:end -->
+        <h1>Manus: что это за нейросеть и как ей пользоваться</h1>
+        <p class="lede">Обычный чат отвечает текстом, а дальше ты сам. Manus обещает забрать и это «дальше»: найти, посчитать, собрать файл. Посмотрели по документам сервиса, что за этим стоит, сколько дают бесплатно и чего ему доверять не надо.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/manus-neyroset-chto-eto.png" alt="Manus: что это за нейросеть и как ей пользоваться, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#otlichie">Чем отличается от чата</a></li>
+  <li><a href="#chto-umeet">Что умеет и где ошибается</a></li>
+  <li><a href="#kak-nachat">Как начать по шагам</a></li>
+  <li><a href="#kredity">Что бесплатно и кредиты</a></li>
+  <li><a href="#versii-vladelec">Версии и владелец</a></li>
+  <li><a href="#rossiya">Русский язык и Россия</a></li>
+  <li><a href="#bezopasnost">Сайт, подделки и данные</a></li>
+  <li><a href="#kogda-chat">Когда хватит обычного чата</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Manus это агент на основе нейросети. Ты описываешь результат, он составляет план, работает на виртуальном компьютере в облаке и отдает готовое: отчет, таблицу, презентацию или сайт. Начать можно на manus.im, бесплатно дают 1000 кредитов при регистрации и до 300 в день, но не больше 1500 дневных кредитов в месяц. Русского языка на сайте нет, а о доступе из России сервис прямо ничего не пишет. Ошибается Manus так же уверенно, как любой чат, поэтому результат проверяют, а данные пациентов, паспорта и пароли туда не загружают.</p></div>
+
+        <p>Все условия ниже взяты с официальных страниц 2 января 2027 года. Сам сервис мы для статьи не запускали, поэтому впечатлений и оценок тут нет, а обещания разработчика так и названы обещаниями.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Текущая версия: Manus 2.0, вышла 28 сентября 2026 года. На бесплатном тарифе агент работает только в режиме Lite.</li>
+          <li>Точно узнать заранее, сколько кредитов съест задача, нельзя. Цифре, которую назовет сам Manus, верить не надо.</li>
+          <li>1 сентября 2026 года Manus сообщил, что снова работает независимо от Meta*.</li>
+          <li>Официальный сайт: manus.im. Разработчик приложений: BUTTERFLY EFFECT PTE. LTD.</li>
+          <li>Для короткого вопроса хватит обычного чата. В самом Manus режим Chat тоже тратит кредиты.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Агент</dt><dd>Программа на основе нейросети с инструментами. Делает работу по шагам: открывает сайты, пишет код, собирает файлы.</dd>
+          <dt>Песочница</dt><dd>Отдельный виртуальный компьютер в облаке, на котором Manus выполняет твою задачу.</dd>
+          <dt>Кредиты</dt><dd>Внутренняя валюта сервиса. Списываются, пока задача выполняется.</dd>
+          <dt>Коннектор</dt><dd>Подключение твоей почты, календаря или диска, чтобы агент мог там читать и действовать.</dd>
+        </dl>
+        <p class="src">*Meta признана в России экстремистской организацией, ее деятельность запрещена.</p>
+
+        <h2 id="otlichie" data-short="Чем отличается от чата">Чем Manus отличается от обычной нейросети?</h2>
+        <p>Чат дает ответ, агент выполняет работу. Попроси чат сравнить десять роботов-пылесосов, и получишь текст. Manus, <a href="https://manus.im/docs/introduction/quickstart" rel="nofollow noopener" target="_blank">по описанию разработчика</a>, составит план, пройдется по сайтам через браузер в песочнице и вернет файл. Приложение при этом можно закрыть: в описании для Google Play обещают, что задача продолжится, а в конце придет уведомление.</p>
+        <p>Граница при этом размылась, обычные чаты тоже учатся искать и работать с файлами. И внутри самого Manus есть <a href="https://help.manus.im/en/articles/17768086-what-are-the-differences-between-chat-mode-and-agent-mode" rel="nofollow noopener" target="_blank">два режима</a>: Chat для быстрых ответов и Agent для длинной работы. Как вообще устроены агенты, мы разобрали <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">в отдельной статье</a>.</p>
+
+        <h2 id="chto-umeet" data-short="Что умеет и где ошибается">Для чего нужна нейросеть Manus и где она ошибается?</h2>
+        <p>Для задач, где на выходе нужен файл, а по дороге много однообразной возни. Вот что заявляет разработчик и что в каждом случае проверять тебе.</p>
+        <table>
+          <thead><tr><th>Задача</th><th>Что обещает Manus</th><th>Что проверить самому</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://manus.im/docs/features/wide-research" rel="nofollow noopener" target="_blank">Исследование</a></td><td>Много агентов параллельно разбирают похожие объекты и сводят их вместе</td><td>Открыть ссылки: есть ли такой источник и то ли в нем написано</td></tr>
+            <tr><td><a href="https://manus.im/docs/features/data-visualization" rel="nofollow noopener" target="_blank">Таблица и графики</a></td><td>Анализ файла CSV или Excel, выводы, диаграммы</td><td>Пересчитать итоги и пару строк вручную</td></tr>
+            <tr><td><a href="https://manus.im/docs/features/slides" rel="nofollow noopener" target="_blank">Презентация</a></td><td>Слайды с заметками докладчика, выгрузка в PowerPoint и PDF, обычно за 5-15 минут</td><td>Цифры на слайдах, подписи, русские переносы</td></tr>
+            <tr><td><a href="https://manus.im/docs/website-builder/getting-started" rel="nofollow noopener" target="_blank">Сайт</a></td><td>Страница или приложение по описанию, предпросмотр и публикация</td><td>Формы, контакты, вид на телефоне и то, куда уходят данные посетителей</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источник: документация Manus, 02.01.2027. Последняя колонка это наши советы.</p>
+        <p>Слабые места сервис называет сам, и это честный список. В <a href="https://help.manus.im/en/articles/13185575-is-there-a-way-to-check-how-many-credits-a-task-will-cost-before-i-begin" rel="nofollow noopener" target="_blank">справке</a> перечислены выдуманные научные статьи и ложные ссылки, выводы, которые противоречат друг другу внутри одного ответа, обещания сделать то, чего агент не умеет. А расширение для браузера, по <a href="https://manus.im/docs/features/browser-operator" rel="nofollow noopener" target="_blank">документации</a>, может споткнуться на перетаскивании и формах из нескольких шагов.</p>
+        <div class="hl-frame"><p><b>Аккуратный файл еще не значит верный. Ссылки и расчеты проверяй в любом.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=manus-neyroset-chto-eto" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=manus-neyroset-chto-eto" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kak-nachat" data-short="Как начать по шагам">Как пользоваться Manus: первая задача по шагам</h2>
+        <p>Возьми задачу, где ответ ты примерно знаешь. Тогда ошибку будет видно сразу.</p>
+        <ol class="steps">
+          <li><b>Открой manus.im и войди.</b> С аккаунтом Google, Apple или Microsoft <a href="https://help.manus.im/en/articles/11712162-why-do-i-need-to-verify-my-phone-number" rel="nofollow noopener" target="_blank">подтверждать телефон не нужно</a>, при входе по почте номер нужно подтвердить. Сервис только для тех, кому есть 18.</li>
+          <li><b>Выбери режим.</b> По документации, меню вверху задачи. Бесплатно в режиме агента доступен Manus 2.0 Lite, он для повседневных дел и мелких правок.</li>
+          <li><b>Опиши результат.</b> Тема, границы, формат файла, язык. Чем точнее первый запрос, тем меньше уйдет кредитов, так советует сама справка.</li>
+          <li><b>Посмотри на план.</b> Manus понял не то? Останови и поправь сразу, а не в конце.</li>
+          <li><b>Проверь результат.</b> Открой хотя бы три ссылки и пересчитай одну цифру. Правки пиши в той же задаче.</li>
+          <li><b>Скачай файл к себе.</b> <a href="https://manus.im/privacy" rel="nofollow noopener" target="_blank">Данные песочницы</a> на бесплатном тарифе хранятся до 7 дней после последней активности.</li>
+        </ol>
+
+        <h3>Три запроса для первого раза</h3>
+        <p>Скопируй и подставь свое. Личных данных в них нет, и добавлять не надо.</p>
+        <ul>
+          <li><b>Таблица.</b> «Сравни 8 электрических зубных щеток, которые сейчас продаются. Сделай таблицу: модель, тип насадки, время работы, есть ли датчик давления, ссылка на страницу производителя. Бери данные только с сайтов производителей. Чего не нашел, пиши "не найдено", не угадывай. Ответ на русском, файл Excel».</li>
+          <li><b>Презентация.</b> «Сделай 8 слайдов для родительского собрания: как объяснить ребенку, что такое фишинг. Слушатели без технических знаний, выступление 10 минут. На слайде не больше 30 слов, подробности в заметках докладчика. Язык русский, файл PowerPoint. В конце список источников со ссылками».</li>
+          <li><b>Простой сайт.</b> «Сделай одну страницу для книжного клуба: о чем клуб, расписание на месяц, три правила. Формы и сбор данных не добавляй. Вместо контактов поставь заглушки. Сначала покажи план страницы и жди моего ответа, не публикуй».</li>
+        </ul>
+        <p>Если нужны только слайды, сравни с другими вариантами: они есть в статье <a href="/blog/neyroset-dlya-prezentaciy.html">про презентации нейросетью</a>.</p>
+
+        <h2 id="kredity" data-short="Что бесплатно и кредиты">Что в Manus бесплатно и как расходуются кредиты?</h2>
+        <p>Бесплатный тариф есть, но он для знакомства. При регистрации дают <a href="https://help.manus.im/en/articles/11813668-are-there-any-discounts-or-special-offers" rel="nofollow noopener" target="_blank">1000 кредитов</a>, дальше по 300 в день. <a href="https://help.manus.im/en/articles/11711121-will-my-daily-refresh-credits-accumulate-or-reset" rel="nofollow noopener" target="_blank">Дневные кредиты</a> приходят, когда заходишь в аккаунт, не копятся и обнуляются в 3 часа ночи по Москве.</p>
+        <p>Теперь мелкий шрифт. За месяц бесплатно можно потратить <a href="https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them" rel="nofollow noopener" target="_blank">не больше 1500 дневных кредитов</a>. Если тратить все 300, хватит на пять дней, а не на тридцать. По 100 в день хватит на пятнадцать. Стартовые 1000 кредитов идут отдельно.</p>
+        <table>
+          <thead><tr><th>Что</th><th>Free</th><th>Pro</th></tr></thead>
+          <tbody>
+            <tr><td>Цена</td><td>0</td><td>От 20 долларов в месяц</td></tr>
+            <tr><td>Кредиты</td><td>1000 при регистрации, дальше 300 в день, но до 1500 дневных в месяц</td><td>От 4000 в месяц и дневные 300 без месячного потолка</td></tr>
+            <tr><td>Режимы агента</td><td>Manus 2.0 Lite</td><td>Lite, Manus 2.0 и 2.0 Max</td></tr>
+            <tr><td>Задач одновременно</td><td>1</td><td>20</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: <a href="https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus" rel="nofollow noopener" target="_blank">тарифы</a> и правила кредитов в справке Manus, 02.01.2027. Дневные кредиты работают только в режиме Lite.</p>
+        <p>Кредиты уходят на работу языковой модели, виртуальный компьютер и платные внешние сервисы. За хранение готовых файлов не списывают. Если задача сорвалась из-за технического сбоя на стороне Manus, потраченные на нее кредиты обещают вернуть.</p>
+        <p>Две ловушки. Chat теперь <a href="https://help.manus.im/en/articles/17768086-what-are-the-differences-between-chat-mode-and-agent-mode" rel="nofollow noopener" target="_blank">тоже тратит кредиты</a>, хотя в описании для App Store еще висит «бесплатный безлимитный чат». И прогноз. В <a href="https://manus.im/docs/introduction/plans" rel="nofollow noopener" target="_blank">документации о тарифах</a> сказано, что оценка расхода видна до запуска. А справка предупреждает: точно предсказать списание система пока не умеет, и число, которое Manus назовет в ответе, надо считать выдумкой.</p>
+
+        <h2 id="versii-vladelec" data-short="Версии и владелец">Какая версия сейчас и кому принадлежит Manus?</h2>
+        <p>Сейчас это <a href="https://manus.im/blog/introducing-manus-2-0" rel="nofollow noopener" target="_blank">Manus 2.0</a>, а делает его сингапурская компания Butterfly Effect. Запрос «Manus 1.6 Lite» еще живет в поиске, но на официальных страницах мы нашли только 1.6 и 1.6 Max. Это прошлое поколение: <a href="https://manus.im/blog/manus-max-release" rel="nofollow noopener" target="_blank">версия 1.6</a> вышла в декабре 2025 года. В документации сейчас перечислены 2.0 Lite, 2.0, 2.0 Max и Flex, последний работает с твоим собственным ключом от другой нейросети.</p>
+        <p>С владельцем история на целый сериал. 29 декабря 2025 года Manus купила Meta*. Китайский регулятор сделку запретил, и в августе 2026 года сервис <a href="https://manus.im/blog/a-note-to-our-users" rel="nofollow noopener" target="_blank">объявил о разделении</a>, а части пользователей пришлось сохранять свои данные до удаления. 1 сентября компания <a href="https://manus.im/blog/manus-resumes-independent-operations" rel="nofollow noopener" target="_blank">сообщила</a>, что снова независима и руководят ей основатели. Осталась ли у Meta* доля, из этих сообщений не понять.</p>
+        <p>В октябре, <a href="https://equalocean.com/news/2026101022230-manus-parent-butterfly-effect-raises-more-than-500-million-after-meta-deal" rel="nofollow noopener" target="_blank">пишет EqualOcean</a>, она привлекла больше 500 миллионов долларов. Раунд вели Boyu Capital и IDG Capital, среди участников Tencent. Точных долей владельцев мы в открытых официальных источниках не нашли.</p>
+        <p class="src">*Meta признана в России экстремистской организацией, ее деятельность запрещена.</p>
+
+        <h2 id="rossiya" data-short="Русский язык и Россия">Работает ли Manus на русском и доступен ли в России?</h2>
+        <p>С языком скорее да, с доступом из России гарантий нет. В справке по презентациям обещаны «все основные языки», нужный просят указать в запросе. Русский отдельно не назван, и сами мы его не проверяли. Русского нет ни в списке языков сайта, ни в справке, зато он указан среди языков приложения в американском App Store.</p>
+        <p>Списка разрешенных стран на открытых страницах мы не нашли. Что удалось проверить:</p>
+        <ul>
+          <li>В <a href="https://manus.im/terms" rel="nofollow noopener" target="_blank">условиях</a> Россия не названа. Есть общий пункт: пользователь подтверждает, что не находится в стране под эмбарго США.</li>
+          <li>В российском App Store приложения нет, каталог Apple его не находит.</li>
+          <li>Страница в Google Play с российским регионом открывается. Ставится ли приложение, мы не проверяли.</li>
+          <li>В мае 2025 года <a href="https://ppc.world/news/ii-agent-manus-raskatali-na-vseh-polzovateley/" rel="nofollow noopener" target="_blank">ppc.world писал</a>, что сайт из России показывает отказ по региону, а российского кода телефона в списке нет. Свежего официального подтверждения или опровержения нет.</li>
+        </ul>
+        <p>Поэтому ничего не оплачивай, пока не убедился, что вход работает и бесплатная задача доходит до конца. Цены в долларах, рублевой оплаты в справке нет. Готовые аккаунты с рук не бери: продавец может сохранить к ним доступ. Советовать КВН и обходные пути не будем, проще взять то, что открывается без них: варианты есть <a href="/blog/besplatnye-neyroseti.html">в обзоре бесплатных нейросетей</a>.</p>
+
+        <h2 id="bezopasnost" data-short="Сайт, подделки и данные">Где официальный сайт Manus и что туда нельзя загружать?</h2>
+        <p>Официальный сайт один: <a href="https://manus.im/" rel="nofollow noopener" target="_blank">manus.im</a>, справка живет на help.manus.im. Слова «скачать бесплатно» в поиске часто приводят не туда, поэтому иди от сайта к приложению, а не наоборот. На <a href="https://manus.im/download" rel="nofollow noopener" target="_blank">странице загрузки</a> есть версии для Windows, macOS, iOS и Android.</p>
+        <ul>
+          <li>В <a href="https://play.google.com/store/apps/details?id=tech.butterfly.app" rel="nofollow noopener" target="_blank">Google Play</a> и <a href="https://apps.apple.com/us/app/manus-ai-agent-automation/id6740909540" rel="nofollow noopener" target="_blank">App Store</a> смотри на разработчика: BUTTERFLY EFFECT PTE. LTD.</li>
+          <li>Файлы APK с чужих сайтов, «взломанный Pro» и «русскую версию» не ставь.</li>
+          <li>Сайт manus-meta.com к нейросети не относится. Там продают перчатки для захвата движений, просто имя совпало.</li>
+        </ul>
+
+        <h3>Какие данные не отдавать</h3>
+        <p>Свое: не загружай то, что не готов увидеть у посторонних. Чужое, и особенно данные пациентов, не загружай совсем.</p>
+        <ul>
+          <li><b>Данные пациентов.</b> Карты, снимки, выписки, переписку, даже сам факт обращения. Рабочую почту и диск с ними тоже не подключай. Стереть фамилию мало, человека узнают <a href="/blog/obezlichivanie-medicinskih-dannyh-priznaki.html">по другим признакам</a>.</li>
+          <li><b>Документы.</b> Паспорта, договоры, банковские выписки, свои и чужие.</li>
+          <li><b>Пароли и коды из СМС.</b> Ни в запросе, ни в файле.</li>
+          <li><b>Доступ к основной почте.</b> Через нее восстанавливают пароли почти ко всему остальному.</li>
+        </ul>
+        <p>Про почту это не теория. Исследователи Salt Labs <a href="https://salt.security/blog/how-we-hijacked-an-ai-agent-with-a-single-email" rel="nofollow noopener" target="_blank">прислали на тестовый ящик письмо со скрытой командой</a>, попросили Manus проверить входящие, и агент ее выполнил. Защита сработала уже после. Исследователи пишут, что так можно было добраться до подключенных почты, облака и хранилища кода. Эту дыру закрыли, но сам прием никуда не делся: агент читает чужой текст и может принять его за приказ.</p>
+        <p>Что говорит <a href="https://manus.im/privacy" rel="nofollow noopener" target="_blank">политика данных</a> от 16 декабря 2026 года: запросы передаются сторонним нейросетям, личные данные могут попасть в США и другие страны, а обезличенные разрешено использовать для улучшения своих моделей. Отключишь коннектор, и уже полученное из него само не сотрется. Для удаления данных назван срок 30 дней, но с оговоркой: что-то могут хранить дольше.</p>
+        <div class="callout callout-warn"><p><b>Врачу отдельно.</b> В условиях записано, что функции о здоровье не дают медицинских советов, диагнозов и лечения. Литературу поискать можно, но каждую найденную статью открой сам: выдуманные публикации справка называет среди типичных ошибок.</p></div>
+
+        <h2 id="kogda-chat" data-short="Когда хватит обычного чата">Когда хватит обычной нейросети?</h2>
+        <p>Когда ответ помещается на экран. Объяснить термин, переписать письмо, придумать заголовок, сократить текст, который ты сам вставил: агенту тут делать нечего, только кредиты сгорят.</p>
+        <table>
+          <thead><tr><th>Задача</th><th>Чем делать</th></tr></thead>
+          <tbody>
+            <tr><td>Вопрос, письмо, перевод, идея</td><td>Обычный чат</td></tr>
+            <tr><td>Собрать данные с десятка сайтов в таблицу</td><td>Агент, потом проверка ссылок</td></tr>
+            <tr><td>Черновик презентации или простой страницы</td><td>Агент или отдельный сервис для слайдов</td></tr>
+            <tr><td>Диагноз, суд, крупные деньги</td><td>Специалист. Нейросеть только чтобы подготовить вопросы</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Это наш выбор по описаниям выше, а не тест.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: первая задача в Manus</h2>
+        <ul class="checklist">
+          <li>Адрес в строке браузера: manus.im.</li>
+          <li>Вход работает без обходных путей, платить пока рано.</li>
+          <li>В запросе есть тема, границы, формат файла и язык.</li>
+          <li>Написано, что делать, если данных нет: «не найдено», а не догадка.</li>
+          <li>Нет пациентов, документов, паролей. Почта не подключена.</li>
+          <li>Три ссылки открыты, одна цифра пересчитана.</li>
+          <li>Файл скачан к себе.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Обзор собран по открытым страницам на 2 января 2027 года. Тарифы, версии и доступность меняются, перед оплатой сверься с сайтом сервиса. Статья не заменяет консультацию врача или юриста.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Manus бесплатный или платный?</summary><p>Есть и то и другое. Бесплатно дают 1000 кредитов при регистрации и 300 в день, но не больше 1500 дневных кредитов в месяц и только в режиме Lite. Тариф Pro стоит от 20 долларов в месяц, проверено 2 января 2027 года.</p></details>
+        <details class="faq"><summary>Где скачать Manus и какой сайт официальный?</summary><p>Официальный сайт manus.im, ссылки на приложения для Windows, macOS, iOS и Android собраны на manus.im/download. В магазине проверь разработчика: BUTTERFLY EFFECT PTE. LTD. Ставить программу не обязательно, сервис работает в браузере.</p></details>
+        <details class="faq"><summary>Manus понимает русский язык?</summary><p>В справке по презентациям обещаны все основные языки, нужный просят назвать в запросе. Русского меню на сайте нет, в App Store русский указан среди языков приложения. Качество русского текста мы не проверяли.</p></details>
+        <details class="faq"><summary>Работает ли Manus в России?</summary><p>Официального ответа на открытых страницах мы не нашли. В российском App Store приложения нет, а в мае 2025 года СМИ писали об отказе по региону на сайте. Сначала проверь вход и бесплатную задачу, потом думай об оплате.</p></details>
+        <details class="faq"><summary>Manus принадлежит Meta?</summary><p>По словам самого Manus, уже нет. Meta* купила сервис 29 декабря 2025 года, китайский регулятор сделку запретил, и 1 сентября 2026 года Manus объявил, что снова независим. Разработчик: Butterfly Effect из Сингапура. Сохранилась ли у Meta* доля, мы в открытых источниках не нашли. *Meta признана в России экстремистской организацией, ее деятельность запрещена.</p></details>
+        <details class="faq"><summary>Что такое Manus 1.6 Lite?</summary><p>Так ищут в Яндексе, но на официальных страницах мы нашли только версии 1.6 и 1.6 Max от декабря 2025 года, без Lite. Сейчас в документации стоит Manus 2.0 Lite, он же единственный режим агента на бесплатном тарифе.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Manus, документация: <a href="https://manus.im/docs/introduction/quickstart" rel="nofollow noopener" target="_blank">начало работы и режимы</a>, <a href="https://manus.im/docs/features/wide-research" rel="nofollow noopener" target="_blank">исследования</a>, <a href="https://manus.im/docs/features/slides" rel="nofollow noopener" target="_blank">презентации</a>, <a href="https://manus.im/docs/website-builder/getting-started" rel="nofollow noopener" target="_blank">сайты</a></li>
+          <li>Manus, справка: <a href="https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them" rel="nofollow noopener" target="_blank">правила кредитов</a>, <a href="https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus" rel="nofollow noopener" target="_blank">тарифы</a>, <a href="https://help.manus.im/en/articles/13185575-is-there-a-way-to-check-how-many-credits-a-task-will-cost-before-i-begin" rel="nofollow noopener" target="_blank">прогноз расхода и выдумки</a></li>
+          <li>Manus, документы: <a href="https://manus.im/privacy" rel="nofollow noopener" target="_blank">политика данных</a> от 16.12.2026 и <a href="https://manus.im/terms" rel="nofollow noopener" target="_blank">условия</a> от 28.09.2026</li>
+          <li>Manus, блог: <a href="https://manus.im/blog/a-note-to-our-users" rel="nofollow noopener" target="_blank">о разделении и данных</a>, <a href="https://manus.im/blog/manus-resumes-independent-operations" rel="nofollow noopener" target="_blank">о независимости</a>, <a href="https://manus.im/blog/introducing-manus-2-0" rel="nofollow noopener" target="_blank">о версии 2.0</a></li>
+          <li>Salt Labs: <a href="https://salt.security/blog/how-we-hijacked-an-ai-agent-with-a-single-email" rel="nofollow noopener" target="_blank">как агента взломали одним письмом</a>, 2026</li>
+          <li>EqualOcean: <a href="https://equalocean.com/news/2026101022230-manus-parent-butterfly-effect-raises-more-than-500-million-after-meta-deal" rel="nofollow noopener" target="_blank">о запрете сделки и новых инвестициях</a>, 10.10.2026</li>
+        </ol>
+        <p class="src">Все страницы открыты 02.01.2027.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="manus-neyroset-chto-eto" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kimi-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kimi: что это за нейросеть и как ей пользоваться</b></a>
+    <a class="rel" href="/blog/minimax-neyroset-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 11 мин</span><b>MiniMax: что это за нейросеть, как пользоваться и что доступно бесплатно</b></a>
+    <a class="rel" href="/blog/higgsfield-chto-eto-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Higgsfield: что это, как пользоваться и что доступно бесплатно</b></a>
+    <a class="rel" href="/blog/deepseek-kak-polzovatsya-besplatno.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 15 мин</span><b>DeepSeek: как пользоваться бесплатно и какие лимиты</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=manus-neyroset-chto-eto" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=manus-neyroset-chto-eto" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=manus-neyroset-chto-eto" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#otlichie" data-toc="otlichie">2. Чем отличается от чата</a></li>
+    <li><a href="#chto-umeet" data-toc="chto-umeet">3. Что умеет и где ошибается</a></li>
+    <li><a href="#kak-nachat" data-toc="kak-nachat">4. Как начать по шагам</a></li>
+    <li><a href="#kredity" data-toc="kredity">5. Что бесплатно и кредиты</a></li>
+    <li><a href="#versii-vladelec" data-toc="versii-vladelec">6. Версии и владелец</a></li>
+    <li><a href="#rossiya" data-toc="rossiya">7. Русский язык и Россия</a></li>
+    <li><a href="#bezopasnost" data-toc="bezopasnost">8. Сайт, подделки и данные</a></li>
+    <li><a href="#kogda-chat" data-toc="kogda-chat">9. Когда хватит обычного чата</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">10. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">11. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>

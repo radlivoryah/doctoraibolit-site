@@ -37,6 +37,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-3d-modeley.png" type="image/png"/>
 </item>
 <item>
+<title>Manus: что это за нейросеть и как ей пользоваться</title>
+<link>https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/manus-neyroset-chto-eto.html</guid>
+<pubDate>Sat, 02 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Manus это нейросеть-агент: получает задачу, сама ищет в сети и отдает готовую таблицу, презентацию или сайт. Разобрали первый запуск, бесплатные кредиты, версии, владельца, доступ из России и данные, которые туда нельзя загружать.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/manus-neyroset-chto-eto.png" type="image/png"/>
+</item>
+<item>
 <title>OpenClaw: что это, как установить и безопасно ли пользоваться</title>
 <link>https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Microsoft Copilot это нейросеть-помощник от Microsoft: отдельное приложение, сайт и кнопки в Edge, Word и Excel. Разбираем, что из этого бесплатно, что помощник видит на компьютере и как отключить или удалить его в Windows 11.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/microsoft-copilot-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>GigaChat 4 на своем компьютере: какой нужен и как запустить</title>
-<link>https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/gigachat-4-na-svoem-kompyutere.html</guid>
-<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Дома пойдет младшая GigaChat4-37B-A4B: файл от 23,3 ГБ, памяти по нашей прикидке от 40 ГБ. Разбираем размеры файлов, запуск через llama.cpp по шагам, что с LM Studio и Ollama, некоммерческую лицензию и приватность.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png" type="image/png"/>
 </item>
 </channel>
 </rss>
