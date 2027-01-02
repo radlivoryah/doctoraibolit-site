@@ -15,6 +15,8 @@
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a || typeof window.ym !== 'function') return;
+    // Separate goal: the general shop_click does not tell which product was opened.
+    if (/[?&]p=vorkshop(&|$)/.test(a.href)) window.ym(COUNTER_ID, 'reachGoal', 'vorkshop_pay_click');
     for (var i = 0; i < RULES.length; i++) {
       if (RULES[i][0].test(a.href)) {
         window.ym(COUNTER_ID, 'reachGoal', PREFIX + RULES[i][1]);
