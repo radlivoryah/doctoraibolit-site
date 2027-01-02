@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sat, 02 Jan 2027 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Термопаста для процессора: какая лучше, как нанести и когда менять</title>
+<link>https://khairovmultiverse.com/blog/termopasta-dlya-processora-kak-vybrat.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/termopasta-dlya-processora-kak-vybrat.html</guid>
+<pubDate>Sat, 02 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Термопаста для процессора: для обычного ПК бери ту, что не проводит ток, меняй по температуре, а не по календарю. Разобрали виды паст, цифры Вт/(м·К), сколько наносить по инструкциям Intel, AMD и Noctua, видеокарту, ноутбук и ошибки.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/termopasta-dlya-processora-kak-vybrat.png" type="image/png"/>
+</item>
+<item>
 <title>Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней</title>
 <link>https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Дома пойдет младшая GigaChat4-37B-A4B: файл от 23,3 ГБ, памяти по нашей прикидке от 40 ГБ. Разбираем размеры файлов, запуск через llama.cpp по шагам, что с LM Studio и Ollama, некоммерческую лицензию и приватность.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/gigachat-4-na-svoem-kompyutere.png" type="image/png"/>
-</item>
-<item>
-<title>Codex от OpenAI: что это за программа и для чего она нужна</title>
-<link>https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/codex-chto-eto-za-programma.html</guid>
-<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Codex это агент OpenAI, который сам читает и меняет файлы в выбранной папке. Разбираем, чем он отличается от чата, где его скачать, что дают бесплатно, какие лимиты и как начать без риска для своих файлов.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/codex-chto-eto-za-programma.png" type="image/png"/>
 </item>
 </channel>
 </rss>
