@@ -57,6 +57,16 @@
 <enclosure url="https://khairovmultiverse.com/blog/img/ibp-dlya-kompyutera-kak-vybrat.png" type="image/png"/>
 </item>
 <item>
+<title>HeyGen: как пользоваться и сделать говорящий ИИ-аватар</title>
+<link>https://khairovmultiverse.com/blog/heygen-kak-polzovatsya.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/heygen-kak-polzovatsya.html</guid>
+<pubDate>Sat, 02 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>HeyGen превращает текст в видео, где говорит готовый ведущий, фото или твой цифровой двойник. Разобрали первый ролик по шагам, съемку для своего аватара, русские ударения, бесплатный тариф, доступ из России, согласие и пометку.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/heygen-kak-polzovatsya.png" type="image/png"/>
+</item>
+<item>
 <title>OpenClaw: что это, как установить и безопасно ли пользоваться</title>
 <link>https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>OpenRouter это сайт, где по одному аккаунту и одному ключу доступны нейросети разных компаний. Разбираем, кому он нужен, что дают бесплатно, как считается цена, как поставить ключу лимит расхода и кто видит твои запросы.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/openrouter-chto-eto.png" type="image/png"/>
-</item>
-<item>
-<title>n8n: что это простыми словами и как начать</title>
-<link>https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/n8n-chto-eto-prostymi-slovami.html</guid>
-<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>n8n это конструктор автоматизаций: событие, шаги, результат. Разбираем простыми словами, чем он отличается от нейросети и агента, сколько стоит облако, что бесплатно на своем сервере, как собрать первый процесс и что туда не отправлять.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/n8n-chto-eto-prostymi-slovami.png" type="image/png"/>
 </item>
 </channel>
 </rss>
