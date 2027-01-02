@@ -7,6 +7,16 @@
 <language>ru</language>
 <lastBuildDate>Sat, 02 Jan 2027 10:00:00 +0300</lastBuildDate>
 <item>
+<title>Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней</title>
+<link>https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html</guid>
+<pubDate>Sat, 02 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>«Умная диспансеризация» читает историю диагнозов и подсказывает врачу, кого раньше позвать на обследование. Диагноз она не ставит. Разбираем, какие данные берет нейросеть, что известно о ее точности и что это меняет для пациента.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-prognoz-riska-bolezney.png" type="image/png"/>
+</item>
+<item>
 <title>Нейросеть для создания 3D-моделей: по фото, по описанию и для печати</title>
 <link>https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html</link>
 <guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html</guid>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Codex это агент OpenAI, который сам читает и меняет файлы в выбранной папке. Разбираем, чем он отличается от чата, где его скачать, что дают бесплатно, какие лимиты и как начать без риска для своих файлов.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/codex-chto-eto-za-programma.png" type="image/png"/>
-</item>
-<item>
-<title>ChatGPT бесплатно: что доступно без подписки и какие есть ограничения</title>
-<link>https://khairovmultiverse.com/blog/chatgpt-besplatno-chto-dostupno.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/chatgpt-besplatno-chto-dostupno.html</guid>
-<pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Обычная переписка в ChatGPT бесплатна и без дневного лимита, а файлы, картинки и голос ограничены. Разбираем, что дает бесплатный план, чем отличаются Go и Plus, как зайти без регистрации, не скачать подделку и выключить обучение на чатах.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/chatgpt-besplatno-chto-dostupno.png" type="image/png"/>
 </item>
 </channel>
 </rss>

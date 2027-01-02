@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней</title>
+<meta name="description" content="«Умная диспансеризация» читает историю диагнозов и подсказывает врачу, кого раньше позвать на обследование. Диагноз она не ставит. Разбираем, какие данные берет нейросеть, что известно о ее точности и что это меняет для пациента." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2027-01-02" />
+<meta name="updated" content="2027-01-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html" />
+<meta property="og:title" content="Нейросеть читает карту и считает риск: что увидит врач" />
+<meta property="og:description" content="Как устроена «Умная диспансеризация», чем риск отличается от диагноза и что неизвестно о точности." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-prognoz-riska-bolezney.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-02" />
+<meta property="article:modified_time" content="2027-01-02" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-prognoz-riska-bolezney.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html#article",
+   "headline": "Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней",
+   "description": "«Умная диспансеризация» читает историю диагнозов и подсказывает врачу, кого раньше позвать на обследование. Диагноз она не ставит. Разбираем, какие данные берет нейросеть, что известно о ее точности и что это меняет для пациента.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-prognoz-riska-bolezney.png",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT12M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней",
+     "item": "https://khairovmultiverse.com/blog/neyroset-prognoz-riska-bolezney.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Что такое умная диспансеризация?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Это навык в медицинской системе Сбера, который разработала команда СберМедИИ. Нейросеть по истории диагнозов оценивает риски болезней и помогает поликлинике решить, кого пригласить на обследование раньше. Решение принимает врач."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть поставить диагноз вместо врача?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Эта программа диагноз не ставит и обследования не назначает, так пишут сами разработчики. Она показывает вероятность на будущее. Нужны ли обследования и есть ли болезнь, решает врач."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где уже работает умная диспансеризация СберМедИИ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По словам разработчика, всю медицинскую систему Сбера с IV квартала 2026 года внедряют в Московской области. Где уже используют именно «Умную диспансеризацию», в открытых материалах мы не нашли. Точнее ответит твоя поликлиника."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Насколько точен прогноз болезней от нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для «Умной диспансеризации» разработчик точность в своей статье не назвал. У другой модели, британской Delphi-2M, при сопоставимой проверке средний AUC был 0,69 на британских данных и 0,67 на датских. Это лучше угадывания, но о точности прогноза для одного человека такой показатель не говорит."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пройти диспансеризацию без приглашения?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По общему правилу взрослым от 18 до 39 лет она положена раз в три года, с 40 лет каждый год, а отдельным категориям граждан ежегодно и до 40 лет. Приглашение не пришло, а срок подошел: уточни в своей поликлинике, как записаться."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли загрузить медкарту в чат-бот, чтобы узнать риски?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Медкарту с личными данными в обычный чат-бот лучше не загружать: сведения о здоровье могут стать доступны владельцу сервиса. Данных о том, что такие чаты верно прогнозируют болезни, мы не нашли. Оценивает риск врач."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>1</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>11</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>101</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 12 мин · обновлено 2 января 2027</p>
+<!-- seo:info:end -->
+        <h1>Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней</h1>
+        <p class="lede">«Умная диспансеризация» читает историю диагнозов и подсказывает врачу, кого раньше позвать на обследование. Диагноз она не ставит. Разбираем, какие данные берет нейросеть, что известно о ее точности и что это меняет для пациента.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-prognoz-riska-bolezney.png" alt="Умная диспансеризация: как нейросеть СберМедИИ прогнозирует риск болезней, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#kak-rabotaet">Как работает и что читает</a></li>
+  <li><a href="#risk-i-diagnoz">Чем риск отличается от диагноза</a></li>
+  <li><a href="#tochnost">Что известно о точности</a></li>
+  <li><a href="#chego-ne-umeet">Чего модель не умеет</a></li>
+  <li><a href="#gde-rabotaet">Где работает и есть ли регистрация</a></li>
+  <li><a href="#chto-dlya-pacienta">Что меняется для пациента</a></li>
+  <li><a href="#svoy-risk">Можно ли узнать свой риск самому</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>«Умная диспансеризация» это программа СберМедИИ для врача и поликлиники. Нейросеть берет диагнозы с датами, возраст и пол и оценивает, какие болезни и в какой срок у человека вероятнее. Врач видит наиболее значимые риски и решает, кого позвать на обследование раньше. Диагноз программа не ставит. Систему, в которую она входит, с IV квартала 2026 года внедряют в Московской области. Показателей точности в статье разработчика нет.</p></div>
+
+        <p>Представь участкового врача, к которому прикреплены сотни людей. Кто-то ходит каждый месяц, а кто-то последний раз был в поликлинике, когда брал справку в бассейн. Прочитать все карты подряд и вовремя заметить, кого пора позвать, руками почти нереально. Вот эту работу и хотят отдать нейросети: не лечить, а расставить очередь.</p>
+        <p>30 декабря 2026 года команда СберМедИИ <a href="https://habr.com/ru/companies/sberbank/articles/1126676/" rel="nofollow noopener" target="_blank">рассказала на Хабре</a>, как это устроено. Мы прочитали ее рассказ, приказы Минздрава и научную работу о похожей модели. Саму программу мы не видели: она для медицинских организаций.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Риск это вероятность на будущее, а не болезнь, которую нашли.</li>
+          <li>Модели нужны диагнозы с датами, пол и возраст. Анализы и назначения она может учитывать дополнительно.</li>
+          <li>Главная польза по замыслу авторов: список тех, кого стоит пригласить первыми.</li>
+          <li>Сколько прогнозов сбылось, в статье разработчика не сказано.</li>
+          <li>Право на обычную диспансеризацию от этой программы не зависит.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>LHM</dt><dd>Large Health Model, большая медицинская модель. Ее создали в лаборатории «Сильный ИИ в медицине» Института AIRI, она считает риски внутри «Умной диспансеризации».</dd>
+          <dt>Мультиагентная система</dt><dd>Несколько программ-помощников, которые передают работу друг другу. У Сбера таких навыков 12.</dd>
+          <dt>Прикрепленное население</dt><dd>Все, кто закреплен за поликлиникой, включая тех, кто давно не приходил.</dd>
+          <dt>AUC</dt><dd>Показатель того, как хорошо модель отличает тех, кто заболеет, от тех, кто нет. 0,5 это уровень монетки, 1 это безошибочное разделение.</dd>
+        </dl>
+
+        <h2 id="kak-rabotaet" data-short="Как работает и что читает">Как работает умная диспансеризация и какие данные берет нейросеть?</h2>
+        <p>Она берет медицинскую карту как цепочку событий: что случилось и когда. Обязательный минимум по описанию авторов это диагнозы с датами, пол и возраст. Если в карте есть анализы и назначенные лекарства, модель может учесть и их.</p>
+        <p>Дальше по порядку:</p>
+        <ol class="steps">
+          <li>Данные из карты приводят к одному виду, потому что в них бывают повторы, пропуски и разная манера записывать.</li>
+          <li>Модель составляет список самых вероятных болезней и примерное время до каждой.</li>
+          <li>Врач видит в программе наиболее значимые риски пациента.</li>
+          <li>Поликлиника может посчитать риски по всем прикрепленным и выбрать, кого приглашать раньше.</li>
+          <li>Врач решает, нужно ли обследование и какое.</li>
+        </ol>
+        <p>Список не застывает. Появилась в карте новая запись, и место человека в очереди может поменяться.</p>
+        <p>Остальные навыки системы работают дальше по маршруту: один собирает жалобы до приема и объясняет анализы после, другие помогают врачу с диагнозом и клиническими вопросами, третьи проверяют документацию. Чем такой помощник отличается от обычного чата, мы разбирали <a href="/blog/ii-agent-chto-eto-prostymi-slovami.html">в статье про ИИ-агентов</a>.</p>
+
+        <h2 id="risk-i-diagnoz" data-short="Чем риск отличается от диагноза">Чем риск болезни отличается от диагноза?</h2>
+        <p>Диагноз говорит о том, что есть сейчас, и ставит его врач. Риск говорит о том, что может случиться, и относится к группе похожих людей. Поэтому у него всегда есть две части: какая болезнь и за какой срок. Условный пример, не из этой программы: «риск 10% за пять лет», если модель хорошо откалибрована, значит, что из ста людей с такой же оценкой за пять лет заболеют примерно десять. Кто именно, по этой цифре не узнать.</p>
+        <table>
+          <thead><tr><th></th><th>Риск от нейросети</th><th>Диагноз</th></tr></thead>
+          <tbody>
+            <tr><td>О чем говорит</td><td>О вероятности в будущем</td><td>О состоянии сейчас</td></tr>
+            <tr><td>На чем стоит</td><td>На записях в карте</td><td>На жалобах, осмотре и обследованиях</td></tr>
+            <tr><td>Кто отвечает за вывод</td><td>Программа дает подсказку, решает врач</td><td>Врач</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Таблица наша, по описанию программы на Хабре и общему смыслу понятий.</p>
+        <div class="hl-frame"><p><b>Попал в список на приглашение: это не известие о болезни. Нужно ли обследование, решает врач.</b></p></div>
+        <p>И обратное тоже верно. Если программа ничего не подсветила, это не справка о здоровье. Она могла просто не увидеть того, чего в карте нет.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=neyroset-prognoz-riska-bolezney" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=neyroset-prognoz-riska-bolezney" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="tochnost" data-short="Что известно о точности">Насколько точно нейросеть прогнозирует болезни?</h2>
+        <p>По материалам, которые мы нашли к 2 января 2027 года, ответить нельзя. СберМедИИ пишет, что модель обработала 160 тысяч карт, но это объем работы, а не точность. Сколько прогнозов подтвердилось и как часто болезнь находили у людей с высоким и низким риском, там не сказано.</p>
+        <p>Есть еще доклад AIRI на конференции AI Journey, о нем 1 декабря 2026 года <a href="https://www.vedomosti.ru/technology/articles/2026/12/01/1416784-model-ii-predupredila-o-boleznyah" rel="nofollow noopener" target="_blank">написали «Ведомости»</a>: LHM дала прогнозы больше чем для 170 тысяч пациентов Липецкой области. Как они связаны со 160 тысячами карт у СберМедИИ, неизвестно. Там же звучит цифра 82%, и ее легко понять неправильно. Это доля диагнозов, по которым заявлено преимущество перед британской моделью, а не доля верных прогнозов. Методики сравнения в открытой части материала нет, независимой проверки мы не нашли, поэтому считать преимущество доказанным рано.</p>
+        <p>Британскую модель <a href="https://rb.ru/columns/ii-biznes-2027/" rel="nofollow noopener" target="_blank">в колонке RB.RU</a> называют по имени: Delphi-2M. О ней в 2025 году вышла подробная работа <a href="https://www.nature.com/articles/s41586-025-09529-3" rel="nofollow noopener" target="_blank">в журнале Nature</a>, и там видно, как результат меняется от проверки к проверке:</p>
+        <ul>
+          <li>Средний AUC с учетом возраста около 0,76 при внутренней проверке на британских данных. Что это значит на примере одной болезни: берем пары людей одного возраста, у одного ее потом выявили, у другого нет. При AUC 0,76 модель выше оценит риск у заболевшего примерно в 76 парах из ста. Насколько верен процент для одного человека, AUC не показывает.</li>
+          <li>Если заглядывать на 10 лет вперед, средний показатель снижается до 0,70.</li>
+          <li>На датских данных без донастройки получилось 0,67. В похожей проверке на британских было 0,69.</li>
+        </ul>
+        <p>Это цифры другой модели, переносить их на российскую нельзя. Но вопрос они подсказывают правильный: на ком проверяли и что будет в другом регионе, где карты заполняют по-своему.</p>
+
+        <h2 id="chego-ne-umeet" data-short="Чего модель не умеет">Чего не умеет нейросеть для прогноза заболеваний?</h2>
+        <p>Она не видит тебя, она видит записи о тебе. Отсюда почти все ограничения:</p>
+        <ul>
+          <li><strong>Пустая карта.</strong> Лечился в частной клинике, не ходил к врачам десять лет: если записи не попали в данные поликлиники, модель о них не узнает. Сами авторы пишут, что заполненность карт сильно отличается.</li>
+          <li><strong>Семья и образ жизни.</strong> Сведения о болезнях родных и данные с носимых устройств пока в планах, это не готовая функция.</li>
+          <li><strong>Причины.</strong> Модель ловит связи в записях. Авторы Delphi-2M прямо предупреждают: принимать такие связи за причину болезни нельзя.</li>
+          <li><strong>Перекосы в данных.</strong> Та же работа в Nature показала, что модель подхватывает особенности базы, на которой училась, вплоть до того, где именно в ней пропуски.</li>
+        </ul>
+        <p>Если в расчет попадет ошибочная запись, она может повлиять на прогноз. Насколько сильно, из описания программы неизвестно.</p>
+
+        <h2 id="gde-rabotaet" data-short="Где работает и есть ли регистрация">Где внедряют программу и зарегистрирована ли она как медицинское изделие?</h2>
+        <p>Всю систему Сбера внедряют в Московской области. О планах для поликлиник 27 ноября 2026 года <a href="https://riamo.ru/news/zdravoohranenie/vorobev-rasskazal-o-vnedrenii-ii-sistemy-sbera-v-polikliniki-podmoskovja/" rel="nofollow noopener" target="_blank">говорил губернатор</a>, а СберМедИИ пишет, что внедрение идет с IV квартала. Пользуются ли поликлиники уже именно «Умной диспансеризацией», из этих сообщений неясно. Списка поликлиник мы тоже не нашли.</p>
+        <p>С регистрацией ясности меньше. <a href="https://sbermed.ai/documentation/certificates" rel="nofollow noopener" target="_blank">На странице удостоверений СберМедИИ</a> 2 января 2027 года мы увидели два регистрационных удостоверения на медицинские изделия: программа, которая подсказывает три вероятных диагноза по электронной истории болезни, и программа для диагностики инсульта по КТ. Отдельного удостоверения на прогноз рисков или «Умную диспансеризацию» там нет. Это не доказывает, что его нет вообще: реестр Росздравнадзора с нашего сервера не открылся, а в статье на Хабре о статусе ничего не сказано.</p>
+        <p>Почему это важно. <a href="https://www.garant.ru/products/ipo/prime/doc/415274367/" rel="nofollow noopener" target="_blank">Новый порядок диспансеризации</a>, приказ Минздрава № 975н, вступает в силу 1 марта 2027 года. Его пункт 11 разрешает регионам оснащать поликлиники системами поддержки врачебных решений с искусственным интеллектом, и речь там именно о зарегистрированных медицинских изделиях.</p>
+
+        <h2 id="chto-dlya-pacienta" data-short="Что меняется для пациента">Что меняется для пациента и о чем спросить врача?</h2>
+        <p>Пока главное, что может измениться, это порядок приглашений: позвать могут раньше, потому что программа подняла твою карту выше. Сама диспансеризация остается прежней по частоте. И по действующему порядку для взрослых, и по новому общее правило одно: с 18 до 39 лет раз в три года, с 40 лет каждый год. Для отдельных категорий взрослых она ежегодная. Ждать письма от нейросети для этого не нужно.</p>
+        <p>Осмотр добровольный: нужно твое информированное согласие, отказаться можно целиком или от отдельных процедур. А <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/d2872d82b3b26ca307971f590ce02dd37f71cafc/" rel="nofollow noopener" target="_blank">статья 22 закона № 323-ФЗ</a> дает право узнать в доступной форме о своем здоровье, в том числе о прогнозе развития заболевания, и самому познакомиться с медицинской документацией.</p>
+        <p>Если пригласили, спроси врача:</p>
+        <ul>
+          <li>Почему меня позвали: подошел срок по возрасту или программа показала риск?</li>
+          <li>Какой риск и на какой период?</li>
+          <li>Какие записи в карте на это повлияли и верны ли они?</li>
+          <li>Что из обследований предлагаете вы и зачем?</li>
+        </ul>
+        <div class="callout callout-warn"><p>Прогноз и приглашение это плановая история. Если плохо сейчас и состояние острое, звони 103 или 112, ничего не дожидаясь.</p></div>
+
+        <h2 id="svoy-risk" data-short="Можно ли узнать свой риск самому">Можно ли узнать свой риск болезней самому?</h2>
+        <p>В рассказе СберМедИИ описан экран врача. Сможет ли пациент сам открыть свой прогноз, оттуда неясно. Можно спросить врача, есть ли такой прогноз и что он означает. Но из статьи 22 не следует, что поликлиника обязана рассчитать риск по твоей просьбе или открыть доступ к программе.</p>
+        <p>При этом считать риск умели и до нейросетей. Например, порядок диспансеризации предусматривает оценку сердечно-сосудистого риска по шкале SCORE у людей от 40 до 64 лет, и там же оговорено, у кого эту шкалу не применяют. Считают ее на осмотре, и результат оценивает медицинский работник, поэтому разбирать здесь, как получить цифру самому, мы не будем.</p>
+        <p>А обычный чат-бот? Мы не нашли данных о том, насколько верно такие сервисы прогнозируют болезни по выписке. А вот фамилия, даты и диагнозы из загруженной выписки могут стать доступны владельцу сервиса. Поэтому медкарту с личными данными в обычный чат не загружай. Врачам про это у нас есть <a href="/blog/medicinskaya-dokumentaciya-i-neyroset.html">отдельный разбор с законами</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: пригласили на диспансеризацию</h2>
+        <ul class="checklist">
+          <li>Не пугайся приглашения: оно не означает, что у тебя нашли болезнь.</li>
+          <li>Проверь, что звонит или пишет твоя поликлиника. Сомневаешься: перезвони по номеру с ее сайта.</li>
+          <li>Спроси, по какой причине позвали.</li>
+          <li>Будь готов к анкете: на осмотре в ней собирают анамнез и спрашивают о наследственности.</li>
+          <li>Увидел в карте чужую или неверную запись: скажи врачу.</li>
+          <li>Не отправляй медкарту и выписки с личными данными в обычный чат-бот.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Это рассказ о программе, а не медицинская консультация. Статья не заменяет осмотр, риск и диагноз оценивает врач, он же решает, какие обследования нужны.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Что такое умная диспансеризация?</summary><p>Это навык в медицинской системе Сбера, который разработала команда СберМедИИ. Нейросеть по истории диагнозов оценивает риски болезней и помогает поликлинике решить, кого пригласить на обследование раньше. Решение принимает врач.</p></details>
+        <details class="faq"><summary>Может ли нейросеть поставить диагноз вместо врача?</summary><p>Эта программа диагноз не ставит и обследования не назначает, так пишут сами разработчики. Она показывает вероятность на будущее. Нужны ли обследования и есть ли болезнь, решает врач.</p></details>
+        <details class="faq"><summary>Где уже работает умная диспансеризация СберМедИИ?</summary><p>По словам разработчика, всю медицинскую систему Сбера с IV квартала 2026 года внедряют в Московской области. Где уже используют именно «Умную диспансеризацию», в открытых материалах мы не нашли. Точнее ответит твоя поликлиника.</p></details>
+        <details class="faq"><summary>Насколько точен прогноз болезней от нейросети?</summary><p>Для «Умной диспансеризации» разработчик точность в своей статье не назвал. У другой модели, британской Delphi-2M, при сопоставимой проверке средний AUC был 0,69 на британских данных и 0,67 на датских. Это лучше угадывания, но о точности прогноза для одного человека такой показатель не говорит.</p></details>
+        <details class="faq"><summary>Можно ли пройти диспансеризацию без приглашения?</summary><p>По общему правилу взрослым от 18 до 39 лет она положена раз в три года, с 40 лет каждый год, а отдельным категориям граждан ежегодно и до 40 лет. Приглашение не пришло, а срок подошел: уточни в своей поликлинике, как записаться.</p></details>
+        <details class="faq"><summary>Можно ли загрузить медкарту в чат-бот, чтобы узнать риски?</summary><p>Медкарту с личными данными в обычный чат-бот лучше не загружать: сведения о здоровье могут стать доступны владельцу сервиса. Данных о том, что такие чаты верно прогнозируют болезни, мы не нашли. Оценивает риск врач.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li><a href="https://habr.com/ru/companies/sberbank/articles/1126676/" rel="nofollow noopener" target="_blank">Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней. Блог Сбера на Хабре, 30.12.2026</a></li>
+          <li><a href="https://www.garant.ru/products/ipo/prime/doc/415274367/" rel="nofollow noopener" target="_blank">Приказ Минздрава России от 30.11.2026 № 975н, порядок профилактического осмотра и диспансеризации с 1 марта 2027 года</a></li>
+          <li><a href="https://www.consultant.ru/document/cons_doc_LAW_388771/" rel="nofollow noopener" target="_blank">Приказ Минздрава России от 27.04.2021 № 404н, порядок, который действует до 1 марта 2027 года</a></li>
+          <li><a href="https://www.nature.com/articles/s41586-025-09529-3" rel="nofollow noopener" target="_blank">Shmatko A. et al. Learning the natural history of human disease with generative transformers. Nature, 2025. PMID 40963019</a></li>
+          <li><a href="https://sbermed.ai/documentation/certificates" rel="nofollow noopener" target="_blank">СберМедИИ: регистрационные удостоверения, сертификаты и патенты</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-prognoz-riska-bolezney" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/codex-chto-eto-za-programma.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Codex от OpenAI: что это за программа и для чего она нужна</b></a>
+    <a class="rel" href="/blog/kak-sozdat-svoy-vidzhet-na-telefone.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Как создать свой виджет на телефоне с нейросетью: виджеты Claude для iPhone и Android</b></a>
+    <a class="rel" href="/blog/dlss-5-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>DLSS 5: что это, какие видеокарты поддерживают и как включить</b></a>
+    <a class="rel" href="/blog/kimi-kak-polzovatsya.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Kimi: что это за нейросеть и как ей пользоваться</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-prognoz-riska-bolezney" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-prognoz-riska-bolezney" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-prognoz-riska-bolezney" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#kak-rabotaet" data-toc="kak-rabotaet">2. Как работает и что читает</a></li>
+    <li><a href="#risk-i-diagnoz" data-toc="risk-i-diagnoz">3. Чем риск отличается от диагноза</a></li>
+    <li><a href="#tochnost" data-toc="tochnost">4. Что известно о точности</a></li>
+    <li><a href="#chego-ne-umeet" data-toc="chego-ne-umeet">5. Чего модель не умеет</a></li>
+    <li><a href="#gde-rabotaet" data-toc="gde-rabotaet">6. Где работает и есть ли регистрация</a></li>
+    <li><a href="#chto-dlya-pacienta" data-toc="chto-dlya-pacienta">7. Что меняется для пациента</a></li>
+    <li><a href="#svoy-risk" data-toc="svoy-risk">8. Можно ли узнать свой риск самому</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">9. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">10. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
