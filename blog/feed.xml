@@ -5,7 +5,17 @@
 <link>https://khairovmultiverse.com/blog/</link>
 <description>Блог стоматолога-ортопеда: здоровые зубы, нейросети в медицине и в жизни, свой ИИ-ассистент. Проверено на практике.</description>
 <language>ru</language>
-<lastBuildDate>Fri, 01 Jan 2027 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 10:00:00 +0300</lastBuildDate>
+<item>
+<title>Нейросеть для создания 3D-моделей: по фото, по описанию и для печати</title>
+<link>https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html</link>
+<guid isPermaLink="true">https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html</guid>
+<pubDate>Sat, 02 Jan 2027 10:00:00 +0300</pubDate>
+<author>Ильдар Хайров</author>
+<category>Искусственный интеллект помимо стоматологии</category>
+<description>Нейросеть для создания 3D-моделей строит объемный предмет по фото или описанию. Сравнили шесть инструментов: что бесплатно, какие форматы и лицензии, сколько нужно видеопамяти. Плюс первая модель по фото и подготовка к 3D-печати.</description>
+<enclosure url="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-3d-modeley.png" type="image/png"/>
+</item>
 <item>
 <title>OpenClaw: что это, как установить и безопасно ли пользоваться</title>
 <link>https://khairovmultiverse.com/blog/openclaw-chto-eto-kak-ustanovit.html</link>
@@ -295,16 +305,6 @@
 <category>Искусственный интеллект помимо стоматологии</category>
 <description>Обычная переписка в ChatGPT бесплатна и без дневного лимита, а файлы, картинки и голос ограничены. Разбираем, что дает бесплатный план, чем отличаются Go и Plus, как зайти без регистрации, не скачать подделку и выключить обучение на чатах.</description>
 <enclosure url="https://khairovmultiverse.com/blog/img/chatgpt-besplatno-chto-dostupno.png" type="image/png"/>
-</item>
-<item>
-<title>Сколько видеопамяти нужно в 2026 году: для игр, монтажа и нейросетей</title>
-<link>https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</link>
-<guid isPermaLink="true">https://khairovmultiverse.com/blog/skolko-videopamyati-nuzhno-2026.html</guid>
-<pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
-<author>Ильдар Хайров</author>
-<category>Искусственный интеллект помимо стоматологии</category>
-<description>Для новых игр ориентир по требованиям разработчиков: 8 ГБ видеопамяти для Full HD и 12 ГБ для 2К. Разбираем таблицу из восьми игр, данные опроса Steam, монтаж и 3D, нейросети и показываем, как узнать свою видеопамять в Windows.</description>
-<enclosure url="https://khairovmultiverse.com/blog/img/skolko-videopamyati-nuzhno-2026.png" type="image/png"/>
 </item>
 </channel>
 </rss>

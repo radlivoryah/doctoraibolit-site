@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
+
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нейросеть для создания 3D-моделей: по фото, по описанию и для печати</title>
+<meta name="description" content="Нейросеть для создания 3D-моделей строит объемный предмет по фото или описанию. Сравнили шесть инструментов: что бесплатно, какие форматы и лицензии, сколько нужно видеопамяти. Плюс первая модель по фото и подготовка к 3D-печати." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="ii" />
+<meta name="published" content="2027-01-02" />
+<meta name="updated" content="2027-01-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html" />
+<meta property="og:title" content="Фото, нейросеть, фигурка на принтере: что бывает между ними" />
+<meta property="og:description" content="Шесть инструментов, бесплатные лимиты и проверка модели перед печатью." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-3d-modeley.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-02" />
+<meta property="article:modified_time" content="2027-01-02" />
+<meta property="article:section" content="Искусственный интеллект помимо стоматологии" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-3d-modeley.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html#article",
+   "headline": "Нейросеть для создания 3D-моделей: по фото, по описанию и для печати",
+   "description": "Нейросеть для создания 3D-моделей строит объемный предмет по фото или описанию. Сравнили шесть инструментов: что бесплатно, какие форматы и лицензии, сколько нужно видеопамяти. Плюс первая модель по фото и подготовка к 3D-печати.",
+   "image": "https://khairovmultiverse.com/blog/img/neyroset-dlya-sozdaniya-3d-modeley.png",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html",
+   "articleSection": "Искусственный интеллект помимо стоматологии",
+   "timeRequired": "PT14M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Искусственный интеллект помимо стоматологии",
+     "item": "https://khairovmultiverse.com/blog/ii/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Нейросеть для создания 3D-моделей: по фото, по описанию и для печати",
+     "item": "https://khairovmultiverse.com/blog/neyroset-dlya-sozdaniya-3d-modeley.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть делает 3D-модели бесплатно?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Meshy дает 100 кредитов в месяц и 10 скачиваний, без цвета и только для версии Meshy 6 Lite. У Hunyuan3D 2.1, TRELLIS.2 и TripoSG есть демо на Hugging Face с суточным лимитом, а код и веса можно скачать без оплаты. Веса Kandinsky 3D тоже открыты."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как получить STL из нейросети?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Meshy и Rodin формат STL есть среди вариантов экспорта, в справке Kandinsky 3D он тоже назван. Если модель отдала GLB, открой его в Blender и сохрани как STL. Цвета в STL не будет."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какая китайская нейросеть делает 3D-модели по фото?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hunyuan3D от Tencent. Версия 2.1 открыта: ее можно попробовать в демо на Hugging Face или запустить у себя, для формы нужно 10 ГБ видеопамяти. Лицензия у нее своя, прочитай ее до продажи результата."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли запустить такую нейросеть на слабой видеокарте?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Из таблицы меньше всех просит TripoSG: от 8 ГБ видеопамяти на карте NVIDIA, и она делает форму без цвета. Если памяти меньше, проще взять сервис в браузере."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать 3D-модель человека по фото?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Построить фигурку можно, но сходство не гарантировано: по одному кадру нейросеть придумывает затылок и профиль. До загрузки чужого фото проверь права на снимок и договорись с тем, кто на нем: и об отправке в сервис, и о том, что сделаешь с моделью."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему модель из нейросети не печатается?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Проверь три места: дыры в сетке, слишком тонкие стенки и части, которые висят в воздухе. Дыры чинят в Bambu Studio на Windows или в Blender, под висящие части включают поддержки, тонкое утолщают или печатают крупнее."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
+</head>
+<body>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>1</b></a>
+    <a class="nav-item" href="/blog/vrachu/"><span>Врачу</span><b>11</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>23</b></a>
+    <a class="nav-item on" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>100</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></p>
+<p class="meta"><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a> · 14 мин · обновлено 2 января 2027</p>
+<!-- seo:info:end -->
+        <h1>Нейросеть для создания 3D-моделей: по фото, по описанию и для печати</h1>
+        <p class="lede">Сфотографировал вещь с полки, получил объемную модель, отправил на принтер. Почти так и работает, только между вторым и третьим шагом прячутся лимит на скачивание, дырявая сетка и слишком тонкие стенки.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/neyroset-dlya-sozdaniya-3d-modeley.png" alt="Нейросеть для создания 3D-моделей: по фото, по описанию и для печати, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-vybrat">Что выбрать под задачу</a></li>
+  <li><a href="#besplatno">Что бесплатно и можно ли продавать</a></li>
+  <li><a href="#po-foto">Первая модель по фото</a></li>
+  <li><a href="#dlya-pechati">Подготовка к 3D-печати</a></li>
+  <li><a href="#kogda-cad">Когда нужен CAD</a></li>
+  <li><a href="#prava">Чужие персонажи и фото</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Нейросеть для создания 3D-моделей строит объемный предмет по фото или описанию, а ты скачиваешь файл. Начать проще в браузере: Kandinsky 3D от Сбера или Meshy, где на бесплатном тарифе можно скачать 10 моделей в месяц, без цвета и только версии Meshy 6 Lite. Есть видеокарта NVIDIA с 8 ГБ памяти и больше: смотри в сторону открытых моделей. Для печати файл надо проверить: сетка без дыр, стенки не слишком тонкие, размер задан в миллиметрах. Фигурки и декор так делать можно, а деталь с точными размерами чертят в CAD.</p></div>
+
+        <p>Тарифы, требования и лицензии ниже взяты с официальных страниц 2 января 2027 года. Сами мы эти нейросети для статьи не запускали, поэтому оценок «у кого красивее» тут не будет.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Одно фото не показывает спину предмета. Ее нейросеть придумает.</li>
+          <li>Бесплатная генерация и бесплатное скачивание это разные вещи, смотри оба лимита.</li>
+          <li>Для одноцветной печати бери STL или 3MF. Открытые модели чаще отдают GLB, его придется перевести.</li>
+          <li>Размер на экране ничего не значит: высоту в миллиметрах задаешь ты.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Сетка, или меш</dt><dd>Поверхность модели из множества маленьких граней.</dd>
+          <dt>Замкнутая сетка</dt><dd>Поверхность без дыр и открытых краев, как у надутого мяча. По-английски watertight.</dd>
+          <dt>Слайсер</dt><dd>Программа, которая режет модель на слои и готовит задание принтеру. Например, PrusaSlicer или Bambu Studio.</dd>
+          <dt>CAD</dt><dd>Программы для черчения деталей по точным размерам.</dd>
+        </dl>
+
+        <h2 id="chto-vybrat" data-short="Что выбрать под задачу">Какую нейросеть для 3D-моделей выбрать?</h2>
+        <p>Выбирай по задаче, а не по рекламной картинке:</p>
+        <ul>
+          <li><strong>Попробовать на русском, по фото или словами.</strong> Kandinsky 3D. Вход, компьютер и запуск у себя разобраны в <a href="/blog/kandinsky-3d-chto-eto.html">отдельной статье</a>.</li>
+          <li><strong>Напечатать одноцветную фигурку.</strong> Meshy: есть STL и 3MF, условия бесплатного тарифа расписаны подробно.</li>
+          <li><strong>Сначала посмотреть, потом платить за файл.</strong> Rodin: у части моделей предпросмотр бесплатный.</li>
+          <li><strong>Генерировать у себя, без месячных лимитов.</strong> TripoSG, Hunyuan3D 2.1 или TRELLIS.2, смотря сколько видеопамяти.</li>
+        </ul>
+        <table>
+          <thead><tr><th>Инструмент</th><th>Что дать на вход</th><th>Файл на выходе</th><th>На своем компьютере</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://developers.sber.ru/help/business-development/3d-design-ai" rel="nofollow noopener" target="_blank">Kandinsky 3D</a>, Сбер</td><td>Фото или текст</td><td>OBJ, STL, FBX, GLB, USDZ по справке 2025 года. При запуске у себя GLB</td><td>Да, но 16 ГБ видеопамяти хватит не для каждого предмета</td></tr>
+            <tr><td><a href="https://docs.meshy.ai/en/webapp/guides/platform/export-formats" rel="nofollow noopener" target="_blank">Meshy</a></td><td>Фото. По тексту через картинку или помощника 3D Agent</td><td>STL, 3MF, OBJ, GLB, FBX, USDZ, BLEND, DXF</td><td>Нет, сервис в браузере</td></tr>
+            <tr><td><a href="https://hyper3d.ai/features/image-to-3d" rel="nofollow noopener" target="_blank">Rodin</a>, Hyper3D</td><td>Фото или текст</td><td>STL, 3MF, OBJ, GLB, FBX, USDZ, glTF, DXF</td><td>Нет, кроме договоров для компаний</td></tr>
+            <tr><td><a href="https://github.com/VAST-AI-Research/TripoSG" rel="nofollow noopener" target="_blank">TripoSG</a>, VAST</td><td>Фото. Есть вариант «набросок и текст»</td><td>GLB, только форма</td><td>Да, от 8 ГБ видеопамяти</td></tr>
+            <tr><td><a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1" rel="nofollow noopener" target="_blank">Hunyuan3D 2.1</a>, Tencent</td><td>Фото</td><td>GLB, OBJ</td><td>Да: форма 10 ГБ, цвет 21 ГБ, вместе 29 ГБ</td></tr>
+            <tr><td><a href="https://github.com/microsoft/TRELLIS.2" rel="nofollow noopener" target="_blank">TRELLIS.2</a>, Microsoft</td><td>Фото</td><td>GLB</td><td>Да, от 24 ГБ. Проверена только на Linux</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: страницы проектов и справка сервисов, 02.01.2027. Объем это видеопамять карты NVIDIA.</p>
+        <p>Известного сервиса Tripo в таблице нет: его страницы с тарифами нам не открылись, а пересказывать чужие обзоры мы не стали. TripoSG это открытая модель той же команды. Какая карта нужна под нейросети, есть <a href="/blog/videokarta-dlya-neyrosetey.html">в отдельной статье</a>.</p>
+
+        <h2 id="besplatno" data-short="Что бесплатно и можно ли продавать">Что доступно бесплатно и можно ли продавать результат?</h2>
+        <p>Бесплатно попробовать можно почти все, а вот забрать файл и продать фигурку уже не везде. Смотри на три вещи: сколько генераций дают, что разрешают скачать и чья лицензия.</p>
+        <table>
+          <thead><tr><th>Инструмент</th><th>Бесплатно</th><th>Лицензия и ограничения</th></tr></thead>
+          <tbody>
+            <tr><td>Meshy</td><td>100 кредитов в месяц. Скачать можно 10 моделей без цвета, сделанных на Meshy 6 Lite</td><td>Продавать можно. Лицензия <a href="https://creativecommons.org/licenses/by/4.0/deed.ru" rel="nofollow noopener" target="_blank">CC BY 4.0</a>: укажи Meshy, дай ссылку на лицензию и отметь свои изменения</td></tr>
+            <tr><td>Rodin</td><td>Предпросмотр у части моделей, экспорт только из старых. Кредит отдельно стоит 1,5 доллара</td><td>Про продажу на бесплатном тарифе четко не сказано, спроси поддержку</td></tr>
+            <tr><td>Kandinsky 3D</td><td>Код и веса. Лимит версии в браузере мы без входа не увидели</td><td>У весов лицензия Apache 2.0, у сервиса условия свои</td></tr>
+            <tr><td>TripoSG</td><td>Код, веса и демо</td><td>Лицензия MIT. У модуля удаления фона RMBG-1.4 лицензия некоммерческая. Для коммерческих задач авторы советуют заменить его или давать PNG с готовой прозрачностью</td></tr>
+            <tr><td>Hunyuan3D 2.1</td><td>Код, веса и демо</td><td>Своя лицензия. Не действует в ЕС, Великобритании и Южной Корее, для компаний с аудиторией больше 1 млн в месяц есть отдельный пункт, читай текст</td></tr>
+            <tr><td>TRELLIS.2</td><td>Код, веса и демо</td><td>Лицензия MIT, у части библиотек своя</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Источники: <a href="https://help.meshy.ai/en/articles/15696428-what-is-included-on-the-free-plan" rel="nofollow noopener" target="_blank">бесплатный тариф Meshy</a>, <a href="https://hyper3d.ai/pricing" rel="nofollow noopener" target="_blank">тарифы Rodin</a>, тексты лицензий, 02.01.2027.</p>
+        <p>Лицензия MIT или Apache описывает код и веса, а не твою фигурку. Если собираешься продавать, отдельно прочитай, что сказано о результате. У Rodin <a href="https://hyper3d.ai/legal/terms" rel="nofollow noopener" target="_blank">условия</a> продажу допускают с учетом ограничений тарифа, а «любое использование» на странице цен обещано только платным.</p>
+        <p>Демо <a href="https://huggingface.co/spaces/VAST-AI/TripoSG" rel="nofollow noopener" target="_blank">TripoSG</a>, <a href="https://huggingface.co/spaces/tencent/Hunyuan3D-2.1" rel="nofollow noopener" target="_blank">Hunyuan3D 2.1</a> и <a href="https://huggingface.co/spaces/microsoft/TRELLIS.2" rel="nofollow noopener" target="_blank">TRELLIS.2</a> живут на сайте Hugging Face, ставить ничего не надо. Суточный лимит там такой: <a href="https://huggingface.co/docs/hub/spaces-zerogpu" rel="nofollow noopener" target="_blank">2 минуты работы видеокарты</a> без входа и 5 минут с бесплатным аккаунтом. Сколько моделей в это влезет, не написано. Как устроен сам сайт, <a href="/blog/hugging-face-kak-polzovatsya.html">рассказали тут</a>.</p>
+
+        <h3>А из России работает?</h3>
+        <p>Kandinsky 3D российский, на <a href="https://developers.sber.ru/portal/products/kandinsky-3d" rel="nofollow noopener" target="_blank">портале разработчиков</a> есть кнопки регистрации и входа. Дают ли попробовать без аккаунта, по странице не видно. У Meshy и Rodin списка разрешенных стран на прочитанных страницах мы не нашли, доступ из России не проверяли. Рубля среди валют Meshy нет. В условиях Rodin есть пункт о соблюдении санкций и экспортного контроля. Поэтому сначала проверь, что открывается вход и скачивается бесплатный файл, и только потом думай о подписке.</p>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Нейросети и здоровье без воды.</strong> Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</p>
+  <a class="btn" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-sozdaniya-3d-modeley" data-goal="cta_inline">Открыть канал</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-sozdaniya-3d-modeley" data-goal="article_third">
+  <span class="body"><span class="k">Telegram-канал врача</span><b>Нейросети и здоровье без воды</b><span class="txt">Разборы нейросетей и заметки из практики стоматолога. Новые статьи и памятки выходят там первыми.</span></span>
+  <span class="btn">Открыть канал</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="po-foto" data-short="Первая модель по фото">Как сделать 3D-модель по фото предмета?</h2>
+        <p>Начни с одного четкого снимка, остальное сделает браузер. Покажем на Meshy, потому что у него шаги и бесплатные условия описаны в справке. В других сервисах кнопки называются иначе, а логика похожая.</p>
+        <ol class="steps">
+          <li><b>Выбери простой предмет.</b> Игрушка, ваза, фигурка из камня. Тонкие ветки, прозрачное стекло и цепочки для первого раза не бери, это наш совет.</li>
+          <li><b>Сними его.</b> Один предмет на простом фоне, ровный свет, картинка от 512 на 512 точек. <a href="https://docs.meshy.ai/en/webapp/image-to-3d" rel="nofollow noopener" target="_blank">Справка Meshy</a> предупреждает: сильная перспектива искажает пропорции, а тени могут превратиться в черные пятна. Отойди подальше и приблизь зумом.</li>
+          <li><b>Загрузи фото.</b> В меню слева Model, дальше Image to 3D.</li>
+          <li><b>Выбери Meshy 6 Lite</b>, если сидишь на бесплатном тарифе. Модели других версий и помощника 3D Agent бесплатно не скачать. Одна генерация стоит 10 кредитов, так что 100 кредитов как раз хватает на 10 моделей. Раскраску (Texture) и деление на части (Split) не включай: каждая опция стоит еще 10, а цветную модель бесплатно не отдадут.</li>
+          <li><b>Нажми Generate и покрути результат.</b> Смотри спину, низ и места, где детали срослись.</li>
+          <li><b>Скачай.</b> Кнопка Download, для печати нужен STL или 3MF. Отдельных запретов на форматы для бесплатного тарифа в справке нет, но глянь на список до генерации.</li>
+        </ol>
+        <p>Спина вышла странной? Одному снимку ее взять неоткуда. Лечится это несколькими фото с разных сторон: у Meshy режим Multi-view платный, бесплатно дают несколько проб. Rodin на бесплатном тарифе принимает одно фото.</p>
+
+        <h3>А если фото нет, только идея</h3>
+        <p>Опиши предмет словами в Kandinsky 3D или Rodin. Второй путь: сначала нарисуй картинку в <a href="/blog/neyroset-dlya-foto-besplatno.html">бесплатной нейросети для изображений</a>, потом загрузи ее как фото. Нам он нравится больше: неудачную картинку видно сразу, до траты кредитов на объем. Попроси один предмет целиком, на белом фоне, без теней и на плоской подставке.</p>
+
+        <h2 id="dlya-pechati" data-short="Подготовка к 3D-печати">Как подготовить модель из нейросети к 3D-печати?</h2>
+        <p>Сначала задай размер, потом проверь сетку, стенки и низ, а в конце посмотри слои в слайсере. Картинка на экране прощает все, принтер нет.</p>
+        <ol class="steps">
+          <li><b>Переведи файл, если нужно.</b> GLB открывают в бесплатном Blender и <a href="https://docs.blender.org/manual/en/latest/files/import_export/stl.html" rel="nofollow noopener" target="_blank">сохраняют в STL</a>. Цвет при этом пропадет, STL хранит только форму.</li>
+          <li><b>Задай высоту в миллиметрах.</b> В STL единиц измерения нет, <a href="https://blog.prusa3d.com/3mf-file-format-and-why-its-great_30986/" rel="nofollow noopener" target="_blank">напоминает Prusa</a>, поэтому фигурка может открыться крошечной или огромной. Поставь нужный размер в слайсере и сверь с линейкой. В Meshy размер при скачивании меняют только на платном тарифе, но слайсеру все равно.</li>
+          <li><b>Проверь, что сетка замкнута.</b> Если слайсер ругается на модель, в Bambu Studio щелкни по ней правой кнопкой и выбери <a href="https://wiki.bambulab.com/en/software/bambu-studio/fix-model" rel="nofollow noopener" target="_blank">Fix Model</a>, это работает только в Windows. Молчание не гарантия: Bambu пишет, что часть дефектов программа не замечает. В Blender есть дополнение <a href="https://extensions.blender.org/add-ons/print3d-toolbox/" rel="nofollow noopener" target="_blank">3D Print Toolbox</a>, оно ищет плохую геометрию и чинит ее кнопкой Make Manifold.</li>
+          <li><b>Посмотри на тонкие места.</b> Уши, пальцы, мечи, ручки чашек. Ориентиры ниже.</li>
+          <li><b>Сделай плоский низ.</b> Фигурке нужна подставка, <a href="https://docs.meshy.ai/en/webapp/guides/use-cases/3d-printing" rel="nofollow noopener" target="_blank">Meshy советует</a> толщину от 3 мм. Можно и срезать неровное дно в слайсере, инструмент для разрезания есть в PrusaSlicer.</li>
+          <li><b>Нарежь на слои и прокрути их снизу вверх.</b> <a href="https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753" rel="nofollow noopener" target="_blank">Prusa рекомендует</a> делать это перед каждой печатью. Ищи части, которые начинаются в воздухе: им нужны поддержки.</li>
+        </ol>
+
+        <h3>Какой толщины должны быть стенки</h3>
+        <p>Для печати пластиковой нитью Meshy называет ориентир 1,2 мм с оговоркой, что минимум зависит от сопла. Считать помогает <a href="https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135" rel="nofollow noopener" target="_blank">пример Prusa</a> для сопла 0,4 мм: один проход дает около 0,45 мм, два около 0,9, три около 1,35. Тоньше одного прохода не напечатается. Для печати смолой (SLA и DLP) у Meshy ориентир 0,5 мм.</p>
+        <p>И ловушка, на которой легко попасться: уменьшаешь модель, вместе с ней худеют стенки. Была фигурка 120 мм со стенкой 1,2 мм, сделал 60 мм, осталось 0,6.</p>
+        <p>Нависающие части тоже проверь. Какой наклон выйдет без поддержек, зависит от принтера, сопла и настроек, пишет Prusa. Там, где поддержки все-таки нужны, поверхность над ними получится грубее.</p>
+        <div class="hl-frame"><p><b>Сначала задай размер, потом проверяй стенки. Наоборот не работает.</b></p></div>
+
+        <h2 id="kogda-cad" data-short="Когда нужен CAD">Когда нейросеть не подойдет и нужен CAD?</h2>
+        <p>Когда деталь должна к чему-то подойти. Крепеж, крышка на корпус, шестеренка, запчасть к пылесосу: тут решают десятые доли миллиметра, а на фото линейки нет. Нейросеть сделает похоже. Похоже не защелкнется.</p>
+        <p>Prusa для подвижных частей советует начинать с зазора не меньше 0,3 мм и подбирать его пробными отпечатками. В CAD ты меняешь одно число и печатаешь снова. В сетке от нейросети такого числа нет, там тысячи граней.</p>
+        <table>
+          <thead><tr><th>Что делаешь</th><th>Чем</th></tr></thead>
+          <tbody>
+            <tr><td>Фигурка, игрушка на полку, декор, заготовка для игры</td><td>Нейросеть, потом проверка сетки</td></tr>
+            <tr><td>Подставка под телефон с украшением</td><td>Основу в CAD, украшение нейросетью</td></tr>
+            <tr><td>Крепеж, корпус, запчасть</td><td>Штангенциркуль и CAD</td></tr>
+            <tr><td>Точная копия сложной формы</td><td>3D-сканер, при нужде доработка в CAD</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Это наш выбор по ограничениям выше, а не тест.</p>
+        <div class="callout callout-warn"><p><b>Чего так делать не надо.</b> Деталей, от которых зависит чья-то безопасность, и изделий для пациентов: капп, шаблонов, протезов. Данных о точности для этого на прочитанных страницах нет, а правдоподобный вид ничего не доказывает.</p></div>
+
+        <h2 id="prava" data-short="Чужие персонажи и фото">Можно ли печатать персонажей, бренды и людей по фото?</h2>
+        <p>Без разрешения правообладателя не бери чужих героев и логотипы, даже если сервис их послушно построит. Лицензия нейросети говорит о самой программе и файле, прав на чужой образ она не дает. В условиях Rodin прямо написано: пользователь подтверждает, что права на загруженное у него есть.</p>
+        <p>С людьми та же осторожность: у снимка есть автор, и отдельно есть человек в кадре. Проверь, что фото вообще можно использовать и отдавать сервису, а с человеком договорись и о загрузке, и о том, что будет с моделью дальше. Снимки пациентов сюда не загружай вообще. Узнаваемого лица при этом никто не обещает: один кадр, остальное догадка. Для начала лучше собственный рисунок или предмет с полки.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: 3D-модель по фото для печати</h2>
+        <ul class="checklist">
+          <li>На фото один предмет целиком, фон простой, свет ровный.</li>
+          <li>Права на картинку есть, чужих людей и логотипов на ней нет.</li>
+          <li>До генерации проверил, какие модели отдают скачать бесплатно.</li>
+          <li>Осмотрел спину и низ.</li>
+          <li>Поставил высоту в миллиметрах и после этого проверил стенки.</li>
+          <li>Сетка замкнута, низ плоский.</li>
+          <li>Прокрутил слои в слайсере, в воздухе ничего не начинается.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Обзор собран по открытым страницам на 2 января 2027 года. Тарифы, версии и лицензии меняются, перед оплатой и продажей сверься с сайтом сервиса. Статья не заменяет консультацию юриста. Данных, которые подтверждали бы точность моделей из обзора для диагностики, лечения или изделий для пациентов, на прочитанных страницах нет.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть делает 3D-модели бесплатно?</summary><p>Meshy дает 100 кредитов в месяц и 10 скачиваний, без цвета и только для версии Meshy 6 Lite. У Hunyuan3D 2.1, TRELLIS.2 и TripoSG есть демо на Hugging Face с суточным лимитом, а код и веса можно скачать без оплаты. Веса Kandinsky 3D тоже открыты.</p></details>
+        <details class="faq"><summary>Как получить STL из нейросети?</summary><p>В Meshy и Rodin формат STL есть среди вариантов экспорта, в справке Kandinsky 3D он тоже назван. Если модель отдала GLB, открой его в Blender и сохрани как STL. Цвета в STL не будет.</p></details>
+        <details class="faq"><summary>Какая китайская нейросеть делает 3D-модели по фото?</summary><p>Hunyuan3D от Tencent. Версия 2.1 открыта: ее можно попробовать в демо на Hugging Face или запустить у себя, для формы нужно 10 ГБ видеопамяти. Лицензия у нее своя, прочитай ее до продажи результата.</p></details>
+        <details class="faq"><summary>Можно ли запустить такую нейросеть на слабой видеокарте?</summary><p>Из таблицы меньше всех просит TripoSG: от 8 ГБ видеопамяти на карте NVIDIA, и она делает форму без цвета. Если памяти меньше, проще взять сервис в браузере.</p></details>
+        <details class="faq"><summary>Можно ли сделать 3D-модель человека по фото?</summary><p>Построить фигурку можно, но сходство не гарантировано: по одному кадру нейросеть придумывает затылок и профиль. До загрузки чужого фото проверь права на снимок и договорись с тем, кто на нем: и об отправке в сервис, и о том, что сделаешь с моделью.</p></details>
+        <details class="faq"><summary>Почему модель из нейросети не печатается?</summary><p>Проверь три места: дыры в сетке, слишком тонкие стенки и части, которые висят в воздухе. Дыры чинят в Bambu Studio на Windows или в Blender, под висящие части включают поддержки, тонкое утолщают или печатают крупнее.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Meshy: <a href="https://help.meshy.ai/en/articles/15696428-what-is-included-on-the-free-plan" rel="nofollow noopener" target="_blank">что входит в бесплатный тариф</a>, <a href="https://docs.meshy.ai/en/webapp/pricing" rel="nofollow noopener" target="_blank">кредиты и лицензии</a>, <a href="https://docs.meshy.ai/en/webapp/image-to-3d" rel="nofollow noopener" target="_blank">модель по фото</a>, <a href="https://docs.meshy.ai/en/webapp/guides/use-cases/3d-printing" rel="nofollow noopener" target="_blank">подготовка к печати</a>, <a href="https://docs.meshy.ai/en/webapp/guides/platform/export-formats" rel="nofollow noopener" target="_blank">форматы</a></li>
+          <li>Rodin: <a href="https://hyper3d.ai/pricing" rel="nofollow noopener" target="_blank">тарифы</a>, <a href="https://hyper3d.ai/legal/terms" rel="nofollow noopener" target="_blank">условия</a>, <a href="https://hyper3d.ai/features/image-to-3d" rel="nofollow noopener" target="_blank">модель по фото и форматы</a></li>
+          <li>Сбер: <a href="https://developers.sber.ru/help/business-development/3d-design-ai" rel="nofollow noopener" target="_blank">справка о 3D-моделях</a>, <a href="https://github.com/ai-forever/Kandinsky3D" rel="nofollow noopener" target="_blank">код Kandinsky 3D</a></li>
+          <li>Открытые модели: <a href="https://github.com/VAST-AI-Research/TripoSG" rel="nofollow noopener" target="_blank">TripoSG</a>, <a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1" rel="nofollow noopener" target="_blank">Hunyuan3D 2.1</a> и <a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE" rel="nofollow noopener" target="_blank">ее лицензия</a>, <a href="https://github.com/microsoft/TRELLIS.2" rel="nofollow noopener" target="_blank">TRELLIS.2</a>, <a href="https://huggingface.co/docs/hub/spaces-zerogpu" rel="nofollow noopener" target="_blank">лимиты демо на Hugging Face</a></li>
+          <li>Prusa: <a href="https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135" rel="nofollow noopener" target="_blank">как моделировать для печати</a>, <a href="https://help.prusa3d.com/article/corrupted-3d-models-for-printing_2205" rel="nofollow noopener" target="_blank">ремонт поврежденных моделей</a>, <a href="https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753" rel="nofollow noopener" target="_blank">первая печать</a>, <a href="https://blog.prusa3d.com/3mf-file-format-and-why-its-great_30986/" rel="nofollow noopener" target="_blank">чем 3MF лучше STL</a></li>
+          <li>Bambu Lab: <a href="https://wiki.bambulab.com/en/software/bambu-studio/fix-model" rel="nofollow noopener" target="_blank">Fix Model в Bambu Studio</a></li>
+          <li>Blender: <a href="https://extensions.blender.org/add-ons/print3d-toolbox/" rel="nofollow noopener" target="_blank">3D Print Toolbox</a>, <a href="https://docs.blender.org/manual/en/latest/files/import_export/stl.html" rel="nofollow noopener" target="_blank">экспорт в STL</a></li>
+        </ol>
+        <p class="src">Все страницы открыты 02.01.2027.</p>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="neyroset-dlya-sozdaniya-3d-modeley" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/kandinsky-3d-chto-eto.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>Kandinsky 3D: что это за нейросеть и как сделать 3D-модель по фото</b></a>
+    <a class="rel" href="/blog/skolko-operativnoy-pamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 12 мин</span><b>Сколько оперативной памяти нужно для компьютера в 2026 году: 16 или 32 ГБ и что нужно нейросетям</b></a>
+    <a class="rel" href="/blog/skolko-videopamyati-nuzhno-2026.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 13 мин</span><b>Сколько видеопамяти нужно в 2026 году: для игр, монтажа и нейросетей</b></a>
+    <a class="rel" href="/blog/nemotron-dory-2-0-4b-chto-eto-kakoy-kompyuter-nuzhen.html"><span class="rel-meta">Искусственный интеллект помимо стоматологии · 14 мин</span><b>NVIDIA Nemotron-Labs-Dory2.0-4B: что это за нейросеть и какой компьютер нужен</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=neyroset-dlya-sozdaniya-3d-modeley" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Гайд по сборке помощника">
+  <div><span class="when"><s>4 999 ₽</s> 2 499 ₽</span>
+    <h2>«Личный секретарь в кармане»</h2>
+    <p>Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</p></div>
+  <div><a class="btn" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-sozdaniya-3d-modeley" data-goal="lead_block">Подробнее о гайде</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=guide&amp;utm_content=neyroset-dlya-sozdaniya-3d-modeley" data-goal="offer_side">
+  <span class="body"><span class="k">Гайд по сборке помощника</span><b>«Личный секретарь в кармане» <span class="price"><s>4 999 ₽</s> 2 499 ₽</span></b><span class="txt">Как собрать своего помощника на нейросетях по шагам: он живет в Telegram, понимает голосовые, помнит контекст и закрывает рутину. Так я собрал своего Альфреда.</span></span>
+  <span class="btn">Подробнее о гайде</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-vybrat" data-toc="chto-vybrat">2. Что выбрать под задачу</a></li>
+    <li><a href="#besplatno" data-toc="besplatno">3. Что бесплатно и можно ли продавать</a></li>
+    <li><a href="#po-foto" data-toc="po-foto">4. Первая модель по фото</a></li>
+    <li><a href="#dlya-pechati" data-toc="dlya-pechati">5. Подготовка к 3D-печати</a></li>
+    <li><a href="#kogda-cad" data-toc="kogda-cad">6. Когда нужен CAD</a></li>
+    <li><a href="#prava" data-toc="prava">7. Чужие персонажи и фото</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
+</footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
+</body>
+</html>
