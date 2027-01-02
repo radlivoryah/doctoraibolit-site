@@ -1,14 +1,6 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="robots" content="noindex, follow" />
-<meta name="article-closed" content="1" />
-<title>Статья на проверке</title>
-<meta name="description" content="Статья временно снята с сайта: автор перепроверяет ее по клиническим рекомендациям и официальным источникам." />
-<link rel="canonical" href="https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html" />
-<link rel="stylesheet" href="/blog/blog.css" />
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -18,20 +10,454 @@
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113066474', 'ym');
 
-    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(113066474, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
-<script src="/js/cookie-consent.js" defer></script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Памятка пациенту с нейросетью: как сделать шаблон без данных пациента</title>
+<meta name="description" content="Нейросеть оформит общую памятку клиники из вашего черновика: документы, время, перенос записи, дорога. Данные пациента для этого не нужны. Внутри запрос целиком, пример результата и второй запрос, который сверяет памятку с исходным текстом." />
+<meta name="author" content="Ильдар Хайров" />
+<meta name="rubric" content="vrachu" />
+<meta name="published" content="2026-12-02" />
+<meta name="updated" content="2027-01-02" />
+<link rel="canonical" href="https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html" />
+<meta property="og:title" content="Шаблон памятки пациенту: запрос для нейросети и проверка" />
+<meta property="og:description" content="Запрос целиком, пример организационной памятки и второй запрос на сверку. Без данных пациентов." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+<link rel="alternate" type="application/rss+xml" title="Ильдар Хайров: нейросети и здоровье" href="/blog/feed.xml" />
+<!-- seo:head:start -->
+<meta property="og:url" content="https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html" />
+<meta property="og:image" content="https://khairovmultiverse.com/blog/img/pamyatka-pacientu-neyrosetyu.png" />
+<meta property="og:site_name" content="Хайров&#x27;s Multiverse" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-02" />
+<meta property="article:modified_time" content="2027-01-02" />
+<meta property="article:section" content="Врачу" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://khairovmultiverse.com/blog/img/pamyatka-pacientu-neyrosetyu.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html#article",
+   "headline": "Памятка пациенту с нейросетью: как сделать шаблон без данных пациента",
+   "description": "Нейросеть оформит общую памятку клиники из вашего черновика: документы, время, перенос записи, дорога. Данные пациента для этого не нужны. Внутри запрос целиком, пример результата и второй запрос, который сверяет памятку с исходным текстом.",
+   "image": "https://khairovmultiverse.com/blog/img/pamyatka-pacientu-neyrosetyu.png",
+   "datePublished": "2026-12-02",
+   "dateModified": "2027-01-02",
+   "inLanguage": "ru",
+   "author": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "jobTitle": "стоматолог-ортопед",
+    "description": "Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.",
+    "url": "https://khairovmultiverse.com/ob-avtore/",
+    "image": "https://khairovmultiverse.com/photo-avatar.png",
+    "sameAs": [
+     "https://t.me/dr_khairov_multiverse"
+    ]
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Ильдар Хайров",
+    "url": "https://khairovmultiverse.com/"
+   },
+   "mainEntityOfPage": "https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html",
+   "articleSection": "Врачу",
+   "timeRequired": "PT11M"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://khairovmultiverse.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://khairovmultiverse.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Врачу",
+     "item": "https://khairovmultiverse.com/blog/vrachu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Памятка пациенту с нейросетью: как сделать шаблон без данных пациента",
+     "item": "https://khairovmultiverse.com/blog/pamyatka-pacientu-neyrosetyu.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть подойдет для создания памятки?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для короткого общего текста не нужна особая программа для памяток, достаточно обычного чат-бота, который хорошо пишет по-русски. Выбирайте из тех, которыми разрешено пользоваться в вашей клинике, и проверьте условия сервиса для рабочих задач."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать памятку пациенту из записи приема?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для шаблона запись не нужна, и в обычный чат-бот ее не отправляем: в ней данные пациента, а сам факт обращения уже врачебная тайна. Берите сведения, которые клиника сообщает всем."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли убрать фамилию и отправить текст о пациенте?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, одной фамилии мало. Человека могут узнать по дате приема, редкому диагнозу, снимку или сочетанию деталей. Для шаблона берите вымышленный случай или вообще обходитесь без человека."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Может ли нейросеть написать рекомендации после лечения?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В нашей схеме нет. Текст лечебных рекомендаций пишет и утверждает врач по правилам клиники, нейросети мы оставляем организационную часть."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Что написать в памятке для первого визита?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Какие документы взять, за сколько прийти, как перенести запись, как добраться и куда задать вопрос. Точный список дает клиника. Если сведений не хватает, пусть нейросеть вынесет их в вопросы, а не придумывает."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как перенести шаблон памятки в Word?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Скопируйте проверенный текст в бланк клиники и поставьте дату версии. После переноса еще раз сверьте телефон, адрес и часы работы: при ручной правке их легко задеть."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:head:end -->
 </head>
 <body>
-<noscript><div><img src="https://mc.yandex.ru/watch/113066474" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<main style="max-width:640px;margin:0 auto;padding:96px 24px">
-<h1>Статья на проверке</h1>
-<p>Автор перепроверяет материал по клиническим рекомендациям и официальным источникам. Пока можно почитать <a href="/blog/">другие статьи</a>.</p>
-</main>
-<footer style="max-width:640px;margin:0 auto;padding:24px;font-size:14px;opacity:.75">
-<p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a></p>
-<p>© khairovmultiverse.com</p>
+<!-- blocks:header:start -->
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="/">Хайров's <span>Multiverse</span></a>
+    <nav aria-label="Основная навигация">
+      <a class="hide-m" href="/ildar/">Вселенная Ильдара</a>
+      <a class="hide-m" href="/zoya/">Вселенная Зои</a>
+      <a class="hide-m" href="/baza/">База</a>
+      <a class="hide-m" href="/produkty/">Продукты</a>
+      <a class="hide-m" href="/podkast/">Подкаст</a>
+      <a class="hide-m" href="/blog/">Блог</a>
+      <a class="btn-tg" href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_header&amp;utm_campaign=channel" data-goal="tg_header">Telegram</a>
+    </nav>
+  </div>
+</header>
+<!-- blocks:header:end -->
+<div class="journal">
+<!-- blocks:sidenav:start -->
+<nav class="sidenav" aria-label="Разделы сайта">
+    <a class="nav-item" href="/">Главная</a>
+    <a class="nav-item" href="/blog/">Все статьи</a>
+    <a class="nav-item" href="/ildar/">Вселенная Ильдара</a>
+    <a class="nav-item" href="/zoya/">Вселенная Зои</a>
+    <a class="nav-item" href="/produkty/">Продукты</a>
+    <a class="nav-item" href="/podkast/">Подкаст</a>
+    <a class="nav-item" href="/ob-avtore/">Об авторе</a>
+    <a class="nav-item" href="/redpolitika/">Как мы проверяем статьи</a>
+    <p class="grp">Вселенная стоматологии</p>
+    <a class="nav-item" href="/blog/zdorovye-zuby/"><span>Здоровые зубы</span><b>3</b></a>
+    <p class="grp">Вселенная ИИ</p>
+    <a class="nav-item" href="/blog/zdorovie/"><span>Нейросети и здоровье</span><b>1</b></a>
+    <a class="nav-item on" href="/blog/vrachu/"><span>Врачу</span><b>12</b></a>
+    <a class="nav-item" href="/blog/assistent/"><span>Свой ИИ-ассистент</span><b>20</b></a>
+    <a class="nav-item" href="/blog/v-zhizni/"><span>Нейросети в жизни</span><b>24</b></a>
+    <a class="nav-item" href="/blog/ii/"><span>Искусственный интеллект помимо стоматологии</span><b>105</b></a>
+    <p class="grp">Вселенная гинекологии и ЭКО</p>
+    <a class="nav-item" href="/zoya/"><span>Статьи Зои скоро</span></a>
+  </nav>
+<!-- blocks:sidenav:end -->
+  <div class="col-main">
+    <article class="wcard art">
+      <header>
+<!-- seo:info:start -->
+<p class="crumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / <a href="/blog/vrachu/">Врачу</a></p>
+<p class="meta"><a href="/blog/vrachu/">Врачу</a> · 11 мин · обновлено 2 января 2027</p>
+<!-- seo:info:end -->
+        <h1>Памятка пациенту с нейросетью: как сделать шаблон без данных пациента</h1>
+        <p class="lede">Собираем с нейросетью общую памятку клиники: как доехать, что взять, как перенести запись. Показываем исходный текст, запрос целиком, пример результата и второй запрос, которым ищут ошибки.</p>
+<!-- blocks:byline:start -->
+<p class="byline"><img src="/photo-avatar.png" alt="" width="36" height="36" /><a href="/ob-avtore/">Ильдар Хайров</a> · стоматолог-ортопед, на приеме с 2017 года</p>
+<!-- blocks:byline:end -->
+      </header>
+      <img class="cover-img" src="/blog/img/pamyatka-pacientu-neyrosetyu.png" alt="Памятка пациенту с нейросетью: как сделать шаблон без данных пациента, обложка статьи" width="1200" height="630" />
+<!-- blocks:toc-m:start -->
+<details class="toc-m"><summary>Содержание</summary><ol>
+  <li><a href="#korotko">Коротко: главное и четыре термина</a></li>
+  <li><a href="#chto-poruchit">Что можно поручить</a></li>
+  <li><a href="#dannye">Почему без данных пациента</a></li>
+  <li><a href="#kak-sdelat">Как сделать шаблон</a></li>
+  <li><a href="#zapros">Запрос целиком</a></li>
+  <li><a href="#primer">Пример памятки</a></li>
+  <li><a href="#sverka">Второй запрос на сверку</a></li>
+  <li><a href="#chek-list">Чек-лист</a></li>
+  <li><a href="#faq">Частые вопросы</a></li>
+</ol></details>
+<!-- blocks:toc-m:end -->
+
+      <div class="prose">
+        <div class="callout callout-main"><p>Возьмите общую организационную памятку, одну на всех: адрес, документы, время прихода, перенос записи, куда задать вопрос. Напишите эти сведения черновиком, без единого слова о конкретном человеке и его приеме, и попросите нейросеть разложить их по разделам, ничего не добавляя. Потом вторым запросом сверьте результат с черновиком и прочитайте сами. Лечебные рекомендации в эту схему не входят: их текст пишет и утверждает врач по правилам клиники, нейросеть их не сочиняет.</p></div>
+
+        <p>Представьте: администратор снова объясняет по телефону, где вход и нужен ли паспорт, а в папке лежит памятка со старым номером, где список документов спрятан в середине длинного абзаца. Сведения у вас уже есть, не хватает порядка и нормального языка. Вот эту часть и можно поручить нейросети.</p>
+
+        <h2 id="korotko" data-short="Коротко: главное и четыре термина">Коротко: главное и четыре термина</h2>
+        <div class="callout callout-short"><ul>
+          <li>Шаблон один для всех. В нем нет имени, даты приема, диагноза и вообще ничего о конкретном человеке.</li>
+          <li>Сведения даете вы, нейросеть отвечает за порядок и простой язык.</li>
+          <li>В запросе есть правило «бери сведения только из моего черновика». Выполнила ли его нейросеть, проверяете вы.</li>
+          <li>Второй запрос сверяет памятку с черновиком, последнее слово за человеком.</li>
+          <li>Записи приема и надиктовки о пациентах для шаблона не нужны, в обычный чат-бот их не отправляем.</li>
+        </ul></div>
+        <dl class="glossary">
+          <dt>Организационная памятка</dt><dd>Лист о том, как попасть в клинику и что взять с собой. О лечении в нем ничего нет.</dd>
+          <dt>Шаблон</dt><dd>Готовый текст, который одинаково подходит каждому, кто записался.</dd>
+          <dt>Черновик</dt><dd>Ваши сведения в любом порядке, хоть списком. Единственный источник для нейросети.</dd>
+          <dt>Промпт</dt><dd>Текст задания для нейросети: что сделать, из чего и в каком виде вернуть.</dd>
+        </dl>
+
+        <h2 id="chto-poruchit" data-short="Что можно поручить">Какую памятку пациенту можно поручить нейросети?</h2>
+        <p>Ту, где ошибка стоит лишнего звонка, а не здоровья. Простая проверка: если текст можно повесить у входа в клинику и он подойдет любому, кто его прочитает, шаблон годится.</p>
+        <table>
+          <thead><tr><th>Раздел памятки</th><th>Кто дает содержание</th><th>Что делает нейросеть</th></tr></thead>
+          <tbody>
+            <tr><td>Адрес, вход, парковка, этаж</td><td>Администратор</td><td>Собирает в короткий маршрут</td></tr>
+            <tr><td>Документы на первый визит</td><td>Клиника по своим правилам</td><td>Делает список</td></tr>
+            <tr><td>Время прихода, перенос и отмена записи</td><td>Администратор</td><td>Убирает канцелярит, оставляет условия</td></tr>
+            <tr><td>Контакты и часы работы</td><td>Администратор</td><td>Выносит в отдельный блок</td></tr>
+            <tr><td>Рекомендации о лечении</td><td>Врач, утверждает клиника</td><td>Не участвует</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Разделение наше, редакционное. Порядок в вашей клинике устанавливает она сама.</p>
+
+        <h2 id="dannye" data-short="Почему без данных пациента">Почему в шаблоне не должно быть данных пациента?</h2>
+        <p>Потому что они там просто не нужны, а риск создают сразу. Правило нашего блога такое. Данные пациентов в обычные чат-боты не загружаем: ни карты, ни снимки, ни выписки, ни записи приема, даже обрезанные и без фамилии. Убрать имя мало, человека могут узнать по дате приема, редкому диагнозу, снимку, лицу. Для учебы и шаблонов берем вымышленный случай. Реальные данные только в системах, которые клиника официально использует для персональных данных, по ее правилам и 152-ФЗ. Само по себе одобрение сервиса права передавать туда данные не дает, нужны законные основания, и это вопрос к юристу клиники.</p>
+        <p>Закон смотрит на это широко. Персональные данные по статье 3 закона 152-ФЗ это любая информация о прямо или косвенно определяемом человеке, сведения о здоровье статья 10 относит к специальной категории. А по статье 13 закона 323-ФЗ врачебную тайну составляет уже сам факт обращения за медицинской помощью. Подробнее об этом в статье <a href="/blog/medicinskaya-dokumentaciya-i-neyroset.html">«Медицинская документация и нейросеть»</a>.</p>
+        <div class="hl-frame"><p><b>Шаблон начинают с чистого листа, а не с карты пациента, из которой что-то вычеркнули.</b></p></div>
+
+        <!-- cta:inline:start -->
+<div class="cta-inline">
+  <p><strong>Методичка «ИИ в практике врача».</strong> 1 799 ₽. 24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p>
+  <a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=cta_inline&amp;utm_campaign=metodichka&amp;utm_content=pamyatka-pacientu-neyrosetyu" data-goal="cta_inline">Подробнее о методичке</a>
+</div>
+<!-- cta:inline:end -->
+
+        <!-- blocks:third:start -->
+<a class="wide-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=article_third&amp;utm_campaign=metodichka&amp;utm_content=pamyatka-pacientu-neyrosetyu" data-goal="article_third">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<!-- blocks:third:end -->
+        <h2 id="kak-sdelat" data-short="Как сделать шаблон">Как сделать шаблон памятки пациенту в нейросети?</h2>
+        <p>Пять шагов, и самый важный из них первый: что вы не написали в черновике, того в памятке быть не должно.</p>
+        <ol class="steps">
+          <li>Выпишите сведения, которые клиника и так сообщает всем: с сайта, с вывески, из ответов администратора. Порядок не важен.</li>
+          <li>Проверьте черновик на людей. Ни пациентов, ни примеров из сегодняшнего дня, ни личных телефонов сотрудников.</li>
+          <li>Отправьте черновик с запросом из следующего раздела. Сервис берите тот, которым в клинике разрешено пользоваться.</li>
+          <li>Вторым запросом попросите найти расхождения, потом сверьте памятку с черновиком сами.</li>
+          <li>Перенесите текст в бланк клиники, поставьте дату версии и отдайте на утверждение тому, кто за это отвечает.</li>
+        </ol>
+        <p>Дата версии кажется мелочью ровно до первого переезда или смены телефона. С ней сразу видно, какой лист пора выбросить.</p>
+
+        <h2 id="zapros" data-short="Запрос целиком">Какой запрос написать нейросети: текст целиком</h2>
+        <p>Клиника в примере вымышленная. В черновик мы нарочно положили противоречие, посмотрите на время прихода.</p>
+        <div class="callout callout-note">
+          <p><b>Запрос 1. Оформить памятку</b></p>
+          <p>Оформи общую памятку для тех, кто записался в клинику. Она одна для всех, конкретного человека в ней нет.</p>
+          <p>Правила:<br />1. Бери сведения только из моего черновика. Чего в нем нет, не добавляй.<br />2. Не пиши ничего о лечении, здоровье, лекарствах и подготовке к процедурам.<br />3. Если в черновике есть противоречие или не хватает сведений, не выбирай сам. Выпиши это в конце под заголовком «Вопросы клинике».<br />4. Короткие предложения, обращение на «вы», без канцелярита.<br />5. Разделы: «Что взять с собой», «Когда прийти», «Как перенести запись», «Как добраться», «Куда задать вопрос».<br />6. Объем до одной страницы.</p>
+          <p>Черновик:<br />Клиника «Пример», улица Образцовая, дом 1, вход со двора, второй этаж, лифт есть. От остановки «Образцовая» три минуты пешком. На первый визит нужен паспорт. Прийти за 15 минут, чтобы заполнить документы. Администратор просит приходить за 10 минут. Перенести или отменить запись можно по телефону +7 000 000-00-00, лучше не позже чем за сутки. Работаем с 9 до 20 каждый день. Вопросы по записи на тот же телефон или на почту info@example.com. Парковка есть.</p>
+        </div>
+        <p>Третье правило тут самое ценное. Без него нейросеть может молча выбрать одно из двух чисел, и текст будет выглядеть безупречно. Как еще управлять ответом, написано в статье <a href="/blog/kak-pisat-prompty.html">про семь правил промпта</a>.</p>
+
+        <h2 id="primer" data-short="Пример памятки">Как выглядит готовая памятка: пример</h2>
+        <p>Вот каким должен быть результат по этому запросу. Пример составлен нами, это не ответ конкретного сервиса, ваш текст будет отличаться.</p>
+        <div class="callout callout-note">
+          <p><b>Памятка: как подготовиться к визиту в клинику «Пример»</b></p>
+          <p><b>Что взять с собой.</b> На первый визит возьмите паспорт.</p>
+          <p><b>Когда прийти.</b> Придите заранее, чтобы заполнить документы. [Время уточняется, см. вопрос 1]</p>
+          <p><b>Как перенести запись.</b> Позвоните по телефону +7 000 000-00-00. Перенести или отменить запись лучше не позже чем за сутки.</p>
+          <p><b>Как добраться.</b> Улица Образцовая, дом 1, второй этаж. Вход со двора, есть лифт. От остановки «Образцовая» три минуты пешком. Есть парковка.</p>
+          <p><b>Куда задать вопрос.</b> По записи: +7 000 000-00-00 или info@example.com. Клиника работает каждый день с 9 до 20.</p>
+          <p><b>Вопросы клинике</b><br />1. За сколько минут приходить: в черновике указано и 15, и 10.<br />2. Где находится парковка и нужно ли заказывать пропуск?</p>
+        </div>
+        <p>Раздел с вопросами до пациента не доходит. Вы отвечаете на них, правите текст, и только потом памятка уходит в печать.</p>
+
+        <h2 id="sverka" data-short="Второй запрос на сверку">Как проверить памятку: второй запрос и свои глаза</h2>
+        <p>Сначала попросите нейросеть найти расхождения, потом пройдите по тексту сами. Запрос лучше отправить в новом чате, вставив туда оба текста.</p>
+        <div class="callout callout-note">
+          <p><b>Запрос 2. Сверить с исходным текстом</b></p>
+          <p>Ниже черновик и памятка, которую сделали по нему. Сравни их по пунктам и ничего не переписывай. Верни таблицу из трех колонок: «Сведение», «Как в черновике», «Как в памятке». Отдельно перечисли:<br />1. что было в черновике, но пропало из памятки;<br />2. что появилось в памятке, хотя в черновике этого нет;<br />3. где изменились число, время, адрес, телефон или условие.<br />Если расхождений нет, так и напиши.</p>
+          <p>Черновик: [вставьте текст]<br />Памятка: [вставьте текст]</p>
+        </div>
+        <p>Какие ошибки искать? В исследовании 2025 года GPT-4 переписывал в письма простым языком три выписки на немецком, специально созданные для работы. Читались письма легче, но ни в одном не оказалось всех важных сведений из исходника: 11 пунктов из 72 не попали в большинство вариантов. Ошибки нашлись в 31 предложении из 787, и в 22 из них были сведения, которые модель добавила от себя. Памятка про парковку куда проще выписки, переносить эти проценты на нее нельзя. Насколько хорошо нейросеть находит такие ошибки при сверке, там тоже не измеряли, поэтому вторым запросом проверка не заканчивается. Ищите то же самое: что пропало и что появилось лишнего.</p>
+        <p>Другая работа, 2026 года, проверила тексты шести чат-ботов для пациентов детской стоматологии. Тексты у всех шести оказались сложнее рекомендованного уровня чтения. Тексты были на английском, на русский эти цифры напрямую не перенесешь, зато вывод авторов простой: простоту надо задавать прямо в запросе, а результат отдавать на проверку специалисту.</p>
+        <p>Поэтому прочитайте памятку вслух и дайте коллеге, который черновика не видел. Пусть по листу ответит, куда идти, что взять и куда звонить. Не нашел ответ сразу, поправьте формулировку или вынесите сведения под отдельный заголовок. Откуда берутся уверенные выдумки, рассказано в статье <a href="/blog/gallyucinacii-neyroseti.html">про галлюцинации нейросети</a>.</p>
+
+        <h2 id="chek-list" data-short="Чек-лист">Чек-лист: шаблон памятки пациенту</h2>
+        <ul class="checklist">
+          <li>Памятка общая, подходит каждому, кто записался.</li>
+          <li>В черновике нет данных пациентов и следов конкретного приема.</li>
+          <li>В памятке нет ни слова о лечении, которое добавила нейросеть.</li>
+          <li>Адрес, телефон, часы и условия переноса сверены с черновиком по одному.</li>
+          <li>На раздел «Вопросы клинике» ответили, из готового текста он убран.</li>
+          <li>Памятку прочитал человек, который не видел черновика.</li>
+          <li>Стоит дата версии, клиника текст утвердила.</li>
+        </ul>
+
+        <div class="callout callout-legal"><p>Статья об оформлении общей организационной памятки. Она не содержит медицинских рекомендаций и не заменяет юридическую консультацию. Порядок работы с документами и персональными данными устанавливает медицинская организация.</p></div>
+      </div>
+
+      <section class="faq prose" aria-label="Частые вопросы">
+        <h2 id="faq">Частые вопросы</h2>
+        <details class="faq"><summary>Какая нейросеть подойдет для создания памятки?</summary><p>Для короткого общего текста не нужна особая программа для памяток, достаточно обычного чат-бота, который хорошо пишет по-русски. Выбирайте из тех, которыми разрешено пользоваться в вашей клинике, и проверьте условия сервиса для рабочих задач.</p></details>
+        <details class="faq"><summary>Можно ли сделать памятку пациенту из записи приема?</summary><p>Для шаблона запись не нужна, и в обычный чат-бот ее не отправляем: в ней данные пациента, а сам факт обращения уже врачебная тайна. Берите сведения, которые клиника сообщает всем.</p></details>
+        <details class="faq"><summary>Можно ли убрать фамилию и отправить текст о пациенте?</summary><p>Нет, одной фамилии мало. Человека могут узнать по дате приема, редкому диагнозу, снимку или сочетанию деталей. Для шаблона берите вымышленный случай или вообще обходитесь без человека.</p></details>
+        <details class="faq"><summary>Может ли нейросеть написать рекомендации после лечения?</summary><p>В нашей схеме нет. Текст лечебных рекомендаций пишет и утверждает врач по правилам клиники, нейросети мы оставляем организационную часть.</p></details>
+        <details class="faq"><summary>Что написать в памятке для первого визита?</summary><p>Какие документы взять, за сколько прийти, как перенести запись, как добраться и куда задать вопрос. Точный список дает клиника. Если сведений не хватает, пусть нейросеть вынесет их в вопросы, а не придумывает.</p></details>
+        <details class="faq"><summary>Как перенести шаблон памятки в Word?</summary><p>Скопируйте проверенный текст в бланк клиники и поставьте дату версии. После переноса еще раз сверьте телефон, адрес и часы работы: при ручной правке их легко задеть.</p></details>
+      </section>
+
+      <section class="prose">
+        <h2 id="istochniki" class="no-toc">Источники</h2>
+        <ol class="sources">
+          <li>Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»: <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/4f41fe599ce341751e4e34dc50a4b676674c1416/" rel="nofollow noopener" target="_blank">статья 3</a>, <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/26edb2934b899bf9c74c3a8f7e574651c6565e6d/" rel="nofollow noopener" target="_blank">статья 10</a>. КонсультантПлюс</li>
+          <li>Федеральный закон от 21.11.2011 № 323-ФЗ «Об основах охраны здоровья граждан в Российской Федерации»: <a href="https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/" rel="nofollow noopener" target="_blank">статья 13</a>. КонсультантПлюс</li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11795158/" rel="nofollow noopener" target="_blank">Eisinger F. et al. What's Going On With Me and How Can I Better Manage My Health? The Potential of GPT-4 to Transform Discharge Letters Into Patient-Centered Letters to Enhance Patient Safety. Journal of Medical Internet Research, 2025; 27: e67143. PMID 39836954</a></li>
+          <li><a href="https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1949196/full" rel="nofollow noopener" target="_blank">Xiong M. et al. Evaluating readability of AI-generated pediatric dental education materials. Frontiers in Digital Health, 2026; 8: 1949196. PMID 43061215</a></li>
+        </ol>
+      </section>
+
+<!-- blocks:end:start -->
+<div class="like-row"><button class="like" type="button" data-like="pamyatka-pacientu-neyrosetyu" data-goal="article_like">Полезно</button><span>Статья помогла? Отметьте, так я вижу, о чем писать дальше.</span></div>
+<section class="related" aria-label="Рекомендуем прочитать">
+  <h2>Рекомендуем прочитать</h2>
+  <div class="rel-grid">
+    <a class="rel" href="/blog/neyroset-dlya-vracha-s-chego-nachat.html"><span class="rel-meta">Врачу · 11 мин</span><b>Нейросеть для врача: с чего начать</b></a>
+    <a class="rel" href="/blog/medicinskaya-dokumentaciya-i-neyroset.html"><span class="rel-meta">Врачу · 15 мин</span><b>Медицинская документация и нейросеть: что можно врачу, а что запрещает 152-ФЗ</b></a>
+    <a class="rel" href="/blog/transkribator-dlya-vracha-protokol-priema.html"><span class="rel-meta">Врачу · 16 мин</span><b>Транскрибатор для врача: как нейросеть пишет протокол приема</b></a>
+    <a class="rel" href="/blog/ids-v-stomatologii-neyroset.html"><span class="rel-meta">Врачу · 15 мин</span><b>Информированное добровольное согласие в стоматологии: как сделать его понятным пациенту с помощью нейросети</b></a>
+  </div>
+</section>
+<aside class="author-box">
+  <img src="/photo-avatar.png" alt="Ильдар Хайров" width="64" height="64" />
+  <div><div class="name"><a href="/ob-avtore/">Ильдар Хайров</a></div>
+    <p>Практикующий стоматолог-ортопед, на приеме с 2017 года. Полтора года встраиваю ИИ в свой прием и в быт и пишу только о том, что проверил сам.</p>
+    <a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=tg_author&amp;utm_campaign=channel&amp;utm_content=pamyatka-pacientu-neyrosetyu" data-goal="tg_author">Telegram-канал: заметки врача и разборы нейросетей</a></div>
+</aside>
+<!-- blocks:end:end -->
+    </article>
+<!-- blocks:lead:start -->
+<section class="lead" aria-label="Для практикующего врача">
+  <div><span class="when">1 799 ₽</span>
+    <h2>Методичка «ИИ в практике врача»</h2>
+    <p>24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</p></div>
+  <div><a class="btn" href="/metodichka.html?utm_source=blog&amp;utm_medium=lead_block&amp;utm_campaign=metodichka&amp;utm_content=pamyatka-pacientu-neyrosetyu" data-goal="lead_block">Подробнее о методичке</a>
+    <a class="all" href="/ildar/#produkty">Все продукты</a></div>
+</section>
+<!-- blocks:lead:end -->
+  </div>
+<!-- blocks:aside:start -->
+<aside class="col-aside">
+<a class="side-offer" href="/metodichka.html?utm_source=blog&amp;utm_medium=offer_side&amp;utm_campaign=metodichka&amp;utm_content=pamyatka-pacientu-neyrosetyu" data-goal="offer_side">
+  <span class="body"><span class="k">Для практикующего врача</span><b>Методичка «ИИ в практике врача» <span class="price">1 799 ₽</span></b><span class="txt">24 страницы: что поручать нейросети, что не поручать никогда и как сформулировать запрос, чтобы получить рабочий ответ. Семь сценариев с приема и чек-лист на 30 секунд.</span></span>
+  <span class="btn">Подробнее о методичке</span>
+</a>
+<div class="wcard author-card">
+  <img src="/photo-avatar.png" alt="" width="56" height="56" />
+  <span class="role">Автор</span>
+  <b><a href="/ob-avtore/">Ильдар Хайров</a></b>
+  <p>Стоматолог-ортопед, на приеме с 2017 года. Пишу о том, что вижу на приеме и проверяю сам.</p>
+</div>
+<nav class="wcard toc" aria-label="Содержание статьи"><h4>Содержание</h4><ol>
+    <li><a href="#korotko" data-toc="korotko">1. Коротко: главное и четыре термина</a></li>
+    <li><a href="#chto-poruchit" data-toc="chto-poruchit">2. Что можно поручить</a></li>
+    <li><a href="#dannye" data-toc="dannye">3. Почему без данных пациента</a></li>
+    <li><a href="#kak-sdelat" data-toc="kak-sdelat">4. Как сделать шаблон</a></li>
+    <li><a href="#zapros" data-toc="zapros">5. Запрос целиком</a></li>
+    <li><a href="#primer" data-toc="primer">6. Пример памятки</a></li>
+    <li><a href="#sverka" data-toc="sverka">7. Второй запрос на сверку</a></li>
+    <li><a href="#chek-list" data-toc="chek-list">8. Чек-лист</a></li>
+    <li><a href="#faq" data-toc="faq">9. Частые вопросы</a></li>
+  </ol></nav>
+</aside>
+<!-- blocks:aside:end -->
+</div>
+<!-- blocks:footer:start -->
+<footer class="site-footer">
+  <div class="cols">
+    <div class="about"><b>Хайров's Multiverse</b><br /><span>Ильдар и Зоя Хайровы, врачи. Стоматология, гинекология и ИИ</span></div>
+    <div><p class="fh">Рубрики</p><div class="links"><a href="/blog/zdorovye-zuby/">Здоровые зубы</a><a href="/blog/zdorovie/">Нейросети и здоровье</a><a href="/blog/v-zhizni/">Нейросети в жизни</a><a href="/blog/assistent/">Свой ИИ-ассистент</a><a href="/blog/vrachu/">Врачу</a><a href="/blog/ii/">Искусственный интеллект помимо стоматологии</a></div></div>
+    <div><p class="fh">Продукты</p><div class="links"><a href="https://t.me/doctorAImetod_bot?start=vrach-site&amp;utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=free30" data-goal="footer">20 запросов для врача, бесплатно</a><a href="/metodichka.html?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=metodichka" data-goal="footer">Методичка «ИИ в практике врача», 1 799 ₽</a><a href="/gaid-sekretar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=guide" data-goal="footer">Гайд «Личный секретарь в кармане», 2 499 ₽</a><a href="https://t.me/dr_khairov_multiverse?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=club" data-goal="footer">Клуб «ИИ для врача»: в разработке</a><a href="/razbor/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=agents" data-goal="footer">Твой персональный агент</a><a href="/ildar/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=priem#priem" data-goal="footer">Запись на прием к стоматологу</a><a href="/zoya/#produkty">Чек-лист Зои «ПМОС (СПКЯ): что проверить и что спросить у врача», 899 ₽</a><a href="/zoya/gaid-pmos/">Гайд Зои «ПМОС (СПКЯ): что вы можете сделать сами», 2 499 ₽</a></div></div>
+    <div><p class="fh">Сайт</p><div class="links"><a href="/ildar/">Вселенная Ильдара</a><a href="/zoya/">Вселенная Зои</a><a href="/podkast/">Подкаст</a><a href="/blog/">Все статьи</a><a href="/ob-avtore/">Об авторе</a><a href="/redpolitika/">Как мы проверяем статьи</a><a href="/blog/feed.xml">RSS</a></div></div>
+    <div><p class="fh">Соцсети Ильдара</p><div class="links"><a href="https://t.me/dr_khairov_multiverse">Telegram-канал</a><a href="https://www.instagram.com/dr.khairov.multiverse/">Instagram* про ИИ</a><a href="https://www.instagram.com/dr.khairov_ildar/">Instagram* стоматолога</a><a href="https://www.youtube.com/@dr_khairov_multiverse">YouTube</a><a href="https://www.tiktok.com/@dr.khairov.multiverse">TikTok</a><a href="https://www.threads.com/@doc_khairov">Threads*</a></div></div>
+    <div><p class="fh">Соцсети Зои</p><div class="links"><a href="https://t.me/doc_khairova">Telegram-канал</a><a href="https://www.instagram.com/doc_khairova/">Instagram*</a><a href="https://www.youtube.com/@doc_khairova">YouTube</a><a href="https://www.tiktok.com/@doc_khairovaa">TikTok</a><a href="https://www.threads.com/@doc_khairova">Threads*</a></div></div>
+  </div>
+  <div class="legal">
+    <p>Материалы носят информационный характер, не являются медицинской услугой и не заменяют очного обращения к врачу.</p>
+    <p><a href="/docs/price.html">Цены</a> · <a href="/docs/oferta.html">Оферта</a> · <a href="/docs/privacy.html">Политика конфиденциальности</a> · <a href="/docs/payment.html">Оплата и возврат</a> · © khairovmultiverse.com</p>
+  </div>
+  <p class="meta-note" style="font-size:12px;opacity:.6;margin-top:12px">*Instagram и Threads принадлежат компании Meta, признанной экстремистской организацией и запрещенной в России.</p>
 </footer>
+<script>
+(function () {
+  var goal = function (name) { if (window.ym) ym(113066474, 'reachGoal', name); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-goal]') : null;
+    if (el) goal(el.getAttribute('data-goal'));
+  });
+  var like = document.querySelector('[data-like]');
+  if (like) {
+    var key = 'like:' + like.getAttribute('data-like');
+    try { if (localStorage.getItem(key)) like.classList.add('on'); } catch (err) {}
+    like.addEventListener('click', function () {
+      like.classList.add('on');
+      try { localStorage.setItem(key, '1'); } catch (err) {}
+    });
+  }
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var set = function (id) { links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-toc') === id); }); };
+  var io = new IntersectionObserver(function (es) {
+    var vis = es.filter(function (x) { return x.isIntersecting; });
+    if (vis.length) set(vis[0].target.id);
+  }, { rootMargin: '-70px 0px -65% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('data-toc')); if (el) io.observe(el); });
+  set(links[0].getAttribute('data-toc'));
+})();
+</script>
+<!-- blocks:footer:end -->
 </body>
 </html>
